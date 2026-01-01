@@ -1,0 +1,2819 @@
+[
+  {
+    "scenario_id": "med_mms_01_icu_patient_monitoring",
+    "name": "ICU Patient Monitoring",
+    "description": "ICU hemodynamics/ventilator/infusion/gas-exchange, affine-only: physiological chains (EDV/ESV->SV->CO->MAP->BP; PEEP/dP->plateau->peak & tidal volume; infusion PK->drug conc; alveolar gas+shunt->PaO2->SpO2), each relation an operating-point linearization.",
+    "nl_description": "ICU hemodynamics/ventilator/infusion/gas-exchange, affine-only: physiological chains (EDV/ESV->SV->CO->MAP->BP; PEEP/dP->plateau->peak & tidal volume; infusion PK->drug conc; alveolar gas+shunt->PaO2->SpO2), each relation an operating-point linearization.",
+    "models": [
+      {
+        "id": "M1",
+        "name": "Hemodynamic Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e3",
+            "name": "Heart Rate",
+            "symbol": "HR",
+            "unit": "bpm",
+            "uncertainty": {
+              "min": 63.0,
+              "max": 87.0,
+              "source": "ROOT: heart rate",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 75.0,
+                "G": [
+                  12.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": "v2 named a source that does not state this value; citation removed"
+            }
+          },
+          {
+            "id": "e20",
+            "name": "End-Diastolic Volume",
+            "symbol": "EDV",
+            "unit": "mL",
+            "uncertainty": {
+              "min": 102.5,
+              "max": 137.5,
+              "source": "ROOT: preload (StatPearls)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 120.0,
+                "G": [
+                  17.5
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "StatPearls (stroke volume / systemic vascular resistance)",
+              "location": null,
+              "note": "StatPearls blocked by captcha (not bypassed)"
+            }
+          },
+          {
+            "id": "e21",
+            "name": "End-Systolic Volume",
+            "symbol": "ESV",
+            "unit": "mL",
+            "uncertainty": {
+              "min": 41.3,
+              "max": 65.3,
+              "source": "ROOT: contractility (StatPearls)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 53.3,
+                "G": [
+                  12.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "StatPearls (stroke volume / systemic vascular resistance)",
+              "location": null,
+              "note": "StatPearls blocked by captcha (not bypassed)"
+            }
+          },
+          {
+            "id": "e22",
+            "name": "Systemic Vascular Resistance",
+            "symbol": "SVR",
+            "unit": "dyn.s/cm5",
+            "uncertainty": {
+              "min": 1160.0,
+              "max": 1660.0,
+              "source": "ROOT: SVR",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1410.0,
+                "G": [
+                  250.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "StatPearls (stroke volume / systemic vascular resistance)",
+              "location": null,
+              "note": "StatPearls blocked by captcha (not bypassed)"
+            }
+          },
+          {
+            "id": "e23",
+            "name": "Central Venous Pressure",
+            "symbol": "CVP",
+            "unit": "mmHg",
+            "uncertainty": {
+              "min": 1.0,
+              "max": 9.0,
+              "source": "ROOT: CVP",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 5.0,
+                "G": [
+                  4.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e24",
+            "name": "Arterial Compliance",
+            "symbol": "C_art",
+            "unit": "mL/mmHg",
+            "uncertainty": {
+              "min": 1.217,
+              "max": 2.117,
+              "source": "ROOT: Windkessel",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1.667,
+                "G": [
+                  0.45
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e40",
+            "name": "Stroke Volume",
+            "symbol": "SV",
+            "unit": "mL",
+            "uncertainty": {
+              "min": 51.7,
+              "max": 81.7,
+              "source": "DERIVED: SV",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 66.7,
+                "G": [
+                  15.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "StatPearls (stroke volume / systemic vascular resistance)",
+              "location": null,
+              "note": "StatPearls blocked by captcha (not bypassed)"
+            }
+          },
+          {
+            "id": "e4",
+            "name": "Cardiac Output",
+            "symbol": "CO",
+            "unit": "L/min",
+            "uncertainty": {
+              "min": 4.2025,
+              "max": 5.8025,
+              "source": "DERIVED: CO",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 5.0025,
+                "G": [
+                  0.8
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "StatPearls (stroke volume / systemic vascular resistance)",
+              "location": null,
+              "note": "StatPearls blocked by captcha (not bypassed)"
+            }
+          },
+          {
+            "id": "e42",
+            "name": "Pulse Pressure",
+            "symbol": "PP",
+            "unit": "mmHg",
+            "uncertainty": {
+              "min": 32.012,
+              "max": 48.012,
+              "source": "DERIVED: PP",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 40.0119976004799,
+                "G": [
+                  8.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e41",
+            "name": "Mean Arterial Pressure",
+            "symbol": "MAP",
+            "unit": "mmHg",
+            "uncertainty": {
+              "min": 81.1691,
+              "max": 105.1691,
+              "source": "DERIVED: MAP",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 93.16906250000001,
+                "G": [
+                  12.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e2",
+            "name": "Diastolic Pressure",
+            "symbol": "P_dia",
+            "unit": "mmHg",
+            "uncertainty": {
+              "min": 69.8317,
+              "max": 89.8317,
+              "source": "DERIVED: P_dia",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 79.83172996650671,
+                "G": [
+                  10.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e1",
+            "name": "Systolic Pressure",
+            "symbol": "P_sys",
+            "unit": "mmHg",
+            "uncertainty": {
+              "min": 104.8437,
+              "max": 134.8437,
+              "source": "DERIVED: P_sys",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 119.84372756698662,
+                "G": [
+                  15.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "M2",
+        "name": "Ventilator Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e7",
+            "name": "Respiratory Compliance",
+            "symbol": "C_lung",
+            "unit": "mL/cmH2O",
+            "uncertainty": {
+              "min": 40.0,
+              "max": 60.0,
+              "source": "ROOT: compliance",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 50.0,
+                "G": [
+                  10.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e25",
+            "name": "Set Driving Pressure",
+            "symbol": "dP_set",
+            "unit": "cmH2O",
+            "uncertainty": {
+              "min": 7.0,
+              "max": 13.0,
+              "source": "ROOT (correlated A!=[]): ARDS driving pressure, LP-attribution root",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 10.0,
+                "G": [
+                  3.0,
+                  1.2
+                ],
+                "A": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e26",
+            "name": "PEEP",
+            "symbol": "PEEP",
+            "unit": "cmH2O",
+            "uncertainty": {
+              "min": 1.0,
+              "max": 9.0,
+              "source": "ROOT: PEEP",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 5.0,
+                "G": [
+                  4.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e27",
+            "name": "Airway Resistance",
+            "symbol": "R_aw",
+            "unit": "cmH2O/(L/s)",
+            "uncertainty": {
+              "min": 5.0,
+              "max": 15.0,
+              "source": "ROOT: airway resistance",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 10.0,
+                "G": [
+                  5.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e28",
+            "name": "Inspiratory Flow",
+            "symbol": "Flow_insp",
+            "unit": "L/s",
+            "uncertainty": {
+              "min": 0.6,
+              "max": 1.4,
+              "source": "ROOT: inspiratory flow",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1.0,
+                "G": [
+                  0.4
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e29",
+            "name": "Intrinsic PEEP",
+            "symbol": "PEEP_auto",
+            "unit": "cmH2O",
+            "uncertainty": {
+              "min": 0.0,
+              "max": 10.0,
+              "source": "ROOT: auto-PEEP",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 5.0,
+                "G": [
+                  5.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e43",
+            "name": "Plateau Pressure",
+            "symbol": "P_plateau",
+            "unit": "cmH2O",
+            "uncertainty": {
+              "min": 10.0,
+              "max": 20.0,
+              "source": "DERIVED: P_plateau",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 15.0,
+                "G": [
+                  5.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e5",
+            "name": "Peak Airway Pressure",
+            "symbol": "P_peak",
+            "unit": "cmH2O",
+            "uncertainty": {
+              "min": 21.0,
+              "max": 29.0,
+              "source": "DERIVED: P_peak",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 25.0,
+                "G": [
+                  4.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e6",
+            "name": "Tidal Volume",
+            "symbol": "V_T",
+            "unit": "mL",
+            "uncertainty": {
+              "min": 450.0,
+              "max": 550.0,
+              "source": "DERIVED: V_T",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 500.0,
+                "G": [
+                  50.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "M3",
+        "name": "Drug Infusion Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e8",
+            "name": "Insulin Infusion Rate",
+            "symbol": "R_ins",
+            "unit": "mL/h",
+            "uncertainty": {
+              "min": 1.7,
+              "max": 2.3,
+              "source": "ROOT: pump rate",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2.0,
+                "G": [
+                  0.3
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e30",
+            "name": "Stock Concentration",
+            "symbol": "C_stock",
+            "unit": "U/mL",
+            "uncertainty": {
+              "min": 40.0,
+              "max": 60.0,
+              "source": "ROOT: stock conc",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 50.0,
+                "G": [
+                  10.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e31",
+            "name": "Hepatic Clearance",
+            "symbol": "CL_hep",
+            "unit": "L/h",
+            "uncertainty": {
+              "min": 0.225,
+              "max": 0.575,
+              "source": "ROOT: hepatic clearance",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.4,
+                "G": [
+                  0.175
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e32",
+            "name": "Renal Function",
+            "symbol": "eGFR",
+            "unit": "mL/min",
+            "uncertainty": {
+              "min": 60.0,
+              "max": 120.0,
+              "source": "ROOT: eGFR",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 90.0,
+                "G": [
+                  30.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e44",
+            "name": "Delivered Mass Rate",
+            "symbol": "D_mass",
+            "unit": "U/h",
+            "uncertainty": {
+              "min": 65.0,
+              "max": 135.0,
+              "source": "DERIVED: D_mass",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 100.0,
+                "G": [
+                  35.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e45",
+            "name": "Renal Clearance",
+            "symbol": "CL_ren",
+            "unit": "L/h",
+            "uncertainty": {
+              "min": 0.4003,
+              "max": 0.8003,
+              "source": "DERIVED: CL_ren",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.6003,
+                "G": [
+                  0.2
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e46",
+            "name": "Plasma Clearance",
+            "symbol": "CL_plasma",
+            "unit": "L/h",
+            "uncertainty": {
+              "min": 0.6253,
+              "max": 1.3753,
+              "source": "DERIVED: CL_plasma",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1.0003,
+                "G": [
+                  0.375
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e9",
+            "name": "Drug Concentration",
+            "symbol": "C_drug",
+            "unit": "%",
+            "uncertainty": {
+              "min": 79.97,
+              "max": 119.97,
+              "source": "DERIVED: C_drug",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 99.97000899730081,
+                "G": [
+                  20.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "M4",
+        "name": "SpO2 and ECG Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e33",
+            "name": "Inspired O2 Fraction",
+            "symbol": "FiO2",
+            "unit": "frac",
+            "uncertainty": {
+              "min": 0.21,
+              "max": 0.39,
+              "source": "ROOT: FiO2",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.3,
+                "G": [
+                  0.09
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e34",
+            "name": "Shunt Fraction",
+            "symbol": "f_shunt",
+            "unit": "frac",
+            "uncertainty": {
+              "min": 0.05,
+              "max": 0.15,
+              "source": "ROOT: shunt",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.1,
+                "G": [
+                  0.05
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e35",
+            "name": "CO2 Production",
+            "symbol": "VCO2",
+            "unit": "mL/min",
+            "uncertainty": {
+              "min": 150.0,
+              "max": 250.0,
+              "source": "ROOT: VCO2",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 200.0,
+                "G": [
+                  50.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e36",
+            "name": "Dead-Space Volume",
+            "symbol": "V_dead",
+            "unit": "mL",
+            "uncertainty": {
+              "min": 105.0,
+              "max": 195.0,
+              "source": "ROOT: dead space",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 150.0,
+                "G": [
+                  45.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e37",
+            "name": "Respiratory Rate",
+            "symbol": "RR",
+            "unit": "/min",
+            "uncertainty": {
+              "min": 6.3,
+              "max": 18.3,
+              "source": "ROOT: respiratory rate",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 12.3,
+                "G": [
+                  6.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e47",
+            "name": "Arterial CO2",
+            "symbol": "PaCO2",
+            "unit": "mmHg",
+            "uncertainty": {
+              "min": 32.0929,
+              "max": 48.0929,
+              "source": "DERIVED: PaCO2",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 40.09291521486644,
+                "G": [
+                  8.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e48",
+            "name": "Alveolar O2",
+            "symbol": "PAO2",
+            "unit": "mmHg",
+            "uncertainty": {
+              "min": 123.7839,
+              "max": 203.7839,
+              "source": "DERIVED: PAO2",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 163.78385598141696,
+                "G": [
+                  40.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e49",
+            "name": "Arterial O2",
+            "symbol": "PaO2",
+            "unit": "mmHg",
+            "uncertainty": {
+              "min": 77.9946,
+              "max": 111.9946,
+              "source": "DERIVED: PaO2",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 94.99463646922183,
+                "G": [
+                  17.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e10",
+            "name": "Oxygen Saturation",
+            "symbol": "SpO2",
+            "unit": "%",
+            "uncertainty": {
+              "min": 94.9989,
+              "max": 98.9989,
+              "source": "DERIVED: SpO2",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 96.99892729384436,
+                "G": [
+                  2.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e11",
+            "name": "Occlusion Pressure",
+            "symbol": "P_occ",
+            "unit": "cmH2O",
+            "uncertainty": {
+              "min": 25.0,
+              "max": 35.0,
+              "source": "DERIVED: P_occ",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 30.0,
+                "G": [
+                  5.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "M5",
+        "name": "Patient Safety Requirements",
+        "type": "RequirementModel",
+        "elements": [
+          {
+            "id": "f12",
+            "name": "Max Systolic",
+            "symbol": "P_max",
+            "unit": "mmHg",
+            "fixed_value": 160.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "hypertensive limit"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "f13",
+            "name": "Max Occlusion",
+            "symbol": "P_occ_max",
+            "unit": "cmH2O",
+            "fixed_value": 50.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "barotrauma limit"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "f14",
+            "name": "Max Drug Conc",
+            "symbol": "C_max",
+            "unit": "%",
+            "fixed_value": 200.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "toxicity limit"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "f15",
+            "name": "Min Tidal Volume",
+            "symbol": "V_T_min",
+            "unit": "mL",
+            "fixed_value": 300.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "ventilation minimum"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "f16",
+            "name": "Min SpO2",
+            "symbol": "SpO2_min",
+            "unit": "%",
+            "fixed_value": 90.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "hypoxemia limit"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "f17",
+            "name": "Min Cardiac Output",
+            "symbol": "CO_min",
+            "unit": "L/min",
+            "fixed_value": 3.5,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "perfusion minimum"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      }
+    ],
+    "consistency_relations": [
+      {
+        "id": "SV1",
+        "from_element_id": "e20",
+        "to_element_id": "e40",
+        "operator": "affine",
+        "expression": "e40 = 1*e20 + -1*e21 + 9.23973e-09",
+        "description": "affine de40/de20 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999999621424
+        ],
+        "affine_offset": 9.23972720556776e-09,
+        "upr_sigma": "sigma(e20) affine: coeff=1 offset=9.23973e-09",
+        "upr_description": "affine de40/de20 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "StatPearls (stroke volume / systemic vascular resistance)",
+          "location": null,
+          "note": "StatPearls blocked by captcha (not bypassed)"
+        }
+      },
+      {
+        "id": "SV2",
+        "from_element_id": "e21",
+        "to_element_id": "e40",
+        "operator": "affine",
+        "expression": "e40 = 1*e20 + -1*e21 + 9.23973e-09",
+        "description": "affine de40/de21 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -1.0000000000881204
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e21) affine: coeff=-1 offset=0",
+        "upr_description": "affine de40/de21 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "StatPearls (stroke volume / systemic vascular resistance)",
+          "location": null,
+          "note": "StatPearls blocked by captcha (not bypassed)"
+        }
+      },
+      {
+        "id": "CO1",
+        "from_element_id": "e3",
+        "to_element_id": "e4",
+        "operator": "affine",
+        "expression": "e4 = 0.0667*e3 + 0.075*e40 + -5.0025",
+        "description": "affine de4/de3 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.06669999999431298
+        ],
+        "affine_offset": -5.002500000035124,
+        "upr_sigma": "sigma(e3) affine: coeff=0.0667 offset=-5.0025",
+        "upr_description": "affine de4/de3 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "StatPearls (stroke volume / systemic vascular resistance)",
+          "location": null,
+          "note": "StatPearls blocked by captcha (not bypassed)"
+        }
+      },
+      {
+        "id": "CO2",
+        "from_element_id": "e40",
+        "to_element_id": "e4",
+        "operator": "affine",
+        "expression": "e4 = 0.0667*e3 + 0.075*e40 + -5.0025",
+        "description": "affine de4/de40 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.07500000000692132
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e40) affine: coeff=0.075 offset=0",
+        "upr_description": "affine de4/de40 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "StatPearls (stroke volume / systemic vascular resistance)",
+          "location": null,
+          "note": "StatPearls blocked by captcha (not bypassed)"
+        }
+      },
+      {
+        "id": "PP1",
+        "from_element_id": "e40",
+        "to_element_id": "e42",
+        "operator": "affine",
+        "expression": "e42 = 0.59988*e40 + -24.0024*e24 + 40.012",
+        "description": "affine de42/de40 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.5998800240089482
+        ],
+        "affine_offset": 40.011997600479894,
+        "upr_sigma": "sigma(e40) affine: coeff=0.59988 offset=40.012",
+        "upr_description": "affine de42/de40 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "StatPearls (stroke volume / systemic vascular resistance)",
+          "location": null,
+          "note": "StatPearls blocked by captcha (not bypassed)"
+        }
+      },
+      {
+        "id": "PP2",
+        "from_element_id": "e24",
+        "to_element_id": "e42",
+        "operator": "affine",
+        "expression": "e42 = 0.59988*e40 + -24.0024*e24 + 40.012",
+        "description": "affine de42/de24 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -24.002398081221862
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e24) affine: coeff=-24.0024 offset=0",
+        "upr_description": "affine de42/de24 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "StatPearls (stroke volume / systemic vascular resistance)",
+          "location": null,
+          "note": "StatPearls blocked by captcha (not bypassed)"
+        }
+      },
+      {
+        "id": "MAP1",
+        "from_element_id": "e23",
+        "to_element_id": "e41",
+        "operator": "affine",
+        "expression": "e41 = 1*e23 + 17.625*e4 + 0.0625313*e22 + -88.1691",
+        "description": "affine de41/de23 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.0000000003174137
+        ],
+        "affine_offset": -88.16906250309431,
+        "upr_sigma": "sigma(e23) affine: coeff=1 offset=-88.1691",
+        "upr_description": "affine de41/de23 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "StatPearls (stroke volume / systemic vascular resistance)",
+          "location": null,
+          "note": "StatPearls blocked by captcha (not bypassed)"
+        }
+      },
+      {
+        "id": "MAP2",
+        "from_element_id": "e4",
+        "to_element_id": "e41",
+        "operator": "affine",
+        "expression": "e41 = 1*e23 + 17.625*e4 + 0.0625313*e22 + -88.1691",
+        "description": "affine de41/de4 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          17.624999998730274
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e4) affine: coeff=17.625 offset=0",
+        "upr_description": "affine de41/de4 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "StatPearls (stroke volume / systemic vascular resistance)",
+          "location": null,
+          "note": "StatPearls blocked by captcha (not bypassed)"
+        }
+      },
+      {
+        "id": "MAP3",
+        "from_element_id": "e22",
+        "to_element_id": "e41",
+        "operator": "affine",
+        "expression": "e41 = 1*e23 + 17.625*e4 + 0.0625313*e22 + -88.1691",
+        "description": "affine de41/de22 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.0625312500055738
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e22) affine: coeff=0.0625313 offset=0",
+        "upr_description": "affine de41/de22 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "StatPearls (stroke volume / systemic vascular resistance)",
+          "location": null,
+          "note": "StatPearls blocked by captcha (not bypassed)"
+        }
+      },
+      {
+        "id": "PDIA1",
+        "from_element_id": "e41",
+        "to_element_id": "e2",
+        "operator": "affine",
+        "expression": "e2 = 1*e41 + -0.333333*e42 + 3.88616e-09",
+        "description": "affine de2/de41 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999999488591
+        ],
+        "affine_offset": 3.886157173838001e-09,
+        "upr_sigma": "sigma(e41) affine: coeff=1 offset=3.88616e-09",
+        "upr_description": "affine de2/de41 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "StatPearls (stroke volume / systemic vascular resistance)",
+          "location": null,
+          "note": "StatPearls blocked by captcha (not bypassed)"
+        }
+      },
+      {
+        "id": "PDIA2",
+        "from_element_id": "e42",
+        "to_element_id": "e2",
+        "operator": "affine",
+        "expression": "e2 = 1*e41 + -0.333333*e42 + 3.88616e-09",
+        "description": "affine de2/de42 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -0.33333333331137516
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e42) affine: coeff=-0.333333 offset=0",
+        "upr_description": "affine de2/de42 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "StatPearls (stroke volume / systemic vascular resistance)",
+          "location": null,
+          "note": "StatPearls blocked by captcha (not bypassed)"
+        }
+      },
+      {
+        "id": "PSYS1",
+        "from_element_id": "e2",
+        "to_element_id": "e1",
+        "operator": "affine",
+        "expression": "e1 = 1*e2 + 1*e42 + 6.52193e-09",
+        "description": "affine de1/de2 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999999513206
+        ],
+        "affine_offset": 6.5219296629948076e-09,
+        "upr_sigma": "sigma(e2) affine: coeff=1 offset=6.52193e-09",
+        "upr_description": "affine de1/de2 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "StatPearls (stroke volume / systemic vascular resistance)",
+          "location": null,
+          "note": "StatPearls blocked by captcha (not bypassed)"
+        }
+      },
+      {
+        "id": "PSYS2",
+        "from_element_id": "e42",
+        "to_element_id": "e1",
+        "operator": "affine",
+        "expression": "e1 = 1*e2 + 1*e42 + 6.52193e-09",
+        "description": "affine de1/de42 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999999341255
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e42) affine: coeff=1 offset=0",
+        "upr_description": "affine de1/de42 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "StatPearls (stroke volume / systemic vascular resistance)",
+          "location": null,
+          "note": "StatPearls blocked by captcha (not bypassed)"
+        }
+      },
+      {
+        "id": "PLAT1",
+        "from_element_id": "e26",
+        "to_element_id": "e43",
+        "operator": "affine",
+        "expression": "e43 = 1*e26 + 1*e25 + 5.67862e-10",
+        "description": "affine de43/de26 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999999621424
+        ],
+        "affine_offset": 5.678622017057933e-10,
+        "upr_sigma": "sigma(e26) affine: coeff=1 offset=5.67862e-10",
+        "upr_description": "affine de43/de26 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "Amato et al. 2015, Driving pressure and survival in ARDS, NEJM 372:747",
+          "location": "Introduction: driving pressure = plateau pressure minus PEEP",
+          "note": null
+        }
+      },
+      {
+        "id": "PLAT2",
+        "from_element_id": "e25",
+        "to_element_id": "e43",
+        "operator": "affine",
+        "expression": "e43 = 1*e26 + 1*e25 + 5.67862e-10",
+        "description": "affine de43/de25 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999999621424
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e25) affine: coeff=1 offset=0",
+        "upr_description": "affine de43/de25 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "Amato et al. 2015, Driving pressure and survival in ARDS, NEJM 372:747",
+          "location": "Introduction: driving pressure = plateau pressure minus PEEP",
+          "note": null
+        }
+      },
+      {
+        "id": "PEAK1",
+        "from_element_id": "e43",
+        "to_element_id": "e5",
+        "operator": "affine",
+        "expression": "e5 = 1*e43 + 1*e27 + 10*e28 + -10",
+        "description": "affine de5/de43 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999998437186
+        ],
+        "affine_offset": -9.999999996898623,
+        "upr_sigma": "sigma(e43) affine: coeff=1 offset=-10",
+        "upr_description": "affine de5/de43 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PEAK2",
+        "from_element_id": "e27",
+        "to_element_id": "e5",
+        "operator": "affine",
+        "expression": "e5 = 1*e43 + 1*e27 + 10*e28 + -10",
+        "description": "affine de5/de27 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999999621424
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e27) affine: coeff=1 offset=0",
+        "upr_description": "affine de5/de27 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PEAK3",
+        "from_element_id": "e28",
+        "to_element_id": "e5",
+        "operator": "affine",
+        "expression": "e5 = 1*e43 + 1*e27 + 10*e28 + -10",
+        "description": "affine de5/de28 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          9.999999999621423
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e28) affine: coeff=10 offset=0",
+        "upr_description": "affine de5/de28 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "VT1",
+        "from_element_id": "e7",
+        "to_element_id": "e6",
+        "operator": "affine",
+        "expression": "e6 = 10*e7 + 50*e25 + -500",
+        "description": "affine de6/de7 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          9.999999999763531
+        ],
+        "affine_offset": -499.99999997635314,
+        "upr_sigma": "sigma(e7) affine: coeff=10 offset=-500",
+        "upr_description": "affine de6/de7 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "Amato et al. 2015, Driving pressure and survival in ARDS, NEJM 372:747",
+          "location": "Introduction: driving pressure = VT/CRS",
+          "note": null
+        }
+      },
+      {
+        "id": "VT2",
+        "from_element_id": "e25",
+        "to_element_id": "e6",
+        "operator": "affine",
+        "expression": "e6 = 10*e7 + 50*e25 + -500",
+        "description": "affine de6/de25 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          49.999999998817664
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e25) affine: coeff=50 offset=0",
+        "upr_description": "affine de6/de25 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "Amato et al. 2015, Driving pressure and survival in ARDS, NEJM 372:747",
+          "location": "Introduction: driving pressure = VT/CRS",
+          "note": null
+        }
+      },
+      {
+        "id": "DM1",
+        "from_element_id": "e8",
+        "to_element_id": "e44",
+        "operator": "affine",
+        "expression": "e44 = 50*e8 + 2*e30 + -100",
+        "description": "affine de44/de8 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          49.999999998107114
+        ],
+        "affine_offset": -99.99999999953388,
+        "upr_sigma": "sigma(e8) affine: coeff=50 offset=-100",
+        "upr_description": "affine de44/de8 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DM2",
+        "from_element_id": "e30",
+        "to_element_id": "e44",
+        "operator": "affine",
+        "expression": "e44 = 50*e8 + 2*e30 + -100",
+        "description": "affine de44/de30 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          2.000000000066393
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e30) affine: coeff=2 offset=0",
+        "upr_description": "affine de44/de30 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "CLR1",
+        "from_element_id": "e32",
+        "to_element_id": "e45",
+        "operator": "affine",
+        "expression": "e45 = 0.00667*e32 + 1.34356e-11",
+        "description": "affine de45/de32 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.0066699999998507155
+        ],
+        "affine_offset": 1.3435585977106257e-11,
+        "upr_sigma": "sigma(e32) affine: coeff=0.00667 offset=1.34356e-11",
+        "upr_description": "affine de45/de32 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "CLP1",
+        "from_element_id": "e31",
+        "to_element_id": "e46",
+        "operator": "affine",
+        "expression": "e46 = 1*e31 + 1*e45 + -1.646e-10",
+        "description": "affine de46/de31 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.0000000000287557
+        ],
+        "affine_offset": -1.6460011131869123e-10,
+        "upr_sigma": "sigma(e31) affine: coeff=1 offset=-1.646e-10",
+        "upr_description": "affine de46/de31 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "CLP2",
+        "from_element_id": "e45",
+        "to_element_id": "e46",
+        "operator": "affine",
+        "expression": "e46 = 1*e31 + 1*e45 + -1.646e-10",
+        "description": "affine de46/de45 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.0000000002550358
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e45) affine: coeff=1 offset=0",
+        "upr_description": "affine de46/de45 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "CD1",
+        "from_element_id": "e44",
+        "to_element_id": "e9",
+        "operator": "affine",
+        "expression": "e9 = 0.9997*e44 + -99.94*e46 + 99.97",
+        "description": "affine de9/de44 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9997000900341392
+        ],
+        "affine_offset": 99.97000898308994,
+        "upr_sigma": "sigma(e44) affine: coeff=0.9997 offset=99.97",
+        "upr_description": "affine de9/de44 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "CD2",
+        "from_element_id": "e46",
+        "to_element_id": "e9",
+        "operator": "affine",
+        "expression": "e9 = 0.9997*e44 + -99.94*e46 + 99.97",
+        "description": "affine de9/de46 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -99.94002698110872
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e46) affine: coeff=-99.94 offset=0",
+        "upr_description": "affine de9/de46 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PACO21",
+        "from_element_id": "e35",
+        "to_element_id": "e47",
+        "operator": "affine",
+        "expression": "e47 = 0.200465*e35 + -0.114551*e6 + 0.114551*e36 + -3.25959*e37 + 80.1858",
+        "description": "affine de47/de35 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.20046457608557947
+        ],
+        "affine_offset": 80.18583043198231,
+        "upr_sigma": "sigma(e35) affine: coeff=0.200465 offset=80.1858",
+        "upr_description": "affine de47/de35 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PACO22",
+        "from_element_id": "e6",
+        "to_element_id": "e47",
+        "operator": "affine",
+        "expression": "e47 = 0.200465*e35 + -0.114551*e6 + 0.114551*e36 + -3.25959*e37 + 80.1858",
+        "description": "affine de47/de6 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -0.11455118632852646
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e6) affine: coeff=-0.114551 offset=0",
+        "upr_description": "affine de47/de6 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PACO23",
+        "from_element_id": "e36",
+        "to_element_id": "e47",
+        "operator": "affine",
+        "expression": "e47 = 0.200465*e35 + -0.114551*e6 + 0.114551*e36 + -3.25959*e37 + 80.1858",
+        "description": "affine de47/de36 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.11455118629063085
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e36) affine: coeff=0.114551 offset=0",
+        "upr_description": "affine de47/de36 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PACO24",
+        "from_element_id": "e37",
+        "to_element_id": "e47",
+        "operator": "affine",
+        "expression": "e47 = 0.200465*e35 + -0.114551*e6 + 0.114551*e36 + -3.25959*e37 + 80.1858",
+        "description": "affine de47/de37 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -3.2595866027287133
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e37) affine: coeff=-3.25959 offset=0",
+        "upr_description": "affine de47/de37 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PAO21",
+        "from_element_id": "e33",
+        "to_element_id": "e48",
+        "operator": "affine",
+        "expression": "e48 = 713*e33 + -1.25*e47 + -1.74879e-10",
+        "description": "affine de48/de33 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          713.0000000188375
+        ],
+        "affine_offset": -1.7487877812527586e-10,
+        "upr_sigma": "sigma(e33) affine: coeff=713 offset=-1.74879e-10",
+        "upr_description": "affine de48/de33 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PAO22",
+        "from_element_id": "e47",
+        "to_element_id": "e48",
+        "operator": "affine",
+        "expression": "e48 = 713*e33 + -1.25*e47 + -1.74879e-10",
+        "description": "affine de48/de47 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -1.2500000001365916
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e47) affine: coeff=-1.25 offset=0",
+        "upr_description": "affine de48/de47 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PAO2A1",
+        "from_element_id": "e48",
+        "to_element_id": "e49",
+        "operator": "affine",
+        "expression": "e49 = 0.58*e48 + -687.892*e34 + 68.7892",
+        "description": "affine de49/de48 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.5800000000040899
+        ],
+        "affine_offset": 68.78921951103027,
+        "upr_sigma": "sigma(e48) affine: coeff=0.58 offset=68.7892",
+        "upr_description": "affine de49/de48 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PAO2A2",
+        "from_element_id": "e34",
+        "to_element_id": "e49",
+        "operator": "affine",
+        "expression": "e49 = 0.58*e48 + -687.892*e34 + 68.7892",
+        "description": "affine de49/de34 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -687.8921951170014
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e34) affine: coeff=-687.892 offset=0",
+        "upr_description": "affine de49/de34 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "SPO21",
+        "from_element_id": "e49",
+        "to_element_id": "e10",
+        "operator": "affine",
+        "expression": "e10 = 0.2*e49 + 78",
+        "description": "affine de10/de49 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.20000000001636997
+        ],
+        "affine_offset": 77.99999999844493,
+        "upr_sigma": "sigma(e49) affine: coeff=0.2 offset=78",
+        "upr_description": "affine de10/de49 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "POCC1",
+        "from_element_id": "e5",
+        "to_element_id": "e11",
+        "operator": "affine",
+        "expression": "e11 = 1*e5 + 1*e29 + -2.41698e-09",
+        "description": "affine de11/de5 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.0000000000331966
+        ],
+        "affine_offset": -2.4169821699615568e-09,
+        "upr_sigma": "sigma(e5) affine: coeff=1 offset=-2.41698e-09",
+        "upr_description": "affine de11/de5 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "POCC2",
+        "from_element_id": "e29",
+        "to_element_id": "e11",
+        "operator": "affine",
+        "expression": "e11 = 1*e5 + 1*e29 + -2.41698e-09",
+        "description": "affine de11/de29 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.0000000003174137
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e29) affine: coeff=1 offset=0",
+        "upr_description": "affine de11/de29 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "CR1",
+        "from_element_id": "e1",
+        "to_element_id": "f12",
+        "operator": "<=",
+        "expression": "P_sys <= P_max",
+        "description": "systolic limit",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: P_sys <= P_max",
+        "upr_description": "systolic limit",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 120.0,
+          "margin": 40.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "rule edge; provenance of its threshold P_max"
+        }
+      },
+      {
+        "id": "CR2",
+        "from_element_id": "e11",
+        "to_element_id": "f13",
+        "operator": "<=",
+        "expression": "P_occ <= P_occ_max",
+        "description": "occlusion limit",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: P_occ <= P_occ_max",
+        "upr_description": "occlusion limit",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 30.0,
+          "margin": 20.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "rule edge; provenance of its threshold P_occ_max"
+        }
+      },
+      {
+        "id": "CR3",
+        "from_element_id": "e9",
+        "to_element_id": "f14",
+        "operator": "<=",
+        "expression": "C_drug <= C_max",
+        "description": "drug toxicity limit",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: C_drug <= C_max",
+        "upr_description": "drug toxicity limit",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 100.0,
+          "margin": 100.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "rule edge; provenance of its threshold C_max"
+        }
+      },
+      {
+        "id": "CR4",
+        "from_element_id": "e6",
+        "to_element_id": "f15",
+        "operator": ">=",
+        "expression": "V_T >= V_T_min",
+        "description": "tidal volume minimum",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: V_T >= V_T_min",
+        "upr_description": "tidal volume minimum",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 500.0,
+          "margin": 200.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "rule edge; provenance of its threshold V_T_min"
+        }
+      },
+      {
+        "id": "CR5",
+        "from_element_id": "e10",
+        "to_element_id": "f16",
+        "operator": ">=",
+        "expression": "SpO2 >= SpO2_min",
+        "description": "hypoxemia limit",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: SpO2 >= SpO2_min",
+        "upr_description": "hypoxemia limit",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 97.0,
+          "margin": 7.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "rule edge; provenance of its threshold SpO2_min"
+        }
+      },
+      {
+        "id": "CR6",
+        "from_element_id": "e4",
+        "to_element_id": "f17",
+        "operator": ">=",
+        "expression": "CO >= CO_min",
+        "description": "perfusion minimum",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: CO >= CO_min",
+        "upr_description": "perfusion minimum",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 5.0,
+          "margin": 1.5,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "rule edge; provenance of its threshold CO_min"
+        }
+      }
+    ],
+    "provenance": {
+      "created_by": "corpus propagation-depth rebuild (MMSCORE phase2-gate)",
+      "date": "2026-08-19",
+      "references": [
+        "https://physionet.org/content/vitaldb/1.0.0/",
+        "https://physionet.org/content/mimiciv/2.2/",
+        "StatPearls: Stroke Volume, Systemic Vascular Resistance",
+        "ARDSnet driving-pressure literature"
+      ],
+      "purpose": "Affine-only rebuild: certified vitals are chain endpoints; every propagating relation carries affine_coeff/affine_offset (operating-point linearization); LP root on dP_set (A!=[])."
+    }
+  }
+]

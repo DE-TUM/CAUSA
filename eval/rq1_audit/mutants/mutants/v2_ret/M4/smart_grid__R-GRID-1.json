@@ -1,0 +1,570 @@
+{
+ "provenance": "# provenance analysis=bfa3f8078e35 core=n/a declared=n/a python=3.14.3 at=2026-10-03T15:02:15 generator=audit/tools/mutate_v2.py from=audit/out_v21run/v2_arr.csv;audit/out_v21run/v2_ret.csv;audit/inputs/v2_arr/*.json;audit/inputs/v2_ret/*.json",
+ "id": "mut_v2_ret_M4_smart_grid__R-GRID-1",
+ "source_file": "data/CPS-MMS-dataset/grid_frequency_response_mms.json",
+ "elements": [
+  {
+   "name": "f_sync",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "H_conv",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_imb",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "c_arr",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "H_sys",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "RoCoF0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_bess",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "t_arrest",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "df_nadir",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "f_nadir",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "S_base_load",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "V_slack",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "R_line",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "X_line",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "S_load",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "I_line",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_loss",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "dV_pu",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "V_bus",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SOC",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "eta_conv",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "eta_cell",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "E_cap",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "t_disch",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "eta_bess",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "N_ev",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_ev",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "f_div",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_ev_agg",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "dr_fraction",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "delta_P_dr",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "f_min",
+   "band": false,
+   "value": 49.5
+  },
+  {
+   "name": "V_min",
+   "band": false,
+   "value": 0.95
+  },
+  {
+   "name": "P_min",
+   "band": false,
+   "value": 8.0
+  },
+  {
+   "name": "S_max",
+   "band": false,
+   "value": 80.0
+  }
+ ],
+ "relations": [
+  {
+   "id": "CR1",
+   "kind": "rule_edge",
+   "bounded": "f_nadir",
+   "bound": "f_min",
+   "operator": ">="
+  },
+  {
+   "id": "CR2",
+   "kind": "rule_edge",
+   "bounded": "V_bus",
+   "bound": "V_min",
+   "operator": ">="
+  },
+  {
+   "id": "CR3",
+   "kind": "rule_edge",
+   "bounded": "P_bess",
+   "bound": "P_min",
+   "operator": ">="
+  },
+  {
+   "id": "CR4",
+   "kind": "rule_edge",
+   "bounded": "S_load",
+   "bound": "S_max",
+   "operator": "<="
+  },
+  {
+   "id": "HSYS1+HSYS2",
+   "kind": "physical",
+   "target": "H_sys",
+   "inputs": [
+    "f_sync",
+    "H_conv"
+   ],
+   "form": "affine",
+   "coeffs": [
+    7.999999999697139,
+    0.6249999999763389
+   ],
+   "offset": 0
+  },
+  {
+   "id": "ROCOF1+ROCOF2",
+   "kind": "physical",
+   "target": "RoCoF0",
+   "inputs": [
+    "P_imb",
+    "H_sys"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.049999999997968336,
+    -0.07999999999674935
+   ],
+   "offset": 0
+  },
+  {
+   "id": "ETAB1+ETAB2",
+   "kind": "physical",
+   "target": "eta_bess",
+   "inputs": [
+    "eta_conv",
+    "eta_cell"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9583000000016699,
+    0.9600000000016728
+   ],
+   "offset": 0
+  },
+  {
+   "id": "PBESS1+PBESS2+PBESS3+PBESS4",
+   "kind": "physical",
+   "target": "P_bess",
+   "inputs": [
+    "SOC",
+    "E_cap",
+    "eta_bess",
+    "t_disch"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.1665142079924446,
+    0.5519807999258838,
+    10.859999999507238,
+    -9.990852479546675
+   ],
+   "offset": 0
+  },
+  {
+   "id": "DRDR1+DRDR2",
+   "kind": "physical",
+   "target": "delta_P_dr",
+   "inputs": [
+    "S_base_load",
+    "dr_fraction"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.10459999998654171,
+    47.799999993849845
+   ],
+   "offset": 0
+  },
+  {
+   "id": "TARR1+TARR2+TARR3+TARR4",
+   "kind": "physical",
+   "target": "t_arrest",
+   "inputs": [
+    "c_arr",
+    "P_imb",
+    "P_bess",
+    "delta_P_dr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.5336630488036084,
+    0.1250772770772235,
+    -0.06674912103112558,
+    -0.06674912102413395
+   ],
+   "offset": 0
+  },
+  {
+   "id": "DFNAD1+DFNAD2",
+   "kind": "physical",
+   "target": "df_nadir",
+   "inputs": [
+    "RoCoF0",
+    "t_arrest"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.500309108308894,
+    0.2000000000268311
+   ],
+   "offset": 0
+  },
+  {
+   "id": "FNAD1",
+   "kind": "physical",
+   "target": "f_nadir",
+   "inputs": [
+    "df_nadir"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.000000002769306
+   ],
+   "offset": 0
+  },
+  {
+   "id": "PEVAGG1+PEVAGG2+PEVAGG3",
+   "kind": "physical",
+   "target": "P_ev_agg",
+   "inputs": [
+    "N_ev",
+    "P_ev",
+    "f_div"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.0044399999996613815,
+    0.3000000000371324,
+    3.7000000004579667
+   ],
+   "offset": 0
+  },
+  {
+   "id": "SLOAD1+SLOAD2",
+   "kind": "physical",
+   "target": "S_load",
+   "inputs": [
+    "S_base_load",
+    "P_ev_agg"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.999999999942818,
+    0.9999999995236543
+   ],
+   "offset": 0
+  },
+  {
+   "id": "ILINE1",
+   "kind": "physical",
+   "target": "I_line",
+   "inputs": [
+    "S_load"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.010000000000618273
+   ],
+   "offset": 0
+  },
+  {
+   "id": "PLOSS1+PLOSS2",
+   "kind": "physical",
+   "target": "P_loss",
+   "inputs": [
+    "I_line",
+    "R_line"
+   ],
+   "form": "affine",
+   "coeffs": [
+    8.003199999292702,
+    25.0200039997317
+   ],
+   "offset": 0
+  },
+  {
+   "id": "DVPU1+DVPU2+DVPU3",
+   "kind": "physical",
+   "target": "dV_pu",
+   "inputs": [
+    "I_line",
+    "R_line",
+    "X_line"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.10003939999463024,
+    0.4751900000224407,
+    0.15616243999316826
+   ],
+   "offset": 0
+  },
+  {
+   "id": "VBUS1+VBUS2",
+   "kind": "physical",
+   "target": "V_bus",
+   "inputs": [
+    "V_slack",
+    "dV_pu"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0000000000551896,
+    -1.0000000000287557
+   ],
+   "offset": 0
+  }
+ ],
+ "rules": [
+  {
+   "id": "R-GRID-1",
+   "element": "f_min",
+   "phi": {
+    "op": "mag",
+    "k": "ret",
+    "eps": 0.2
+   }
+  },
+  {
+   "id": "R-GRID-2",
+   "element": "S_max",
+   "phi": {
+    "op": "and",
+    "args": [
+     {
+      "op": "mag",
+      "k": "ret",
+      "eps": 10
+     },
+     {
+      "op": "nondeg",
+      "k": "ret"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R-GRID-3",
+   "element": "P_min",
+   "phi": {
+    "op": "src",
+    "eps": [
+     {
+      "source": "P_bess",
+      "eps": 2
+     },
+     {
+      "source": "V_bus",
+      "eps": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "MUT-M4",
+   "element": "f_min",
+   "phi": {
+    "op": "src",
+    "eps": [
+     {
+      "source": "E_cap",
+      "eps": 0.0125
+     },
+     {
+      "source": "H_conv",
+      "eps": 0.0125
+     },
+     {
+      "source": "P_imb",
+      "eps": 0.0125
+     },
+     {
+      "source": "SOC",
+      "eps": 0.0125
+     },
+     {
+      "source": "S_base_load",
+      "eps": 0.0125
+     },
+     {
+      "source": "c_arr",
+      "eps": 0.0125
+     },
+     {
+      "source": "dr_fraction",
+      "eps": 0.0125
+     },
+     {
+      "source": "eta_cell",
+      "eps": 0.0125
+     },
+     {
+      "source": "eta_conv",
+      "eps": 0.0125
+     },
+     {
+      "source": "f_sync",
+      "eps": 0.0125
+     },
+     {
+      "source": "t_disch",
+      "eps": 0.0125
+     }
+    ]
+   }
+  }
+ ],
+ "mutation": {
+  "op": "M4",
+  "class": "redundancy",
+  "reading": "ret",
+  "domain": "smart_grid",
+  "site_element": "f_min",
+  "base": "df_nadir",
+  "target_rule": "R-GRID-1",
+  "injected": [
+   "MUT-M4"
+  ],
+  "control": false,
+  "steps_closure": 20,
+  "steps_full": 36
+ },
+ "expected": {
+  "rules": {
+   "R-GRID-1": {
+    "status": "defined",
+    "decision": "redundant"
+   },
+   "R-GRID-2": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "R-GRID-3": {
+    "status": "undefined",
+    "decision": "undefined"
+   },
+   "MUT-M4": {
+    "status": "defined",
+    "decision": "irredundant"
+   }
+  },
+  "mutant_group": {
+   "base": "df_nadir",
+   "mus": [],
+   "equivalence_classes_with_injected": []
+  },
+  "other_groups": "no MUS and no equivalence class (as at baseline)"
+ }
+}

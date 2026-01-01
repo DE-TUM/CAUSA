@@ -1,0 +1,3577 @@
+{
+ "provenance": "analysis=fe514df01072 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-22T13:04:31 generator=eval_fix/phase3_build/p3_plan.py from=aadl_esweek_ex3_info.jsonl",
+ "tasks": [
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef0/valhi",
+   "element": "L_etef0",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_ac_thr_f0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f0",
+    "Lp_sensor0_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value0"
+   ],
+   "path": [
+    "Lp_sensor0_f0",
+    "Ls_filtering_thr_raw_value0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f0",
+    "Ls_ac_thr_corrected_value",
+    "Lp_ac_thr_f0"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 45500,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Lp_cooler_f0"
+   ],
+   "affine": [
+    "Lp_cooler_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_ac_thr_f0"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_ac_thr_f0",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_ac_thr_f0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f0",
+    "Lp_sensor0_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value0"
+   ],
+   "rel_band": {
+    "Lp_ac_thr_f0": 1.0,
+    "Lp_cooler_f0": 1.0,
+    "Lp_filtering_thr_f0": 1.0,
+    "Lp_sensor0_f0": 1.0,
+    "Ls_ac_thr_corrected_value": 1.0,
+    "Ls_filtering_thr_raw_value0": 1.0
+   },
+   "contrib_order": [
+    "Lp_cooler_f0",
+    "Lp_ac_thr_f0",
+    "Lp_filtering_thr_f0",
+    "Ls_ac_thr_corrected_value",
+    "Lp_sensor0_f0",
+    "Ls_filtering_thr_raw_value0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_cooler_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_ac_thr_f0": "software",
+    "Lp_cooler_f0": "integration",
+    "Lp_filtering_thr_f0": "software",
+    "Lp_sensor0_f0": "integration",
+    "Ls_ac_thr_corrected_value": "software",
+    "Ls_filtering_thr_raw_value0": "integration"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef0/mag",
+   "element": "L_etef0",
+   "kind": "mag",
+   "R_e": [
+    "Lp_ac_thr_f0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f0",
+    "Lp_sensor0_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value0"
+   ],
+   "path": [
+    "Lp_sensor0_f0",
+    "Ls_filtering_thr_raw_value0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f0",
+    "Ls_ac_thr_corrected_value",
+    "Lp_ac_thr_f0"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 45500,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_ac_thr_f0": 0.3999999999995,
+     "Lp_cooler_f0": 0.0,
+     "Lp_filtering_thr_f0": 0.0,
+     "Lp_sensor0_f0": 1.0,
+     "Ls_ac_thr_corrected_value": 0.0,
+     "Ls_filtering_thr_raw_value0": 1.0
+    },
+    "rhat_cert": 2499.9999999975,
+    "sum_k": 2.3999999999995,
+    "sum_k_upper_bound": 2.4,
+    "gap": 5.000414145250875e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_ac_thr_f0": 0.0,
+     "Lp_cooler_f0": 0.0,
+     "Lp_filtering_thr_f0": 0.0,
+     "Lp_sensor0_f0": 1.0,
+     "Ls_ac_thr_corrected_value": 0.3999999999995,
+     "Ls_filtering_thr_raw_value0": 1.0
+    },
+    "sum_k": 2.3999999999995,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 2.4,
+    "gap": 5.00022245830678e-13,
+    "rounding_loss": 2.224583067801273e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Lp_cooler_f0"
+   ],
+   "affine": [
+    "Lp_cooler_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_ac_thr_f0"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_ac_thr_f0",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_ac_thr_f0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f0",
+    "Lp_sensor0_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value0"
+   ],
+   "rel_band": {
+    "Lp_ac_thr_f0": 1.0,
+    "Lp_cooler_f0": 1.0,
+    "Lp_filtering_thr_f0": 1.0,
+    "Lp_sensor0_f0": 1.0,
+    "Ls_ac_thr_corrected_value": 1.0,
+    "Ls_filtering_thr_raw_value0": 1.0
+   },
+   "contrib_order": [
+    "Lp_cooler_f0",
+    "Lp_ac_thr_f0",
+    "Lp_filtering_thr_f0",
+    "Ls_ac_thr_corrected_value",
+    "Lp_sensor0_f0",
+    "Ls_filtering_thr_raw_value0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_cooler_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_ac_thr_f0": "software",
+    "Lp_cooler_f0": "integration",
+    "Lp_filtering_thr_f0": "software",
+    "Lp_sensor0_f0": "integration",
+    "Ls_ac_thr_corrected_value": "software",
+    "Ls_filtering_thr_raw_value0": "integration"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef1/valhi",
+   "element": "L_etef1",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f0",
+    "Lp_heater_f0",
+    "Lp_sensor0_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value0"
+   ],
+   "path": [
+    "Lp_sensor0_f0",
+    "Ls_filtering_thr_raw_value0",
+    "Lp_heater_f0",
+    "Lp_filtering_thr_f0",
+    "Ls_ac_thr_corrected_value",
+    "Lp_ac_thr_f1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 45500,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Lp_heater_f0"
+   ],
+   "affine": [
+    "Lp_heater_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_ac_thr_f1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_ac_thr_f1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f0",
+    "Lp_heater_f0",
+    "Lp_sensor0_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value0"
+   ],
+   "rel_band": {
+    "Lp_ac_thr_f1": 1.0,
+    "Lp_filtering_thr_f0": 1.0,
+    "Lp_heater_f0": 1.0,
+    "Lp_sensor0_f0": 1.0,
+    "Ls_ac_thr_corrected_value": 1.0,
+    "Ls_filtering_thr_raw_value0": 1.0
+   },
+   "contrib_order": [
+    "Lp_heater_f0",
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f0",
+    "Ls_ac_thr_corrected_value",
+    "Lp_sensor0_f0",
+    "Ls_filtering_thr_raw_value0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_heater_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_ac_thr_f1": "software",
+    "Lp_filtering_thr_f0": "software",
+    "Lp_heater_f0": "integration",
+    "Lp_sensor0_f0": "integration",
+    "Ls_ac_thr_corrected_value": "software",
+    "Ls_filtering_thr_raw_value0": "integration"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef1/mag",
+   "element": "L_etef1",
+   "kind": "mag",
+   "R_e": [
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f0",
+    "Lp_heater_f0",
+    "Lp_sensor0_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value0"
+   ],
+   "path": [
+    "Lp_sensor0_f0",
+    "Ls_filtering_thr_raw_value0",
+    "Lp_heater_f0",
+    "Lp_filtering_thr_f0",
+    "Ls_ac_thr_corrected_value",
+    "Lp_ac_thr_f1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 45500,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_ac_thr_f1": 0.3999999999995,
+     "Lp_filtering_thr_f0": 0.0,
+     "Lp_heater_f0": 0.0,
+     "Lp_sensor0_f0": 1.0,
+     "Ls_ac_thr_corrected_value": 0.0,
+     "Ls_filtering_thr_raw_value0": 1.0
+    },
+    "rhat_cert": 2499.9999999975,
+    "sum_k": 2.3999999999995,
+    "sum_k_upper_bound": 2.4,
+    "gap": 5.000414145250875e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_ac_thr_f1": 0.0,
+     "Lp_filtering_thr_f0": 0.0,
+     "Lp_heater_f0": 0.0,
+     "Lp_sensor0_f0": 1.0,
+     "Ls_ac_thr_corrected_value": 0.3999999999995,
+     "Ls_filtering_thr_raw_value0": 1.0
+    },
+    "sum_k": 2.3999999999995,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 2.4,
+    "gap": 5.00022245830678e-13,
+    "rounding_loss": 2.224583067801273e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Lp_heater_f0"
+   ],
+   "affine": [
+    "Lp_heater_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_ac_thr_f1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_ac_thr_f1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f0",
+    "Lp_heater_f0",
+    "Lp_sensor0_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value0"
+   ],
+   "rel_band": {
+    "Lp_ac_thr_f1": 1.0,
+    "Lp_filtering_thr_f0": 1.0,
+    "Lp_heater_f0": 1.0,
+    "Lp_sensor0_f0": 1.0,
+    "Ls_ac_thr_corrected_value": 1.0,
+    "Ls_filtering_thr_raw_value0": 1.0
+   },
+   "contrib_order": [
+    "Lp_heater_f0",
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f0",
+    "Ls_ac_thr_corrected_value",
+    "Lp_sensor0_f0",
+    "Ls_filtering_thr_raw_value0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_heater_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_ac_thr_f1": "software",
+    "Lp_filtering_thr_f0": "software",
+    "Lp_heater_f0": "integration",
+    "Lp_sensor0_f0": "integration",
+    "Ls_ac_thr_corrected_value": "software",
+    "Ls_filtering_thr_raw_value0": "integration"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef2/valhi",
+   "element": "L_etef2",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_ac_thr_f0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f1",
+    "Lp_sensor1_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value1"
+   ],
+   "path": [
+    "Lp_cooler_f0",
+    "Lp_sensor1_f0",
+    "Ls_filtering_thr_raw_value1",
+    "Ls_ac_thr_corrected_value",
+    "Lp_ac_thr_f0",
+    "Lp_filtering_thr_f1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 45500,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Lp_cooler_f0"
+   ],
+   "affine": [
+    "Lp_cooler_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_ac_thr_f0"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_ac_thr_f0",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_ac_thr_f0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f1",
+    "Lp_sensor1_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value1"
+   ],
+   "rel_band": {
+    "Lp_ac_thr_f0": 1.0,
+    "Lp_cooler_f0": 1.0,
+    "Lp_filtering_thr_f1": 1.0,
+    "Lp_sensor1_f0": 1.0,
+    "Ls_ac_thr_corrected_value": 1.0,
+    "Ls_filtering_thr_raw_value1": 1.0
+   },
+   "contrib_order": [
+    "Lp_cooler_f0",
+    "Lp_ac_thr_f0",
+    "Lp_filtering_thr_f1",
+    "Ls_ac_thr_corrected_value",
+    "Lp_sensor1_f0",
+    "Ls_filtering_thr_raw_value1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_cooler_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_ac_thr_f0": "software",
+    "Lp_cooler_f0": "integration",
+    "Lp_filtering_thr_f1": "software",
+    "Lp_sensor1_f0": "integration",
+    "Ls_ac_thr_corrected_value": "software",
+    "Ls_filtering_thr_raw_value1": "integration"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef2/mag",
+   "element": "L_etef2",
+   "kind": "mag",
+   "R_e": [
+    "Lp_ac_thr_f0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f1",
+    "Lp_sensor1_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value1"
+   ],
+   "path": [
+    "Lp_cooler_f0",
+    "Lp_sensor1_f0",
+    "Ls_filtering_thr_raw_value1",
+    "Ls_ac_thr_corrected_value",
+    "Lp_ac_thr_f0",
+    "Lp_filtering_thr_f1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 45500,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_ac_thr_f0": 0.0,
+     "Lp_cooler_f0": 0.0,
+     "Lp_filtering_thr_f1": 0.3999999999995,
+     "Lp_sensor1_f0": 1.0,
+     "Ls_ac_thr_corrected_value": 0.0,
+     "Ls_filtering_thr_raw_value1": 1.0
+    },
+    "rhat_cert": 2499.9999999975,
+    "sum_k": 2.3999999999995,
+    "sum_k_upper_bound": 2.4,
+    "gap": 5.000414145250875e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_ac_thr_f0": 0.0,
+     "Lp_cooler_f0": 0.0,
+     "Lp_filtering_thr_f1": 0.0,
+     "Lp_sensor1_f0": 1.0,
+     "Ls_ac_thr_corrected_value": 0.3999999999995,
+     "Ls_filtering_thr_raw_value1": 1.0
+    },
+    "sum_k": 2.3999999999995,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 2.4,
+    "gap": 5.00022245830678e-13,
+    "rounding_loss": 2.224583067801273e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Lp_cooler_f0"
+   ],
+   "affine": [
+    "Lp_cooler_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_ac_thr_f0"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_ac_thr_f0",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_ac_thr_f0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f1",
+    "Lp_sensor1_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value1"
+   ],
+   "rel_band": {
+    "Lp_ac_thr_f0": 1.0,
+    "Lp_cooler_f0": 1.0,
+    "Lp_filtering_thr_f1": 1.0,
+    "Lp_sensor1_f0": 1.0,
+    "Ls_ac_thr_corrected_value": 1.0,
+    "Ls_filtering_thr_raw_value1": 1.0
+   },
+   "contrib_order": [
+    "Lp_cooler_f0",
+    "Lp_ac_thr_f0",
+    "Lp_filtering_thr_f1",
+    "Ls_ac_thr_corrected_value",
+    "Lp_sensor1_f0",
+    "Ls_filtering_thr_raw_value1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_cooler_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_ac_thr_f0": "software",
+    "Lp_cooler_f0": "integration",
+    "Lp_filtering_thr_f1": "software",
+    "Lp_sensor1_f0": "integration",
+    "Ls_ac_thr_corrected_value": "software",
+    "Ls_filtering_thr_raw_value1": "integration"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef3/valhi",
+   "element": "L_etef3",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f1",
+    "Lp_heater_f0",
+    "Lp_sensor1_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value1"
+   ],
+   "path": [
+    "Lp_heater_f0",
+    "Lp_sensor1_f0",
+    "Ls_filtering_thr_raw_value1",
+    "Ls_ac_thr_corrected_value",
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 45500,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Lp_heater_f0"
+   ],
+   "affine": [
+    "Lp_heater_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_ac_thr_f1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_ac_thr_f1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f1",
+    "Lp_heater_f0",
+    "Lp_sensor1_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value1"
+   ],
+   "rel_band": {
+    "Lp_ac_thr_f1": 1.0,
+    "Lp_filtering_thr_f1": 1.0,
+    "Lp_heater_f0": 1.0,
+    "Lp_sensor1_f0": 1.0,
+    "Ls_ac_thr_corrected_value": 1.0,
+    "Ls_filtering_thr_raw_value1": 1.0
+   },
+   "contrib_order": [
+    "Lp_heater_f0",
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f1",
+    "Ls_ac_thr_corrected_value",
+    "Lp_sensor1_f0",
+    "Ls_filtering_thr_raw_value1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_heater_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_ac_thr_f1": "software",
+    "Lp_filtering_thr_f1": "software",
+    "Lp_heater_f0": "integration",
+    "Lp_sensor1_f0": "integration",
+    "Ls_ac_thr_corrected_value": "software",
+    "Ls_filtering_thr_raw_value1": "integration"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef3/mag",
+   "element": "L_etef3",
+   "kind": "mag",
+   "R_e": [
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f1",
+    "Lp_heater_f0",
+    "Lp_sensor1_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value1"
+   ],
+   "path": [
+    "Lp_heater_f0",
+    "Lp_sensor1_f0",
+    "Ls_filtering_thr_raw_value1",
+    "Ls_ac_thr_corrected_value",
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 45500,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_ac_thr_f1": 0.0,
+     "Lp_filtering_thr_f1": 0.3999999999995,
+     "Lp_heater_f0": 0.0,
+     "Lp_sensor1_f0": 1.0,
+     "Ls_ac_thr_corrected_value": 0.0,
+     "Ls_filtering_thr_raw_value1": 1.0
+    },
+    "rhat_cert": 2499.9999999975,
+    "sum_k": 2.3999999999995,
+    "sum_k_upper_bound": 2.4,
+    "gap": 5.000414145250875e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_ac_thr_f1": 0.0,
+     "Lp_filtering_thr_f1": 0.0,
+     "Lp_heater_f0": 0.0,
+     "Lp_sensor1_f0": 1.0,
+     "Ls_ac_thr_corrected_value": 0.3999999999995,
+     "Ls_filtering_thr_raw_value1": 1.0
+    },
+    "sum_k": 2.3999999999995,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 2.4,
+    "gap": 5.00022245830678e-13,
+    "rounding_loss": 2.224583067801273e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Lp_heater_f0"
+   ],
+   "affine": [
+    "Lp_heater_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_ac_thr_f1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_ac_thr_f1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f1",
+    "Lp_heater_f0",
+    "Lp_sensor1_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value1"
+   ],
+   "rel_band": {
+    "Lp_ac_thr_f1": 1.0,
+    "Lp_filtering_thr_f1": 1.0,
+    "Lp_heater_f0": 1.0,
+    "Lp_sensor1_f0": 1.0,
+    "Ls_ac_thr_corrected_value": 1.0,
+    "Ls_filtering_thr_raw_value1": 1.0
+   },
+   "contrib_order": [
+    "Lp_heater_f0",
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f1",
+    "Ls_ac_thr_corrected_value",
+    "Lp_sensor1_f0",
+    "Ls_filtering_thr_raw_value1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_heater_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_ac_thr_f1": "software",
+    "Lp_filtering_thr_f1": "software",
+    "Lp_heater_f0": "integration",
+    "Lp_sensor1_f0": "integration",
+    "Ls_ac_thr_corrected_value": "software",
+    "Ls_filtering_thr_raw_value1": "integration"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef0/valhi",
+   "element": "L_etef0",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_ac_thr_f0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f0",
+    "Lp_sensor0_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value0",
+    "TTb_discrete_sensor0",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor0"
+   ],
+   "path": [
+    "Lp_sensor0_f0",
+    "Ls_filtering_thr_raw_value0",
+    "Lp_cooler_f0",
+    "TTf_discrete_sensor0",
+    "TTb_discrete_sensor0",
+    "TTf_discrete_cooler",
+    "Lp_filtering_thr_f0",
+    "Ls_ac_thr_corrected_value",
+    "Lp_ac_thr_f0"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 45701.8,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Lp_cooler_f0"
+   ],
+   "affine": [
+    "Lp_cooler_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_ac_thr_f0"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_ac_thr_f0",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_ac_thr_f0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f0",
+    "Lp_sensor0_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value0",
+    "TTb_discrete_sensor0",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor0"
+   ],
+   "rel_band": {
+    "Lp_ac_thr_f0": 1.0,
+    "Lp_cooler_f0": 1.0,
+    "Lp_filtering_thr_f0": 1.0,
+    "Lp_sensor0_f0": 1.0,
+    "Ls_ac_thr_corrected_value": 1.0,
+    "Ls_filtering_thr_raw_value0": 1.0,
+    "TTb_discrete_sensor0": 0.818181818181818,
+    "TTf_discrete_cooler": 0.5,
+    "TTf_discrete_sensor0": 0.5
+   },
+   "contrib_order": [
+    "Lp_cooler_f0",
+    "Lp_ac_thr_f0",
+    "Lp_filtering_thr_f0",
+    "Ls_ac_thr_corrected_value",
+    "Lp_sensor0_f0",
+    "Ls_filtering_thr_raw_value0",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor0",
+    "TTb_discrete_sensor0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_cooler_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_ac_thr_f0": "software",
+    "Lp_cooler_f0": "integration",
+    "Lp_filtering_thr_f0": "software",
+    "Lp_sensor0_f0": "integration",
+    "Ls_ac_thr_corrected_value": "software",
+    "Ls_filtering_thr_raw_value0": "integration",
+    "TTb_discrete_sensor0": "platform",
+    "TTf_discrete_cooler": "platform",
+    "TTf_discrete_sensor0": "platform"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef0/mag",
+   "element": "L_etef0",
+   "kind": "mag",
+   "R_e": [
+    "Lp_ac_thr_f0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f0",
+    "Lp_sensor0_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value0",
+    "TTb_discrete_sensor0",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor0"
+   ],
+   "path": [
+    "Lp_sensor0_f0",
+    "Ls_filtering_thr_raw_value0",
+    "Lp_cooler_f0",
+    "TTf_discrete_sensor0",
+    "TTb_discrete_sensor0",
+    "TTf_discrete_cooler",
+    "Lp_filtering_thr_f0",
+    "Ls_ac_thr_corrected_value",
+    "Lp_ac_thr_f0"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 45701.8,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_ac_thr_f0": 0.0,
+     "Lp_cooler_f0": 0.0,
+     "Lp_filtering_thr_f0": 0.3596399999994999,
+     "Lp_sensor0_f0": 1.0,
+     "Ls_ac_thr_corrected_value": 0.0,
+     "Ls_filtering_thr_raw_value0": 1.0,
+     "TTb_discrete_sensor0": 1.0,
+     "TTf_discrete_cooler": 1.0,
+     "TTf_discrete_sensor0": 1.0
+    },
+    "rhat_cert": 2499.9999999975,
+    "sum_k": 5.3596399999995,
+    "sum_k_upper_bound": 5.35964,
+    "gap": 5.001019637556475e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_ac_thr_f0": 0.0,
+     "Lp_cooler_f0": 0.0,
+     "Lp_filtering_thr_f0": 0.0,
+     "Lp_sensor0_f0": 1.0,
+     "Ls_ac_thr_corrected_value": 0.35963999999949997,
+     "Ls_filtering_thr_raw_value0": 1.0,
+     "TTb_discrete_sensor0": 1.0,
+     "TTf_discrete_cooler": 1.0,
+     "TTf_discrete_sensor0": 1.0
+    },
+    "sum_k": 5.3596399999995,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 5.35964,
+    "gap": 5.000292180312726e-13,
+    "rounding_loss": 2.921803127265872e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Lp_cooler_f0"
+   ],
+   "affine": [
+    "Lp_cooler_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_ac_thr_f0"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_ac_thr_f0",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_ac_thr_f0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f0",
+    "Lp_sensor0_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value0",
+    "TTb_discrete_sensor0",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor0"
+   ],
+   "rel_band": {
+    "Lp_ac_thr_f0": 1.0,
+    "Lp_cooler_f0": 1.0,
+    "Lp_filtering_thr_f0": 1.0,
+    "Lp_sensor0_f0": 1.0,
+    "Ls_ac_thr_corrected_value": 1.0,
+    "Ls_filtering_thr_raw_value0": 1.0,
+    "TTb_discrete_sensor0": 0.818181818181818,
+    "TTf_discrete_cooler": 0.5,
+    "TTf_discrete_sensor0": 0.5
+   },
+   "contrib_order": [
+    "Lp_cooler_f0",
+    "Lp_ac_thr_f0",
+    "Lp_filtering_thr_f0",
+    "Ls_ac_thr_corrected_value",
+    "Lp_sensor0_f0",
+    "Ls_filtering_thr_raw_value0",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor0",
+    "TTb_discrete_sensor0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_cooler_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_ac_thr_f0": "software",
+    "Lp_cooler_f0": "integration",
+    "Lp_filtering_thr_f0": "software",
+    "Lp_sensor0_f0": "integration",
+    "Ls_ac_thr_corrected_value": "software",
+    "Ls_filtering_thr_raw_value0": "integration",
+    "TTb_discrete_sensor0": "platform",
+    "TTf_discrete_cooler": "platform",
+    "TTf_discrete_sensor0": "platform"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef1/valhi",
+   "element": "L_etef1",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f0",
+    "Lp_heater_f0",
+    "Lp_sensor0_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value0",
+    "TTb_discrete_sensor0",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor0"
+   ],
+   "path": [
+    "Lp_sensor0_f0",
+    "Ls_filtering_thr_raw_value0",
+    "Lp_heater_f0",
+    "TTf_discrete_sensor0",
+    "TTb_discrete_sensor0",
+    "TTf_discrete_heater",
+    "Lp_filtering_thr_f0",
+    "Ls_ac_thr_corrected_value",
+    "Lp_ac_thr_f1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 45701.8,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Lp_heater_f0"
+   ],
+   "affine": [
+    "Lp_heater_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_ac_thr_f1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_ac_thr_f1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f0",
+    "Lp_heater_f0",
+    "Lp_sensor0_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value0",
+    "TTb_discrete_sensor0",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor0"
+   ],
+   "rel_band": {
+    "Lp_ac_thr_f1": 1.0,
+    "Lp_filtering_thr_f0": 1.0,
+    "Lp_heater_f0": 1.0,
+    "Lp_sensor0_f0": 1.0,
+    "Ls_ac_thr_corrected_value": 1.0,
+    "Ls_filtering_thr_raw_value0": 1.0,
+    "TTb_discrete_sensor0": 0.818181818181818,
+    "TTf_discrete_heater": 0.5,
+    "TTf_discrete_sensor0": 0.5
+   },
+   "contrib_order": [
+    "Lp_heater_f0",
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f0",
+    "Ls_ac_thr_corrected_value",
+    "Lp_sensor0_f0",
+    "Ls_filtering_thr_raw_value0",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor0",
+    "TTb_discrete_sensor0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_heater_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_ac_thr_f1": "software",
+    "Lp_filtering_thr_f0": "software",
+    "Lp_heater_f0": "integration",
+    "Lp_sensor0_f0": "integration",
+    "Ls_ac_thr_corrected_value": "software",
+    "Ls_filtering_thr_raw_value0": "integration",
+    "TTb_discrete_sensor0": "platform",
+    "TTf_discrete_heater": "platform",
+    "TTf_discrete_sensor0": "platform"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef1/mag",
+   "element": "L_etef1",
+   "kind": "mag",
+   "R_e": [
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f0",
+    "Lp_heater_f0",
+    "Lp_sensor0_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value0",
+    "TTb_discrete_sensor0",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor0"
+   ],
+   "path": [
+    "Lp_sensor0_f0",
+    "Ls_filtering_thr_raw_value0",
+    "Lp_heater_f0",
+    "TTf_discrete_sensor0",
+    "TTb_discrete_sensor0",
+    "TTf_discrete_heater",
+    "Lp_filtering_thr_f0",
+    "Ls_ac_thr_corrected_value",
+    "Lp_ac_thr_f1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 45701.8,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_ac_thr_f1": 0.0,
+     "Lp_filtering_thr_f0": 0.3596399999994999,
+     "Lp_heater_f0": 0.0,
+     "Lp_sensor0_f0": 1.0,
+     "Ls_ac_thr_corrected_value": 0.0,
+     "Ls_filtering_thr_raw_value0": 1.0,
+     "TTb_discrete_sensor0": 1.0,
+     "TTf_discrete_heater": 1.0,
+     "TTf_discrete_sensor0": 1.0
+    },
+    "rhat_cert": 2499.9999999975,
+    "sum_k": 5.3596399999995,
+    "sum_k_upper_bound": 5.35964,
+    "gap": 5.001019637556475e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_ac_thr_f1": 0.0,
+     "Lp_filtering_thr_f0": 0.0,
+     "Lp_heater_f0": 0.0,
+     "Lp_sensor0_f0": 1.0,
+     "Ls_ac_thr_corrected_value": 0.35963999999949997,
+     "Ls_filtering_thr_raw_value0": 1.0,
+     "TTb_discrete_sensor0": 1.0,
+     "TTf_discrete_heater": 1.0,
+     "TTf_discrete_sensor0": 1.0
+    },
+    "sum_k": 5.3596399999995,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 5.35964,
+    "gap": 5.000292180312726e-13,
+    "rounding_loss": 2.921803127265872e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Lp_heater_f0"
+   ],
+   "affine": [
+    "Lp_heater_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_ac_thr_f1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_ac_thr_f1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f0",
+    "Lp_heater_f0",
+    "Lp_sensor0_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value0",
+    "TTb_discrete_sensor0",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor0"
+   ],
+   "rel_band": {
+    "Lp_ac_thr_f1": 1.0,
+    "Lp_filtering_thr_f0": 1.0,
+    "Lp_heater_f0": 1.0,
+    "Lp_sensor0_f0": 1.0,
+    "Ls_ac_thr_corrected_value": 1.0,
+    "Ls_filtering_thr_raw_value0": 1.0,
+    "TTb_discrete_sensor0": 0.818181818181818,
+    "TTf_discrete_heater": 0.5,
+    "TTf_discrete_sensor0": 0.5
+   },
+   "contrib_order": [
+    "Lp_heater_f0",
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f0",
+    "Ls_ac_thr_corrected_value",
+    "Lp_sensor0_f0",
+    "Ls_filtering_thr_raw_value0",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor0",
+    "TTb_discrete_sensor0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_heater_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_ac_thr_f1": "software",
+    "Lp_filtering_thr_f0": "software",
+    "Lp_heater_f0": "integration",
+    "Lp_sensor0_f0": "integration",
+    "Ls_ac_thr_corrected_value": "software",
+    "Ls_filtering_thr_raw_value0": "integration",
+    "TTb_discrete_sensor0": "platform",
+    "TTf_discrete_heater": "platform",
+    "TTf_discrete_sensor0": "platform"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef2/valhi",
+   "element": "L_etef2",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_ac_thr_f0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f1",
+    "Lp_sensor1_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value1",
+    "TTb_discrete_sensor1",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1"
+   ],
+   "path": [
+    "Lp_cooler_f0",
+    "Lp_sensor1_f0",
+    "Ls_filtering_thr_raw_value1",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1",
+    "TTb_discrete_sensor1",
+    "Ls_ac_thr_corrected_value",
+    "Lp_ac_thr_f0",
+    "Lp_filtering_thr_f1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 45701.8,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Lp_cooler_f0"
+   ],
+   "affine": [
+    "Lp_cooler_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_ac_thr_f0"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_ac_thr_f0",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_ac_thr_f0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f1",
+    "Lp_sensor1_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value1",
+    "TTb_discrete_sensor1",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1"
+   ],
+   "rel_band": {
+    "Lp_ac_thr_f0": 1.0,
+    "Lp_cooler_f0": 1.0,
+    "Lp_filtering_thr_f1": 1.0,
+    "Lp_sensor1_f0": 1.0,
+    "Ls_ac_thr_corrected_value": 1.0,
+    "Ls_filtering_thr_raw_value1": 1.0,
+    "TTb_discrete_sensor1": 0.818181818181818,
+    "TTf_discrete_cooler": 0.5,
+    "TTf_discrete_sensor1": 0.5
+   },
+   "contrib_order": [
+    "Lp_cooler_f0",
+    "Lp_ac_thr_f0",
+    "Lp_filtering_thr_f1",
+    "Ls_ac_thr_corrected_value",
+    "Lp_sensor1_f0",
+    "Ls_filtering_thr_raw_value1",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1",
+    "TTb_discrete_sensor1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_cooler_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_ac_thr_f0": "software",
+    "Lp_cooler_f0": "integration",
+    "Lp_filtering_thr_f1": "software",
+    "Lp_sensor1_f0": "integration",
+    "Ls_ac_thr_corrected_value": "software",
+    "Ls_filtering_thr_raw_value1": "integration",
+    "TTb_discrete_sensor1": "platform",
+    "TTf_discrete_cooler": "platform",
+    "TTf_discrete_sensor1": "platform"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef2/mag",
+   "element": "L_etef2",
+   "kind": "mag",
+   "R_e": [
+    "Lp_ac_thr_f0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f1",
+    "Lp_sensor1_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value1",
+    "TTb_discrete_sensor1",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1"
+   ],
+   "path": [
+    "Lp_cooler_f0",
+    "Lp_sensor1_f0",
+    "Ls_filtering_thr_raw_value1",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1",
+    "TTb_discrete_sensor1",
+    "Ls_ac_thr_corrected_value",
+    "Lp_ac_thr_f0",
+    "Lp_filtering_thr_f1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 45701.8,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_ac_thr_f0": 0.0,
+     "Lp_cooler_f0": 0.0,
+     "Lp_filtering_thr_f1": 0.0,
+     "Lp_sensor1_f0": 1.0,
+     "Ls_ac_thr_corrected_value": 0.3596399999994999,
+     "Ls_filtering_thr_raw_value1": 1.0,
+     "TTb_discrete_sensor1": 1.0,
+     "TTf_discrete_cooler": 1.0,
+     "TTf_discrete_sensor1": 1.0
+    },
+    "rhat_cert": 2499.9999999975,
+    "sum_k": 5.3596399999995,
+    "sum_k_upper_bound": 5.35964,
+    "gap": 5.001019637556475e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_ac_thr_f0": 0.0,
+     "Lp_cooler_f0": 0.0,
+     "Lp_filtering_thr_f1": 0.0,
+     "Lp_sensor1_f0": 1.0,
+     "Ls_ac_thr_corrected_value": 0.35963999999949997,
+     "Ls_filtering_thr_raw_value1": 1.0,
+     "TTb_discrete_sensor1": 1.0,
+     "TTf_discrete_cooler": 1.0,
+     "TTf_discrete_sensor1": 1.0
+    },
+    "sum_k": 5.3596399999995,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 5.35964,
+    "gap": 5.000292180312726e-13,
+    "rounding_loss": 2.921803127265872e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Lp_cooler_f0"
+   ],
+   "affine": [
+    "Lp_cooler_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_ac_thr_f0"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_ac_thr_f0",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_ac_thr_f0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f1",
+    "Lp_sensor1_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value1",
+    "TTb_discrete_sensor1",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1"
+   ],
+   "rel_band": {
+    "Lp_ac_thr_f0": 1.0,
+    "Lp_cooler_f0": 1.0,
+    "Lp_filtering_thr_f1": 1.0,
+    "Lp_sensor1_f0": 1.0,
+    "Ls_ac_thr_corrected_value": 1.0,
+    "Ls_filtering_thr_raw_value1": 1.0,
+    "TTb_discrete_sensor1": 0.818181818181818,
+    "TTf_discrete_cooler": 0.5,
+    "TTf_discrete_sensor1": 0.5
+   },
+   "contrib_order": [
+    "Lp_cooler_f0",
+    "Lp_ac_thr_f0",
+    "Lp_filtering_thr_f1",
+    "Ls_ac_thr_corrected_value",
+    "Lp_sensor1_f0",
+    "Ls_filtering_thr_raw_value1",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1",
+    "TTb_discrete_sensor1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_cooler_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_ac_thr_f0": "software",
+    "Lp_cooler_f0": "integration",
+    "Lp_filtering_thr_f1": "software",
+    "Lp_sensor1_f0": "integration",
+    "Ls_ac_thr_corrected_value": "software",
+    "Ls_filtering_thr_raw_value1": "integration",
+    "TTb_discrete_sensor1": "platform",
+    "TTf_discrete_cooler": "platform",
+    "TTf_discrete_sensor1": "platform"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef3/valhi",
+   "element": "L_etef3",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f1",
+    "Lp_heater_f0",
+    "Lp_sensor1_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value1",
+    "TTb_discrete_sensor1",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1"
+   ],
+   "path": [
+    "Lp_heater_f0",
+    "Lp_sensor1_f0",
+    "Ls_filtering_thr_raw_value1",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1",
+    "TTb_discrete_sensor1",
+    "Ls_ac_thr_corrected_value",
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 45701.8,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Lp_heater_f0"
+   ],
+   "affine": [
+    "Lp_heater_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_ac_thr_f1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_ac_thr_f1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f1",
+    "Lp_heater_f0",
+    "Lp_sensor1_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value1",
+    "TTb_discrete_sensor1",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1"
+   ],
+   "rel_band": {
+    "Lp_ac_thr_f1": 1.0,
+    "Lp_filtering_thr_f1": 1.0,
+    "Lp_heater_f0": 1.0,
+    "Lp_sensor1_f0": 1.0,
+    "Ls_ac_thr_corrected_value": 1.0,
+    "Ls_filtering_thr_raw_value1": 1.0,
+    "TTb_discrete_sensor1": 0.818181818181818,
+    "TTf_discrete_heater": 0.5,
+    "TTf_discrete_sensor1": 0.5
+   },
+   "contrib_order": [
+    "Lp_heater_f0",
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f1",
+    "Ls_ac_thr_corrected_value",
+    "Lp_sensor1_f0",
+    "Ls_filtering_thr_raw_value1",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1",
+    "TTb_discrete_sensor1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_heater_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_ac_thr_f1": "software",
+    "Lp_filtering_thr_f1": "software",
+    "Lp_heater_f0": "integration",
+    "Lp_sensor1_f0": "integration",
+    "Ls_ac_thr_corrected_value": "software",
+    "Ls_filtering_thr_raw_value1": "integration",
+    "TTb_discrete_sensor1": "platform",
+    "TTf_discrete_heater": "platform",
+    "TTf_discrete_sensor1": "platform"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef3/mag",
+   "element": "L_etef3",
+   "kind": "mag",
+   "R_e": [
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f1",
+    "Lp_heater_f0",
+    "Lp_sensor1_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value1",
+    "TTb_discrete_sensor1",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1"
+   ],
+   "path": [
+    "Lp_heater_f0",
+    "Lp_sensor1_f0",
+    "Ls_filtering_thr_raw_value1",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1",
+    "TTb_discrete_sensor1",
+    "Ls_ac_thr_corrected_value",
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 45701.8,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_ac_thr_f1": 0.0,
+     "Lp_filtering_thr_f1": 0.0,
+     "Lp_heater_f0": 0.0,
+     "Lp_sensor1_f0": 1.0,
+     "Ls_ac_thr_corrected_value": 0.3596399999994999,
+     "Ls_filtering_thr_raw_value1": 1.0,
+     "TTb_discrete_sensor1": 1.0,
+     "TTf_discrete_heater": 1.0,
+     "TTf_discrete_sensor1": 1.0
+    },
+    "rhat_cert": 2499.9999999975,
+    "sum_k": 5.3596399999995,
+    "sum_k_upper_bound": 5.35964,
+    "gap": 5.001019637556475e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_ac_thr_f1": 0.0,
+     "Lp_filtering_thr_f1": 0.0,
+     "Lp_heater_f0": 0.0,
+     "Lp_sensor1_f0": 1.0,
+     "Ls_ac_thr_corrected_value": 0.35963999999949997,
+     "Ls_filtering_thr_raw_value1": 1.0,
+     "TTb_discrete_sensor1": 1.0,
+     "TTf_discrete_heater": 1.0,
+     "TTf_discrete_sensor1": 1.0
+    },
+    "sum_k": 5.3596399999995,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 5.35964,
+    "gap": 5.000292180312726e-13,
+    "rounding_loss": 2.921803127265872e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Lp_heater_f0"
+   ],
+   "affine": [
+    "Lp_heater_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_ac_thr_f1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_ac_thr_f1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f1",
+    "Lp_heater_f0",
+    "Lp_sensor1_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value1",
+    "TTb_discrete_sensor1",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1"
+   ],
+   "rel_band": {
+    "Lp_ac_thr_f1": 1.0,
+    "Lp_filtering_thr_f1": 1.0,
+    "Lp_heater_f0": 1.0,
+    "Lp_sensor1_f0": 1.0,
+    "Ls_ac_thr_corrected_value": 1.0,
+    "Ls_filtering_thr_raw_value1": 1.0,
+    "TTb_discrete_sensor1": 0.818181818181818,
+    "TTf_discrete_heater": 0.5,
+    "TTf_discrete_sensor1": 0.5
+   },
+   "contrib_order": [
+    "Lp_heater_f0",
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f1",
+    "Ls_ac_thr_corrected_value",
+    "Lp_sensor1_f0",
+    "Ls_filtering_thr_raw_value1",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1",
+    "TTb_discrete_sensor1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_heater_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_ac_thr_f1": "software",
+    "Lp_filtering_thr_f1": "software",
+    "Lp_heater_f0": "integration",
+    "Lp_sensor1_f0": "integration",
+    "Ls_ac_thr_corrected_value": "software",
+    "Ls_filtering_thr_raw_value1": "integration",
+    "TTb_discrete_sensor1": "platform",
+    "TTf_discrete_heater": "platform",
+    "TTf_discrete_sensor1": "platform"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local_b/etef0/valhi",
+   "element": "L_etef0",
+   "kind": "limit_hi",
+   "R_e": [
+    "TTb_discrete_sensor0",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor0"
+   ],
+   "path": [
+    "TTf_discrete_sensor0",
+    "TTb_discrete_sensor0",
+    "TTf_discrete_cooler"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 201.8000000000029,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor0"
+   ],
+   "affine": [
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "TTb_discrete_sensor0"
+   },
+   "largest_band_evaldefs": {
+    "choice": "TTb_discrete_sensor0",
+    "flagged": []
+   },
+   "greedy_order": [
+    "TTb_discrete_sensor0",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor0"
+   ],
+   "rel_band": {
+    "TTb_discrete_sensor0": 0.818181818181818,
+    "TTf_discrete_cooler": 0.5,
+    "TTf_discrete_sensor0": 0.5
+   },
+   "contrib_order": [
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor0",
+    "TTb_discrete_sensor0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "TTf_discrete_cooler",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "TTf_discrete_sensor0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "TTb_discrete_sensor0": "platform",
+    "TTf_discrete_cooler": "platform",
+    "TTf_discrete_sensor0": "platform"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local_b/etef1/valhi",
+   "element": "L_etef1",
+   "kind": "limit_hi",
+   "R_e": [
+    "TTb_discrete_sensor0",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor0"
+   ],
+   "path": [
+    "TTf_discrete_sensor0",
+    "TTb_discrete_sensor0",
+    "TTf_discrete_heater"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 201.8000000000029,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor0"
+   ],
+   "affine": [
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "TTb_discrete_sensor0"
+   },
+   "largest_band_evaldefs": {
+    "choice": "TTb_discrete_sensor0",
+    "flagged": []
+   },
+   "greedy_order": [
+    "TTb_discrete_sensor0",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor0"
+   ],
+   "rel_band": {
+    "TTb_discrete_sensor0": 0.818181818181818,
+    "TTf_discrete_heater": 0.5,
+    "TTf_discrete_sensor0": 0.5
+   },
+   "contrib_order": [
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor0",
+    "TTb_discrete_sensor0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "TTf_discrete_heater",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "TTf_discrete_sensor0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "TTb_discrete_sensor0": "platform",
+    "TTf_discrete_heater": "platform",
+    "TTf_discrete_sensor0": "platform"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local_b/etef2/valhi",
+   "element": "L_etef2",
+   "kind": "limit_hi",
+   "R_e": [
+    "TTb_discrete_sensor1",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1"
+   ],
+   "path": [
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1",
+    "TTb_discrete_sensor1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 201.8000000000029,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1"
+   ],
+   "affine": [
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "TTb_discrete_sensor1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "TTb_discrete_sensor1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "TTb_discrete_sensor1",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1"
+   ],
+   "rel_band": {
+    "TTb_discrete_sensor1": 0.818181818181818,
+    "TTf_discrete_cooler": 0.5,
+    "TTf_discrete_sensor1": 0.5
+   },
+   "contrib_order": [
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1",
+    "TTb_discrete_sensor1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "TTf_discrete_cooler",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "TTf_discrete_sensor1",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "TTb_discrete_sensor1": "platform",
+    "TTf_discrete_cooler": "platform",
+    "TTf_discrete_sensor1": "platform"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local_b/etef3/valhi",
+   "element": "L_etef3",
+   "kind": "limit_hi",
+   "R_e": [
+    "TTb_discrete_sensor1",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1"
+   ],
+   "path": [
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1",
+    "TTb_discrete_sensor1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 201.8000000000029,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1"
+   ],
+   "affine": [
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "TTb_discrete_sensor1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "TTb_discrete_sensor1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "TTb_discrete_sensor1",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1"
+   ],
+   "rel_band": {
+    "TTb_discrete_sensor1": 0.818181818181818,
+    "TTf_discrete_heater": 0.5,
+    "TTf_discrete_sensor1": 0.5
+   },
+   "contrib_order": [
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1",
+    "TTb_discrete_sensor1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "TTf_discrete_heater",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "TTf_discrete_sensor1",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "TTb_discrete_sensor1": "platform",
+    "TTf_discrete_heater": "platform",
+    "TTf_discrete_sensor1": "platform"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef0/valhi",
+   "element": "L_etef0",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_ac_thr_f0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f0",
+    "Lp_sensor0_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value0",
+    "TTb_discrete_sensor0",
+    "TTb_eth0",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor0",
+    "TTf_eth0"
+   ],
+   "path": [
+    "Lp_sensor0_f0",
+    "Ls_filtering_thr_raw_value0",
+    "Lp_cooler_f0",
+    "TTf_discrete_sensor0",
+    "TTb_discrete_sensor0",
+    "TTf_eth0",
+    "TTb_eth0",
+    "TTf_discrete_cooler",
+    "Lp_filtering_thr_f0",
+    "Ls_ac_thr_corrected_value",
+    "Lp_ac_thr_f0"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 45702.318,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Lp_cooler_f0"
+   ],
+   "affine": [
+    "Lp_cooler_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_ac_thr_f0"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_ac_thr_f0",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_ac_thr_f0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f0",
+    "Lp_sensor0_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value0",
+    "TTb_discrete_sensor0",
+    "TTb_eth0",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor0",
+    "TTf_eth0"
+   ],
+   "rel_band": {
+    "Lp_ac_thr_f0": 1.0,
+    "Lp_cooler_f0": 1.0,
+    "Lp_filtering_thr_f0": 1.0,
+    "Lp_sensor0_f0": 1.0,
+    "Ls_ac_thr_corrected_value": 1.0,
+    "Ls_filtering_thr_raw_value0": 1.0,
+    "TTb_discrete_sensor0": 0.818181818181818,
+    "TTb_eth0": 0.818181818181818,
+    "TTf_discrete_cooler": 0.5,
+    "TTf_discrete_sensor0": 0.5,
+    "TTf_eth0": 0.3333333333333333
+   },
+   "contrib_order": [
+    "Lp_cooler_f0",
+    "Lp_ac_thr_f0",
+    "Lp_filtering_thr_f0",
+    "Ls_ac_thr_corrected_value",
+    "Lp_sensor0_f0",
+    "Ls_filtering_thr_raw_value0",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor0",
+    "TTb_discrete_sensor0",
+    "TTf_eth0",
+    "TTb_eth0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_cooler_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_ac_thr_f0": "software",
+    "Lp_cooler_f0": "integration",
+    "Lp_filtering_thr_f0": "software",
+    "Lp_sensor0_f0": "integration",
+    "Ls_ac_thr_corrected_value": "software",
+    "Ls_filtering_thr_raw_value0": "integration",
+    "TTb_discrete_sensor0": "platform",
+    "TTb_eth0": "platform",
+    "TTf_discrete_cooler": "platform",
+    "TTf_discrete_sensor0": "platform",
+    "TTf_eth0": "platform"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef0/mag",
+   "element": "L_etef0",
+   "kind": "mag",
+   "R_e": [
+    "Lp_ac_thr_f0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f0",
+    "Lp_sensor0_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value0",
+    "TTb_discrete_sensor0",
+    "TTb_eth0",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor0",
+    "TTf_eth0"
+   ],
+   "path": [
+    "Lp_sensor0_f0",
+    "Ls_filtering_thr_raw_value0",
+    "Lp_cooler_f0",
+    "TTf_discrete_sensor0",
+    "TTb_discrete_sensor0",
+    "TTf_eth0",
+    "TTb_eth0",
+    "TTf_discrete_cooler",
+    "Lp_filtering_thr_f0",
+    "Ls_ac_thr_corrected_value",
+    "Lp_ac_thr_f0"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 45702.318,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_ac_thr_f0": 0.0,
+     "Lp_cooler_f0": 0.0,
+     "Lp_filtering_thr_f0": 0.35953639999949993,
+     "Lp_sensor0_f0": 1.0,
+     "Ls_ac_thr_corrected_value": 0.0,
+     "Ls_filtering_thr_raw_value0": 1.0,
+     "TTb_discrete_sensor0": 1.0,
+     "TTb_eth0": 1.0,
+     "TTf_discrete_cooler": 1.0,
+     "TTf_discrete_sensor0": 1.0,
+     "TTf_eth0": 1.0
+    },
+    "rhat_cert": 2499.9999999975,
+    "sum_k": 7.3595363999995,
+    "sum_k_upper_bound": 7.3595364,
+    "gap": 5.000834437403519e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_ac_thr_f0": 0.0,
+     "Lp_cooler_f0": 0.0,
+     "Lp_filtering_thr_f0": 0.0,
+     "Lp_sensor0_f0": 1.0,
+     "Ls_ac_thr_corrected_value": 0.3595363999995,
+     "Ls_filtering_thr_raw_value0": 1.0,
+     "TTb_discrete_sensor0": 1.0,
+     "TTb_eth0": 1.0,
+     "TTf_discrete_cooler": 1.0,
+     "TTf_discrete_sensor0": 1.0,
+     "TTf_eth0": 1.0
+    },
+    "sum_k": 7.3595363999995,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 7.3595364,
+    "gap": 5.000107029806688e-13,
+    "rounding_loss": 1.0702980668863059e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Lp_cooler_f0"
+   ],
+   "affine": [
+    "Lp_cooler_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_ac_thr_f0"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_ac_thr_f0",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_ac_thr_f0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f0",
+    "Lp_sensor0_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value0",
+    "TTb_discrete_sensor0",
+    "TTb_eth0",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor0",
+    "TTf_eth0"
+   ],
+   "rel_band": {
+    "Lp_ac_thr_f0": 1.0,
+    "Lp_cooler_f0": 1.0,
+    "Lp_filtering_thr_f0": 1.0,
+    "Lp_sensor0_f0": 1.0,
+    "Ls_ac_thr_corrected_value": 1.0,
+    "Ls_filtering_thr_raw_value0": 1.0,
+    "TTb_discrete_sensor0": 0.818181818181818,
+    "TTb_eth0": 0.818181818181818,
+    "TTf_discrete_cooler": 0.5,
+    "TTf_discrete_sensor0": 0.5,
+    "TTf_eth0": 0.3333333333333333
+   },
+   "contrib_order": [
+    "Lp_cooler_f0",
+    "Lp_ac_thr_f0",
+    "Lp_filtering_thr_f0",
+    "Ls_ac_thr_corrected_value",
+    "Lp_sensor0_f0",
+    "Ls_filtering_thr_raw_value0",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor0",
+    "TTb_discrete_sensor0",
+    "TTf_eth0",
+    "TTb_eth0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_cooler_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_ac_thr_f0": "software",
+    "Lp_cooler_f0": "integration",
+    "Lp_filtering_thr_f0": "software",
+    "Lp_sensor0_f0": "integration",
+    "Ls_ac_thr_corrected_value": "software",
+    "Ls_filtering_thr_raw_value0": "integration",
+    "TTb_discrete_sensor0": "platform",
+    "TTb_eth0": "platform",
+    "TTf_discrete_cooler": "platform",
+    "TTf_discrete_sensor0": "platform",
+    "TTf_eth0": "platform"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef1/valhi",
+   "element": "L_etef1",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f0",
+    "Lp_heater_f0",
+    "Lp_sensor0_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value0",
+    "TTb_discrete_sensor0",
+    "TTb_eth0",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor0",
+    "TTf_eth0"
+   ],
+   "path": [
+    "Lp_sensor0_f0",
+    "Ls_filtering_thr_raw_value0",
+    "Lp_heater_f0",
+    "TTf_discrete_sensor0",
+    "TTb_discrete_sensor0",
+    "TTf_eth0",
+    "TTb_eth0",
+    "TTf_discrete_heater",
+    "Lp_filtering_thr_f0",
+    "Ls_ac_thr_corrected_value",
+    "Lp_ac_thr_f1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 45702.318,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Lp_heater_f0"
+   ],
+   "affine": [
+    "Lp_heater_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_ac_thr_f1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_ac_thr_f1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f0",
+    "Lp_heater_f0",
+    "Lp_sensor0_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value0",
+    "TTb_discrete_sensor0",
+    "TTb_eth0",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor0",
+    "TTf_eth0"
+   ],
+   "rel_band": {
+    "Lp_ac_thr_f1": 1.0,
+    "Lp_filtering_thr_f0": 1.0,
+    "Lp_heater_f0": 1.0,
+    "Lp_sensor0_f0": 1.0,
+    "Ls_ac_thr_corrected_value": 1.0,
+    "Ls_filtering_thr_raw_value0": 1.0,
+    "TTb_discrete_sensor0": 0.818181818181818,
+    "TTb_eth0": 0.818181818181818,
+    "TTf_discrete_heater": 0.5,
+    "TTf_discrete_sensor0": 0.5,
+    "TTf_eth0": 0.3333333333333333
+   },
+   "contrib_order": [
+    "Lp_heater_f0",
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f0",
+    "Ls_ac_thr_corrected_value",
+    "Lp_sensor0_f0",
+    "Ls_filtering_thr_raw_value0",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor0",
+    "TTb_discrete_sensor0",
+    "TTf_eth0",
+    "TTb_eth0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_heater_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_ac_thr_f1": "software",
+    "Lp_filtering_thr_f0": "software",
+    "Lp_heater_f0": "integration",
+    "Lp_sensor0_f0": "integration",
+    "Ls_ac_thr_corrected_value": "software",
+    "Ls_filtering_thr_raw_value0": "integration",
+    "TTb_discrete_sensor0": "platform",
+    "TTb_eth0": "platform",
+    "TTf_discrete_heater": "platform",
+    "TTf_discrete_sensor0": "platform",
+    "TTf_eth0": "platform"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef1/mag",
+   "element": "L_etef1",
+   "kind": "mag",
+   "R_e": [
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f0",
+    "Lp_heater_f0",
+    "Lp_sensor0_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value0",
+    "TTb_discrete_sensor0",
+    "TTb_eth0",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor0",
+    "TTf_eth0"
+   ],
+   "path": [
+    "Lp_sensor0_f0",
+    "Ls_filtering_thr_raw_value0",
+    "Lp_heater_f0",
+    "TTf_discrete_sensor0",
+    "TTb_discrete_sensor0",
+    "TTf_eth0",
+    "TTb_eth0",
+    "TTf_discrete_heater",
+    "Lp_filtering_thr_f0",
+    "Ls_ac_thr_corrected_value",
+    "Lp_ac_thr_f1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 45702.318,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_ac_thr_f1": 0.0,
+     "Lp_filtering_thr_f0": 0.35953639999949993,
+     "Lp_heater_f0": 0.0,
+     "Lp_sensor0_f0": 1.0,
+     "Ls_ac_thr_corrected_value": 0.0,
+     "Ls_filtering_thr_raw_value0": 1.0,
+     "TTb_discrete_sensor0": 1.0,
+     "TTb_eth0": 1.0,
+     "TTf_discrete_heater": 1.0,
+     "TTf_discrete_sensor0": 1.0,
+     "TTf_eth0": 1.0
+    },
+    "rhat_cert": 2499.9999999975,
+    "sum_k": 7.3595363999995,
+    "sum_k_upper_bound": 7.3595364,
+    "gap": 5.000834437403519e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_ac_thr_f1": 0.0,
+     "Lp_filtering_thr_f0": 0.0,
+     "Lp_heater_f0": 0.0,
+     "Lp_sensor0_f0": 1.0,
+     "Ls_ac_thr_corrected_value": 0.3595363999995,
+     "Ls_filtering_thr_raw_value0": 1.0,
+     "TTb_discrete_sensor0": 1.0,
+     "TTb_eth0": 1.0,
+     "TTf_discrete_heater": 1.0,
+     "TTf_discrete_sensor0": 1.0,
+     "TTf_eth0": 1.0
+    },
+    "sum_k": 7.3595363999995,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 7.3595364,
+    "gap": 5.000107029806688e-13,
+    "rounding_loss": 1.0702980668863059e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Lp_heater_f0"
+   ],
+   "affine": [
+    "Lp_heater_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_ac_thr_f1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_ac_thr_f1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f0",
+    "Lp_heater_f0",
+    "Lp_sensor0_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value0",
+    "TTb_discrete_sensor0",
+    "TTb_eth0",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor0",
+    "TTf_eth0"
+   ],
+   "rel_band": {
+    "Lp_ac_thr_f1": 1.0,
+    "Lp_filtering_thr_f0": 1.0,
+    "Lp_heater_f0": 1.0,
+    "Lp_sensor0_f0": 1.0,
+    "Ls_ac_thr_corrected_value": 1.0,
+    "Ls_filtering_thr_raw_value0": 1.0,
+    "TTb_discrete_sensor0": 0.818181818181818,
+    "TTb_eth0": 0.818181818181818,
+    "TTf_discrete_heater": 0.5,
+    "TTf_discrete_sensor0": 0.5,
+    "TTf_eth0": 0.3333333333333333
+   },
+   "contrib_order": [
+    "Lp_heater_f0",
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f0",
+    "Ls_ac_thr_corrected_value",
+    "Lp_sensor0_f0",
+    "Ls_filtering_thr_raw_value0",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor0",
+    "TTb_discrete_sensor0",
+    "TTf_eth0",
+    "TTb_eth0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_heater_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_ac_thr_f1": "software",
+    "Lp_filtering_thr_f0": "software",
+    "Lp_heater_f0": "integration",
+    "Lp_sensor0_f0": "integration",
+    "Ls_ac_thr_corrected_value": "software",
+    "Ls_filtering_thr_raw_value0": "integration",
+    "TTb_discrete_sensor0": "platform",
+    "TTb_eth0": "platform",
+    "TTf_discrete_heater": "platform",
+    "TTf_discrete_sensor0": "platform",
+    "TTf_eth0": "platform"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef2/valhi",
+   "element": "L_etef2",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_ac_thr_f0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f1",
+    "Lp_sensor1_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value1",
+    "TTb_discrete_sensor1",
+    "TTb_eth0",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1",
+    "TTf_eth0"
+   ],
+   "path": [
+    "Lp_cooler_f0",
+    "Lp_sensor1_f0",
+    "Ls_filtering_thr_raw_value1",
+    "TTf_eth0",
+    "TTb_eth0",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1",
+    "TTb_discrete_sensor1",
+    "Ls_ac_thr_corrected_value",
+    "Lp_ac_thr_f0",
+    "Lp_filtering_thr_f1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 45702.318,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Lp_cooler_f0"
+   ],
+   "affine": [
+    "Lp_cooler_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_ac_thr_f0"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_ac_thr_f0",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_ac_thr_f0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f1",
+    "Lp_sensor1_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value1",
+    "TTb_discrete_sensor1",
+    "TTb_eth0",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1",
+    "TTf_eth0"
+   ],
+   "rel_band": {
+    "Lp_ac_thr_f0": 1.0,
+    "Lp_cooler_f0": 1.0,
+    "Lp_filtering_thr_f1": 1.0,
+    "Lp_sensor1_f0": 1.0,
+    "Ls_ac_thr_corrected_value": 1.0,
+    "Ls_filtering_thr_raw_value1": 1.0,
+    "TTb_discrete_sensor1": 0.818181818181818,
+    "TTb_eth0": 0.818181818181818,
+    "TTf_discrete_cooler": 0.5,
+    "TTf_discrete_sensor1": 0.5,
+    "TTf_eth0": 0.3333333333333333
+   },
+   "contrib_order": [
+    "Lp_cooler_f0",
+    "Lp_ac_thr_f0",
+    "Lp_filtering_thr_f1",
+    "Ls_ac_thr_corrected_value",
+    "Lp_sensor1_f0",
+    "Ls_filtering_thr_raw_value1",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1",
+    "TTb_discrete_sensor1",
+    "TTf_eth0",
+    "TTb_eth0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_cooler_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_ac_thr_f0": "software",
+    "Lp_cooler_f0": "integration",
+    "Lp_filtering_thr_f1": "software",
+    "Lp_sensor1_f0": "integration",
+    "Ls_ac_thr_corrected_value": "software",
+    "Ls_filtering_thr_raw_value1": "integration",
+    "TTb_discrete_sensor1": "platform",
+    "TTb_eth0": "platform",
+    "TTf_discrete_cooler": "platform",
+    "TTf_discrete_sensor1": "platform",
+    "TTf_eth0": "platform"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef2/mag",
+   "element": "L_etef2",
+   "kind": "mag",
+   "R_e": [
+    "Lp_ac_thr_f0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f1",
+    "Lp_sensor1_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value1",
+    "TTb_discrete_sensor1",
+    "TTb_eth0",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1",
+    "TTf_eth0"
+   ],
+   "path": [
+    "Lp_cooler_f0",
+    "Lp_sensor1_f0",
+    "Ls_filtering_thr_raw_value1",
+    "TTf_eth0",
+    "TTb_eth0",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1",
+    "TTb_discrete_sensor1",
+    "Ls_ac_thr_corrected_value",
+    "Lp_ac_thr_f0",
+    "Lp_filtering_thr_f1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 45702.318,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_ac_thr_f0": 0.0,
+     "Lp_cooler_f0": 0.0,
+     "Lp_filtering_thr_f1": 0.0,
+     "Lp_sensor1_f0": 1.0,
+     "Ls_ac_thr_corrected_value": 0.35953639999949993,
+     "Ls_filtering_thr_raw_value1": 1.0,
+     "TTb_discrete_sensor1": 1.0,
+     "TTb_eth0": 1.0,
+     "TTf_discrete_cooler": 1.0,
+     "TTf_discrete_sensor1": 1.0,
+     "TTf_eth0": 1.0
+    },
+    "rhat_cert": 2499.9999999975,
+    "sum_k": 7.3595363999995,
+    "sum_k_upper_bound": 7.3595364,
+    "gap": 5.000834437403519e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_ac_thr_f0": 0.0,
+     "Lp_cooler_f0": 0.0,
+     "Lp_filtering_thr_f1": 0.0,
+     "Lp_sensor1_f0": 1.0,
+     "Ls_ac_thr_corrected_value": 0.3595363999995,
+     "Ls_filtering_thr_raw_value1": 1.0,
+     "TTb_discrete_sensor1": 1.0,
+     "TTb_eth0": 1.0,
+     "TTf_discrete_cooler": 1.0,
+     "TTf_discrete_sensor1": 1.0,
+     "TTf_eth0": 1.0
+    },
+    "sum_k": 7.3595363999995,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 7.3595364,
+    "gap": 5.000107029806688e-13,
+    "rounding_loss": 1.0702980668863059e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Lp_cooler_f0"
+   ],
+   "affine": [
+    "Lp_cooler_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_ac_thr_f0"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_ac_thr_f0",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_ac_thr_f0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f1",
+    "Lp_sensor1_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value1",
+    "TTb_discrete_sensor1",
+    "TTb_eth0",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1",
+    "TTf_eth0"
+   ],
+   "rel_band": {
+    "Lp_ac_thr_f0": 1.0,
+    "Lp_cooler_f0": 1.0,
+    "Lp_filtering_thr_f1": 1.0,
+    "Lp_sensor1_f0": 1.0,
+    "Ls_ac_thr_corrected_value": 1.0,
+    "Ls_filtering_thr_raw_value1": 1.0,
+    "TTb_discrete_sensor1": 0.818181818181818,
+    "TTb_eth0": 0.818181818181818,
+    "TTf_discrete_cooler": 0.5,
+    "TTf_discrete_sensor1": 0.5,
+    "TTf_eth0": 0.3333333333333333
+   },
+   "contrib_order": [
+    "Lp_cooler_f0",
+    "Lp_ac_thr_f0",
+    "Lp_filtering_thr_f1",
+    "Ls_ac_thr_corrected_value",
+    "Lp_sensor1_f0",
+    "Ls_filtering_thr_raw_value1",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1",
+    "TTb_discrete_sensor1",
+    "TTf_eth0",
+    "TTb_eth0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_cooler_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_ac_thr_f0": "software",
+    "Lp_cooler_f0": "integration",
+    "Lp_filtering_thr_f1": "software",
+    "Lp_sensor1_f0": "integration",
+    "Ls_ac_thr_corrected_value": "software",
+    "Ls_filtering_thr_raw_value1": "integration",
+    "TTb_discrete_sensor1": "platform",
+    "TTb_eth0": "platform",
+    "TTf_discrete_cooler": "platform",
+    "TTf_discrete_sensor1": "platform",
+    "TTf_eth0": "platform"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef3/valhi",
+   "element": "L_etef3",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f1",
+    "Lp_heater_f0",
+    "Lp_sensor1_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value1",
+    "TTb_discrete_sensor1",
+    "TTb_eth0",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1",
+    "TTf_eth0"
+   ],
+   "path": [
+    "Lp_heater_f0",
+    "Lp_sensor1_f0",
+    "Ls_filtering_thr_raw_value1",
+    "TTf_eth0",
+    "TTb_eth0",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1",
+    "TTb_discrete_sensor1",
+    "Ls_ac_thr_corrected_value",
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 45702.318,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Lp_heater_f0"
+   ],
+   "affine": [
+    "Lp_heater_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_ac_thr_f1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_ac_thr_f1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f1",
+    "Lp_heater_f0",
+    "Lp_sensor1_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value1",
+    "TTb_discrete_sensor1",
+    "TTb_eth0",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1",
+    "TTf_eth0"
+   ],
+   "rel_band": {
+    "Lp_ac_thr_f1": 1.0,
+    "Lp_filtering_thr_f1": 1.0,
+    "Lp_heater_f0": 1.0,
+    "Lp_sensor1_f0": 1.0,
+    "Ls_ac_thr_corrected_value": 1.0,
+    "Ls_filtering_thr_raw_value1": 1.0,
+    "TTb_discrete_sensor1": 0.818181818181818,
+    "TTb_eth0": 0.818181818181818,
+    "TTf_discrete_heater": 0.5,
+    "TTf_discrete_sensor1": 0.5,
+    "TTf_eth0": 0.3333333333333333
+   },
+   "contrib_order": [
+    "Lp_heater_f0",
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f1",
+    "Ls_ac_thr_corrected_value",
+    "Lp_sensor1_f0",
+    "Ls_filtering_thr_raw_value1",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1",
+    "TTb_discrete_sensor1",
+    "TTf_eth0",
+    "TTb_eth0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_heater_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_ac_thr_f1": "software",
+    "Lp_filtering_thr_f1": "software",
+    "Lp_heater_f0": "integration",
+    "Lp_sensor1_f0": "integration",
+    "Ls_ac_thr_corrected_value": "software",
+    "Ls_filtering_thr_raw_value1": "integration",
+    "TTb_discrete_sensor1": "platform",
+    "TTb_eth0": "platform",
+    "TTf_discrete_heater": "platform",
+    "TTf_discrete_sensor1": "platform",
+    "TTf_eth0": "platform"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef3/mag",
+   "element": "L_etef3",
+   "kind": "mag",
+   "R_e": [
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f1",
+    "Lp_heater_f0",
+    "Lp_sensor1_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value1",
+    "TTb_discrete_sensor1",
+    "TTb_eth0",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1",
+    "TTf_eth0"
+   ],
+   "path": [
+    "Lp_heater_f0",
+    "Lp_sensor1_f0",
+    "Ls_filtering_thr_raw_value1",
+    "TTf_eth0",
+    "TTb_eth0",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1",
+    "TTb_discrete_sensor1",
+    "Ls_ac_thr_corrected_value",
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 45702.318,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_ac_thr_f1": 0.0,
+     "Lp_filtering_thr_f1": 0.0,
+     "Lp_heater_f0": 0.0,
+     "Lp_sensor1_f0": 1.0,
+     "Ls_ac_thr_corrected_value": 0.35953639999949993,
+     "Ls_filtering_thr_raw_value1": 1.0,
+     "TTb_discrete_sensor1": 1.0,
+     "TTb_eth0": 1.0,
+     "TTf_discrete_heater": 1.0,
+     "TTf_discrete_sensor1": 1.0,
+     "TTf_eth0": 1.0
+    },
+    "rhat_cert": 2499.9999999975,
+    "sum_k": 7.3595363999995,
+    "sum_k_upper_bound": 7.3595364,
+    "gap": 5.000834437403519e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_ac_thr_f1": 0.0,
+     "Lp_filtering_thr_f1": 0.0,
+     "Lp_heater_f0": 0.0,
+     "Lp_sensor1_f0": 1.0,
+     "Ls_ac_thr_corrected_value": 0.3595363999995,
+     "Ls_filtering_thr_raw_value1": 1.0,
+     "TTb_discrete_sensor1": 1.0,
+     "TTb_eth0": 1.0,
+     "TTf_discrete_heater": 1.0,
+     "TTf_discrete_sensor1": 1.0,
+     "TTf_eth0": 1.0
+    },
+    "sum_k": 7.3595363999995,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 7.3595364,
+    "gap": 5.000107029806688e-13,
+    "rounding_loss": 1.0702980668863059e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Lp_heater_f0"
+   ],
+   "affine": [
+    "Lp_heater_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_ac_thr_f1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_ac_thr_f1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f1",
+    "Lp_heater_f0",
+    "Lp_sensor1_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value1",
+    "TTb_discrete_sensor1",
+    "TTb_eth0",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1",
+    "TTf_eth0"
+   ],
+   "rel_band": {
+    "Lp_ac_thr_f1": 1.0,
+    "Lp_filtering_thr_f1": 1.0,
+    "Lp_heater_f0": 1.0,
+    "Lp_sensor1_f0": 1.0,
+    "Ls_ac_thr_corrected_value": 1.0,
+    "Ls_filtering_thr_raw_value1": 1.0,
+    "TTb_discrete_sensor1": 0.818181818181818,
+    "TTb_eth0": 0.818181818181818,
+    "TTf_discrete_heater": 0.5,
+    "TTf_discrete_sensor1": 0.5,
+    "TTf_eth0": 0.3333333333333333
+   },
+   "contrib_order": [
+    "Lp_heater_f0",
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f1",
+    "Ls_ac_thr_corrected_value",
+    "Lp_sensor1_f0",
+    "Ls_filtering_thr_raw_value1",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1",
+    "TTb_discrete_sensor1",
+    "TTf_eth0",
+    "TTb_eth0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_heater_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_ac_thr_f1": "software",
+    "Lp_filtering_thr_f1": "software",
+    "Lp_heater_f0": "integration",
+    "Lp_sensor1_f0": "integration",
+    "Ls_ac_thr_corrected_value": "software",
+    "Ls_filtering_thr_raw_value1": "integration",
+    "TTb_discrete_sensor1": "platform",
+    "TTb_eth0": "platform",
+    "TTf_discrete_heater": "platform",
+    "TTf_discrete_sensor1": "platform",
+    "TTf_eth0": "platform"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed_b/etef0/valhi",
+   "element": "L_etef0",
+   "kind": "limit_hi",
+   "R_e": [
+    "TTb_discrete_sensor0",
+    "TTb_eth0",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor0",
+    "TTf_eth0"
+   ],
+   "path": [
+    "TTf_discrete_sensor0",
+    "TTb_discrete_sensor0",
+    "TTf_eth0",
+    "TTb_eth0",
+    "TTf_discrete_cooler"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 202.3179999999993,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor0"
+   ],
+   "affine": [
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "TTb_discrete_sensor0"
+   },
+   "largest_band_evaldefs": {
+    "choice": "TTb_discrete_sensor0",
+    "flagged": []
+   },
+   "greedy_order": [
+    "TTb_discrete_sensor0",
+    "TTb_eth0",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor0",
+    "TTf_eth0"
+   ],
+   "rel_band": {
+    "TTb_discrete_sensor0": 0.818181818181818,
+    "TTb_eth0": 0.818181818181818,
+    "TTf_discrete_cooler": 0.5,
+    "TTf_discrete_sensor0": 0.5,
+    "TTf_eth0": 0.3333333333333333
+   },
+   "contrib_order": [
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor0",
+    "TTb_discrete_sensor0",
+    "TTf_eth0",
+    "TTb_eth0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "TTf_discrete_cooler",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "TTf_discrete_sensor0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "TTb_discrete_sensor0": "platform",
+    "TTb_eth0": "platform",
+    "TTf_discrete_cooler": "platform",
+    "TTf_discrete_sensor0": "platform",
+    "TTf_eth0": "platform"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed_b/etef1/valhi",
+   "element": "L_etef1",
+   "kind": "limit_hi",
+   "R_e": [
+    "TTb_discrete_sensor0",
+    "TTb_eth0",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor0",
+    "TTf_eth0"
+   ],
+   "path": [
+    "TTf_discrete_sensor0",
+    "TTb_discrete_sensor0",
+    "TTf_eth0",
+    "TTb_eth0",
+    "TTf_discrete_heater"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 202.3179999999993,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor0"
+   ],
+   "affine": [
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "TTb_discrete_sensor0"
+   },
+   "largest_band_evaldefs": {
+    "choice": "TTb_discrete_sensor0",
+    "flagged": []
+   },
+   "greedy_order": [
+    "TTb_discrete_sensor0",
+    "TTb_eth0",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor0",
+    "TTf_eth0"
+   ],
+   "rel_band": {
+    "TTb_discrete_sensor0": 0.818181818181818,
+    "TTb_eth0": 0.818181818181818,
+    "TTf_discrete_heater": 0.5,
+    "TTf_discrete_sensor0": 0.5,
+    "TTf_eth0": 0.3333333333333333
+   },
+   "contrib_order": [
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor0",
+    "TTb_discrete_sensor0",
+    "TTf_eth0",
+    "TTb_eth0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "TTf_discrete_heater",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "TTf_discrete_sensor0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "TTb_discrete_sensor0": "platform",
+    "TTb_eth0": "platform",
+    "TTf_discrete_heater": "platform",
+    "TTf_discrete_sensor0": "platform",
+    "TTf_eth0": "platform"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed_b/etef2/valhi",
+   "element": "L_etef2",
+   "kind": "limit_hi",
+   "R_e": [
+    "TTb_discrete_sensor1",
+    "TTb_eth0",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1",
+    "TTf_eth0"
+   ],
+   "path": [
+    "TTf_eth0",
+    "TTb_eth0",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1",
+    "TTb_discrete_sensor1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 202.3179999999993,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1"
+   ],
+   "affine": [
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "TTb_discrete_sensor1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "TTb_discrete_sensor1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "TTb_discrete_sensor1",
+    "TTb_eth0",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1",
+    "TTf_eth0"
+   ],
+   "rel_band": {
+    "TTb_discrete_sensor1": 0.818181818181818,
+    "TTb_eth0": 0.818181818181818,
+    "TTf_discrete_cooler": 0.5,
+    "TTf_discrete_sensor1": 0.5,
+    "TTf_eth0": 0.3333333333333333
+   },
+   "contrib_order": [
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1",
+    "TTb_discrete_sensor1",
+    "TTf_eth0",
+    "TTb_eth0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "TTf_discrete_cooler",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "TTf_discrete_sensor1",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "TTb_discrete_sensor1": "platform",
+    "TTb_eth0": "platform",
+    "TTf_discrete_cooler": "platform",
+    "TTf_discrete_sensor1": "platform",
+    "TTf_eth0": "platform"
+   }
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed_b/etef3/valhi",
+   "element": "L_etef3",
+   "kind": "limit_hi",
+   "R_e": [
+    "TTb_discrete_sensor1",
+    "TTb_eth0",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1",
+    "TTf_eth0"
+   ],
+   "path": [
+    "TTf_eth0",
+    "TTb_eth0",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1",
+    "TTb_discrete_sensor1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 202.3179999999993,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1"
+   ],
+   "affine": [
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "TTb_discrete_sensor1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "TTb_discrete_sensor1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "TTb_discrete_sensor1",
+    "TTb_eth0",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1",
+    "TTf_eth0"
+   ],
+   "rel_band": {
+    "TTb_discrete_sensor1": 0.818181818181818,
+    "TTb_eth0": 0.818181818181818,
+    "TTf_discrete_heater": 0.5,
+    "TTf_discrete_sensor1": 0.5,
+    "TTf_eth0": 0.3333333333333333
+   },
+   "contrib_order": [
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1",
+    "TTb_discrete_sensor1",
+    "TTf_eth0",
+    "TTb_eth0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "TTf_discrete_heater",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "TTf_discrete_sensor1",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "TTb_discrete_sensor1": "platform",
+    "TTb_eth0": "platform",
+    "TTf_discrete_heater": "platform",
+    "TTf_discrete_sensor1": "platform",
+    "TTf_eth0": "platform"
+   }
+  }
+ ]
+}

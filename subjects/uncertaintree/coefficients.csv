@@ -1,0 +1,8 @@
+from_attribute,to_attribute,coefficient,reactions_file_line
+brakeDiskThicknessInMM,BrakeDiskThickness,1.0,brakesystem2cad.reactions:371  pBrakeDiskThickness.setValue(disk.brakeDiskThicknessInMM)
+centeringDiameterInMM,CenteringDiameter,1.0,brakesystem2cad.reactions:296  pCenteringDiameter.setValue(disk.centeringDiameterInMM)
+diameterInMM,Diameter,1.0,brakesystem2cad.reactions:272  pDiameter.setValue(disk.diameterInMM)
+diameterInMM,radius,0.5,brakesystem2cad.reactions:276  brakeDiscCylinder.setRadius(disk.diameterInMM / 2.0f)
+minimumThicknessInMM,MinimumThickness,1.0,brakesystem2cad.reactions:390  pMinimumThickness.setValue(disk.minimumThicknessInMM)
+pistonDiameterInMM,PistonDiameter,1.0,brakesystem2cad.reactions:495  pPistonDiameter.setValue(caliper.pistonDiameterInMM)
+(reverse: CAD -> brakesystem),(all attributes),1 with Math.round,cad2brakesystem.reactions:186-267 — EXCLUDED by instruction: Math.round is non-linear and is not representable

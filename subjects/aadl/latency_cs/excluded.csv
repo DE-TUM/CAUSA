@@ -1,0 +1,4 @@
+root,etef,reason
+integration.software_integrated,*,MAPPING.md section 7 (partition): s1.ts is bound to virtual processor cpu.part1 (partition)
+integration.software_integrated1,*,MAPPING.md section 7 (partition): s1.ts is bound to virtual processor cpu.part1 (partition)
+integration.software_integrated2,*,MAPPING.md section 7 (partition): s1.ts is bound to virtual processor cpu.part1 (partition)

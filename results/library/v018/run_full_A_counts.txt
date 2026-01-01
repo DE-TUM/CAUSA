@@ -1,0 +1,12 @@
+systems: 82
+models: 1430
+elements: 6186
+physical_relations: 1688
+connections: 1815
+sources_nonzero: 259
+sources: 259
+traced_quantities: 927
+scoped: 779
+rules: 779
+rule_types: 6
+rule_systems: 74

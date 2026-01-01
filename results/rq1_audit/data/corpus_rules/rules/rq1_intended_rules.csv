@@ -1,0 +1,39 @@
+# provenance analysis=1519bd5290c0 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-03T14:43:31
+corpus,domain,rule_id,element,predicate,eps,n_events,policy,D_hw,B_hw,arriving_verdict,retained_verdict,readings_agree,D_status,B_status,evaluable,exclusion_reason
+v2_REBUILT,automotive,R-AUTO-1,T_motor_max,"norm_threshold(20 K)",20,0,n/a,NaN,NaN,,,-1,,,0,no_writeback_event_on_this_element
+v2_REBUILT,automotive,R-AUTO-2,P_min,"conjunction(norm_threshold(6 kW), negation(uncertainty_free))",6,0,n/a,NaN,NaN,,,-1,,,0,no_writeback_event_on_this_element
+v2_REBUILT,automotive,R-AUTO-3,K_min,"source_specific(P_motor<=1.5, T_batt<=3)",1.5,0,n/a,NaN,NaN,,,-1,,,0,source_specific_predicate_not_applicable_to_element_aggregate
+v2_REBUILT,railway,R-RAIL-1,d_brake_max,"norm_threshold(200 m)",200,0,n/a,NaN,NaN,,,-1,,,0,no_writeback_event_on_this_element
+v2_REBUILT,railway,R-RAIL-2,cant_max,"conjunction(norm_threshold(20 mm), negation(uncertainty_free))",20,0,n/a,NaN,NaN,,,-1,,,0,no_writeback_event_on_this_element
+v2_REBUILT,railway,R-RAIL-3,d_brake_max,"source_specific(delta_cant<=50, f_contam<=150)",50,0,n/a,NaN,NaN,,,-1,,,0,source_specific_predicate_not_applicable_to_element_aggregate
+v2_REBUILT,medical,R-MED-1,P_max,"norm_threshold(15 mmHg)",15,0,n/a,NaN,NaN,,,-1,,,0,no_writeback_event_on_this_element
+v2_REBUILT,medical,R-MED-2,CO_min,"conjunction(norm_threshold(1.0 L/min), negation(uncertainty_free))",1,0,n/a,NaN,NaN,,,-1,,,0,no_writeback_event_on_this_element
+v2_REBUILT,medical,R-MED-3,C_max,"source_specific(P_sys<=20, P_dia<=20)",20,0,n/a,NaN,NaN,,,-1,,,0,source_specific_predicate_not_applicable_to_element_aggregate
+v2_REBUILT,satellite,R-SAT-1,SOC_min,"norm_threshold(8 %)",8,0,n/a,NaN,NaN,,,-1,,,0,no_writeback_event_on_this_element
+v2_REBUILT,satellite,R-SAT-2,mem_max,"conjunction(norm_threshold(64 MB), negation(uncertainty_free))",64,0,n/a,NaN,NaN,,,-1,,,0,no_writeback_event_on_this_element
+v2_REBUILT,satellite,R-SAT-3,f_min,"source_specific(P_solar<=5, theta_err<=2)",2,0,n/a,NaN,NaN,,,-1,,,0,source_specific_predicate_not_applicable_to_element_aggregate
+v2_REBUILT,building_hvac,R-HVAC-1,T_max,"norm_threshold(2.0 K)",2,0,n/a,NaN,NaN,,,-1,,,0,no_writeback_event_on_this_element
+v2_REBUILT,building_hvac,R-HVAC-2,U_max,"conjunction(norm_threshold(0.05 W/m2K), negation(uncertainty_free))",0.05,0,n/a,NaN,NaN,,,-1,,,0,no_writeback_event_on_this_element
+v2_REBUILT,building_hvac,R-HVAC-3,T_max,"source_specific(C_CO2<=1.0, T_room<=2.0)",1,0,n/a,NaN,NaN,,,-1,,,0,source_specific_predicate_not_applicable_to_element_aggregate
+v2_REBUILT,robot_welding,R-ROB-1,tol_r,"norm_threshold(0.5 mm)",0.5,0,n/a,NaN,NaN,,,-1,,,0,no_writeback_event_on_this_element
+v2_REBUILT,robot_welding,R-ROB-2,m_max,"conjunction(norm_threshold(0.3 kg), negation(uncertainty_free))",0.3,0,n/a,NaN,NaN,,,-1,,,0,no_writeback_event_on_this_element
+v2_REBUILT,robot_welding,R-ROB-3,tol_r,"source_specific(tau_1<=0.2, err_y<=0.5)",0.2,0,n/a,NaN,NaN,,,-1,,,0,source_specific_predicate_not_applicable_to_element_aggregate
+v2_REBUILT,wind_turbine,R-WIND-1,P_elec_min,"norm_threshold(2000 W)",2000,0,n/a,NaN,NaN,,,-1,,,0,no_writeback_event_on_this_element
+v2_REBUILT,wind_turbine,R-WIND-2,u_max,"conjunction(norm_threshold(0.25 m), negation(uncertainty_free))",0.25,0,n/a,NaN,NaN,,,-1,,,0,no_writeback_event_on_this_element
+v2_REBUILT,wind_turbine,R-WIND-3,N_min,"source_specific(v_hub<=10, M_blade<=5)",5,0,n/a,NaN,NaN,,,-1,,,0,source_specific_predicate_not_applicable_to_element_aggregate
+v2_REBUILT,smart_grid,R-GRID-1,f_min,"norm_threshold(0.2 Hz)",0.2,0,n/a,NaN,NaN,,,-1,,,0,no_writeback_event_on_this_element
+v2_REBUILT,smart_grid,R-GRID-2,S_max,"conjunction(norm_threshold(10 MVA), negation(uncertainty_free))",10,0,n/a,NaN,NaN,,,-1,,,0,no_writeback_event_on_this_element
+v2_REBUILT,smart_grid,R-GRID-3,P_min,"source_specific(P_bess<=2, V_bus<=5)",2,0,n/a,NaN,NaN,,,-1,,,0,source_specific_predicate_not_applicable_to_element_aggregate
+v2_REBUILT,water_process,R-WATER-1,pH_max,"norm_threshold(0.3 pH)",0.3,0,n/a,NaN,NaN,,,-1,,,0,no_writeback_event_on_this_element
+v2_REBUILT,water_process,R-WATER-2,Cl_max,"conjunction(norm_threshold(0.5 mg/L), negation(uncertainty_free))",0.5,0,n/a,NaN,NaN,,,-1,,,0,no_writeback_event_on_this_element
+v2_REBUILT,water_process,R-WATER-3,T_max,"source_specific(FIT101<=5, XMEAS21<=10)",5,0,n/a,NaN,NaN,,,-1,,,0,source_specific_predicate_not_applicable_to_element_aggregate
+v2_REBUILT,deltaiot,R-IOT-1,SNR_m4_gw,"norm_threshold(0.3 dB)",0.3,1,FIRST,2.5,2.5,block,block,1,ok,ok,1,
+v2_REBUILT,deltaiot,R-IOT-1,SNR_m4_gw,"norm_threshold(0.3 dB)",0.3,1,LAST,2.5,2.5,block,block,1,ok,ok,1,
+v2_REBUILT,deltaiot,R-IOT-1,SNR_m4_gw,"norm_threshold(0.3 dB)",0.3,1,ALL,2.5,2.5,block,block,1,ok,ok,1,
+v2_REBUILT,deltaiot,R-IOT-2,SNR_m4_gw,"conjunction(norm_threshold(1.0 dB), negation(uncertainty_free))",1,1,FIRST,2.5,2.5,block,block,1,ok,ok,1,
+v2_REBUILT,deltaiot,R-IOT-2,SNR_m4_gw,"conjunction(norm_threshold(1.0 dB), negation(uncertainty_free))",1,1,LAST,2.5,2.5,block,block,1,ok,ok,1,
+v2_REBUILT,deltaiot,R-IOT-2,SNR_m4_gw,"conjunction(norm_threshold(1.0 dB), negation(uncertainty_free))",1,1,ALL,2.5,2.5,block,block,1,ok,ok,1,
+v2_REBUILT,deltaiot,R-IOT-3,SNR_m4_gw,"source_specific(SNR_m13_m11<=0.2, SNR_m3_gw<=0.5)",0.2,0,n/a,NaN,NaN,,,-1,,,0,source_specific_predicate_not_applicable_to_element_aggregate
+v2_REBUILT,brake_caliper,R-BRAKE-1,c_max,"norm_threshold(2.0 mm)",2,0,n/a,NaN,NaN,,,-1,,,0,no_writeback_event_on_this_element
+v2_REBUILT,brake_caliper,R-BRAKE-2,c_max,"conjunction(norm_threshold(4.0 mm), negation(uncertainty_free))",4,0,n/a,NaN,NaN,,,-1,,,0,no_writeback_event_on_this_element
+v2_REBUILT,brake_caliper,R-BRAKE-3,c_max,"source_specific(d_disc<=1.5)",1.5,0,n/a,NaN,NaN,,,-1,,,0,source_specific_predicate_not_applicable_to_element_aggregate

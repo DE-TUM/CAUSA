@@ -1,0 +1,7 @@
+scenario,element,instance,flow_spec,property,lo,hi,file,line,role
+aadl_patterns_producer_consumer_example_i,tt:eth,eth,,Latency (bus/protocol),1.0,1.0,core-examples/patterns/producer-consumer.aadl,54,second determination (Transmission_Time used)
+aadl_patterns_sense_actuate_example_i,tt:eth0,eth0,,Latency (bus/protocol),1.0,1.0,core-examples/patterns/sense_actuate.aadl,63,second determination (Transmission_Time used)
+aadl_patterns_sense_actuate_example_i,tt:eth0,eth0,,Latency (bus/protocol),1.0,1.0,core-examples/patterns/sense_actuate.aadl,63,second determination (Transmission_Time used)
+aadl_patterns_voter_example_i,tt:eth,eth,,Latency (bus/protocol),1.0,1.0,core-examples/patterns/voter.aadl,54,second determination (Transmission_Time used)
+aadl_patterns_voter_example_i,tt:eth,eth,,Latency (bus/protocol),1.0,1.0,core-examples/patterns/voter.aadl,54,second determination (Transmission_Time used)
+aadl_patterns_voter_example_i,tt:eth,eth,,Latency (bus/protocol),1.0,1.0,core-examples/patterns/voter.aadl,54,second determination (Transmission_Time used)

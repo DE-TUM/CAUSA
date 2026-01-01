@@ -1,0 +1,11 @@
+[
+ {
+  "id": "v2/satellite/R-SAT-2",
+  "file": "data/CPS-MMS-dataset/cubesat_power_budget_mms.json",
+  "sid": "sat_mms_01_cubesat_power_adcs",
+  "element": "mem_used",
+  "kind": "mag",
+  "eps": 64,
+  "rule_element": "mem_max"
+ }
+]

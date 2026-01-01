@@ -1,0 +1,4 @@
+# provenance analysis=df9baae25552 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-02T10:05:56 generator=eval_fix/phase2/flint_remainder.py from=v21_nl.jsonl
+label,element,key,verdict,boxes,detail
+v21/wind_turbine,P_elec,"P_elec||P_elec = min(eta_dt*P_aero, 15000)",verified,1,exact rationals
+v21/deltaiot,SNR_m12_m3,"SNR_m12_m3||SNR_m12_m3 = -4.0157894737 - max(I_m12_m3, h)",verified,1,exact rationals

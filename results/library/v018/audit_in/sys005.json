@@ -1,0 +1,68 @@
+{
+ "id": "Buildings/Buildings.Fluid.FixedResistances.BuriedPipes.Examples.DiscretizedBuriedPipe",
+ "elements": [
+  {
+   "name": "dIns",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q__pip_dIns",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__pipRev_dIns",
+   "band": false,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "kind": "physical",
+   "target": "q__pip_dIns",
+   "inputs": [
+    "dIns"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R2",
+   "kind": "physical",
+   "target": "q__pipRev_dIns",
+   "inputs": [
+    "dIns"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  }
+ ],
+ "rules": [
+  {
+   "id": "B5__pip_dIns",
+   "element": "q__pip_dIns",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0005
+   }
+  },
+  {
+   "id": "B5__pipRev_dIns",
+   "element": "q__pipRev_dIns",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0005
+   }
+  }
+ ]
+}

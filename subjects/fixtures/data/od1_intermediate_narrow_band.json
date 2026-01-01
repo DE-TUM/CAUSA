@@ -1,0 +1,181 @@
+[
+ {
+  "scenario_id": "fixture_od1_intermediate_narrow_band",
+  "name": "fixture_od1_intermediate_narrow_band",
+  "description": "OD1 fixture (a): intermediate m declared [1.9, 2.1] while its sources produce [0, 4]. Amended section 12: D_e = [0, 8].",
+  "models": [
+   {
+    "id": "M",
+    "name": "M",
+    "elements": [
+     {
+      "id": "e1",
+      "name": "x",
+      "symbol": "x",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "hand-written fixture",
+       "min": 0.0,
+       "max": 2.0,
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e2",
+      "name": "y",
+      "symbol": "y",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "hand-written fixture",
+       "min": 0.0,
+       "max": 2.0,
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e3",
+      "name": "m",
+      "symbol": "m",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "hand-written fixture",
+       "min": 1.9,
+       "max": 2.1,
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 2.0,
+        "G": [
+         0.1
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e4",
+      "name": "e",
+      "symbol": "e",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "hand-written fixture",
+       "min": -6.0,
+       "max": 14.0,
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 4.0,
+        "G": [
+         10.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "M1",
+    "from_element_id": "e1",
+    "to_element_id": "e3",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "m = x + y",
+    "affine_coeff": [
+     1.0
+    ],
+    "affine_offset": 0.0,
+    "description": "fixture"
+   },
+   {
+    "id": "M2",
+    "from_element_id": "e2",
+    "to_element_id": "e3",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "m = x + y",
+    "affine_coeff": [
+     1.0
+    ],
+    "affine_offset": 0.0,
+    "description": "fixture"
+   },
+   {
+    "id": "E1",
+    "from_element_id": "e3",
+    "to_element_id": "e4",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "e = 2*m",
+    "affine_coeff": [
+     2.0
+    ],
+    "affine_offset": 0.0,
+    "description": "fixture"
+   }
+  ],
+  "correlations": []
+ }
+]

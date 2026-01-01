@@ -1,0 +1,122 @@
+{
+ "provenance": "analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T14:31:10 generator=eval_fix/phase3_build/p3_plan.py from=v2_medical_R_MED_1_info.jsonl",
+ "tasks": [
+  {
+   "id": "v2/medical/R-MED-1",
+   "element": "P_sys",
+   "kind": "mag",
+   "R_e": [
+    "CVP",
+    "C_art",
+    "EDV",
+    "ESV",
+    "HR",
+    "SVR"
+   ],
+   "path": [
+    "HR",
+    "EDV",
+    "ESV",
+    "SVR",
+    "CVP",
+    "C_art"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 91.73353489040639,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "CVP": 1.0,
+     "C_art": 1.0,
+     "EDV": 0.0,
+     "ESV": 0.0,
+     "HR": 0.269317864190177,
+     "SVR": 0.0
+    },
+    "rhat_cert": 14.999999999985,
+    "sum_k": 2.2693178641901772,
+    "sum_k_upper_bound": 2.2693178641912404,
+    "gap": 1.0632929434523332e-12,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "CVP": 1.0,
+     "C_art": 1.0,
+     "EDV": 0.0,
+     "ESV": 0.0,
+     "HR": 0.26931786419017695,
+     "SVR": 0.0
+    },
+    "sum_k": 2.269317864190177,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 2.2693178641912404,
+    "gap": 1.0633277701838374e-12,
+    "rounding_loss": 2.9631745477713445e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "EDV"
+   ],
+   "affine": [
+    "EDV"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "CVP"
+   },
+   "largest_band_evaldefs": {
+    "choice": "CVP",
+    "flagged": []
+   },
+   "greedy_order": [
+    "CVP",
+    "C_art",
+    "ESV",
+    "SVR",
+    "HR",
+    "EDV"
+   ],
+   "rel_band": {
+    "CVP": 0.8,
+    "C_art": 0.2699460107978404,
+    "EDV": 0.14583333333333334,
+    "ESV": 0.22514071294559101,
+    "HR": 0.16,
+    "SVR": 0.1773049645390071
+   },
+   "contrib_order": [
+    "EDV",
+    "ESV",
+    "SVR",
+    "HR",
+    "C_art",
+    "CVP"
+   ],
+   "causa_secondary": [
+    {
+     "source": "EDV",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "CVP": "M1",
+    "C_art": "M1",
+    "EDV": "M1",
+    "ESV": "M1",
+    "HR": "M1",
+    "SVR": "M1"
+   }
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+[
+ {
+  "scenario_id": "L05_product",
+  "name": "L05_product",
+  "description": "A9 fixture: y = x*z, x = z = 0.25 +- 1 independent, eps 0.25",
+  "models": [
+   {
+    "id": "M1",
+    "name": "M1",
+    "elements": [
+     {
+      "id": "e_x",
+      "name": "x",
+      "symbol": "x",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "A6 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.25,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "M3",
+    "name": "M3",
+    "elements": [
+     {
+      "id": "e_z",
+      "name": "z",
+      "symbol": "z",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "A6 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.25,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "M2",
+    "name": "M2",
+    "elements": [
+     {
+      "id": "e_y",
+      "name": "y",
+      "symbol": "y",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "A6 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0,
+        "G": [
+         100
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "E1",
+    "from_element_id": "e_x",
+    "to_element_id": "e_y",
+    "operator": "parametric",
+    "upr_type": "parametric",
+    "expression": "y = x * z",
+    "description": "A9 fixture"
+   },
+   {
+    "id": "E2",
+    "from_element_id": "e_z",
+    "to_element_id": "e_y",
+    "operator": "parametric",
+    "upr_type": "parametric",
+    "expression": "y = x * z",
+    "description": "A9 fixture"
+   }
+  ]
+ }
+]

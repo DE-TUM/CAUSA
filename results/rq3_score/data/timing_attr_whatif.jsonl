@@ -1,0 +1,166 @@
+{"subject":"UncertainTree","id":"utree/cps4/UT-OV-1","n_sources":2,"attribution_s":0.2880098,"whatif_s":0.566522}
+{"subject":"UncertainTree","id":"utree/cps4/UT-OV-2","n_sources":2,"attribution_s":0.3236774,"whatif_s":0.6477455}
+{"subject":"corpus","id":"v2/automotive/R-AUTO-1","n_sources":5,"attribution_s":1.2371409,"whatif_s":6.4147456}
+{"subject":"corpus","id":"v2/building_hvac/R-HVAC-1","n_sources":15,"attribution_s":2.1071656,"whatif_s":31.8669263}
+{"subject":"corpus","id":"v2/building_hvac/R-HVAC-2","n_sources":4,"attribution_s":0.8210037,"whatif_s":4.0722389}
+{"subject":"corpus","id":"v2/medical/R-MED-1","n_sources":6,"attribution_s":1.893998,"whatif_s":10.88507}
+{"subject":"corpus","id":"v2/medical/R-MED-2","n_sources":3,"attribution_s":1.6925878,"whatif_s":5.3927042}
+{"subject":"corpus","id":"v2/railway/R-RAIL-1","n_sources":15,"attribution_s":1.714766,"whatif_s":23.4462296}
+{"subject":"corpus","id":"v2/railway/R-RAIL-2","n_sources":9,"attribution_s":1.5053694,"whatif_s":9.7906555}
+{"subject":"corpus","id":"v2/satellite/R-SAT-2","n_sources":12,"attribution_s":1.1980783,"whatif_s":14.0443815}
+{"subject":"corpus","id":"v2/smart_grid/R-GRID-1","n_sources":11,"attribution_s":0.5753284,"whatif_s":9.7489287}
+{"subject":"corpus","id":"v21/brake_caliper/R-BRAKE-1","n_sources":5,"attribution_s":0.8473242,"whatif_s":3.4544591}
+{"subject":"corpus","id":"v21/robot_welding/R-ROB-1","n_sources":5,"attribution_s":1.7534006,"whatif_s":7.9157884}
+{"subject":"corpus","id":"v21/robot_welding/R-ROB-2","n_sources":3,"attribution_s":1.3517349,"whatif_s":4.036982}
+{"subject":"corpus","id":"v21/water_process/R-WATER-1","n_sources":3,"attribution_s":1.0200287,"whatif_s":3.2228918}
+{"subject":"corpus","id":"v21/water_process/R-WATER-2","n_sources":3,"attribution_s":1.1033735,"whatif_s":3.4062245}
+{"subject":"corpus","id":"v21/wind_turbine/R-WIND-1","n_sources":4,"attribution_s":2.5209361,"whatif_s":9.6215111}
+{"subject":"corpus","id":"v21/wind_turbine/R-WIND-2","n_sources":4,"attribution_s":2.4525404,"whatif_s":9.1938338}
+{"subject":"CoCoME","id":"cocome/RT","n_sources":4,"attribution_s":0.3349135,"whatif_s":1.2498622}
+{"subject":"CoCoME","id":"cocome/RT-arr174","n_sources":4,"attribution_s":0.3395468,"whatif_s":1.2557535}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef0/valhi","n_sources":6,"attribution_s":0.5909071,"whatif_s":3.5720814}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef0/mag","n_sources":6,"attribution_s":0.5176858,"whatif_s":3.2411313}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef1/valhi","n_sources":6,"attribution_s":0.5514513,"whatif_s":3.6626282}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef1/mag","n_sources":6,"attribution_s":0.5282741,"whatif_s":3.2651472}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef2/valhi","n_sources":6,"attribution_s":0.6439617,"whatif_s":4.0073197}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef2/mag","n_sources":6,"attribution_s":0.5342915,"whatif_s":3.0760214}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef3/valhi","n_sources":6,"attribution_s":0.5169288,"whatif_s":3.2205115}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef3/mag","n_sources":6,"attribution_s":0.5093983,"whatif_s":3.1894938}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef0/valhi","n_sources":9,"attribution_s":0.8213484,"whatif_s":7.5000715}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef0/mag","n_sources":9,"attribution_s":0.9043349,"whatif_s":7.3666858}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef1/valhi","n_sources":9,"attribution_s":0.797129,"whatif_s":6.9593872}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef1/mag","n_sources":9,"attribution_s":0.7975499,"whatif_s":7.0230774}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef2/valhi","n_sources":9,"attribution_s":0.7378637,"whatif_s":6.8863593}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef2/mag","n_sources":9,"attribution_s":0.7465325,"whatif_s":6.4044607}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef3/valhi","n_sources":9,"attribution_s":0.7283499,"whatif_s":6.5251363}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef3/mag","n_sources":9,"attribution_s":0.7815774,"whatif_s":7.5170961}
+{"subject":"AADL B","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_local_b/etef0/valhi","n_sources":3,"attribution_s":0.7379018,"whatif_s":2.2198793}
+{"subject":"AADL B","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_local_b/etef1/valhi","n_sources":3,"attribution_s":0.8362769,"whatif_s":3.0373156}
+{"subject":"AADL B","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_local_b/etef2/valhi","n_sources":3,"attribution_s":0.7694312,"whatif_s":2.2843916}
+{"subject":"AADL B","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_local_b/etef3/valhi","n_sources":3,"attribution_s":0.796354,"whatif_s":2.4178211}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef0/valhi","n_sources":11,"attribution_s":0.869822,"whatif_s":9.3161598}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef0/mag","n_sources":11,"attribution_s":0.8951637,"whatif_s":9.8192145}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef1/valhi","n_sources":11,"attribution_s":0.8871155,"whatif_s":9.5344536}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef1/mag","n_sources":11,"attribution_s":0.8195189,"whatif_s":9.4627758}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef2/valhi","n_sources":11,"attribution_s":0.8963849,"whatif_s":10.6254935}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef2/mag","n_sources":11,"attribution_s":0.8964773,"whatif_s":9.7728087}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef3/valhi","n_sources":11,"attribution_s":0.9650351,"whatif_s":11.4195673}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef3/mag","n_sources":11,"attribution_s":1.0965793,"whatif_s":13.1732842}
+{"subject":"AADL B","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed_b/etef0/valhi","n_sources":5,"attribution_s":0.9606154,"whatif_s":5.8698481}
+{"subject":"AADL B","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed_b/etef1/valhi","n_sources":5,"attribution_s":0.9501371,"whatif_s":4.686629}
+{"subject":"AADL B","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed_b/etef2/valhi","n_sources":5,"attribution_s":1.0493009,"whatif_s":5.5528048}
+{"subject":"AADL B","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed_b/etef3/valhi","n_sources":5,"attribution_s":1.1469145,"whatif_s":5.7883227}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_generic/a.actuating_sink/valhi","n_sources":3,"attribution_s":0.6807496,"whatif_s":2.118598}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_generic/a.actuating_sink/mag","n_sources":3,"attribution_s":0.7625728,"whatif_s":2.1440905}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_generic/p.processing_path0/valhi","n_sources":2,"attribution_s":0.629699,"whatif_s":1.5160232}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_generic/p.processing_path0/mag","n_sources":2,"attribution_s":0.7263765,"whatif_s":1.193931}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_generic/etef0/valhi","n_sources":6,"attribution_s":0.5986161,"whatif_s":3.7231963}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_generic/etef0/mag","n_sources":6,"attribution_s":0.5830321,"whatif_s":3.5981033}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_generic/p.processing_path1/valhi","n_sources":2,"attribution_s":0.2608785,"whatif_s":0.6017592}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_generic/p.processing_path1/mag","n_sources":2,"attribution_s":0.2733893,"whatif_s":0.5450648}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_generic/etef1/valhi","n_sources":6,"attribution_s":0.3222582,"whatif_s":2.8034955}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_generic/etef1/mag","n_sources":6,"attribution_s":0.2780824,"whatif_s":1.8766654}
+{"subject":"AADL B","id":"aadl/latency_cs/aadl_latency_cs_integration_software_generic_b/a.actuating_sink/valhi","n_sources":2,"attribution_s":0.311154,"whatif_s":0.5874721}
+{"subject":"AADL B","id":"aadl/latency_cs/aadl_latency_cs_integration_software_generic_b/a.actuating_sink/mag","n_sources":2,"attribution_s":0.334229,"whatif_s":0.6088324}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed/a.actuating_sink/valhi","n_sources":3,"attribution_s":0.3735105,"whatif_s":1.1726009}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed/a.actuating_sink/mag","n_sources":3,"attribution_s":0.3844631,"whatif_s":2.5033549}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed/p.processing_path0/valhi","n_sources":2,"attribution_s":0.8162265,"whatif_s":1.5823748}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed/p.processing_path0/mag","n_sources":2,"attribution_s":0.7560683,"whatif_s":1.565734}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed/etef0/valhi","n_sources":12,"attribution_s":0.840133,"whatif_s":11.279783}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed/etef0/mag","n_sources":12,"attribution_s":1.0496986,"whatif_s":11.1090778}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed/p.processing_path1/valhi","n_sources":2,"attribution_s":0.9569921,"whatif_s":1.8082054}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed/p.processing_path1/mag","n_sources":2,"attribution_s":0.9595046,"whatif_s":2.0332458}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed/etef1/valhi","n_sources":12,"attribution_s":0.8420629,"whatif_s":10.9581959}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed/etef1/mag","n_sources":12,"attribution_s":0.788821,"whatif_s":9.465604}
+{"subject":"AADL B","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed_b/a.actuating_sink/valhi","n_sources":2,"attribution_s":0.7318166,"whatif_s":1.4916073}
+{"subject":"AADL B","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed_b/a.actuating_sink/mag","n_sources":2,"attribution_s":0.8329042,"whatif_s":1.6942361}
+{"subject":"AADL B","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed_b/etef0/valhi","n_sources":9,"attribution_s":0.9598396,"whatif_s":8.1900877}
+{"subject":"AADL B","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed_b/etef1/valhi","n_sources":9,"attribution_s":1.0950693,"whatif_s":9.3074548}
+{"subject":"AADL A","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_generic/etef0/valhi","n_sources":3,"attribution_s":0.1302443,"whatif_s":0.4562728}
+{"subject":"AADL A","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_generic/etef0/mag","n_sources":3,"attribution_s":0.096525,"whatif_s":0.304219}
+{"subject":"AADL A","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_distributed/etef0/valhi","n_sources":3,"attribution_s":0.1012274,"whatif_s":0.3040183}
+{"subject":"AADL A","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_distributed/etef0/mag","n_sources":3,"attribution_s":0.1006499,"whatif_s":0.3062521}
+{"subject":"AADL A","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_normal/etef0/valhi","n_sources":5,"attribution_s":0.1865768,"whatif_s":0.7292267}
+{"subject":"AADL A","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_normal/etef0/mag","n_sources":5,"attribution_s":0.1595122,"whatif_s":1.0015008}
+{"subject":"AADL B","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_normal_b/etef0/valhi","n_sources":2,"attribution_s":0.1952868,"whatif_s":0.3873456}
+{"subject":"AADL B","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_normal_b/etef0/mag","n_sources":2,"attribution_s":0.1352131,"whatif_s":0.2583753}
+{"subject":"AADL A","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_nobus/etef0/valhi","n_sources":3,"attribution_s":0.1053638,"whatif_s":0.2741276}
+{"subject":"AADL A","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_nobus/etef0/mag","n_sources":3,"attribution_s":0.099601,"whatif_s":0.3490486}
+{"subject":"AADL A","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_unbound/etef0/valhi","n_sources":3,"attribution_s":0.1411148,"whatif_s":0.4535588}
+{"subject":"AADL A","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_unbound/etef0/mag","n_sources":3,"attribution_s":0.0998261,"whatif_s":0.2949865}
+{"subject":"AADL A","id":"aadl/patterns/aadl_patterns_producer_consumer_example_i/f0/valhi","n_sources":5,"attribution_s":0.1673965,"whatif_s":0.7973856}
+{"subject":"AADL A","id":"aadl/patterns/aadl_patterns_producer_consumer_example_i/f0/mag","n_sources":5,"attribution_s":0.1326406,"whatif_s":0.6569319}
+{"subject":"AADL B","id":"aadl/patterns/aadl_patterns_producer_consumer_example_i_b/f0/valhi","n_sources":2,"attribution_s":0.1372753,"whatif_s":0.2677365}
+{"subject":"AADL A","id":"aadl/patterns/aadl_patterns_sense_actuate_example_i/f0/valhi","n_sources":4,"attribution_s":0.1862137,"whatif_s":0.6144826}
+{"subject":"AADL A","id":"aadl/patterns/aadl_patterns_sense_actuate_example_i/f0/mag","n_sources":4,"attribution_s":0.1331894,"whatif_s":0.5444615}
+{"subject":"AADL B","id":"aadl/patterns/aadl_patterns_sense_actuate_example_i_b/f0/valhi","n_sources":2,"attribution_s":0.1386721,"whatif_s":0.2821911}
+{"subject":"AADL B","id":"aadl/patterns/aadl_patterns_sense_actuate_example_i_b/f0/mag","n_sources":2,"attribution_s":0.1336953,"whatif_s":0.2653478}
+{"subject":"AADL A","id":"aadl/patterns/aadl_patterns_voter_example_i/f0/valhi","n_sources":6,"attribution_s":0.3729345,"whatif_s":2.2902745}
+{"subject":"AADL A","id":"aadl/patterns/aadl_patterns_voter_example_i/f0/mag","n_sources":6,"attribution_s":0.406583,"whatif_s":2.3962232}
+{"subject":"AADL A","id":"aadl/patterns/aadl_patterns_voter_example_i/f1/valhi","n_sources":6,"attribution_s":0.4003379,"whatif_s":2.3530632}
+{"subject":"AADL A","id":"aadl/patterns/aadl_patterns_voter_example_i/f1/mag","n_sources":6,"attribution_s":0.4146821,"whatif_s":2.5061491}
+{"subject":"AADL A","id":"aadl/patterns/aadl_patterns_voter_example_i/f2/valhi","n_sources":6,"attribution_s":0.42749,"whatif_s":2.5182193}
+{"subject":"AADL A","id":"aadl/patterns/aadl_patterns_voter_example_i/f2/mag","n_sources":6,"attribution_s":0.3623262,"whatif_s":2.3255204}
+{"subject":"AADL B","id":"aadl/patterns/aadl_patterns_voter_example_i_b/f0/valhi","n_sources":2,"attribution_s":0.3648456,"whatif_s":0.7794923}
+{"subject":"AADL B","id":"aadl/patterns/aadl_patterns_voter_example_i_b/f1/valhi","n_sources":2,"attribution_s":0.3586544,"whatif_s":0.7267648}
+{"subject":"AADL B","id":"aadl/patterns/aadl_patterns_voter_example_i_b/f2/valhi","n_sources":2,"attribution_s":0.4024169,"whatif_s":0.7747959}
+{"subject":"AADL A","id":"aadl/samplework/aadl_samplework_sensorprocessing_impl/processingflow/mag","n_sources":8,"attribution_s":0.1774321,"whatif_s":1.5886872}
+{"subject":"AADL A","id":"aadl/speed_regulation/aadl_speed_regulation_integration_generic/f0/mag","n_sources":13,"attribution_s":4.1602894,"whatif_s":54.7715647}
+{"subject":"AADL A","id":"aadl/speed_regulation/aadl_speed_regulation_integration_implementation1/f0/mag","n_sources":15,"attribution_s":4.7331026,"whatif_s":71.9654922}
+{"subject":"AADL A","id":"aadl/speed_regulation/aadl_speed_regulation_integration_implementation2/f0/valhi","n_sources":15,"attribution_s":4.7098166,"whatif_s":74.0932209}
+{"subject":"AADL A","id":"aadl/speed_regulation/aadl_speed_regulation_integration_implementation2/f0/mag","n_sources":15,"attribution_s":4.9657323,"whatif_s":75.8209159}
+{"subject":"AADL B","id":"aadl/speed_regulation/aadl_speed_regulation_integration_implementation2_b/f0/valhi","n_sources":5,"attribution_s":4.8142365,"whatif_s":24.3609612}
+{"subject":"AADL B","id":"aadl/speed_regulation/aadl_speed_regulation_integration_implementation2_b/f0/mag","n_sources":5,"attribution_s":5.1445566,"whatif_s":24.2865362}
+{"subject":"AADL A","id":"aadl/stabilator/aadl_stabilator_aircraftstabilator_i/critical1/valhi","n_sources":4,"attribution_s":0.2587451,"whatif_s":0.9902599}
+{"subject":"AADL A","id":"aadl/stabilator/aadl_stabilator_aircraftstabilator_i/critical1/mag","n_sources":4,"attribution_s":0.2854076,"whatif_s":1.1182642}
+{"subject":"AADL A","id":"aadl/stabilator/aadl_stabilator_aircraftstabilator_i/critical2/valhi","n_sources":4,"attribution_s":0.2606353,"whatif_s":1.0337245}
+{"subject":"AADL A","id":"aadl/stabilator/aadl_stabilator_aircraftstabilator_i/critical2/mag","n_sources":4,"attribution_s":0.2440624,"whatif_s":0.9485922}
+{"subject":"AADL B","id":"aadl/stabilator/aadl_stabilator_aircraftstabilator_i_b/critical1/valhi","n_sources":2,"attribution_s":0.2191872,"whatif_s":0.4746827}
+{"subject":"AADL B","id":"aadl/stabilator/aadl_stabilator_aircraftstabilator_i_b/critical2/valhi","n_sources":2,"attribution_s":0.2567287,"whatif_s":0.5790322}
+{"subject":"libraries","id":"IDEAS.Examples.PPD12.Structure|wHallwayAvg","n_sources":2,"attribution_s":0.0103041,"whatif_s":0.0217488}
+{"subject":"libraries","id":"IDEAS.Examples.PPD12.Structure|wPorch","n_sources":2,"attribution_s":0.0080113,"whatif_s":0.0069923}
+{"subject":"libraries","id":"IDEAS.Examples.PPD12.Structure|wZon","n_sources":2,"attribution_s":0.0074148,"whatif_s":0.0072075}
+{"subject":"libraries","id":"IDEAS.Examples.PPD12.Structure|Porch.l","n_sources":2,"attribution_s":0.0065808,"whatif_s":0.0062129}
+{"subject":"libraries","id":"IDEAS.Examples.PPD12.Structure|hallway.l","n_sources":2,"attribution_s":0.007374,"whatif_s":0.0103714}
+{"subject":"libraries","id":"IDEAS.Examples.PPD12.Structure|living.l","n_sources":2,"attribution_s":0.0083499,"whatif_s":0.0084966}
+{"subject":"libraries","id":"Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator|C","n_sources":3,"attribution_s":0.1622587,"whatif_s":0.2943787}
+{"subject":"libraries","id":"Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator|R2","n_sources":3,"attribution_s":0.1561962,"whatif_s":0.2301803}
+{"subject":"libraries","id":"Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator|c.C","n_sources":3,"attribution_s":0.188743,"whatif_s":0.3095634}
+{"subject":"libraries","id":"Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator|r2.R","n_sources":3,"attribution_s":0.2232243,"whatif_s":0.4202011}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap|leftLeg.l","n_sources":2,"attribution_s":0.0091412,"whatif_s":0.0108479}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap|lowerYoke.l","n_sources":2,"attribution_s":0.0093958,"whatif_s":0.0102507}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap|rightLeg.l","n_sources":3,"attribution_s":0.0225413,"whatif_s":0.0343172}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap|upperYoke.l","n_sources":2,"attribution_s":0.0064435,"whatif_s":0.0076123}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer1PhaseWithHysteresis|L1","n_sources":2,"attribution_s":0.0102984,"whatif_s":0.0130553}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer1PhaseWithHysteresis|L2","n_sources":2,"attribution_s":0.0098204,"whatif_s":0.0092654}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer1PhaseWithHysteresis|resistor1.R","n_sources":4,"attribution_s":0.2134575,"whatif_s":0.5836823}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer1PhaseWithHysteresis|resistor2.R","n_sources":4,"attribution_s":0.1383348,"whatif_s":0.3813504}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis|L1","n_sources":2,"attribution_s":0.0086474,"whatif_s":0.0092828}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis|L2","n_sources":2,"attribution_s":0.007314,"whatif_s":0.0080688}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis|core1.l","n_sources":2,"attribution_s":0.0063557,"whatif_s":0.0061444}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis|core3.l","n_sources":2,"attribution_s":0.0048983,"whatif_s":0.005149}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis|resistor11.R","n_sources":4,"attribution_s":0.1386209,"whatif_s":0.3883558}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis|resistor12.R","n_sources":4,"attribution_s":0.154896,"whatif_s":0.4070508}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis|resistor13.R","n_sources":4,"attribution_s":0.1564421,"whatif_s":0.4538059}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis|resistor21.R","n_sources":4,"attribution_s":0.1514722,"whatif_s":0.4769454}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis|resistor22.R","n_sources":4,"attribution_s":0.1441358,"whatif_s":0.3843124}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis|resistor23.R","n_sources":4,"attribution_s":0.1347732,"whatif_s":0.3979336}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.MovingCoilActuator.Components.PermeanceActuator|g_mLeak1.r_1","n_sources":3,"attribution_s":0.0089228,"whatif_s":0.0176866}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.MovingCoilActuator.Components.PermeanceActuator|g_mLeak1.r_2","n_sources":3,"attribution_s":0.0088413,"whatif_s":0.0216872}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.MovingCoilActuator.Components.PermeanceActuator|g_mLeak2.l","n_sources":3,"attribution_s":0.0123379,"whatif_s":0.0259454}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.MovingCoilActuator.Components.PermeanceActuator|g_ma.r_o","n_sources":3,"attribution_s":0.0081906,"whatif_s":0.020188}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.MovingCoilActuator.Components.PermeanceActuator|g_mb.r_o","n_sources":3,"attribution_s":0.0076779,"whatif_s":0.0166662}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid|g_mAirPar.r_o","n_sources":2,"attribution_s":0.0049485,"whatif_s":0.0057095}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid|g_mFeArm.l","n_sources":6,"attribution_s":0.0193828,"whatif_s":0.1034304}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid|g_mFeYokeBot.r_i","n_sources":2,"attribution_s":0.0051727,"whatif_s":0.0055555}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid|g_mLeak1.l","n_sources":2,"attribution_s":0.0079101,"whatif_s":0.0080052}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid|g_mLeak3.l","n_sources":2,"attribution_s":0.0067692,"whatif_s":0.0077805}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid|g_mAirPar.r_o","n_sources":2,"attribution_s":0.0057561,"whatif_s":0.0051714}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid|g_mFeArm.l","n_sources":6,"attribution_s":0.0168946,"whatif_s":0.0958473}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid|g_mFeYokeBot.r_i","n_sources":2,"attribution_s":0.0048687,"whatif_s":0.0062353}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid|g_mFeYokeSide.l","n_sources":3,"attribution_s":0.00863,"whatif_s":0.0194611}
+{"subject":"libraries","id":"Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid|g_mLeak1.l","n_sources":2,"attribution_s":0.0072406,"whatif_s":0.0081212}
+{"subject":"libraries","id":"Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap|leftLeg.l","n_sources":2,"attribution_s":0.0055872,"whatif_s":0.0058962}
+{"subject":"libraries","id":"Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap|lowerYoke.l","n_sources":2,"attribution_s":0.0047038,"whatif_s":0.004966}
+{"subject":"libraries","id":"Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap|rightLeg.l","n_sources":3,"attribution_s":0.007072,"whatif_s":0.015822}
+{"subject":"libraries","id":"Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap|upperYoke.l","n_sources":2,"attribution_s":0.0052373,"whatif_s":0.0056014}

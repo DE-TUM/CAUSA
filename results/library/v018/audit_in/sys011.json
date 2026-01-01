@@ -1,0 +1,281 @@
+{
+ "id": "MSL/Modelica.Electrical.Analog.Examples.CauerLowPassOPV",
+ "elements": [
+  {
+   "name": "l1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "l2",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q__c2",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__c4",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__C1_C",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__C2_C",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__C3_C",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__C4_C",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__C5_C",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__C6_C",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__C7_C",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__C8_C",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__C9_C",
+   "band": false,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "kind": "physical",
+   "target": "q__c2",
+   "inputs": [
+    "l1"
+   ],
+   "form": "nonlinear"
+  },
+  {
+   "id": "R2",
+   "kind": "physical",
+   "target": "q__c4",
+   "inputs": [
+    "l2"
+   ],
+   "form": "nonlinear"
+  },
+  {
+   "id": "R3",
+   "kind": "physical",
+   "target": "q__C1_C",
+   "inputs": [
+    "l1"
+   ],
+   "form": "nonlinear"
+  },
+  {
+   "id": "R4",
+   "kind": "physical",
+   "target": "q__C2_C",
+   "inputs": [
+    "l1"
+   ],
+   "form": "nonlinear"
+  },
+  {
+   "id": "R5",
+   "kind": "physical",
+   "target": "q__C3_C",
+   "inputs": [
+    "l1"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R6",
+   "kind": "physical",
+   "target": "q__C4_C",
+   "inputs": [
+    "l2"
+   ],
+   "form": "nonlinear"
+  },
+  {
+   "id": "R7",
+   "kind": "physical",
+   "target": "q__C5_C",
+   "inputs": [
+    "l1"
+   ],
+   "form": "nonlinear"
+  },
+  {
+   "id": "R8",
+   "kind": "physical",
+   "target": "q__C6_C",
+   "inputs": [
+    "l1",
+    "l2"
+   ],
+   "form": "nonlinear"
+  },
+  {
+   "id": "R9",
+   "kind": "physical",
+   "target": "q__C7_C",
+   "inputs": [
+    "l2"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R10",
+   "kind": "physical",
+   "target": "q__C8_C",
+   "inputs": [
+    "l2"
+   ],
+   "form": "nonlinear"
+  },
+  {
+   "id": "R11",
+   "kind": "physical",
+   "target": "q__C9_C",
+   "inputs": [
+    "l2"
+   ],
+   "form": "nonlinear"
+  }
+ ],
+ "rules": [
+  {
+   "id": "B2__c2",
+   "element": "q__c2",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.026380177746657765
+   }
+  },
+  {
+   "id": "B2__c4",
+   "element": "q__c4",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.08365378334947966
+   }
+  },
+  {
+   "id": "B2__C1_C",
+   "element": "q__C1_C",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.13358017774665779
+   }
+  },
+  {
+   "id": "B2__C2_C",
+   "element": "q__C2_C",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.026380177746657765
+   }
+  },
+  {
+   "id": "B2__C3_C",
+   "element": "q__C3_C",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.13040000000000002
+   }
+  },
+  {
+   "id": "B2__C4_C",
+   "element": "q__C4_C",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.08365378334947966
+   }
+  },
+  {
+   "id": "B2__C5_C",
+   "element": "q__C5_C",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.026380177746657765
+   }
+  },
+  {
+   "id": "B2__C6_C",
+   "element": "q__C6_C",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.27823396109613746
+   }
+  },
+  {
+   "id": "B2__C7_C",
+   "element": "q__C7_C",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.08586
+   }
+  },
+  {
+   "id": "B2__C8_C",
+   "element": "q__C8_C",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.08365378334947966
+   }
+  },
+  {
+   "id": "B2__C9_C",
+   "element": "q__C9_C",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.15627378334947967
+   }
+  }
+ ]
+}

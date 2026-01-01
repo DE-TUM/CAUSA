@@ -1,0 +1,7 @@
+{
+ "tasks": "subjects/aadl/latency_distributed/tasks_violated.json",
+ "tag": "aadl_latency_distributed",
+ "out": "results/rq3_score/rerun/aadl/latency_distributed",
+ "remainderMode": "fixed",
+ "note": "New AADL subject (subjects/aadl/REPORT.md). Only the rules the oracle finds violated; tasks_all.json has every rule. remainderMode fixed as the A5 records; the sums are affine, so the remainder mode should not matter (no nonlinear relation)."
+}

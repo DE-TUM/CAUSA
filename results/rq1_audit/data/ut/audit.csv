@@ -1,0 +1,6 @@
+run,scenario,group,element,rule_id,status,reasons,decision,group_contradiction,minimal_unsat_subsets,equivalence_class,near_boundary,dnf_size_all_rules,dnf_size_max_query,n_lp,runtime_s,assumption,corpus_issue,note,conditional_on_definedness,undecided_subsets,flags
+a11,utree_cps4,"overlap",overlap,UT-A-mag2,defined,"",in_contradictory_group_not_in_mus,1,"{UT-A-mag0 UT-A-nondeg}","",0,1,1,25,12.9494,"",0,"",0,"",""
+a11,utree_cps4,"overlap",overlap,UT-A-mag4,defined,"",in_contradictory_group_not_in_mus,1,"{UT-A-mag0 UT-A-nondeg}","",0,1,1,25,12.9494,"",0,"",0,"",""
+a11,utree_cps4,"overlap",overlap,UT-A-mag10,defined,"",in_contradictory_group_not_in_mus,1,"{UT-A-mag0 UT-A-nondeg}","",0,1,1,25,12.9494,"",0,"",0,"",""
+a11,utree_cps4,"overlap",overlap,UT-A-nondeg,defined,"",contradiction,1,"{UT-A-mag0 UT-A-nondeg}","",0,1,1,25,12.9494,"",0,"",0,"",""
+a11,utree_cps4,"overlap",overlap,UT-A-mag0,defined,"",contradiction,1,"{UT-A-mag0 UT-A-nondeg}","",0,1,1,25,12.9494,"",0,"",0,"",""

@@ -1,0 +1,2278 @@
+[
+  {
+    "scenario_id": "grid_mms_01_grid_stability_storage",
+    "name": "Grid Stability and Storage",
+    "description": "Grid frequency response with the swing-equation nadir chain, feeder load-flow voltage chain, EV coincident aggregation and BESS deliverable-power chain restored, affine-only. Each certified quantity is a chain endpoint and every propagating relation is an operating-point linearization.",
+    "nl_description": "Grid frequency response with the swing-equation nadir chain, feeder load-flow voltage chain, EV coincident aggregation and BESS deliverable-power chain restored, affine-only. Each certified quantity is a chain endpoint and every propagating relation is an operating-point linearization.",
+    "models": [
+      {
+        "id": "M1",
+        "name": "Frequency Response Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e20",
+            "name": "Synchronous Share",
+            "symbol": "f_sync",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.525,
+              "max": 0.725,
+              "source": "ROOT: synchronous generation share",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.625,
+                "G": [
+                  0.1
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Swing-equation FFR/nadir literature; ENTSO-E transparency platform",
+              "location": null,
+              "note": "reference not identifiable, returns 404, or renders an error page"
+            }
+          },
+          {
+            "id": "e21",
+            "name": "Conventional Inertia",
+            "symbol": "H_conv",
+            "unit": "s",
+            "uncertainty": {
+              "min": 7.0,
+              "max": 9.0,
+              "source": "ROOT: inertia constant of conv units",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 8.0,
+                "G": [
+                  1.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Swing-equation FFR/nadir literature; ENTSO-E transparency platform",
+              "location": null,
+              "note": "reference not identifiable, returns 404, or renders an error page"
+            }
+          },
+          {
+            "id": "e22",
+            "name": "Power Imbalance",
+            "symbol": "P_imb",
+            "unit": "MW",
+            "uncertainty": {
+              "min": 4.0,
+              "max": 12.0,
+              "source": "ROOT: contingency infeed loss",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 8.0,
+                "G": [
+                  4.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Swing-equation FFR/nadir literature; ENTSO-E transparency platform",
+              "location": null,
+              "note": "reference not identifiable, returns 404, or renders an error page"
+            }
+          },
+          {
+            "id": "e23",
+            "name": "Reserve Delivery Const",
+            "symbol": "c_arr",
+            "unit": "s",
+            "uncertainty": {
+              "min": 1.475,
+              "max": 2.275,
+              "source": "ROOT: inertial reserve-delivery time const",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1.875,
+                "G": [
+                  0.4
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Swing-equation FFR/nadir literature; ENTSO-E transparency platform",
+              "location": null,
+              "note": "reference not identifiable, returns 404, or renders an error page"
+            }
+          },
+          {
+            "id": "e2",
+            "name": "System Inertia",
+            "symbol": "H_sys",
+            "unit": "s",
+            "uncertainty": {
+              "min": 4.2,
+              "max": 5.8,
+              "source": "H_sys = f_sync*H_conv",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 5.0,
+                "G": [
+                  0.8
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Swing-equation FFR/nadir literature; ENTSO-E transparency platform",
+              "location": null,
+              "note": "reference not identifiable, returns 404, or renders an error page"
+            }
+          },
+          {
+            "id": "e24",
+            "name": "RoCoF",
+            "symbol": "RoCoF0",
+            "unit": "Hz/s",
+            "uncertainty": {
+              "min": 0.25,
+              "max": 0.55,
+              "source": "RoCoF0 = P_imb*50/(2*H_sys*100)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.4,
+                "G": [
+                  0.15
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Swing-equation FFR/nadir literature; ENTSO-E transparency platform",
+              "location": null,
+              "note": "reference not identifiable, returns 404, or renders an error page"
+            }
+          },
+          {
+            "id": "e3",
+            "name": "BESS Power",
+            "symbol": "P_bess",
+            "unit": "MW",
+            "uncertainty": {
+              "min": 7.9909,
+              "max": 11.9909,
+              "source": "P_bess = (SOC/100)*E_cap*eta_bess/t_disch",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 9.990852480000001,
+                "G": [
+                  2.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e25",
+            "name": "Arrest Time",
+            "symbol": "t_arrest",
+            "unit": "s",
+            "uncertainty": {
+              "min": 0.6506,
+              "max": 1.3506,
+              "source": "t_arrest = c_arr*P_imb/(P_bess+delta_P_dr)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1.0006182166223274,
+                "G": [
+                  0.35
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Swing-equation FFR/nadir literature; ENTSO-E transparency platform",
+              "location": null,
+              "note": "reference not identifiable, returns 404, or renders an error page"
+            }
+          },
+          {
+            "id": "e26",
+            "name": "Nadir Depth",
+            "symbol": "df_nadir",
+            "unit": "Hz",
+            "uncertainty": {
+              "min": 0.1001,
+              "max": 0.3001,
+              "source": "df_nadir = 0.5*RoCoF0*t_arrest",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.2001236433244655,
+                "G": [
+                  0.1
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Swing-equation FFR/nadir literature; ENTSO-E transparency platform",
+              "location": null,
+              "note": "reference not identifiable, returns 404, or renders an error page"
+            }
+          },
+          {
+            "id": "e1",
+            "name": "Frequency Nadir",
+            "symbol": "f_nadir",
+            "unit": "Hz",
+            "uncertainty": {
+              "min": 49.6499,
+              "max": 49.9499,
+              "source": "f_nadir = 50 - df_nadir",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 49.79987635667553,
+                "G": [
+                  0.15
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Swing-equation FFR/nadir literature; ENTSO-E transparency platform",
+              "location": null,
+              "note": "reference not identifiable, returns 404, or renders an error page"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M2",
+        "name": "Network Load Flow Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e4b",
+            "name": "Base Load",
+            "symbol": "S_base_load",
+            "unit": "MW",
+            "uncertainty": {
+              "min": 40.8,
+              "max": 54.8,
+              "source": "ROOT: non-EV base demand",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 47.8,
+                "G": [
+                  7.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "OpenDSS (https://github.com/dss-extensions/OpenDSS); ENTSO-E transparency platform",
+              "location": null,
+              "note": "reference not identifiable, returns 404, or renders an error page"
+            }
+          },
+          {
+            "id": "e27",
+            "name": "Slack Voltage",
+            "symbol": "V_slack",
+            "unit": "pu",
+            "uncertainty": {
+              "min": 1.025,
+              "max": 1.075,
+              "source": "ROOT: substation/OLTC set-point",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1.05,
+                "G": [
+                  0.025
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "OpenDSS (https://github.com/dss-extensions/OpenDSS); ENTSO-E transparency platform",
+              "location": null,
+              "note": "reference not identifiable, returns 404, or renders an error page"
+            }
+          },
+          {
+            "id": "e28",
+            "name": "Line Resistance",
+            "symbol": "R_line",
+            "unit": "pu",
+            "uncertainty": {
+              "min": 0.06,
+              "max": 0.1,
+              "source": "ROOT: feeder resistance (100 MVA base)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.08,
+                "G": [
+                  0.02
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "OpenDSS (https://github.com/dss-extensions/OpenDSS); ENTSO-E transparency platform",
+              "location": null,
+              "note": "reference not identifiable, returns 404, or renders an error page"
+            }
+          },
+          {
+            "id": "e29",
+            "name": "Line Reactance",
+            "symbol": "X_line",
+            "unit": "pu",
+            "uncertainty": {
+              "min": 0.057,
+              "max": 0.097,
+              "source": "ROOT: feeder reactance",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.077,
+                "G": [
+                  0.02
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "OpenDSS (https://github.com/dss-extensions/OpenDSS); ENTSO-E transparency platform",
+              "location": null,
+              "note": "reference not identifiable, returns 404, or renders an error page"
+            }
+          },
+          {
+            "id": "e4",
+            "name": "System Load",
+            "symbol": "S_load",
+            "unit": "MVA",
+            "uncertainty": {
+              "min": 42.02,
+              "max": 58.02,
+              "source": "S_load = S_base_load + P_ev_agg",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 50.019999999999996,
+                "G": [
+                  8.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "OpenDSS (https://github.com/dss-extensions/OpenDSS); ENTSO-E transparency platform",
+              "location": null,
+              "note": "reference not identifiable, returns 404, or renders an error page"
+            }
+          },
+          {
+            "id": "e30",
+            "name": "Feeder Current",
+            "symbol": "I_line",
+            "unit": "pu",
+            "uncertainty": {
+              "min": 0.3702,
+              "max": 0.6302,
+              "source": "I_line = S_load/100",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.5002,
+                "G": [
+                  0.13
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "OpenDSS (https://github.com/dss-extensions/OpenDSS); ENTSO-E transparency platform",
+              "location": null,
+              "note": "reference not identifiable, returns 404, or renders an error page"
+            }
+          },
+          {
+            "id": "e6",
+            "name": "Feeder Loss",
+            "symbol": "P_loss",
+            "unit": "MW",
+            "uncertainty": {
+              "min": 1.5016,
+              "max": 2.5016,
+              "source": "P_loss = I_line^2*R_line*100",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2.0016003199999997,
+                "G": [
+                  0.5
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "OpenDSS (https://github.com/dss-extensions/OpenDSS); ENTSO-E transparency platform",
+              "location": null,
+              "note": "reference not identifiable, returns 404, or renders an error page"
+            }
+          },
+          {
+            "id": "e31",
+            "name": "Voltage Drop",
+            "symbol": "dV_pu",
+            "unit": "pu",
+            "uncertainty": {
+              "min": 0.03,
+              "max": 0.07,
+              "source": "dV_pu = I_line*(R_line*0.95+X_line*0.3122)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.05003970788,
+                "G": [
+                  0.02
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "OpenDSS (https://github.com/dss-extensions/OpenDSS); ENTSO-E transparency platform",
+              "location": null,
+              "note": "reference not identifiable, returns 404, or renders an error page"
+            }
+          },
+          {
+            "id": "e5",
+            "name": "Bus Voltage",
+            "symbol": "V_bus",
+            "unit": "pu",
+            "uncertainty": {
+              "min": 0.97,
+              "max": 1.03,
+              "source": "V_bus = V_slack - dV_pu",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.99996029212,
+                "G": [
+                  0.03
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "OpenDSS (https://github.com/dss-extensions/OpenDSS); ENTSO-E transparency platform",
+              "location": null,
+              "note": "reference not identifiable, returns 404, or renders an error page"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M3",
+        "name": "BESS Storage Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e7",
+            "name": "State of Charge",
+            "symbol": "SOC",
+            "unit": "%",
+            "uncertainty": {
+              "min": 45.0,
+              "max": 75.0,
+              "source": "ROOT: BESS state of charge",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 60.0,
+                "G": [
+                  15.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e32",
+            "name": "Converter Efficiency",
+            "symbol": "eta_conv",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.94,
+              "max": 0.98,
+              "source": "ROOT: BESS converter efficiency",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.96,
+                "G": [
+                  0.02
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e33",
+            "name": "Cell Efficiency",
+            "symbol": "eta_cell",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.9433,
+              "max": 0.9733,
+              "source": "ROOT: cell round-trip efficiency",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.9583,
+                "G": [
+                  0.015
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e34",
+            "name": "BESS Energy Capacity",
+            "symbol": "E_cap",
+            "unit": "MWh",
+            "uncertainty": {
+              "min": 16.1,
+              "max": 20.1,
+              "source": "ROOT: installed usable energy",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 18.1,
+                "G": [
+                  2.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e35",
+            "name": "Discharge Window",
+            "symbol": "t_disch",
+            "unit": "h",
+            "uncertainty": {
+              "min": 0.85,
+              "max": 1.15,
+              "source": "ROOT: FCR discharge window",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1.0,
+                "G": [
+                  0.15
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e8",
+            "name": "BESS Efficiency",
+            "symbol": "eta_bess",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.89,
+              "max": 0.95,
+              "source": "eta_bess = eta_conv*eta_cell",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.919968,
+                "G": [
+                  0.03
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "M4",
+        "name": "EV Load Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e9",
+            "name": "Number of EVs",
+            "symbol": "N_ev",
+            "unit": "-",
+            "uncertainty": {
+              "min": 420.0,
+              "max": 580.0,
+              "source": "ROOT: EV fleet size",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 500.0,
+                "G": [
+                  80.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "EV coincidence-factor studies",
+              "location": null,
+              "note": "reference not identifiable, returns 404, or renders an error page"
+            }
+          },
+          {
+            "id": "e10",
+            "name": "EV Charging Power",
+            "symbol": "P_ev",
+            "unit": "kW",
+            "uncertainty": {
+              "min": 5.9,
+              "max": 8.9,
+              "source": "ROOT: per-EV charging power",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 7.4,
+                "G": [
+                  1.5
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "EV coincidence-factor studies",
+              "location": null,
+              "note": "reference not identifiable, returns 404, or renders an error page"
+            }
+          },
+          {
+            "id": "e11",
+            "name": "EV Coincidence Factor",
+            "symbol": "f_div",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.45,
+              "max": 0.75,
+              "source": "ROOT (correlated, A!=[]): EV coincidence factor with correlated diversity tolerance -> LP attribution.",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.6,
+                "G": [
+                  0.15,
+                  0.06
+                ],
+                "A": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "EV coincidence-factor studies",
+              "location": null,
+              "note": "reference not identifiable, returns 404, or renders an error page"
+            }
+          },
+          {
+            "id": "e36",
+            "name": "EV Aggregate Demand",
+            "symbol": "P_ev_agg",
+            "unit": "MW",
+            "uncertainty": {
+              "min": 1.22,
+              "max": 3.22,
+              "source": "P_ev_agg = N_ev*P_ev*f_div/1000",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2.22,
+                "G": [
+                  1.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "EV coincidence-factor studies",
+              "location": null,
+              "note": "reference not identifiable, returns 404, or renders an error page"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M5",
+        "name": "Demand Response Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e37",
+            "name": "DR Enrolled Fraction",
+            "symbol": "dr_fraction",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.0746,
+              "max": 0.1346,
+              "source": "ROOT: DR-enrolled load fraction",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.1046,
+                "G": [
+                  0.03
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e12",
+            "name": "DR Fast Reserve",
+            "symbol": "delta_P_dr",
+            "unit": "MW",
+            "uncertainty": {
+              "min": 3.4999,
+              "max": 6.4999,
+              "source": "delta_P_dr = S_base_load*dr_fraction",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 4.999879999999999,
+                "G": [
+                  1.5
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "M6",
+        "name": "Grid Stability Requirements",
+        "type": "RequirementModel",
+        "elements": [
+          {
+            "id": "f13",
+            "name": "Min Frequency",
+            "symbol": "f_min",
+            "unit": "Hz",
+            "fixed_value": 49.5,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "UFLS threshold"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Swing-equation FFR/nadir literature; ENTSO-E transparency platform",
+              "location": null,
+              "note": "reference not identifiable, returns 404, or renders an error page"
+            }
+          },
+          {
+            "id": "f14",
+            "name": "Min Voltage",
+            "symbol": "V_min",
+            "unit": "pu",
+            "fixed_value": 0.95,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "voltage limit"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "OpenDSS (https://github.com/dss-extensions/OpenDSS); ENTSO-E transparency platform",
+              "location": null,
+              "note": "reference not identifiable, returns 404, or renders an error page"
+            }
+          },
+          {
+            "id": "f15",
+            "name": "Min BESS Power",
+            "symbol": "P_min",
+            "unit": "MW",
+            "fixed_value": 8.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "reserve requirement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Swing-equation FFR/nadir literature; ENTSO-E transparency platform",
+              "location": null,
+              "note": "reference not identifiable, returns 404, or renders an error page"
+            }
+          },
+          {
+            "id": "f16",
+            "name": "Max Load",
+            "symbol": "S_max",
+            "unit": "MVA",
+            "fixed_value": 80.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "transformer rating"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "OpenDSS (https://github.com/dss-extensions/OpenDSS); ENTSO-E transparency platform",
+              "location": null,
+              "note": "reference not identifiable, returns 404, or renders an error page"
+            }
+          }
+        ]
+      }
+    ],
+    "consistency_relations": [
+      {
+        "id": "HSYS1",
+        "from_element_id": "e20",
+        "to_element_id": "e2",
+        "operator": "affine",
+        "expression": "e2 = 8*e20 + 0.625*e21 + -5",
+        "description": "H_sys = f_sync*H_conv",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          7.999999999697139
+        ],
+        "affine_offset": -4.999999999621423,
+        "upr_sigma": "sigma(e20) affine: coeff=8 offset=-5",
+        "upr_description": "H_sys = f_sync*H_conv",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Swing-equation FFR/nadir literature",
+          "location": null,
+          "note": "reference not identifiable, returns 404, or renders an error page"
+        }
+      },
+      {
+        "id": "HSYS2",
+        "from_element_id": "e21",
+        "to_element_id": "e2",
+        "operator": "affine",
+        "expression": "e2 = 8*e20 + 0.625*e21 + -5",
+        "description": "H_sys = f_sync*H_conv",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.6249999999763389
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e21) affine: coeff=0.625 offset=0",
+        "upr_description": "H_sys = f_sync*H_conv",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Swing-equation FFR/nadir literature",
+          "location": null,
+          "note": "reference not identifiable, returns 404, or renders an error page"
+        }
+      },
+      {
+        "id": "ROCOF1",
+        "from_element_id": "e22",
+        "to_element_id": "e24",
+        "operator": "affine",
+        "expression": "e24 = 0.05*e22 + -0.08*e2 + 0.4",
+        "description": "RoCoF0 = P_imb*50/(2*H_sys*100)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.049999999997968336
+        ],
+        "affine_offset": 0.4000000000000001,
+        "upr_sigma": "sigma(e22) affine: coeff=0.05 offset=0.4",
+        "upr_description": "RoCoF0 = P_imb*50/(2*H_sys*100)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Swing-equation FFR/nadir literature",
+          "location": null,
+          "note": "reference not identifiable, returns 404, or renders an error page"
+        }
+      },
+      {
+        "id": "ROCOF2",
+        "from_element_id": "e2",
+        "to_element_id": "e24",
+        "operator": "affine",
+        "expression": "e24 = 0.05*e22 + -0.08*e2 + 0.4",
+        "description": "RoCoF0 = P_imb*50/(2*H_sys*100)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -0.07999999999674935
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e2) affine: coeff=-0.08 offset=0",
+        "upr_description": "RoCoF0 = P_imb*50/(2*H_sys*100)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Swing-equation FFR/nadir literature",
+          "location": null,
+          "note": "reference not identifiable, returns 404, or renders an error page"
+        }
+      },
+      {
+        "id": "ETAB1",
+        "from_element_id": "e32",
+        "to_element_id": "e8",
+        "operator": "affine",
+        "expression": "e8 = 0.9583*e32 + 0.96*e33 + -0.919968",
+        "description": "eta_bess = eta_conv*eta_cell",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9583000000016699
+        ],
+        "affine_offset": -0.9199680000032061,
+        "upr_sigma": "sigma(e32) affine: coeff=0.9583 offset=-0.919968",
+        "upr_description": "eta_bess = eta_conv*eta_cell",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "ETAB2",
+        "from_element_id": "e33",
+        "to_element_id": "e8",
+        "operator": "affine",
+        "expression": "e8 = 0.9583*e32 + 0.96*e33 + -0.919968",
+        "description": "eta_bess = eta_conv*eta_cell",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9600000000016728
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e33) affine: coeff=0.96 offset=0",
+        "upr_description": "eta_bess = eta_conv*eta_cell",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PBESS1",
+        "from_element_id": "e7",
+        "to_element_id": "e3",
+        "operator": "affine",
+        "expression": "e3 = 0.166514*e7 + 0.551981*e34 + 10.86*e8 + -9.99085*e35 + -9.99085",
+        "description": "P_bess = (SOC/100)*E_cap*eta_bess/t_disch",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.1665142079924446
+        ],
+        "affine_offset": -9.990852478205174,
+        "upr_sigma": "sigma(e7) affine: coeff=0.166514 offset=-9.99085",
+        "upr_description": "P_bess = (SOC/100)*E_cap*eta_bess/t_disch",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PBESS2",
+        "from_element_id": "e34",
+        "to_element_id": "e3",
+        "operator": "affine",
+        "expression": "e3 = 0.166514*e7 + 0.551981*e34 + 10.86*e8 + -9.99085*e35 + -9.99085",
+        "description": "P_bess = (SOC/100)*E_cap*eta_bess/t_disch",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.5519807999258838
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e34) affine: coeff=0.551981 offset=0",
+        "upr_description": "P_bess = (SOC/100)*E_cap*eta_bess/t_disch",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PBESS3",
+        "from_element_id": "e8",
+        "to_element_id": "e3",
+        "operator": "affine",
+        "expression": "e3 = 0.166514*e7 + 0.551981*e34 + 10.86*e8 + -9.99085*e35 + -9.99085",
+        "description": "P_bess = (SOC/100)*E_cap*eta_bess/t_disch",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          10.859999999507238
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e8) affine: coeff=10.86 offset=0",
+        "upr_description": "P_bess = (SOC/100)*E_cap*eta_bess/t_disch",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PBESS4",
+        "from_element_id": "e35",
+        "to_element_id": "e3",
+        "operator": "affine",
+        "expression": "e3 = 0.166514*e7 + 0.551981*e34 + 10.86*e8 + -9.99085*e35 + -9.99085",
+        "description": "P_bess = (SOC/100)*E_cap*eta_bess/t_disch",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -9.990852479546675
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e35) affine: coeff=-9.99085 offset=0",
+        "upr_description": "P_bess = (SOC/100)*E_cap*eta_bess/t_disch",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DRDR1",
+        "from_element_id": "e4b",
+        "to_element_id": "e12",
+        "operator": "affine",
+        "expression": "e12 = 0.1046*e4b + 47.8*e37 + -4.99988",
+        "description": "delta_P_dr = S_base_load*dr_fraction",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.10459999998654171
+        ],
+        "affine_offset": -4.9998799987133875,
+        "upr_sigma": "sigma(e4b) affine: coeff=0.1046 offset=-4.99988",
+        "upr_description": "delta_P_dr = S_base_load*dr_fraction",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DRDR2",
+        "from_element_id": "e37",
+        "to_element_id": "e12",
+        "operator": "affine",
+        "expression": "e12 = 0.1046*e4b + 47.8*e37 + -4.99988",
+        "description": "delta_P_dr = S_base_load*dr_fraction",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          47.799999993849845
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e37) affine: coeff=47.8 offset=0",
+        "upr_description": "delta_P_dr = S_base_load*dr_fraction",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "TARR1",
+        "from_element_id": "e23",
+        "to_element_id": "e25",
+        "operator": "affine",
+        "expression": "e25 = 0.533663*e23 + 0.125077*e22 + -0.0667491*e3 + -0.0667491*e12 + 1.15562e-10",
+        "description": "t_arrest = c_arr*P_imb/(P_bess+delta_P_dr)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.5336630488036084
+        ],
+        "affine_offset": 1.1556200441020792e-10,
+        "upr_sigma": "sigma(e23) affine: coeff=0.533663 offset=1.15562e-10",
+        "upr_description": "t_arrest = c_arr*P_imb/(P_bess+delta_P_dr)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Swing-equation FFR/nadir literature",
+          "location": null,
+          "note": "reference not identifiable, returns 404, or renders an error page"
+        }
+      },
+      {
+        "id": "TARR2",
+        "from_element_id": "e22",
+        "to_element_id": "e25",
+        "operator": "affine",
+        "expression": "e25 = 0.533663*e23 + 0.125077*e22 + -0.0667491*e3 + -0.0667491*e12 + 1.15562e-10",
+        "description": "t_arrest = c_arr*P_imb/(P_bess+delta_P_dr)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.1250772770772235
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e22) affine: coeff=0.125077 offset=0",
+        "upr_description": "t_arrest = c_arr*P_imb/(P_bess+delta_P_dr)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Swing-equation FFR/nadir literature",
+          "location": null,
+          "note": "reference not identifiable, returns 404, or renders an error page"
+        }
+      },
+      {
+        "id": "TARR3",
+        "from_element_id": "e3",
+        "to_element_id": "e25",
+        "operator": "affine",
+        "expression": "e25 = 0.533663*e23 + 0.125077*e22 + -0.0667491*e3 + -0.0667491*e12 + 1.15562e-10",
+        "description": "t_arrest = c_arr*P_imb/(P_bess+delta_P_dr)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -0.06674912103112558
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e3) affine: coeff=-0.0667491 offset=0",
+        "upr_description": "t_arrest = c_arr*P_imb/(P_bess+delta_P_dr)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Swing-equation FFR/nadir literature",
+          "location": null,
+          "note": "reference not identifiable, returns 404, or renders an error page"
+        }
+      },
+      {
+        "id": "TARR4",
+        "from_element_id": "e12",
+        "to_element_id": "e25",
+        "operator": "affine",
+        "expression": "e25 = 0.533663*e23 + 0.125077*e22 + -0.0667491*e3 + -0.0667491*e12 + 1.15562e-10",
+        "description": "t_arrest = c_arr*P_imb/(P_bess+delta_P_dr)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -0.06674912102413395
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e12) affine: coeff=-0.0667491 offset=0",
+        "upr_description": "t_arrest = c_arr*P_imb/(P_bess+delta_P_dr)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Swing-equation FFR/nadir literature",
+          "location": null,
+          "note": "reference not identifiable, returns 404, or renders an error page"
+        }
+      },
+      {
+        "id": "DFNAD1",
+        "from_element_id": "e24",
+        "to_element_id": "e26",
+        "operator": "affine",
+        "expression": "e26 = 0.500309*e24 + 0.2*e25 + -0.200124",
+        "description": "df_nadir = 0.5*RoCoF0*t_arrest",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.500309108308894
+        ],
+        "affine_offset": -0.20012364335040525,
+        "upr_sigma": "sigma(e24) affine: coeff=0.500309 offset=-0.200124",
+        "upr_description": "df_nadir = 0.5*RoCoF0*t_arrest",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Swing-equation FFR/nadir literature",
+          "location": null,
+          "note": "reference not identifiable, returns 404, or renders an error page"
+        }
+      },
+      {
+        "id": "DFNAD2",
+        "from_element_id": "e25",
+        "to_element_id": "e26",
+        "operator": "affine",
+        "expression": "e26 = 0.500309*e24 + 0.2*e25 + -0.200124",
+        "description": "df_nadir = 0.5*RoCoF0*t_arrest",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.2000000000268311
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e25) affine: coeff=0.2 offset=0",
+        "upr_description": "df_nadir = 0.5*RoCoF0*t_arrest",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Swing-equation FFR/nadir literature",
+          "location": null,
+          "note": "reference not identifiable, returns 404, or renders an error page"
+        }
+      },
+      {
+        "id": "FNAD1",
+        "from_element_id": "e26",
+        "to_element_id": "e1",
+        "operator": "affine",
+        "expression": "e1 = -1*e26 + 50",
+        "description": "f_nadir = 50 - df_nadir",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -1.000000002769306
+        ],
+        "affine_offset": 50.0000000005542,
+        "upr_sigma": "sigma(e26) affine: coeff=-1 offset=50",
+        "upr_description": "f_nadir = 50 - df_nadir",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Swing-equation FFR/nadir literature",
+          "location": null,
+          "note": "reference not identifiable, returns 404, or renders an error page"
+        }
+      },
+      {
+        "id": "PEVAGG1",
+        "from_element_id": "e9",
+        "to_element_id": "e36",
+        "operator": "affine",
+        "expression": "e36 = 0.00444*e9 + 0.3*e10 + 3.7*e11 + -4.44",
+        "description": "P_ev_agg = N_ev*P_ev*f_div/1000",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.0044399999996613815
+        ],
+        "affine_offset": -4.44000000038025,
+        "upr_sigma": "sigma(e9) affine: coeff=0.00444 offset=-4.44",
+        "upr_description": "P_ev_agg = N_ev*P_ev*f_div/1000",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "EV coincidence-factor studies",
+          "location": null,
+          "note": "reference not identifiable, returns 404, or renders an error page"
+        }
+      },
+      {
+        "id": "PEVAGG2",
+        "from_element_id": "e10",
+        "to_element_id": "e36",
+        "operator": "affine",
+        "expression": "e36 = 0.00444*e9 + 0.3*e10 + 3.7*e11 + -4.44",
+        "description": "P_ev_agg = N_ev*P_ev*f_div/1000",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.3000000000371324
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e10) affine: coeff=0.3 offset=0",
+        "upr_description": "P_ev_agg = N_ev*P_ev*f_div/1000",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "EV coincidence-factor studies",
+          "location": null,
+          "note": "reference not identifiable, returns 404, or renders an error page"
+        }
+      },
+      {
+        "id": "PEVAGG3",
+        "from_element_id": "e11",
+        "to_element_id": "e36",
+        "operator": "affine",
+        "expression": "e36 = 0.00444*e9 + 0.3*e10 + 3.7*e11 + -4.44",
+        "description": "P_ev_agg = N_ev*P_ev*f_div/1000",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          3.7000000004579667
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e11) affine: coeff=3.7 offset=0",
+        "upr_description": "P_ev_agg = N_ev*P_ev*f_div/1000",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "EV coincidence-factor studies",
+          "location": null,
+          "note": "reference not identifiable, returns 404, or renders an error page"
+        }
+      },
+      {
+        "id": "SLOAD1",
+        "from_element_id": "e4b",
+        "to_element_id": "e4",
+        "operator": "affine",
+        "expression": "e4 = 1*e4b + 1*e36 + 3.79079e-09",
+        "description": "S_load = S_base_load + P_ev_agg",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.999999999942818
+        ],
+        "affine_offset": 3.79078812784428e-09,
+        "upr_sigma": "sigma(e4b) affine: coeff=1 offset=3.79079e-09",
+        "upr_description": "S_load = S_base_load + P_ev_agg",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "OpenDSS (https://github.com/dss-extensions/OpenDSS)",
+          "location": null,
+          "note": "reference not identifiable, returns 404, or renders an error page"
+        }
+      },
+      {
+        "id": "SLOAD2",
+        "from_element_id": "e36",
+        "to_element_id": "e4",
+        "operator": "affine",
+        "expression": "e4 = 1*e4b + 1*e36 + 3.79079e-09",
+        "description": "S_load = S_base_load + P_ev_agg",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999995236543
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e36) affine: coeff=1 offset=0",
+        "upr_description": "S_load = S_base_load + P_ev_agg",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "OpenDSS (https://github.com/dss-extensions/OpenDSS)",
+          "location": null,
+          "note": "reference not identifiable, returns 404, or renders an error page"
+        }
+      },
+      {
+        "id": "ILINE1",
+        "from_element_id": "e4",
+        "to_element_id": "e30",
+        "operator": "affine",
+        "expression": "e30 = 0.01*e4 + -3.0926e-11",
+        "description": "I_line = S_load/100",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.010000000000618273
+        ],
+        "affine_offset": -3.092603950705097e-11,
+        "upr_sigma": "sigma(e4) affine: coeff=0.01 offset=-3.0926e-11",
+        "upr_description": "I_line = S_load/100",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "OpenDSS (https://github.com/dss-extensions/OpenDSS)",
+          "location": null,
+          "note": "reference not identifiable, returns 404, or renders an error page"
+        }
+      },
+      {
+        "id": "PLOSS1",
+        "from_element_id": "e30",
+        "to_element_id": "e6",
+        "operator": "affine",
+        "expression": "e6 = 8.0032*e30 + 25.02*e28 + -4.0032",
+        "description": "P_loss = I_line^2*R_line*100",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          8.003199999292702
+        ],
+        "affine_offset": -4.003200639624746,
+        "upr_sigma": "sigma(e30) affine: coeff=8.0032 offset=-4.0032",
+        "upr_description": "P_loss = I_line^2*R_line*100",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "OpenDSS (https://github.com/dss-extensions/OpenDSS)",
+          "location": null,
+          "note": "reference not identifiable, returns 404, or renders an error page"
+        }
+      },
+      {
+        "id": "PLOSS2",
+        "from_element_id": "e28",
+        "to_element_id": "e6",
+        "operator": "affine",
+        "expression": "e6 = 8.0032*e30 + 25.02*e28 + -4.0032",
+        "description": "P_loss = I_line^2*R_line*100",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          25.0200039997317
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e28) affine: coeff=25.02 offset=0",
+        "upr_description": "P_loss = I_line^2*R_line*100",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "OpenDSS (https://github.com/dss-extensions/OpenDSS)",
+          "location": null,
+          "note": "reference not identifiable, returns 404, or renders an error page"
+        }
+      },
+      {
+        "id": "DVPU1",
+        "from_element_id": "e30",
+        "to_element_id": "e31",
+        "operator": "affine",
+        "expression": "e31 = 0.100039*e30 + 0.47519*e28 + 0.156162*e29 + -0.0500397",
+        "description": "dV_pu = I_line*(R_line*0.95+X_line*0.3122)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.10003939999463024
+        ],
+        "affine_offset": -0.05003970787858326,
+        "upr_sigma": "sigma(e30) affine: coeff=0.100039 offset=-0.0500397",
+        "upr_description": "dV_pu = I_line*(R_line*0.95+X_line*0.3122)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "OpenDSS (https://github.com/dss-extensions/OpenDSS)",
+          "location": null,
+          "note": "reference not identifiable, returns 404, or renders an error page"
+        }
+      },
+      {
+        "id": "DVPU2",
+        "from_element_id": "e28",
+        "to_element_id": "e31",
+        "operator": "affine",
+        "expression": "e31 = 0.100039*e30 + 0.47519*e28 + 0.156162*e29 + -0.0500397",
+        "description": "dV_pu = I_line*(R_line*0.95+X_line*0.3122)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.4751900000224407
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e28) affine: coeff=0.47519 offset=0",
+        "upr_description": "dV_pu = I_line*(R_line*0.95+X_line*0.3122)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "OpenDSS (https://github.com/dss-extensions/OpenDSS)",
+          "location": null,
+          "note": "reference not identifiable, returns 404, or renders an error page"
+        }
+      },
+      {
+        "id": "DVPU3",
+        "from_element_id": "e29",
+        "to_element_id": "e31",
+        "operator": "affine",
+        "expression": "e31 = 0.100039*e30 + 0.47519*e28 + 0.156162*e29 + -0.0500397",
+        "description": "dV_pu = I_line*(R_line*0.95+X_line*0.3122)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.15616243999316826
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e29) affine: coeff=0.156162 offset=0",
+        "upr_description": "dV_pu = I_line*(R_line*0.95+X_line*0.3122)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "OpenDSS (https://github.com/dss-extensions/OpenDSS)",
+          "location": null,
+          "note": "reference not identifiable, returns 404, or renders an error page"
+        }
+      },
+      {
+        "id": "VBUS1",
+        "from_element_id": "e27",
+        "to_element_id": "e5",
+        "operator": "affine",
+        "expression": "e5 = 1*e27 + -1*e31 + -5.65102e-11",
+        "description": "V_bus = V_slack - dV_pu",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.0000000000551896
+        ],
+        "affine_offset": -5.6510240931118005e-11,
+        "upr_sigma": "sigma(e27) affine: coeff=1 offset=-5.65102e-11",
+        "upr_description": "V_bus = V_slack - dV_pu",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "OpenDSS (https://github.com/dss-extensions/OpenDSS)",
+          "location": null,
+          "note": "reference not identifiable, returns 404, or renders an error page"
+        }
+      },
+      {
+        "id": "VBUS2",
+        "from_element_id": "e31",
+        "to_element_id": "e5",
+        "operator": "affine",
+        "expression": "e5 = 1*e27 + -1*e31 + -5.65102e-11",
+        "description": "V_bus = V_slack - dV_pu",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -1.0000000000287557
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e31) affine: coeff=-1 offset=0",
+        "upr_description": "V_bus = V_slack - dV_pu",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "OpenDSS (https://github.com/dss-extensions/OpenDSS)",
+          "location": null,
+          "note": "reference not identifiable, returns 404, or renders an error page"
+        }
+      },
+      {
+        "id": "CR1",
+        "from_element_id": "e1",
+        "to_element_id": "f13",
+        "operator": ">=",
+        "expression": "f_nadir >= f_min",
+        "description": "frequency floor",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: f_nadir >= f_min",
+        "upr_description": "frequency floor",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 49.8,
+          "margin": 0.3,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Swing-equation FFR/nadir literature; ENTSO-E transparency platform",
+          "location": null,
+          "note": "rule edge; provenance of its threshold f_min; reference not identifiable, returns 404, or renders an error page"
+        }
+      },
+      {
+        "id": "CR2",
+        "from_element_id": "e5",
+        "to_element_id": "f14",
+        "operator": ">=",
+        "expression": "V_bus >= V_min",
+        "description": "voltage floor",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: V_bus >= V_min",
+        "upr_description": "voltage floor",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 1.0,
+          "margin": 0.05,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "OpenDSS (https://github.com/dss-extensions/OpenDSS); ENTSO-E transparency platform",
+          "location": null,
+          "note": "rule edge; provenance of its threshold V_min; reference not identifiable, returns 404, or renders an error page"
+        }
+      },
+      {
+        "id": "CR3",
+        "from_element_id": "e3",
+        "to_element_id": "f15",
+        "operator": ">=",
+        "expression": "P_bess >= P_min",
+        "description": "reserve requirement",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: P_bess >= P_min",
+        "upr_description": "reserve requirement",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 10.0,
+          "margin": 2.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Swing-equation FFR/nadir literature; ENTSO-E transparency platform",
+          "location": null,
+          "note": "rule edge; provenance of its threshold P_min; reference not identifiable, returns 404, or renders an error page"
+        }
+      },
+      {
+        "id": "CR4",
+        "from_element_id": "e4",
+        "to_element_id": "f16",
+        "operator": "<=",
+        "expression": "S_load <= S_max",
+        "description": "transformer rating",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: S_load <= S_max",
+        "upr_description": "transformer rating",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 50.0,
+          "margin": 30.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "OpenDSS (https://github.com/dss-extensions/OpenDSS); ENTSO-E transparency platform",
+          "location": null,
+          "note": "rule edge; provenance of its threshold S_max; reference not identifiable, returns 404, or renders an error page"
+        }
+      }
+    ],
+    "provenance": {
+      "created_by": "corpus propagation-depth rebuild (MMSCORE phase2-gate)",
+      "date": "2026-08-19",
+      "references": [
+        "https://github.com/dss-extensions/OpenDSS",
+        "https://transparency.entsoe.eu/",
+        "Swing-equation FFR/nadir literature",
+        "EV coincidence-factor studies"
+      ],
+      "purpose": "Restore grid frequency/voltage/BESS chains, affine-only: every propagating relation carries affine_coeff/affine_offset (operating-point linearization); LP-attribution root preserved on f_div (A!=[])."
+    }
+  }
+]

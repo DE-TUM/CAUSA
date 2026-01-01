@@ -1,0 +1,282 @@
+[
+ {
+  "scenario": "aadl_patterns_producer_consumer_example_i",
+  "root": "producer_consumer_example.i",
+  "etef": "f0",
+  "element": "L_f0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 20.0,
+  "req_hi": 50.0,
+  "req_file": "core-examples/patterns/producer-consumer.aadl",
+  "req_line": 187,
+  "rules": [
+   {
+    "id": "aadl_patterns_producer_consumer_example_i/f0/valhi",
+    "kind": "limit_hi",
+    "limit": 50.0
+   },
+   {
+    "id": "aadl_patterns_producer_consumer_example_i/f0/mag",
+    "kind": "mag",
+    "eps": 15.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_patterns_producer_consumer_example_i_b",
+  "root": "producer_consumer_example.i",
+  "etef": "f0",
+  "element": "L_f0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 20.0,
+  "req_hi": 50.0,
+  "req_file": "core-examples/patterns/producer-consumer.aadl",
+  "req_line": 187,
+  "rules": [
+   {
+    "id": "aadl_patterns_producer_consumer_example_i_b/f0/valhi",
+    "kind": "limit_hi",
+    "limit": 50.0
+   },
+   {
+    "id": "aadl_patterns_producer_consumer_example_i_b/f0/mag",
+    "kind": "mag",
+    "eps": 15.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_patterns_sense_actuate_example_i",
+  "root": "sense_actuate_example.i",
+  "etef": "f0",
+  "element": "L_f0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 20.0,
+  "req_hi": 50.0,
+  "req_file": "core-examples/patterns/sense_actuate.aadl",
+  "req_line": 215,
+  "rules": [
+   {
+    "id": "aadl_patterns_sense_actuate_example_i/f0/valhi",
+    "kind": "limit_hi",
+    "limit": 50.0
+   },
+   {
+    "id": "aadl_patterns_sense_actuate_example_i/f0/mag",
+    "kind": "mag",
+    "eps": 15.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_patterns_sense_actuate_example_i_b",
+  "root": "sense_actuate_example.i",
+  "etef": "f0",
+  "element": "L_f0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 20.0,
+  "req_hi": 50.0,
+  "req_file": "core-examples/patterns/sense_actuate.aadl",
+  "req_line": 215,
+  "rules": [
+   {
+    "id": "aadl_patterns_sense_actuate_example_i_b/f0/valhi",
+    "kind": "limit_hi",
+    "limit": 50.0
+   },
+   {
+    "id": "aadl_patterns_sense_actuate_example_i_b/f0/mag",
+    "kind": "mag",
+    "eps": 15.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_patterns_voter_example_i",
+  "root": "voter_example.i",
+  "etef": "f0",
+  "element": "L_f0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 20.0,
+  "req_hi": 50.0,
+  "req_file": "core-examples/patterns/voter.aadl",
+  "req_line": 267,
+  "rules": [
+   {
+    "id": "aadl_patterns_voter_example_i/f0/valhi",
+    "kind": "limit_hi",
+    "limit": 50.0
+   },
+   {
+    "id": "aadl_patterns_voter_example_i/f0/mag",
+    "kind": "mag",
+    "eps": 15.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_patterns_voter_example_i",
+  "root": "voter_example.i",
+  "etef": "f1",
+  "element": "L_f1",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 20.0,
+  "req_hi": 50.0,
+  "req_file": "core-examples/patterns/voter.aadl",
+  "req_line": 269,
+  "rules": [
+   {
+    "id": "aadl_patterns_voter_example_i/f1/valhi",
+    "kind": "limit_hi",
+    "limit": 50.0
+   },
+   {
+    "id": "aadl_patterns_voter_example_i/f1/mag",
+    "kind": "mag",
+    "eps": 15.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_patterns_voter_example_i",
+  "root": "voter_example.i",
+  "etef": "f2",
+  "element": "L_f2",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 20.0,
+  "req_hi": 50.0,
+  "req_file": "core-examples/patterns/voter.aadl",
+  "req_line": 271,
+  "rules": [
+   {
+    "id": "aadl_patterns_voter_example_i/f2/valhi",
+    "kind": "limit_hi",
+    "limit": 50.0
+   },
+   {
+    "id": "aadl_patterns_voter_example_i/f2/mag",
+    "kind": "mag",
+    "eps": 15.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_patterns_voter_example_i_b",
+  "root": "voter_example.i",
+  "etef": "f0",
+  "element": "L_f0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 20.0,
+  "req_hi": 50.0,
+  "req_file": "core-examples/patterns/voter.aadl",
+  "req_line": 267,
+  "rules": [
+   {
+    "id": "aadl_patterns_voter_example_i_b/f0/valhi",
+    "kind": "limit_hi",
+    "limit": 50.0
+   },
+   {
+    "id": "aadl_patterns_voter_example_i_b/f0/mag",
+    "kind": "mag",
+    "eps": 15.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_patterns_voter_example_i_b",
+  "root": "voter_example.i",
+  "etef": "f1",
+  "element": "L_f1",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 20.0,
+  "req_hi": 50.0,
+  "req_file": "core-examples/patterns/voter.aadl",
+  "req_line": 269,
+  "rules": [
+   {
+    "id": "aadl_patterns_voter_example_i_b/f1/valhi",
+    "kind": "limit_hi",
+    "limit": 50.0
+   },
+   {
+    "id": "aadl_patterns_voter_example_i_b/f1/mag",
+    "kind": "mag",
+    "eps": 15.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_patterns_voter_example_i_b",
+  "root": "voter_example.i",
+  "etef": "f2",
+  "element": "L_f2",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 20.0,
+  "req_hi": 50.0,
+  "req_file": "core-examples/patterns/voter.aadl",
+  "req_line": 271,
+  "rules": [
+   {
+    "id": "aadl_patterns_voter_example_i_b/f2/valhi",
+    "kind": "limit_hi",
+    "limit": 50.0
+   },
+   {
+    "id": "aadl_patterns_voter_example_i_b/f2/mag",
+    "kind": "mag",
+    "eps": 15.0
+   }
+  ]
+ }
+]

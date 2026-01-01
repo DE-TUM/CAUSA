@@ -1,0 +1,589 @@
+{
+ "provenance": "# provenance analysis=bfa3f8078e35 core=n/a declared=n/a python=3.14.3 at=2026-10-03T15:02:15 generator=audit/tools/mutate_v2.py from=audit/out_v21run/v2_arr.csv;audit/out_v21run/v2_ret.csv;audit/inputs/v2_arr/*.json;audit/inputs/v2_ret/*.json",
+ "id": "mut_v2_arr_M7_wind_turbine__R-WIND-2",
+ "source_file": "data/CPS-MMS-dataset/wind_turbine_fatigue_mms.json",
+ "elements": [
+  {
+   "name": "Ct_op",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "R_eff_blade",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "k_tower",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Z_root",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "A_SN",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "m_SN",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "g_range",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "F_thrust",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "F_blade",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "M_blade",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "u_tower",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "dMdv_blade",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "dM_range",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "S_r",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "N_fatigue",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "omega_gen",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "T_gen",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "delta_s",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "h_lever",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "M_RNA",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "M_modal",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "chi_dyn",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "dTdv",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "F_fluct",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "a_nac",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "M_found",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "v_hub",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "TI",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "rho_air",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "sigma_v",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "delta_P",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Cp_op",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "eta_dt",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_aero",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_elec",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "N_min",
+   "band": false,
+   "value": 0.5960464477539062
+  },
+  {
+   "name": "u_max",
+   "band": false,
+   "value": 1.5
+  },
+  {
+   "name": "M_blade_max",
+   "band": false,
+   "value": 35000.0
+  },
+  {
+   "name": "a_nac_max",
+   "band": false,
+   "value": 0.6
+  },
+  {
+   "name": "P_elec_min",
+   "band": false,
+   "value": 8000.0
+  }
+ ],
+ "relations": [
+  {
+   "id": "CR1",
+   "kind": "rule_edge",
+   "bounded": "N_fatigue",
+   "bound": "N_min",
+   "operator": ">="
+  },
+  {
+   "id": "CR2",
+   "kind": "rule_edge",
+   "bounded": "u_tower",
+   "bound": "u_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR3",
+   "kind": "rule_edge",
+   "bounded": "M_blade",
+   "bound": "M_blade_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR4",
+   "kind": "rule_edge",
+   "bounded": "a_nac",
+   "bound": "a_nac_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR5",
+   "kind": "rule_edge",
+   "bounded": "P_elec",
+   "bound": "P_elec_min",
+   "operator": ">="
+  },
+  {
+   "id": "SIG1+SIG2",
+   "kind": "physical",
+   "target": "sigma_v",
+   "inputs": [
+    "TI",
+    "v_hub"
+   ],
+   "form": "affine",
+   "coeffs": [
+    10.590000000994712,
+    0.12000000001127153
+   ],
+   "offset": 0
+  },
+  {
+   "id": "PAERO1+PAERO2+PAERO3",
+   "kind": "physical",
+   "target": "P_aero",
+   "inputs": [
+    "rho_air",
+    "Cp_op",
+    "v_hub"
+   ],
+   "form": "affine",
+   "coeffs": [
+    12821.88268120006,
+    32908.36746452029,
+    4449.520193643225
+   ],
+   "offset": 0
+  },
+  {
+   "id": "PELEC1+PELEC2",
+   "kind": "physical",
+   "target": "P_elec",
+   "inputs": [
+    "eta_dt",
+    "P_aero"
+   ],
+   "form": "nonlinear",
+   "expr": "P_elec = min(eta_dt*P_aero, 15000)"
+  },
+  {
+   "id": "FTH1+FTH2+FTH3",
+   "kind": "physical",
+   "target": "F_thrust",
+   "inputs": [
+    "rho_air",
+    "Ct_op",
+    "v_hub"
+   ],
+   "form": "affine",
+   "coeffs": [
+    2283.0572333059163,
+    3107.4945673026377,
+    528.1860454124055
+   ],
+   "offset": 0
+  },
+  {
+   "id": "FBL1",
+   "kind": "physical",
+   "target": "F_blade",
+   "inputs": [
+    "F_thrust"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.3333333333450777
+   ],
+   "offset": 0
+  },
+  {
+   "id": "MBL1+MBL2",
+   "kind": "physical",
+   "target": "M_blade",
+   "inputs": [
+    "F_blade",
+    "R_eff_blade"
+   ],
+   "form": "affine",
+   "coeffs": [
+    26.80000000055401,
+    932.2483701772168
+   ],
+   "offset": 0
+  },
+  {
+   "id": "UTW1+UTW2",
+   "kind": "physical",
+   "target": "u_tower",
+   "inputs": [
+    "F_thrust",
+    "k_tower"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.000286041189940429,
+    -2.2882846089945695e-07
+   ],
+   "offset": 0
+  },
+  {
+   "id": "DTDV1+DTDV2+DTDV3",
+   "kind": "physical",
+   "target": "dTdv",
+   "inputs": [
+    "rho_air",
+    "Ct_op",
+    "v_hub"
+   ],
+   "form": "affine",
+   "coeffs": [
+    431172.2820168551,
+    586873.3837915999,
+    49875.92496812464
+   ],
+   "offset": 0
+  },
+  {
+   "id": "FFL1+FFL2",
+   "kind": "physical",
+   "target": "F_fluct",
+   "inputs": [
+    "dTdv",
+    "sigma_v"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.001270800000049079,
+    528.1860453462045
+   ],
+   "offset": 0
+  },
+  {
+   "id": "ANAC1+ANAC2+ANAC3",
+   "kind": "physical",
+   "target": "a_nac",
+   "inputs": [
+    "chi_dyn",
+    "F_fluct",
+    "M_modal"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.5593490220791387,
+    0.0004416666666129753,
+    -2.4704581808495296e-07
+   ],
+   "offset": 0
+  },
+  {
+   "id": "MFND1+MFND2+MFND3+MFND4",
+   "kind": "physical",
+   "target": "M_found",
+   "inputs": [
+    "F_thrust",
+    "h_lever",
+    "a_nac",
+    "M_RNA"
+   ],
+   "form": "affine",
+   "coeffs": [
+    143.00000000276194,
+    3093.2000924106947,
+    142999.99998509084,
+    0.04239306238014251
+   ],
+   "offset": 0
+  },
+  {
+   "id": "DMDV1+DMDV2",
+   "kind": "physical",
+   "target": "dMdv_blade",
+   "inputs": [
+    "M_blade",
+    "v_hub"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.18885741265355233,
+    -445.5582630512138
+   ],
+   "offset": 0
+  },
+  {
+   "id": "DMR1+DMR2+DMR3",
+   "kind": "physical",
+   "target": "dM_range",
+   "inputs": [
+    "g_range",
+    "dMdv_blade",
+    "sigma_v"
+   ],
+   "form": "affine",
+   "coeffs": [
+    5996.221516673386,
+    2.5161839999234097,
+    9342.554771020858
+   ],
+   "offset": 0
+  },
+  {
+   "id": "SR1+SR2",
+   "kind": "physical",
+   "target": "S_r",
+   "inputs": [
+    "dM_range",
+    "Z_root"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.0016666666666757825,
+    -32.97921834584846
+   ],
+   "offset": 0
+  },
+  {
+   "id": "NFAT1+NFAT2+NFAT3",
+   "kind": "physical",
+   "target": "N_fatigue",
+   "inputs": [
+    "A_SN",
+    "S_r",
+    "m_SN"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9558147533297088,
+    -0.6068510975145451,
+    -3.584475777906882
+   ],
+   "offset": 0
+  }
+ ],
+ "rules": [
+  {
+   "id": "R-WIND-1",
+   "element": "P_elec_min",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 2000
+   }
+  },
+  {
+   "id": "R-WIND-2",
+   "element": "u_max",
+   "phi": {
+    "op": "and",
+    "args": [
+     {
+      "op": "mag",
+      "k": "arr",
+      "eps": 0.25
+     },
+     {
+      "op": "nondeg",
+      "k": "arr"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R-WIND-3",
+   "element": "N_min",
+   "phi": {
+    "op": "src",
+    "eps": [
+     {
+      "source": "v_hub",
+      "eps": 10
+     },
+     {
+      "source": "M_blade",
+      "eps": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "MUT-M7",
+   "element": "u_max",
+   "phi": {
+    "op": "and",
+    "args": [
+     {
+      "op": "mag",
+      "k": "arr",
+      "eps": 0.25
+     },
+     {
+      "op": "nondeg",
+      "k": "arr"
+     }
+    ]
+   }
+  }
+ ],
+ "mutation": {
+  "op": "M7",
+  "class": "equivalence",
+  "reading": "arr",
+  "domain": "wind_turbine",
+  "site_element": "u_max",
+  "base": "u_tower",
+  "target_rule": "R-WIND-2",
+  "injected": [
+   "MUT-M7"
+  ],
+  "control": false,
+  "steps_closure": 6,
+  "steps_full": 42
+ },
+ "expected": {
+  "rules": {
+   "R-WIND-1": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "R-WIND-2": {
+    "status": "defined",
+    "decision": "redundant"
+   },
+   "R-WIND-3": {
+    "status": "undefined",
+    "decision": "undefined"
+   },
+   "MUT-M7": {
+    "status": "defined",
+    "decision": "redundant"
+   }
+  },
+  "mutant_group": {
+   "base": "u_tower",
+   "mus": [],
+   "equivalence_classes_with_injected": [
+    [
+     "MUT-M7",
+     "R-WIND-2"
+    ]
+   ]
+  },
+  "other_groups": "no MUS and no equivalence class (as at baseline)"
+ }
+}

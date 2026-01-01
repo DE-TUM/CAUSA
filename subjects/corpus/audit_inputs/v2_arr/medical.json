@@ -1,0 +1,596 @@
+{
+ "provenance": "# provenance analysis=db8f72f57ce2 core=n/a declared=n/a python=3.14.3 at=2026-10-03T14:58:22 generator=audit/tools/v2_to_audit.py from=data/CPS-MMS-dataset/ev_powertrain_mms.json;data/CPS-MMS-dataset/railway_etcs_braking_mms.json;data/CPS-MMS-dataset/icu_hemodynamics_mms.json;data/CPS-MMS-dataset/cubesat_power_budget_mms.json;data/CPS-MMS-dataset/office_thermal_balance_mms.json;data/CPS-MMS-dataset/robot_welding_cell_mms.json;data/CPS-MMS-dataset/wind_turbine_fatigue_mms.json;data/CPS-MMS-dataset/grid_frequency_response_mms.json;data/CPS-MMS-dataset/water_dosing_thermal_mms.json;data/DeltaIOT-data/deltaiot_mms.json;data/CPS-MMS-dataset/brake_caliper_clearance_mms.json",
+ "id": "v2_arr_medical",
+ "source_file": "data/CPS-MMS-dataset/icu_hemodynamics_mms.json",
+ "elements": [
+  {
+   "name": "HR",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "EDV",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "ESV",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SVR",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "CVP",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "C_art",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SV",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "CO",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "PP",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "MAP",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_dia",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_sys",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "C_lung",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "dP_set",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "PEEP",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "R_aw",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Flow_insp",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "PEEP_auto",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_plateau",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_peak",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "V_T",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "R_ins",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "C_stock",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "CL_hep",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "eGFR",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "D_mass",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "CL_ren",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "CL_plasma",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "C_drug",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "FiO2",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "f_shunt",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "VCO2",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "V_dead",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "RR",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "PaCO2",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "PAO2",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "PaO2",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SpO2",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_occ",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_max",
+   "band": false,
+   "value": 160.0
+  },
+  {
+   "name": "P_occ_max",
+   "band": false,
+   "value": 50.0
+  },
+  {
+   "name": "C_max",
+   "band": false,
+   "value": 200.0
+  },
+  {
+   "name": "V_T_min",
+   "band": false,
+   "value": 300.0
+  },
+  {
+   "name": "SpO2_min",
+   "band": false,
+   "value": 90.0
+  },
+  {
+   "name": "CO_min",
+   "band": false,
+   "value": 3.5
+  }
+ ],
+ "relations": [
+  {
+   "id": "CR1",
+   "kind": "rule_edge",
+   "bounded": "P_sys",
+   "bound": "P_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR2",
+   "kind": "rule_edge",
+   "bounded": "P_occ",
+   "bound": "P_occ_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR3",
+   "kind": "rule_edge",
+   "bounded": "C_drug",
+   "bound": "C_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR4",
+   "kind": "rule_edge",
+   "bounded": "V_T",
+   "bound": "V_T_min",
+   "operator": ">="
+  },
+  {
+   "id": "CR5",
+   "kind": "rule_edge",
+   "bounded": "SpO2",
+   "bound": "SpO2_min",
+   "operator": ">="
+  },
+  {
+   "id": "CR6",
+   "kind": "rule_edge",
+   "bounded": "CO",
+   "bound": "CO_min",
+   "operator": ">="
+  },
+  {
+   "id": "SV1+SV2",
+   "kind": "physical",
+   "target": "SV",
+   "inputs": [
+    "EDV",
+    "ESV"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9999999999621424,
+    -1.0000000000881204
+   ],
+   "offset": 0
+  },
+  {
+   "id": "CO1+CO2",
+   "kind": "physical",
+   "target": "CO",
+   "inputs": [
+    "HR",
+    "SV"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.06669999999431298,
+    0.07500000000692132
+   ],
+   "offset": 0
+  },
+  {
+   "id": "PP1+PP2",
+   "kind": "physical",
+   "target": "PP",
+   "inputs": [
+    "SV",
+    "C_art"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.5998800240089482,
+    -24.002398081221862
+   ],
+   "offset": 0
+  },
+  {
+   "id": "MAP1+MAP2+MAP3",
+   "kind": "physical",
+   "target": "MAP",
+   "inputs": [
+    "CVP",
+    "CO",
+    "SVR"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0000000003174137,
+    17.624999998730274,
+    0.0625312500055738
+   ],
+   "offset": 0
+  },
+  {
+   "id": "PDIA1+PDIA2",
+   "kind": "physical",
+   "target": "P_dia",
+   "inputs": [
+    "MAP",
+    "PP"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9999999999488591,
+    -0.33333333331137516
+   ],
+   "offset": 0
+  },
+  {
+   "id": "PSYS1+PSYS2",
+   "kind": "physical",
+   "target": "P_sys",
+   "inputs": [
+    "P_dia",
+    "PP"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9999999999513206,
+    0.9999999999341255
+   ],
+   "offset": 0
+  },
+  {
+   "id": "PLAT1+PLAT2",
+   "kind": "physical",
+   "target": "P_plateau",
+   "inputs": [
+    "PEEP",
+    "dP_set"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9999999999621424,
+    0.9999999999621424
+   ],
+   "offset": 0
+  },
+  {
+   "id": "PEAK1+PEAK2+PEAK3",
+   "kind": "physical",
+   "target": "P_peak",
+   "inputs": [
+    "P_plateau",
+    "R_aw",
+    "Flow_insp"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9999999998437186,
+    0.9999999999621424,
+    9.999999999621423
+   ],
+   "offset": 0
+  },
+  {
+   "id": "VT1+VT2",
+   "kind": "physical",
+   "target": "V_T",
+   "inputs": [
+    "C_lung",
+    "dP_set"
+   ],
+   "form": "affine",
+   "coeffs": [
+    9.999999999763531,
+    49.999999998817664
+   ],
+   "offset": 0
+  },
+  {
+   "id": "DM1+DM2",
+   "kind": "physical",
+   "target": "D_mass",
+   "inputs": [
+    "R_ins",
+    "C_stock"
+   ],
+   "form": "affine",
+   "coeffs": [
+    49.999999998107114,
+    2.000000000066393
+   ],
+   "offset": 0
+  },
+  {
+   "id": "CLR1",
+   "kind": "physical",
+   "target": "CL_ren",
+   "inputs": [
+    "eGFR"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.0066699999998507155
+   ],
+   "offset": 0
+  },
+  {
+   "id": "CLP1+CLP2",
+   "kind": "physical",
+   "target": "CL_plasma",
+   "inputs": [
+    "CL_hep",
+    "CL_ren"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0000000000287557,
+    1.0000000002550358
+   ],
+   "offset": 0
+  },
+  {
+   "id": "CD1+CD2",
+   "kind": "physical",
+   "target": "C_drug",
+   "inputs": [
+    "D_mass",
+    "CL_plasma"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9997000900341392,
+    -99.94002698110872
+   ],
+   "offset": 0
+  },
+  {
+   "id": "PACO21+PACO22+PACO23+PACO24",
+   "kind": "physical",
+   "target": "PaCO2",
+   "inputs": [
+    "VCO2",
+    "V_T",
+    "V_dead",
+    "RR"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.20046457608557947,
+    -0.11455118632852646,
+    0.11455118629063085,
+    -3.2595866027287133
+   ],
+   "offset": 0
+  },
+  {
+   "id": "PAO21+PAO22",
+   "kind": "physical",
+   "target": "PAO2",
+   "inputs": [
+    "FiO2",
+    "PaCO2"
+   ],
+   "form": "affine",
+   "coeffs": [
+    713.0000000188375,
+    -1.2500000001365916
+   ],
+   "offset": 0
+  },
+  {
+   "id": "PAO2A1+PAO2A2",
+   "kind": "physical",
+   "target": "PaO2",
+   "inputs": [
+    "PAO2",
+    "f_shunt"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.5800000000040899,
+    -687.8921951170014
+   ],
+   "offset": 0
+  },
+  {
+   "id": "SPO21",
+   "kind": "physical",
+   "target": "SpO2",
+   "inputs": [
+    "PaO2"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.20000000001636997
+   ],
+   "offset": 0
+  },
+  {
+   "id": "POCC1+POCC2",
+   "kind": "physical",
+   "target": "P_occ",
+   "inputs": [
+    "P_peak",
+    "PEEP_auto"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0000000000331966,
+    1.0000000003174137
+   ],
+   "offset": 0
+  }
+ ],
+ "rules": [
+  {
+   "id": "R-MED-1",
+   "element": "P_max",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 15
+   }
+  },
+  {
+   "id": "R-MED-2",
+   "element": "CO_min",
+   "phi": {
+    "op": "and",
+    "args": [
+     {
+      "op": "mag",
+      "k": "arr",
+      "eps": 1.0
+     },
+     {
+      "op": "nondeg",
+      "k": "arr"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R-MED-3",
+   "element": "C_max",
+   "phi": {
+    "op": "src",
+    "eps": [
+     {
+      "source": "P_sys",
+      "eps": 20
+     },
+     {
+      "source": "P_dia",
+      "eps": 20
+     }
+    ]
+   }
+  }
+ ]
+}

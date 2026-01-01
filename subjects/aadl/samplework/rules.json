@@ -1,0 +1,58 @@
+[
+ {
+  "scenario": "aadl_samplework_sensorprocessing_impl",
+  "root": "SensorProcessing.impl",
+  "etef": "processingflow",
+  "element": "L_datasetProcessing_processingflow",
+  "owner": "datasetProcessing",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 1500.0,
+  "req_hi": 2000.0,
+  "req_file": "core-examples/flowlatencyexamples/sampleWork.aadl",
+  "req_line": 110,
+  "rules": [
+   {
+    "id": "aadl_samplework_sensorprocessing_impl/processingflow/valhi",
+    "kind": "limit_hi",
+    "limit": 2000.0
+   },
+   {
+    "id": "aadl_samplework_sensorprocessing_impl/processingflow/mag",
+    "kind": "mag",
+    "eps": 250.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_samplework_sensorprocessing_impl_b",
+  "root": "SensorProcessing.impl",
+  "etef": "processingflow",
+  "element": "L_datasetProcessing_processingflow",
+  "owner": "datasetProcessing",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 1500.0,
+  "req_hi": 2000.0,
+  "req_file": "core-examples/flowlatencyexamples/sampleWork.aadl",
+  "req_line": 110,
+  "rules": [
+   {
+    "id": "aadl_samplework_sensorprocessing_impl_b/processingflow/valhi",
+    "kind": "limit_hi",
+    "limit": 2000.0
+   },
+   {
+    "id": "aadl_samplework_sensorprocessing_impl_b/processingflow/mag",
+    "kind": "mag",
+    "eps": 250.0
+   }
+  ]
+ }
+]

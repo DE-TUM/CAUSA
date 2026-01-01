@@ -1,0 +1,938 @@
+[
+ {
+  "scenario": "aadl_latency_cs_integration_i",
+  "root": "integration.i",
+  "etef": "etef0",
+  "element": "L_etef0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 20.0,
+  "req_hi": 30.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 56,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_i/etef0/valhi",
+    "kind": "limit_hi",
+    "limit": 30.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_i/etef0/mag",
+    "kind": "mag",
+    "eps": 5.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_i",
+  "root": "integration.i",
+  "etef": "etef1",
+  "element": "L_etef1",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 20.0,
+  "req_hi": 30.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 56,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_i/etef1/valhi",
+    "kind": "limit_hi",
+    "limit": 30.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_i/etef1/mag",
+    "kind": "mag",
+    "eps": 5.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_i_b",
+  "root": "integration.i",
+  "etef": "etef0",
+  "element": "L_etef0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 20.0,
+  "req_hi": 30.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 56,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_i_b/etef0/valhi",
+    "kind": "limit_hi",
+    "limit": 30.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_i_b/etef0/mag",
+    "kind": "mag",
+    "eps": 5.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_i_b",
+  "root": "integration.i",
+  "etef": "etef1",
+  "element": "L_etef1",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 20.0,
+  "req_hi": 30.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 56,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_i_b/etef1/valhi",
+    "kind": "limit_hi",
+    "limit": 30.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_i_b/etef1/mag",
+    "kind": "mag",
+    "eps": 5.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_generic",
+  "root": "integration.software_generic",
+  "etef": "a.actuating_sink",
+  "element": "Lpath_a_actuating_sink",
+  "owner": "a",
+  "rule_type": "budget",
+  "req_property": "Latency (flow spec, functional budget)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "engine_lo": 2.0,
+  "engine_hi": 25.0,
+  "req_lo": 5.0,
+  "req_hi": 7.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 32,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_generic/a.actuating_sink/valhi",
+    "kind": "limit_hi",
+    "limit": 7.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_generic/a.actuating_sink/mag",
+    "kind": "mag",
+    "eps": 1.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_generic",
+  "root": "integration.software_generic",
+  "etef": "p.processing_path0",
+  "element": "Lpath_p_processing_path0",
+  "owner": "p",
+  "rule_type": "budget",
+  "req_property": "Latency (flow spec, functional budget)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "engine_lo": 2.0,
+  "engine_hi": 23.0,
+  "req_lo": 3.0,
+  "req_hi": 4.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 23,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_generic/p.processing_path0/valhi",
+    "kind": "limit_hi",
+    "limit": 4.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_generic/p.processing_path0/mag",
+    "kind": "mag",
+    "eps": 0.5
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_generic",
+  "root": "integration.software_generic",
+  "etef": "s1.sensor_source",
+  "element": "Lpath_s1_sensor_source",
+  "owner": "s1",
+  "rule_type": "budget",
+  "req_property": "Latency (flow spec, functional budget)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "engine_lo": 1.0,
+  "engine_hi": 2.0,
+  "req_lo": 1.0,
+  "req_hi": 3.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 11,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_generic/s1.sensor_source/valhi",
+    "kind": "limit_hi",
+    "limit": 3.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_generic/s1.sensor_source/mag",
+    "kind": "mag",
+    "eps": 1.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_generic",
+  "root": "integration.software_generic",
+  "etef": "etef0",
+  "element": "L_etef0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 20.0,
+  "req_hi": 30.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 56,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_generic/etef0/valhi",
+    "kind": "limit_hi",
+    "limit": 30.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_generic/etef0/mag",
+    "kind": "mag",
+    "eps": 5.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_generic",
+  "root": "integration.software_generic",
+  "etef": "p.processing_path1",
+  "element": "Lpath_p_processing_path1",
+  "owner": "p",
+  "rule_type": "budget",
+  "req_property": "Latency (flow spec, functional budget)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "engine_lo": 2.0,
+  "engine_hi": 23.0,
+  "req_lo": 3.0,
+  "req_hi": 4.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 23,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_generic/p.processing_path1/valhi",
+    "kind": "limit_hi",
+    "limit": 4.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_generic/p.processing_path1/mag",
+    "kind": "mag",
+    "eps": 0.5
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_generic",
+  "root": "integration.software_generic",
+  "etef": "s2.sensor_source",
+  "element": "Lpath_s2_sensor_source",
+  "owner": "s2",
+  "rule_type": "budget",
+  "req_property": "Latency (flow spec, functional budget)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "engine_lo": 1.0,
+  "engine_hi": 2.0,
+  "req_lo": 1.0,
+  "req_hi": 3.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 11,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_generic/s2.sensor_source/valhi",
+    "kind": "limit_hi",
+    "limit": 3.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_generic/s2.sensor_source/mag",
+    "kind": "mag",
+    "eps": 1.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_generic",
+  "root": "integration.software_generic",
+  "etef": "etef1",
+  "element": "L_etef1",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 20.0,
+  "req_hi": 30.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 56,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_generic/etef1/valhi",
+    "kind": "limit_hi",
+    "limit": 30.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_generic/etef1/mag",
+    "kind": "mag",
+    "eps": 5.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_generic_b",
+  "root": "integration.software_generic",
+  "etef": "a.actuating_sink",
+  "element": "Lpath_a_actuating_sink",
+  "owner": "a",
+  "rule_type": "budget",
+  "req_property": "Latency (flow spec, functional budget)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "engine_lo": 12.0,
+  "engine_hi": 15.0,
+  "req_lo": 5.0,
+  "req_hi": 7.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 32,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_generic_b/a.actuating_sink/valhi",
+    "kind": "limit_hi",
+    "limit": 7.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_generic_b/a.actuating_sink/mag",
+    "kind": "mag",
+    "eps": 1.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_generic_b",
+  "root": "integration.software_generic",
+  "etef": "p.processing_path0",
+  "element": "Lpath_p_processing_path0",
+  "owner": "p",
+  "rule_type": "budget",
+  "req_property": "Latency (flow spec, functional budget)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "engine_lo": 12.0,
+  "engine_hi": 13.0,
+  "req_lo": 3.0,
+  "req_hi": 4.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 23,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_generic_b/p.processing_path0/valhi",
+    "kind": "limit_hi",
+    "limit": 4.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_generic_b/p.processing_path0/mag",
+    "kind": "mag",
+    "eps": 0.5
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_generic_b",
+  "root": "integration.software_generic",
+  "etef": "s1.sensor_source",
+  "element": "Lpath_s1_sensor_source",
+  "owner": "s1",
+  "rule_type": "budget",
+  "req_property": "Latency (flow spec, functional budget)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "engine_lo": 1.0,
+  "engine_hi": 2.0,
+  "req_lo": 1.0,
+  "req_hi": 3.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 11,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_generic_b/s1.sensor_source/valhi",
+    "kind": "limit_hi",
+    "limit": 3.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_generic_b/s1.sensor_source/mag",
+    "kind": "mag",
+    "eps": 1.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_generic_b",
+  "root": "integration.software_generic",
+  "etef": "etef0",
+  "element": "L_etef0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 20.0,
+  "req_hi": 30.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 56,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_generic_b/etef0/valhi",
+    "kind": "limit_hi",
+    "limit": 30.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_generic_b/etef0/mag",
+    "kind": "mag",
+    "eps": 5.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_generic_b",
+  "root": "integration.software_generic",
+  "etef": "p.processing_path1",
+  "element": "Lpath_p_processing_path1",
+  "owner": "p",
+  "rule_type": "budget",
+  "req_property": "Latency (flow spec, functional budget)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "engine_lo": 12.0,
+  "engine_hi": 13.0,
+  "req_lo": 3.0,
+  "req_hi": 4.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 23,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_generic_b/p.processing_path1/valhi",
+    "kind": "limit_hi",
+    "limit": 4.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_generic_b/p.processing_path1/mag",
+    "kind": "mag",
+    "eps": 0.5
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_generic_b",
+  "root": "integration.software_generic",
+  "etef": "s2.sensor_source",
+  "element": "Lpath_s2_sensor_source",
+  "owner": "s2",
+  "rule_type": "budget",
+  "req_property": "Latency (flow spec, functional budget)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "engine_lo": 1.0,
+  "engine_hi": 2.0,
+  "req_lo": 1.0,
+  "req_hi": 3.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 11,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_generic_b/s2.sensor_source/valhi",
+    "kind": "limit_hi",
+    "limit": 3.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_generic_b/s2.sensor_source/mag",
+    "kind": "mag",
+    "eps": 1.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_generic_b",
+  "root": "integration.software_generic",
+  "etef": "etef1",
+  "element": "L_etef1",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 20.0,
+  "req_hi": 30.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 56,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_generic_b/etef1/valhi",
+    "kind": "limit_hi",
+    "limit": 30.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_generic_b/etef1/mag",
+    "kind": "mag",
+    "eps": 5.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_distributed",
+  "root": "integration.software_distributed",
+  "etef": "a.actuating_sink",
+  "element": "Lpath_a_actuating_sink",
+  "owner": "a",
+  "rule_type": "budget",
+  "req_property": "Latency (flow spec, functional budget)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "engine_lo": 2.0,
+  "engine_hi": 25.0,
+  "req_lo": 5.0,
+  "req_hi": 7.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 32,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_distributed/a.actuating_sink/valhi",
+    "kind": "limit_hi",
+    "limit": 7.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_distributed/a.actuating_sink/mag",
+    "kind": "mag",
+    "eps": 1.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_distributed",
+  "root": "integration.software_distributed",
+  "etef": "p.processing_path0",
+  "element": "Lpath_p_processing_path0",
+  "owner": "p",
+  "rule_type": "budget",
+  "req_property": "Latency (flow spec, functional budget)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "engine_lo": 2.0,
+  "engine_hi": 23.0,
+  "req_lo": 3.0,
+  "req_hi": 4.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 23,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_distributed/p.processing_path0/valhi",
+    "kind": "limit_hi",
+    "limit": 4.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_distributed/p.processing_path0/mag",
+    "kind": "mag",
+    "eps": 0.5
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_distributed",
+  "root": "integration.software_distributed",
+  "etef": "s1.sensor_source",
+  "element": "Lpath_s1_sensor_source",
+  "owner": "s1",
+  "rule_type": "budget",
+  "req_property": "Latency (flow spec, functional budget)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "engine_lo": 1.0,
+  "engine_hi": 2.0,
+  "req_lo": 1.0,
+  "req_hi": 3.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 11,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_distributed/s1.sensor_source/valhi",
+    "kind": "limit_hi",
+    "limit": 3.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_distributed/s1.sensor_source/mag",
+    "kind": "mag",
+    "eps": 1.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_distributed",
+  "root": "integration.software_distributed",
+  "etef": "etef0",
+  "element": "L_etef0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 20.0,
+  "req_hi": 30.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 56,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_distributed/etef0/valhi",
+    "kind": "limit_hi",
+    "limit": 30.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_distributed/etef0/mag",
+    "kind": "mag",
+    "eps": 5.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_distributed",
+  "root": "integration.software_distributed",
+  "etef": "p.processing_path1",
+  "element": "Lpath_p_processing_path1",
+  "owner": "p",
+  "rule_type": "budget",
+  "req_property": "Latency (flow spec, functional budget)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "engine_lo": 2.0,
+  "engine_hi": 23.0,
+  "req_lo": 3.0,
+  "req_hi": 4.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 23,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_distributed/p.processing_path1/valhi",
+    "kind": "limit_hi",
+    "limit": 4.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_distributed/p.processing_path1/mag",
+    "kind": "mag",
+    "eps": 0.5
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_distributed",
+  "root": "integration.software_distributed",
+  "etef": "s2.sensor_source",
+  "element": "Lpath_s2_sensor_source",
+  "owner": "s2",
+  "rule_type": "budget",
+  "req_property": "Latency (flow spec, functional budget)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "engine_lo": 1.0,
+  "engine_hi": 2.0,
+  "req_lo": 1.0,
+  "req_hi": 3.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 11,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_distributed/s2.sensor_source/valhi",
+    "kind": "limit_hi",
+    "limit": 3.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_distributed/s2.sensor_source/mag",
+    "kind": "mag",
+    "eps": 1.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_distributed",
+  "root": "integration.software_distributed",
+  "etef": "etef1",
+  "element": "L_etef1",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 20.0,
+  "req_hi": 30.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 56,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_distributed/etef1/valhi",
+    "kind": "limit_hi",
+    "limit": 30.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_distributed/etef1/mag",
+    "kind": "mag",
+    "eps": 5.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_distributed_b",
+  "root": "integration.software_distributed",
+  "etef": "a.actuating_sink",
+  "element": "Lpath_a_actuating_sink",
+  "owner": "a",
+  "rule_type": "budget",
+  "req_property": "Latency (flow spec, functional budget)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "engine_lo": 12.0,
+  "engine_hi": 15.0,
+  "req_lo": 5.0,
+  "req_hi": 7.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 32,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_distributed_b/a.actuating_sink/valhi",
+    "kind": "limit_hi",
+    "limit": 7.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_distributed_b/a.actuating_sink/mag",
+    "kind": "mag",
+    "eps": 1.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_distributed_b",
+  "root": "integration.software_distributed",
+  "etef": "p.processing_path0",
+  "element": "Lpath_p_processing_path0",
+  "owner": "p",
+  "rule_type": "budget",
+  "req_property": "Latency (flow spec, functional budget)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "engine_lo": 12.0,
+  "engine_hi": 13.0,
+  "req_lo": 3.0,
+  "req_hi": 4.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 23,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_distributed_b/p.processing_path0/valhi",
+    "kind": "limit_hi",
+    "limit": 4.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_distributed_b/p.processing_path0/mag",
+    "kind": "mag",
+    "eps": 0.5
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_distributed_b",
+  "root": "integration.software_distributed",
+  "etef": "s1.sensor_source",
+  "element": "Lpath_s1_sensor_source",
+  "owner": "s1",
+  "rule_type": "budget",
+  "req_property": "Latency (flow spec, functional budget)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "engine_lo": 1.0,
+  "engine_hi": 2.0,
+  "req_lo": 1.0,
+  "req_hi": 3.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 11,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_distributed_b/s1.sensor_source/valhi",
+    "kind": "limit_hi",
+    "limit": 3.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_distributed_b/s1.sensor_source/mag",
+    "kind": "mag",
+    "eps": 1.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_distributed_b",
+  "root": "integration.software_distributed",
+  "etef": "etef0",
+  "element": "L_etef0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 20.0,
+  "req_hi": 30.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 56,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_distributed_b/etef0/valhi",
+    "kind": "limit_hi",
+    "limit": 30.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_distributed_b/etef0/mag",
+    "kind": "mag",
+    "eps": 5.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_distributed_b",
+  "root": "integration.software_distributed",
+  "etef": "p.processing_path1",
+  "element": "Lpath_p_processing_path1",
+  "owner": "p",
+  "rule_type": "budget",
+  "req_property": "Latency (flow spec, functional budget)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "engine_lo": 12.0,
+  "engine_hi": 13.0,
+  "req_lo": 3.0,
+  "req_hi": 4.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 23,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_distributed_b/p.processing_path1/valhi",
+    "kind": "limit_hi",
+    "limit": 4.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_distributed_b/p.processing_path1/mag",
+    "kind": "mag",
+    "eps": 0.5
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_distributed_b",
+  "root": "integration.software_distributed",
+  "etef": "s2.sensor_source",
+  "element": "Lpath_s2_sensor_source",
+  "owner": "s2",
+  "rule_type": "budget",
+  "req_property": "Latency (flow spec, functional budget)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "engine_lo": 1.0,
+  "engine_hi": 2.0,
+  "req_lo": 1.0,
+  "req_hi": 3.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 11,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_distributed_b/s2.sensor_source/valhi",
+    "kind": "limit_hi",
+    "limit": 3.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_distributed_b/s2.sensor_source/mag",
+    "kind": "mag",
+    "eps": 1.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_cs_integration_software_distributed_b",
+  "root": "integration.software_distributed",
+  "etef": "etef1",
+  "element": "L_etef1",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 20.0,
+  "req_hi": 30.0,
+  "req_file": "latency-case-study/functional.aadl",
+  "req_line": 56,
+  "rules": [
+   {
+    "id": "aadl_latency_cs_integration_software_distributed_b/etef1/valhi",
+    "kind": "limit_hi",
+    "limit": 30.0
+   },
+   {
+    "id": "aadl_latency_cs_integration_software_distributed_b/etef1/mag",
+    "kind": "mag",
+    "eps": 5.0
+   }
+  ]
+ }
+]

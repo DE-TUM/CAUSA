@@ -1,0 +1,109 @@
+{
+  "id": "F03_contradiction_via_chain_fact",
+  "covers": [
+    "contradiction only through the facts (rho <= r)"
+  ],
+  "elements": [
+    {
+      "name": "s1",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "s2",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "x",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "x_lim",
+      "band": false,
+      "value": 100.0
+    }
+  ],
+  "relations": [
+    {
+      "id": "R1",
+      "kind": "physical",
+      "target": "x",
+      "inputs": [
+        "s1",
+        "s2"
+      ],
+      "form": "affine",
+      "coeffs": [
+        1,
+        1
+      ],
+      "offset": 0
+    },
+    {
+      "id": "L_x",
+      "kind": "rule_edge",
+      "bounded": "x",
+      "bound": "x_lim",
+      "operator": "<="
+    }
+  ],
+  "rules": [
+    {
+      "id": "q1",
+      "element": "x",
+      "phi": {
+        "op": "mag",
+        "k": "arr",
+        "eps": 0
+      }
+    },
+    {
+      "id": "q2",
+      "element": "x",
+      "phi": {
+        "op": "nondeg",
+        "k": "ret"
+      }
+    }
+  ],
+  "expected": {
+    "rules": {
+      "q1": {
+        "status": "defined",
+        "group": [
+          "x"
+        ],
+        "redundancy": "not_assessed"
+      },
+      "q2": {
+        "status": "defined",
+        "group": [
+          "x"
+        ],
+        "redundancy": "not_assessed"
+      }
+    },
+    "groups": [
+      {
+        "base_elements": [
+          "x"
+        ],
+        "rules": [
+          "q1",
+          "q2"
+        ],
+        "contradiction": true,
+        "mus": [
+          [
+            "q1",
+            "q2"
+          ]
+        ],
+        "equivalence_classes": []
+      }
+    ]
+  },
+  "derivation": "rho_x is defined: x has a defining relation and its own band. q1: r<=0. q2: rho>0. Fact rho <= r gives 0 < rho <= r <= 0. Unsat. q2 alone is sat at rho=1, r=1, a(s1)=1. q1 alone is sat at 0. The only MUS is {q1,q2}. [OQ-12 amendment 2026-10-01: retained readings need a declared value limit; limit added here so the tested facts are unchanged.]"
+}

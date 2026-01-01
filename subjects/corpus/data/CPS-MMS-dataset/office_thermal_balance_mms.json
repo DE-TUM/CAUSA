@@ -1,0 +1,3801 @@
+[
+  {
+    "scenario_id": "bldg_mms_01_smart_office_building",
+    "name": "Smart Office Building",
+    "description": "Office thermal balance with restored physics chains, affine-only: zone heat balance (occupant/solar/envelope/cooling gains -> T_room), CO2 mass balance, Carnot chiller COP, envelope U-value build-up, Darcy hydronics, Alpert fire detection, BACnet latency. Each certified quantity is a chain endpoint, and every propagating relation is an operating-point linearization (affine).",
+    "nl_description": "Office thermal balance with restored physics chains, affine-only: zone heat balance (occupant/solar/envelope/cooling gains -> T_room), CO2 mass balance, Carnot chiller COP, envelope U-value build-up, Darcy hydronics, Alpert fire detection, BACnet latency. Each certified quantity is a chain endpoint, and every propagating relation is an operating-point linearization (affine).",
+    "models": [
+      {
+        "id": "M1",
+        "name": "Zone Thermal Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e20",
+            "name": "Per-Person Gain",
+            "symbol": "q_person",
+            "unit": "W",
+            "uncertainty": {
+              "min": 80.0,
+              "max": 120.0,
+              "source": "ROOT: sensible gain per occupant",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 100.0,
+                "G": [
+                  20.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": "v2 named a source that does not state this value; citation removed"
+            }
+          },
+          {
+            "id": "e21",
+            "name": "Occupancy",
+            "symbol": "N_occ",
+            "unit": "persons",
+            "uncertainty": {
+              "min": 15.0,
+              "max": 35.0,
+              "source": "ROOT: office occupancy (shared with CO2)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 25.0,
+                "G": [
+                  10.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e22",
+            "name": "Solar Irradiance",
+            "symbol": "I_solar",
+            "unit": "W/m2",
+            "uncertainty": {
+              "min": 100.0,
+              "max": 500.0,
+              "source": "ROOT: vertical-facade irradiance",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 300.0,
+                "G": [
+                  200.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e23",
+            "name": "Window Area",
+            "symbol": "A_window",
+            "unit": "m2",
+            "uncertainty": {
+              "min": 20.0,
+              "max": 30.0,
+              "source": "ROOT: glazed area",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 25.0,
+                "G": [
+                  5.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e24",
+            "name": "Solar Heat Gain Coeff",
+            "symbol": "SHGC",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.15,
+              "max": 0.25,
+              "source": "ROOT: glazing SHGC",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.2,
+                "G": [
+                  0.05
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e25",
+            "name": "Supply Air Temp",
+            "symbol": "T_supply",
+            "unit": "degC",
+            "uncertainty": {
+              "min": 16.0,
+              "max": 20.0,
+              "source": "ROOT: HVAC supply-air temperature",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 18.0,
+                "G": [
+                  2.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e26",
+            "name": "Zone Loss Coefficient",
+            "symbol": "K_zone",
+            "unit": "W/K",
+            "uncertainty": {
+              "min": 450.0,
+              "max": 650.0,
+              "source": "ROOT: ISO 13790 H_tr+H_ve",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 550.0,
+                "G": [
+                  100.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "ISO 13790",
+              "location": null,
+              "note": "paywalled standard"
+            }
+          },
+          {
+            "id": "e27",
+            "name": "CO2 Generation/Person",
+            "symbol": "G_person",
+            "unit": "m3/s",
+            "uncertainty": {
+              "min": 3.75e-06,
+              "max": 6.25e-06,
+              "source": "ROOT: Persily 2017 CO2 gen",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 5e-06,
+                "G": [
+                  1.25e-06
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "sourced",
+              "citation": "Persily & de Jonge 2017, Carbon dioxide generation rates for building occupants (Healthy Buildings 2017 Europe)",
+              "location": "section 2 (0.0052 L/s, adult office work 1.2 met); section 3 (0.0056 L/s)",
+              "note": "min/max restored from the element zonotope"
+            }
+          },
+          {
+            "id": "e28",
+            "name": "Outdoor CO2",
+            "symbol": "C_out",
+            "unit": "ppm",
+            "uncertainty": {
+              "min": 395.0,
+              "max": 445.0,
+              "source": "ROOT: outdoor baseline",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 420.0,
+                "G": [
+                  25.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e29",
+            "name": "Ventilation Flow",
+            "symbol": "Q_vent_vol",
+            "unit": "m3/s",
+            "uncertainty": {
+              "min": 0.394,
+              "max": 0.994,
+              "source": "ROOT: outdoor-air ventilation",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.694,
+                "G": [
+                  0.3
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "ASHRAE 62.1",
+              "location": null,
+              "note": "paywalled standard"
+            }
+          },
+          {
+            "id": "e3",
+            "name": "Occupant Heat Gain",
+            "symbol": "Q_occ",
+            "unit": "W",
+            "uncertainty": {
+              "min": 2000.0,
+              "max": 3000.0,
+              "source": "Q_occ = q_person*N_occ",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2500.0,
+                "G": [
+                  500.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e4",
+            "name": "Solar Heat Gain",
+            "symbol": "Q_solar",
+            "unit": "W",
+            "uncertainty": {
+              "min": 900.0,
+              "max": 2100.0,
+              "source": "Q_solar = SHGC*A_window*I_solar",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1500.0,
+                "G": [
+                  600.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e30",
+            "name": "Zone CO2 Source",
+            "symbol": "G_CO2_zone",
+            "unit": "m3/s",
+            "uncertainty": {
+              "min": 0.0001,
+              "max": 0.0002,
+              "source": "G_CO2 = N_occ*G_person",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.000125,
+                "G": [
+                  3e-05
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "ASHRAE 62.1",
+              "location": null,
+              "note": "paywalled standard"
+            }
+          },
+          {
+            "id": "e2",
+            "name": "CO2 Concentration",
+            "symbol": "C_CO2",
+            "unit": "ppm",
+            "uncertainty": {
+              "min": 480.1153,
+              "max": 720.1153,
+              "source": "C_CO2 = C_out + G_CO2*1e6/Q_vent (mass balance)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 600.1152737752161,
+                "G": [
+                  120.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "ASHRAE 62.1",
+              "location": null,
+              "note": "paywalled standard"
+            }
+          },
+          {
+            "id": "e1",
+            "name": "Room Temperature",
+            "symbol": "T_room",
+            "unit": "degC",
+            "uncertainty": {
+              "min": 20.502,
+              "max": 23.502,
+              "source": "T_room = T_supply + (Q_occ+Q_solar+Q_env-Q_air)/K_zone",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 22.00202727590925,
+                "G": [
+                  1.5
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "ISO 13790",
+              "location": null,
+              "note": "paywalled standard"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M2",
+        "name": "HVAC Plant Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e7",
+            "name": "Fan Power",
+            "symbol": "P_fan",
+            "unit": "W",
+            "uncertainty": {
+              "min": 700.0,
+              "max": 900.0,
+              "source": "ROOT: supply-fan power",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 800.0,
+                "G": [
+                  100.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e31",
+            "name": "Supply Air Flow",
+            "symbol": "mdot_air",
+            "unit": "kg/s",
+            "uncertainty": {
+              "min": 0.496,
+              "max": 0.996,
+              "source": "ROOT: supply-air mass flow",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.746,
+                "G": [
+                  0.25
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e32",
+            "name": "Coil Air dT",
+            "symbol": "dT_coil",
+            "unit": "K",
+            "uncertainty": {
+              "min": 2.0,
+              "max": 6.0,
+              "source": "ROOT: cooling-coil temperature drop",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 4.0,
+                "G": [
+                  2.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e33",
+            "name": "Condensing Temp",
+            "symbol": "T_cond",
+            "unit": "K",
+            "uncertainty": {
+              "min": 305.0,
+              "max": 315.0,
+              "source": "ROOT: condenser temperature",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 310.0,
+                "G": [
+                  5.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e34",
+            "name": "Evaporating Temp",
+            "symbol": "T_evap",
+            "unit": "K",
+            "uncertainty": {
+              "min": 276.0,
+              "max": 284.0,
+              "source": "ROOT: evaporator temperature",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 280.0,
+                "G": [
+                  4.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e35",
+            "name": "Second-Law Efficiency",
+            "symbol": "eta_II",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.3,
+              "max": 0.45,
+              "source": "ROOT: chiller Carnot efficiency",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.375,
+                "G": [
+                  0.075
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e36",
+            "name": "Temperature Lift",
+            "symbol": "lift",
+            "unit": "K",
+            "uncertainty": {
+              "min": 25.0,
+              "max": 35.0,
+              "source": "lift = T_cond - T_evap",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 30.0,
+                "G": [
+                  5.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e37",
+            "name": "Carnot COP",
+            "symbol": "COP_carnot",
+            "unit": "-",
+            "uncertainty": {
+              "min": 7.8333,
+              "max": 10.8333,
+              "source": "COP_carnot = T_evap/lift",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 9.333333333333334,
+                "G": [
+                  1.5
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e5",
+            "name": "Chiller COP",
+            "symbol": "COP_chiller",
+            "unit": "-",
+            "uncertainty": {
+              "min": 3.1,
+              "max": 3.9,
+              "source": "COP_chiller = eta_II*COP_carnot",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 3.5,
+                "G": [
+                  0.4
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e6",
+            "name": "Cooling Delivered",
+            "symbol": "Q_air",
+            "unit": "W",
+            "uncertainty": {
+              "min": 2598.92,
+              "max": 3398.92,
+              "source": "Q_air = mdot_air*cp*dT_coil",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2998.92,
+                "G": [
+                  400.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "M3",
+        "name": "Building Envelope Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e9",
+            "name": "Facade Area",
+            "symbol": "A_facade",
+            "unit": "m2",
+            "uncertainty": {
+              "min": 480.0,
+              "max": 520.0,
+              "source": "ROOT: facade area",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 500.0,
+                "G": [
+                  20.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e38",
+            "name": "Insulation Thickness",
+            "symbol": "d_ins",
+            "unit": "m",
+            "uncertainty": {
+              "min": 0.06,
+              "max": 0.14,
+              "source": "ROOT: facade insulation thickness",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.1,
+                "G": [
+                  0.04
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e39",
+            "name": "Insulation Conductivity",
+            "symbol": "lambda_ins",
+            "unit": "W/mK",
+            "uncertainty": {
+              "min": 0.032,
+              "max": 0.048,
+              "source": "ROOT: insulation lambda",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.04,
+                "G": [
+                  0.008
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e40",
+            "name": "Structural Resistance",
+            "symbol": "R_struct",
+            "unit": "m2K/W",
+            "uncertainty": {
+              "min": 0.15,
+              "max": 0.35,
+              "source": "ROOT: masonry/concrete resistance",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.25,
+                "G": [
+                  0.1
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e41",
+            "name": "Surface Films",
+            "symbol": "R_surf",
+            "unit": "m2K/W",
+            "uncertainty": {
+              "min": 0.092,
+              "max": 0.122,
+              "source": "ROOT: Rsi+Rse (ISO 6946)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.107,
+                "G": [
+                  0.015
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "EN ISO 6946",
+              "location": null,
+              "note": "paywalled standard"
+            }
+          },
+          {
+            "id": "e42",
+            "name": "Indoor-Outdoor dT",
+            "symbol": "deltaT_env",
+            "unit": "K",
+            "uncertainty": {
+              "min": 3.857,
+              "max": 9.857,
+              "source": "ROOT: conduction driving gradient",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 6.857,
+                "G": [
+                  3.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e43",
+            "name": "Insulation Resistance",
+            "symbol": "R_ins",
+            "unit": "m2K/W",
+            "uncertainty": {
+              "min": 2.0,
+              "max": 3.0,
+              "source": "R_ins = d_ins/lambda_ins",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2.5,
+                "G": [
+                  0.5
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e44",
+            "name": "Total Resistance",
+            "symbol": "R_total",
+            "unit": "m2K/W",
+            "uncertainty": {
+              "min": 2.457,
+              "max": 3.257,
+              "source": "R_total = R_ins+R_struct+R_surf",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2.857,
+                "G": [
+                  0.4
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e8",
+            "name": "Facade U-value",
+            "symbol": "U_facade",
+            "unit": "W/m2K",
+            "uncertainty": {
+              "min": 0.32,
+              "max": 0.38,
+              "source": "U_facade = 1/R_total (reciprocal)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.35001750087504374,
+                "G": [
+                  0.03
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e10",
+            "name": "Envelope Gain",
+            "symbol": "Q_envelope",
+            "unit": "W",
+            "uncertainty": {
+              "min": 1000.035,
+              "max": 1400.035,
+              "source": "Q_env = U_facade*A_facade*deltaT_env",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1200.0350017500875,
+                "G": [
+                  200.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "M4",
+        "name": "Electrical Services Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e11",
+            "name": "Pump Efficiency",
+            "symbol": "eta_pump",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.81,
+              "max": 0.89,
+              "source": "ROOT: circulation pump efficiency",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.85,
+                "G": [
+                  0.04
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e45",
+            "name": "Darcy Friction",
+            "symbol": "f_darcy",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.015,
+              "max": 0.025,
+              "source": "ROOT: Darcy friction factor",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.02,
+                "G": [
+                  0.005
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e46",
+            "name": "Pipe Length",
+            "symbol": "L_pipe",
+            "unit": "m",
+            "uncertainty": {
+              "min": 46.7,
+              "max": 86.7,
+              "source": "ROOT: hydronic circuit length",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 66.7,
+                "G": [
+                  20.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e47",
+            "name": "Pipe Diameter",
+            "symbol": "D_pipe",
+            "unit": "m",
+            "uncertainty": {
+              "min": 0.04,
+              "max": 0.06,
+              "source": "ROOT: pipe internal diameter",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.05,
+                "G": [
+                  0.01
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e48",
+            "name": "Fitting Loss Sum",
+            "symbol": "sum_K",
+            "unit": "-",
+            "uncertainty": {
+              "min": 8.3,
+              "max": 18.3,
+              "source": "ROOT: sum of fitting loss coeffs",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 13.3,
+                "G": [
+                  5.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e49",
+            "name": "Water Velocity",
+            "symbol": "v_flow",
+            "unit": "m/s",
+            "uncertainty": {
+              "min": 1.1,
+              "max": 1.9,
+              "source": "ROOT: water velocity",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1.5,
+                "G": [
+                  0.4
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e50",
+            "name": "Dynamic Pressure",
+            "symbol": "q_dyn",
+            "unit": "Pa",
+            "uncertainty": {
+              "min": 825.0,
+              "max": 1425.0,
+              "source": "q_dyn = 0.5*rho*v_flow^2",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1125.0,
+                "G": [
+                  300.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e51",
+            "name": "Pipe Friction Loss",
+            "symbol": "delta_P_pipe",
+            "unit": "Pa",
+            "uncertainty": {
+              "min": 26015.0,
+              "max": 34015.0,
+              "source": "dP_pipe = f*(L/D)*q_dyn",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 30015.0,
+                "G": [
+                  4000.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e52",
+            "name": "Fitting Loss",
+            "symbol": "delta_P_fit",
+            "unit": "Pa",
+            "uncertainty": {
+              "min": 11962.5,
+              "max": 17962.5,
+              "source": "dP_fit = sum_K*q_dyn",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 14962.5,
+                "G": [
+                  3000.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e12",
+            "name": "Hydronic Pressure Drop",
+            "symbol": "delta_P",
+            "unit": "Pa",
+            "uncertainty": {
+              "min": 39977.5,
+              "max": 49977.5,
+              "source": "delta_P = dP_pipe + dP_fit",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 44977.5,
+                "G": [
+                  5000.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "M5",
+        "name": "Fire Safety Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e53",
+            "name": "Fire Heat Release",
+            "symbol": "HRR_fire",
+            "unit": "kW",
+            "uncertainty": {
+              "min": 45.0,
+              "max": 115.0,
+              "source": "ROOT: incipient-fire HRR",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 80.0,
+                "G": [
+                  35.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e54",
+            "name": "Ceiling Height",
+            "symbol": "H_ceiling",
+            "unit": "m",
+            "uncertainty": {
+              "min": 2.5,
+              "max": 3.5,
+              "source": "ROOT: detector ceiling height",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 3.0,
+                "G": [
+                  0.5
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e55",
+            "name": "Fire Power Term",
+            "symbol": "Q_pow23",
+            "unit": "kW^0.667",
+            "uncertainty": {
+              "min": 14.5664,
+              "max": 22.5664,
+              "source": "Q_pow23 = HRR_fire^(2/3)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 18.566355334451114,
+                "G": [
+                  4.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e13",
+            "name": "Fire Detection Heat",
+            "symbol": "Q_fire",
+            "unit": "kW",
+            "uncertainty": {
+              "min": 40.2819,
+              "max": 60.2819,
+              "source": "Q_fire = 16.9*Q_pow23/H^(5/3) (ceiling-jet correlation)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 50.281852695060714,
+                "G": [
+                  10.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": "v2 named a source that does not state this value; citation removed"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M6",
+        "name": "BMS and Controls Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e56",
+            "name": "Network Hops",
+            "symbol": "n_hops",
+            "unit": "-",
+            "uncertainty": {
+              "min": 2.0,
+              "max": 6.0,
+              "source": "ROOT: BACnet/IP hop count",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 4.0,
+                "G": [
+                  2.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e57",
+            "name": "Per-Hop Latency",
+            "symbol": "t_hop",
+            "unit": "ms",
+            "uncertainty": {
+              "min": 20.0,
+              "max": 40.0,
+              "source": "ROOT: per-hop latency",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 30.0,
+                "G": [
+                  10.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e58",
+            "name": "Compute Latency",
+            "symbol": "t_proc",
+            "unit": "ms",
+            "uncertainty": {
+              "min": 60.0,
+              "max": 140.0,
+              "source": "ROOT: controller compute latency",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 100.0,
+                "G": [
+                  40.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e59",
+            "name": "Actuator Latency",
+            "symbol": "t_act",
+            "unit": "ms",
+            "uncertainty": {
+              "min": 50.0,
+              "max": 110.0,
+              "source": "ROOT: actuator response latency",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 80.0,
+                "G": [
+                  30.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e60",
+            "name": "Network Latency",
+            "symbol": "t_net",
+            "unit": "ms",
+            "uncertainty": {
+              "min": 90.0,
+              "max": 150.0,
+              "source": "t_net = n_hops*t_hop",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 120.0,
+                "G": [
+                  30.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e14",
+            "name": "BMS Latency",
+            "symbol": "t_bms",
+            "unit": "ms",
+            "uncertainty": {
+              "min": 270.0,
+              "max": 330.0,
+              "source": "t_bms = t_net + t_proc + t_act",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 300.0,
+                "G": [
+                  30.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "M7",
+        "name": "Comfort and Safety Requirements",
+        "type": "RequirementModel",
+        "elements": [
+          {
+            "id": "f15",
+            "name": "Max Room Temp",
+            "symbol": "T_max",
+            "unit": "degC",
+            "fixed_value": 26.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "comfort"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "f16",
+            "name": "Max CO2",
+            "symbol": "C_max",
+            "unit": "ppm",
+            "fixed_value": 1000.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "air quality"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "ASHRAE 62.1",
+              "location": null,
+              "note": "paywalled standard"
+            }
+          },
+          {
+            "id": "f17",
+            "name": "Min Chiller COP",
+            "symbol": "COP_min",
+            "unit": "-",
+            "fixed_value": 2.5,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "efficiency"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "f18",
+            "name": "Max U-value",
+            "symbol": "U_max",
+            "unit": "W/m2K",
+            "fixed_value": 0.5,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "envelope code"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "EN ISO 6946",
+              "location": null,
+              "note": "paywalled standard"
+            }
+          },
+          {
+            "id": "f19",
+            "name": "Max Pressure Drop",
+            "symbol": "delta_P_max",
+            "unit": "Pa",
+            "fixed_value": 60000.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "pump limit"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "f20",
+            "name": "Min Fire Detection",
+            "symbol": "Q_fire_min",
+            "unit": "kW",
+            "fixed_value": 30.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "detection sensitivity"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "f21",
+            "name": "Max BMS Latency",
+            "symbol": "t_max",
+            "unit": "ms",
+            "fixed_value": 600.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "control latency"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      }
+    ],
+    "consistency_relations": [
+      {
+        "id": "QOC1",
+        "from_element_id": "e20",
+        "to_element_id": "e3",
+        "operator": "affine",
+        "expression": "e3 = 25*e20 + 100*e21 + -2500",
+        "description": "Q_occ = q_person*N_occ",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          25.0000000005457
+        ],
+        "affine_offset": -2500.0000001091403,
+        "upr_sigma": "sigma(e20) affine: coeff=25 offset=-2500",
+        "upr_description": "Q_occ = q_person*N_occ",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "QOC2",
+        "from_element_id": "e21",
+        "to_element_id": "e3",
+        "operator": "affine",
+        "expression": "e3 = 25*e20 + 100*e21 + -2500",
+        "description": "Q_occ = q_person*N_occ",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          100.0000000021828
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e21) affine: coeff=100 offset=0",
+        "upr_description": "Q_occ = q_person*N_occ",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "QSO1",
+        "from_element_id": "e24",
+        "to_element_id": "e4",
+        "operator": "affine",
+        "expression": "e4 = 7500*e24 + 60*e23 + 5*e22 + -3000",
+        "description": "Q_solar = SHGC*A_window*I_solar",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          7500.000000391083
+        ],
+        "affine_offset": -3000.000000007276,
+        "upr_sigma": "sigma(e24) affine: coeff=7500 offset=-3000",
+        "upr_description": "Q_solar = SHGC*A_window*I_solar",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "disclosed: the TABULA calculation method (eq. (10)) applies reduction factors F_sh(1-F_F)F_W = 0.378 (vertical) to the glazing g-value; whether this contradicts depends on citation scope and on SHGC denoting g_gl"
+        }
+      },
+      {
+        "id": "QSO2",
+        "from_element_id": "e23",
+        "to_element_id": "e4",
+        "operator": "affine",
+        "expression": "e4 = 7500*e24 + 60*e23 + 5*e22 + -3000",
+        "description": "Q_solar = SHGC*A_window*I_solar",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          60.00000000312867
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e23) affine: coeff=60 offset=0",
+        "upr_description": "Q_solar = SHGC*A_window*I_solar",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "disclosed: the TABULA calculation method (eq. (10)) applies reduction factors F_sh(1-F_F)F_W = 0.378 (vertical) to the glazing g-value; whether this contradicts depends on citation scope and on SHGC denoting g_gl"
+        }
+      },
+      {
+        "id": "QSO3",
+        "from_element_id": "e22",
+        "to_element_id": "e4",
+        "operator": "affine",
+        "expression": "e4 = 7500*e24 + 60*e23 + 5*e22 + -3000",
+        "description": "Q_solar = SHGC*A_window*I_solar",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          4.99999999950281
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e22) affine: coeff=5 offset=0",
+        "upr_description": "Q_solar = SHGC*A_window*I_solar",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "disclosed: the TABULA calculation method (eq. (10)) applies reduction factors F_sh(1-F_F)F_W = 0.378 (vertical) to the glazing g-value; whether this contradicts depends on citation scope and on SHGC denoting g_gl"
+        }
+      },
+      {
+        "id": "GCO1",
+        "from_element_id": "e21",
+        "to_element_id": "e30",
+        "operator": "affine",
+        "expression": "e30 = 5e-06*e21 + 25*e27 + -0.000125",
+        "description": "G_CO2 = N_occ*G_person",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          5.000000000078727e-06
+        ],
+        "affine_offset": -0.00012500000000196783,
+        "upr_sigma": "sigma(e21) affine: coeff=5e-06 offset=-0.000125",
+        "upr_description": "G_CO2 = N_occ*G_person",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "ASHRAE 62.1 CO2 mass balance",
+          "location": null,
+          "note": "paywalled standard"
+        }
+      },
+      {
+        "id": "GCO2",
+        "from_element_id": "e27",
+        "to_element_id": "e30",
+        "operator": "affine",
+        "expression": "e30 = 5e-06*e21 + 25*e27 + -0.000125",
+        "description": "G_CO2 = N_occ*G_person",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          24.999999999999932
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e27) affine: coeff=25 offset=0",
+        "upr_description": "G_CO2 = N_occ*G_person",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "ASHRAE 62.1 CO2 mass balance",
+          "location": null,
+          "note": "paywalled standard"
+        }
+      },
+      {
+        "id": "CCO1",
+        "from_element_id": "e28",
+        "to_element_id": "e2",
+        "operator": "affine",
+        "expression": "e2 = 1*e28 + 1.44092e+06*e30 + -259.532*e29 + 180.115",
+        "description": "C_CO2 = C_out + G_CO2*1e6/Q_vent (mass balance)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.0000000000467308
+        ],
+        "affine_offset": 180.11527377292646,
+        "upr_sigma": "sigma(e28) affine: coeff=1 offset=180.115",
+        "upr_description": "C_CO2 = C_out + G_CO2*1e6/Q_vent (mass balance)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "ASHRAE 62.1 CO2 mass balance",
+          "location": null,
+          "note": "paywalled standard"
+        }
+      },
+      {
+        "id": "CCO2",
+        "from_element_id": "e30",
+        "to_element_id": "e2",
+        "operator": "affine",
+        "expression": "e2 = 1*e28 + 1.44092e+06*e30 + -259.532*e29 + 180.115",
+        "description": "C_CO2 = C_out + G_CO2*1e6/Q_vent (mass balance)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1440922.1902019454
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e30) affine: coeff=1.44092e+06 offset=0",
+        "upr_description": "C_CO2 = C_out + G_CO2*1e6/Q_vent (mass balance)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "ASHRAE 62.1 CO2 mass balance",
+          "location": null,
+          "note": "paywalled standard"
+        }
+      },
+      {
+        "id": "CCO3",
+        "from_element_id": "e29",
+        "to_element_id": "e2",
+        "operator": "affine",
+        "expression": "e2 = 1*e28 + 1.44092e+06*e30 + -259.532*e29 + 180.115",
+        "description": "C_CO2 = C_out + G_CO2*1e6/Q_vent (mass balance)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -259.5320948019891
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e29) affine: coeff=-259.532 offset=0",
+        "upr_description": "C_CO2 = C_out + G_CO2*1e6/Q_vent (mass balance)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "ASHRAE 62.1 CO2 mass balance",
+          "location": null,
+          "note": "paywalled standard"
+        }
+      },
+      {
+        "id": "RIN1",
+        "from_element_id": "e38",
+        "to_element_id": "e43",
+        "operator": "affine",
+        "expression": "e43 = 25*e38 + -62.5*e39 + 2.5",
+        "description": "R_ins = d_ins/lambda_ins",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          25.000000001274003
+        ],
+        "affine_offset": 2.499999999955591,
+        "upr_sigma": "sigma(e38) affine: coeff=25 offset=2.5",
+        "upr_description": "R_ins = d_ins/lambda_ins",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "TABULA Common Calculation Method (linked from the cited TABULA WebTool)",
+          "location": "eq. (5), section 2.2.2, p.10",
+          "note": null
+        }
+      },
+      {
+        "id": "RIN2",
+        "from_element_id": "e39",
+        "to_element_id": "e43",
+        "operator": "affine",
+        "expression": "e43 = 25*e38 + -62.5*e39 + 2.5",
+        "description": "R_ins = d_ins/lambda_ins",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -62.500000002074785
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e39) affine: coeff=-62.5 offset=0",
+        "upr_description": "R_ins = d_ins/lambda_ins",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "TABULA Common Calculation Method (linked from the cited TABULA WebTool)",
+          "location": "eq. (5), section 2.2.2, p.10",
+          "note": null
+        }
+      },
+      {
+        "id": "RTO1",
+        "from_element_id": "e43",
+        "to_element_id": "e44",
+        "operator": "affine",
+        "expression": "e44 = 1*e43 + 1*e40 + 1*e41 + 8.82641e-11",
+        "description": "R_total = R_ins+R_struct+R_surf",
+        "upr_type": "structural",
+        "affine_coeff": [
+          0.9999999999621424
+        ],
+        "affine_offset": 8.82640627253295e-11,
+        "upr_sigma": "sigma(e43) affine: coeff=1 offset=8.82641e-11",
+        "upr_description": "R_total = R_ins+R_struct+R_surf",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "TABULA Common Calculation Method (linked from the cited TABULA WebTool)",
+          "location": "eq. (5), section 2.2.2, p.10",
+          "note": null
+        }
+      },
+      {
+        "id": "RTO2",
+        "from_element_id": "e40",
+        "to_element_id": "e44",
+        "operator": "affine",
+        "expression": "e44 = 1*e43 + 1*e40 + 1*e41 + 8.82641e-11",
+        "description": "R_total = R_ins+R_struct+R_surf",
+        "upr_type": "structural",
+        "affine_coeff": [
+          0.9999999992515995
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e40) affine: coeff=1 offset=0",
+        "upr_description": "R_total = R_ins+R_struct+R_surf",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "TABULA Common Calculation Method (linked from the cited TABULA WebTool)",
+          "location": "eq. (5), section 2.2.2, p.10",
+          "note": null
+        }
+      },
+      {
+        "id": "RTO3",
+        "from_element_id": "e41",
+        "to_element_id": "e44",
+        "operator": "affine",
+        "expression": "e44 = 1*e43 + 1*e40 + 1*e41 + 8.82641e-11",
+        "description": "R_total = R_ins+R_struct+R_surf",
+        "upr_type": "structural",
+        "affine_coeff": [
+          1.0000000018082253
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e41) affine: coeff=1 offset=0",
+        "upr_description": "R_total = R_ins+R_struct+R_surf",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "TABULA Common Calculation Method (linked from the cited TABULA WebTool)",
+          "location": "eq. (5), section 2.2.2, p.10",
+          "note": null
+        }
+      },
+      {
+        "id": "UFA1",
+        "from_element_id": "e44",
+        "to_element_id": "e8",
+        "operator": "affine",
+        "expression": "e8 = -0.122512*e44 + 0.700035",
+        "description": "U_facade = 1/R_total (reciprocal)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -0.12251225091772323
+        ],
+        "affine_offset": 0.700035001746979,
+        "upr_sigma": "sigma(e44) affine: coeff=-0.122512 offset=0.700035",
+        "upr_description": "U_facade = 1/R_total (reciprocal)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "TABULA Common Calculation Method (linked from the cited TABULA WebTool)",
+          "location": "eq. (5), section 2.2.2, p.10",
+          "note": null
+        }
+      },
+      {
+        "id": "QEN1",
+        "from_element_id": "e8",
+        "to_element_id": "e10",
+        "operator": "affine",
+        "expression": "e10 = 3428.5*e8 + 2.40007*e9 + 175.009*e42 + -2400.07",
+        "description": "Q_env = U_facade*A_facade*deltaT_env",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          3428.5000002275865
+        ],
+        "affine_offset": -2400.070003511779,
+        "upr_sigma": "sigma(e8) affine: coeff=3428.5 offset=-2400.07",
+        "upr_description": "Q_env = U_facade*A_facade*deltaT_env",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "TABULA Common Calculation Method (linked from the cited TABULA WebTool)",
+          "location": "eqs. (3)-(4), section 2.2, p.9",
+          "note": null
+        }
+      },
+      {
+        "id": "QEN2",
+        "from_element_id": "e9",
+        "to_element_id": "e10",
+        "operator": "affine",
+        "expression": "e10 = 3428.5*e8 + 2.40007*e9 + 175.009*e42 + -2400.07",
+        "description": "Q_env = U_facade*A_facade*deltaT_env",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          2.40007000343212
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e9) affine: coeff=2.40007 offset=0",
+        "upr_description": "Q_env = U_facade*A_facade*deltaT_env",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "TABULA Common Calculation Method (linked from the cited TABULA WebTool)",
+          "location": "eqs. (3)-(4), section 2.2, p.9",
+          "note": null
+        }
+      },
+      {
+        "id": "QEN3",
+        "from_element_id": "e42",
+        "to_element_id": "e10",
+        "operator": "affine",
+        "expression": "e10 = 3428.5*e8 + 2.40007*e9 + 175.009*e42 + -2400.07",
+        "description": "Q_env = U_facade*A_facade*deltaT_env",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          175.00875043255942
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e42) affine: coeff=175.009 offset=0",
+        "upr_description": "Q_env = U_facade*A_facade*deltaT_env",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "TABULA Common Calculation Method (linked from the cited TABULA WebTool)",
+          "location": "eqs. (3)-(4), section 2.2, p.9",
+          "note": null
+        }
+      },
+      {
+        "id": "LIF1",
+        "from_element_id": "e33",
+        "to_element_id": "e36",
+        "operator": "affine",
+        "expression": "e36 = 1*e33 + -1*e34 + -3.79441e-08",
+        "description": "lift = T_cond - T_evap",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.0000000000423648
+        ],
+        "affine_offset": -3.7944118957966566e-08,
+        "upr_sigma": "sigma(e33) affine: coeff=1 offset=-3.79441e-08",
+        "upr_description": "lift = T_cond - T_evap",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "LIF2",
+        "from_element_id": "e34",
+        "to_element_id": "e36",
+        "operator": "affine",
+        "expression": "e36 = 1*e33 + -1*e34 + -3.79441e-08",
+        "description": "lift = T_cond - T_evap",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -0.9999999999113893
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e34) affine: coeff=-1 offset=0",
+        "upr_description": "lift = T_cond - T_evap",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "CAR1",
+        "from_element_id": "e34",
+        "to_element_id": "e37",
+        "operator": "affine",
+        "expression": "e37 = 0.0333333*e34 + -0.311111*e36 + 9.33333",
+        "description": "COP_carnot = T_evap/lift",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.033333333328476406
+        ],
+        "affine_offset": 9.33333333422151,
+        "upr_sigma": "sigma(e34) affine: coeff=0.0333333 offset=9.33333",
+        "upr_description": "COP_carnot = T_evap/lift",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "CAR2",
+        "from_element_id": "e36",
+        "to_element_id": "e37",
+        "operator": "affine",
+        "expression": "e37 = 0.0333333*e34 + -0.311111*e36 + 9.33333",
+        "description": "COP_carnot = T_evap/lift",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -0.3111111110953857
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e36) affine: coeff=-0.311111 offset=0",
+        "upr_description": "COP_carnot = T_evap/lift",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "COP1",
+        "from_element_id": "e35",
+        "to_element_id": "e5",
+        "operator": "affine",
+        "expression": "e5 = 9.33333*e35 + 0.375*e37 + -3.5",
+        "description": "COP_chiller = eta_II*COP_carnot",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          9.33333333286157
+        ],
+        "affine_offset": -3.499999999646178,
+        "upr_sigma": "sigma(e35) affine: coeff=9.33333 offset=-3.5",
+        "upr_description": "COP_chiller = eta_II*COP_carnot",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "COP2",
+        "from_element_id": "e37",
+        "to_element_id": "e5",
+        "operator": "affine",
+        "expression": "e5 = 9.33333*e35 + 0.375*e37 + -3.5",
+        "description": "COP_chiller = eta_II*COP_carnot",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.3749999999810452
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e37) affine: coeff=0.375 offset=0",
+        "upr_description": "COP_chiller = eta_II*COP_carnot",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "QAI1",
+        "from_element_id": "e31",
+        "to_element_id": "e6",
+        "operator": "affine",
+        "expression": "e6 = 4020*e31 + 749.73*e32 + -2998.92",
+        "description": "Q_air = mdot_air*cp*dT_coil",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          4019.9999999756146
+        ],
+        "affine_offset": -2998.9199999636166,
+        "upr_sigma": "sigma(e31) affine: coeff=4020 offset=-2998.92",
+        "upr_description": "Q_air = mdot_air*cp*dT_coil",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "QAI2",
+        "from_element_id": "e32",
+        "to_element_id": "e6",
+        "operator": "affine",
+        "expression": "e6 = 4020*e31 + 749.73*e32 + -2998.92",
+        "description": "Q_air = mdot_air*cp*dT_coil",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          749.7299999954521
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e32) affine: coeff=749.73 offset=0",
+        "upr_description": "Q_air = mdot_air*cp*dT_coil",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "TRO1",
+        "from_element_id": "e25",
+        "to_element_id": "e1",
+        "operator": "affine",
+        "expression": "e1 = 1*e25 + 0.00181818*e3 + 0.00181818*e4 + 0.00181818*e10 + -0.00181818*e6 + -0.00727641*e26 + 4.00203",
+        "description": "T_room = T_supply + (Q_occ+Q_solar+Q_env-Q_air)/K_zone",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.0000000000410914
+        ],
+        "affine_offset": 4.00202727872232,
+        "upr_sigma": "sigma(e25) affine: coeff=1 offset=4.00203",
+        "upr_description": "T_room = T_supply + (Q_occ+Q_solar+Q_env-Q_air)/K_zone",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "ISO 13790",
+          "location": null,
+          "note": "paywalled standard"
+        }
+      },
+      {
+        "id": "TRO2",
+        "from_element_id": "e3",
+        "to_element_id": "e1",
+        "operator": "affine",
+        "expression": "e1 = 1*e25 + 0.00181818*e3 + 0.00181818*e4 + 0.00181818*e10 + -0.00181818*e6 + -0.00727641*e26 + 4.00203",
+        "description": "T_room = T_supply + (Q_occ+Q_solar+Q_env-Q_air)/K_zone",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.0018181818177254172
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e3) affine: coeff=0.00181818 offset=0",
+        "upr_description": "T_room = T_supply + (Q_occ+Q_solar+Q_env-Q_air)/K_zone",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "ISO 13790",
+          "location": null,
+          "note": "paywalled standard"
+        }
+      },
+      {
+        "id": "TRO3",
+        "from_element_id": "e4",
+        "to_element_id": "e1",
+        "operator": "affine",
+        "expression": "e1 = 1*e25 + 0.00181818*e3 + 0.00181818*e4 + 0.00181818*e10 + -0.00181818*e6 + -0.00727641*e26 + 4.00203",
+        "description": "T_room = T_supply + (Q_occ+Q_solar+Q_env-Q_air)/K_zone",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.00181818181843596
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e4) affine: coeff=0.00181818 offset=0",
+        "upr_description": "T_room = T_supply + (Q_occ+Q_solar+Q_env-Q_air)/K_zone",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "ISO 13790",
+          "location": null,
+          "note": "paywalled standard"
+        }
+      },
+      {
+        "id": "TRO4",
+        "from_element_id": "e10",
+        "to_element_id": "e1",
+        "operator": "affine",
+        "expression": "e1 = 1*e25 + 0.00181818*e3 + 0.00181818*e4 + 0.00181818*e10 + -0.00181818*e6 + -0.00727641*e26 + 4.00203",
+        "description": "T_room = T_supply + (Q_occ+Q_solar+Q_env-Q_air)/K_zone",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.0018181818171344555
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e10) affine: coeff=0.00181818 offset=0",
+        "upr_description": "T_room = T_supply + (Q_occ+Q_solar+Q_env-Q_air)/K_zone",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "ISO 13790",
+          "location": null,
+          "note": "paywalled standard"
+        }
+      },
+      {
+        "id": "TRO5",
+        "from_element_id": "e6",
+        "to_element_id": "e1",
+        "operator": "affine",
+        "expression": "e1 = 1*e25 + 0.00181818*e3 + 0.00181818*e4 + 0.00181818*e10 + -0.00181818*e6 + -0.00727641*e26 + 4.00203",
+        "description": "T_room = T_supply + (Q_occ+Q_solar+Q_env-Q_air)/K_zone",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -0.001818181818435723
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e6) affine: coeff=-0.00181818 offset=0",
+        "upr_description": "T_room = T_supply + (Q_occ+Q_solar+Q_env-Q_air)/K_zone",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "ISO 13790",
+          "location": null,
+          "note": "paywalled standard"
+        }
+      },
+      {
+        "id": "TRO6",
+        "from_element_id": "e26",
+        "to_element_id": "e1",
+        "operator": "affine",
+        "expression": "e1 = 1*e25 + 0.00181818*e3 + 0.00181818*e4 + 0.00181818*e10 + -0.00181818*e6 + -0.00727641*e26 + 4.00203",
+        "description": "T_room = T_supply + (Q_occ+Q_solar+Q_env-Q_air)/K_zone",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -0.007276413230334295
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e26) affine: coeff=-0.00727641 offset=0",
+        "upr_description": "T_room = T_supply + (Q_occ+Q_solar+Q_env-Q_air)/K_zone",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "ISO 13790",
+          "location": null,
+          "note": "paywalled standard"
+        }
+      },
+      {
+        "id": "QDY1",
+        "from_element_id": "e49",
+        "to_element_id": "e50",
+        "operator": "affine",
+        "expression": "e50 = 1500*e49 + -1125",
+        "description": "q_dyn = 0.5*rho*v_flow^2",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1500.0000000024252
+        ],
+        "affine_offset": -1125.000000003638,
+        "upr_sigma": "sigma(e49) affine: coeff=1500 offset=-1125",
+        "upr_description": "q_dyn = 0.5*rho*v_flow^2",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DPP1",
+        "from_element_id": "e45",
+        "to_element_id": "e51",
+        "operator": "affine",
+        "expression": "e51 = 1.50075e+06*e45 + 450*e46 + -600300*e47 + 26.68*e50 + -30015",
+        "description": "dP_pipe = f*(L/D)*q_dyn",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1500749.9999774154
+        ],
+        "affine_offset": -30014.99999982422,
+        "upr_sigma": "sigma(e45) affine: coeff=1.50075e+06 offset=-30015",
+        "upr_description": "dP_pipe = f*(L/D)*q_dyn",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DPP2",
+        "from_element_id": "e46",
+        "to_element_id": "e51",
+        "operator": "affine",
+        "expression": "e51 = 1.50075e+06*e45 + 450*e46 + -600300*e47 + 26.68*e50 + -30015",
+        "description": "dP_pipe = f*(L/D)*q_dyn",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          450.00000000413655
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e46) affine: coeff=450 offset=0",
+        "upr_description": "dP_pipe = f*(L/D)*q_dyn",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DPP3",
+        "from_element_id": "e47",
+        "to_element_id": "e51",
+        "operator": "affine",
+        "expression": "e51 = 1.50075e+06*e45 + 450*e46 + -600300*e47 + 26.68*e50 + -30015",
+        "description": "dP_pipe = f*(L/D)*q_dyn",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -600300.0000055181
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e47) affine: coeff=-600300 offset=0",
+        "upr_description": "dP_pipe = f*(L/D)*q_dyn",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DPP4",
+        "from_element_id": "e50",
+        "to_element_id": "e51",
+        "operator": "affine",
+        "expression": "e51 = 1.50075e+06*e45 + 450*e46 + -600300*e47 + 26.68*e50 + -30015",
+        "description": "dP_pipe = f*(L/D)*q_dyn",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          26.68000000024525
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e50) affine: coeff=26.68 offset=0",
+        "upr_description": "dP_pipe = f*(L/D)*q_dyn",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DPF1",
+        "from_element_id": "e48",
+        "to_element_id": "e52",
+        "operator": "affine",
+        "expression": "e52 = 1125*e48 + 13.3*e50 + -14962.5",
+        "description": "dP_fit = sum_K*q_dyn",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1125.0000000274626
+        ],
+        "affine_offset": -14962.50000073051,
+        "upr_sigma": "sigma(e48) affine: coeff=1125 offset=-14962.5",
+        "upr_description": "dP_fit = sum_K*q_dyn",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DPF2",
+        "from_element_id": "e50",
+        "to_element_id": "e52",
+        "operator": "affine",
+        "expression": "e52 = 1125*e48 + 13.3*e50 + -14962.5",
+        "description": "dP_fit = sum_K*q_dyn",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          13.30000000032467
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e50) affine: coeff=13.3 offset=0",
+        "upr_description": "dP_fit = sum_K*q_dyn",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DPT1",
+        "from_element_id": "e51",
+        "to_element_id": "e12",
+        "operator": "affine",
+        "expression": "e12 = 1*e51 + 1*e52 + 5.72531e-06",
+        "description": "delta_P = dP_pipe + dP_fit",
+        "upr_type": "structural",
+        "affine_coeff": [
+          0.9999999998879868
+        ],
+        "affine_offset": 5.725305527448654e-06,
+        "upr_sigma": "sigma(e51) affine: coeff=1 offset=5.72531e-06",
+        "upr_description": "delta_P = dP_pipe + dP_fit",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DPT2",
+        "from_element_id": "e52",
+        "to_element_id": "e12",
+        "operator": "affine",
+        "expression": "e12 = 1*e51 + 1*e52 + 5.72531e-06",
+        "description": "delta_P = dP_pipe + dP_fit",
+        "upr_type": "structural",
+        "affine_coeff": [
+          0.9999999998420565
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e52) affine: coeff=1 offset=0",
+        "upr_description": "delta_P = dP_pipe + dP_fit",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "QPW1",
+        "from_element_id": "e53",
+        "to_element_id": "e55",
+        "operator": "affine",
+        "expression": "e55 = 0.15472*e53 + 6.18879",
+        "description": "Q_pow23 = HRR_fire^(2/3)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.15471962777624526
+        ],
+        "affine_offset": 6.188785112351493,
+        "upr_sigma": "sigma(e53) affine: coeff=0.15472 offset=6.18879",
+        "upr_description": "Q_pow23 = HRR_fire^(2/3)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "QFI1",
+        "from_element_id": "e55",
+        "to_element_id": "e13",
+        "operator": "affine",
+        "expression": "e13 = 2.70822*e55 + -27.9344*e54 + 83.8031",
+        "description": "Q_fire = 16.9*Q_pow23/H^(5/3) (ceiling-jet correlation)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          2.708224192690613
+        ],
+        "affine_offset": 83.80308783383884,
+        "upr_sigma": "sigma(e55) affine: coeff=2.70822 offset=83.8031",
+        "upr_description": "Q_fire = 16.9*Q_pow23/H^(5/3) (ceiling-jet correlation)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "v2 named a source that does not state this relation; citation removed"
+        }
+      },
+      {
+        "id": "QFI2",
+        "from_element_id": "e54",
+        "to_element_id": "e13",
+        "operator": "affine",
+        "expression": "e13 = 2.70822*e55 + -27.9344*e54 + 83.8031",
+        "description": "Q_fire = 16.9*Q_pow23/H^(5/3) (ceiling-jet correlation)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -27.93436260854302
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e54) affine: coeff=-27.9344 offset=0",
+        "upr_description": "Q_fire = 16.9*Q_pow23/H^(5/3) (ceiling-jet correlation)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "v2 named a source that does not state this relation; citation removed"
+        }
+      },
+      {
+        "id": "TNE1",
+        "from_element_id": "e56",
+        "to_element_id": "e60",
+        "operator": "affine",
+        "expression": "e60 = 30*e56 + 4*e57 + -120",
+        "description": "t_net = n_hops*t_hop",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          30.000000000640625
+        ],
+        "affine_offset": -119.99999999801958,
+        "upr_sigma": "sigma(e56) affine: coeff=30 offset=-120",
+        "upr_description": "t_net = n_hops*t_hop",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "TNE2",
+        "from_element_id": "e57",
+        "to_element_id": "e60",
+        "operator": "affine",
+        "expression": "e60 = 30*e56 + 4*e57 + -120",
+        "description": "t_net = n_hops*t_hop",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          3.9999999998485696
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e57) affine: coeff=4 offset=0",
+        "upr_description": "t_net = n_hops*t_hop",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "TBM1",
+        "from_element_id": "e60",
+        "to_element_id": "e14",
+        "operator": "affine",
+        "expression": "e14 = 1*e60 + 1*e58 + 1*e59 + 1.84627e-08",
+        "description": "t_bms = t_net + t_proc + t_act",
+        "upr_type": "structural",
+        "affine_coeff": [
+          0.9999999998437186
+        ],
+        "affine_offset": 1.8462742445990443e-08,
+        "upr_sigma": "sigma(e60) affine: coeff=1 offset=1.84627e-08",
+        "upr_description": "t_bms = t_net + t_proc + t_act",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "TBM2",
+        "from_element_id": "e58",
+        "to_element_id": "e14",
+        "operator": "affine",
+        "expression": "e14 = 1*e60 + 1*e58 + 1*e59 + 1.84627e-08",
+        "description": "t_bms = t_net + t_proc + t_act",
+        "upr_type": "structural",
+        "affine_coeff": [
+          0.9999999997489796
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e58) affine: coeff=1 offset=0",
+        "upr_description": "t_bms = t_net + t_proc + t_act",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "TBM3",
+        "from_element_id": "e59",
+        "to_element_id": "e14",
+        "operator": "affine",
+        "expression": "e14 = 1*e60 + 1*e58 + 1*e59 + 1.84627e-08",
+        "description": "t_bms = t_net + t_proc + t_act",
+        "upr_type": "structural",
+        "affine_coeff": [
+          1.0000000003174137
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e59) affine: coeff=1 offset=0",
+        "upr_description": "t_bms = t_net + t_proc + t_act",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "CR1",
+        "from_element_id": "e1",
+        "to_element_id": "f15",
+        "operator": "<=",
+        "expression": "T_room <= T_max",
+        "description": "comfort",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: T_room <= T_max",
+        "upr_description": "comfort",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 22.0,
+          "margin": 4.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "rule edge; provenance of its threshold T_max"
+        }
+      },
+      {
+        "id": "CR2",
+        "from_element_id": "e2",
+        "to_element_id": "f16",
+        "operator": "<=",
+        "expression": "C_CO2 <= C_max",
+        "description": "air quality",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: C_CO2 <= C_max",
+        "upr_description": "air quality",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 600.0,
+          "margin": 400.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "ASHRAE 62.1",
+          "location": null,
+          "note": "rule edge; provenance of its threshold C_max; paywalled standard"
+        }
+      },
+      {
+        "id": "CR3",
+        "from_element_id": "e5",
+        "to_element_id": "f17",
+        "operator": ">=",
+        "expression": "COP_chiller >= COP_min",
+        "description": "efficiency",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: COP_chiller >= COP_min",
+        "upr_description": "efficiency",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 3.5,
+          "margin": 1.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "rule edge; provenance of its threshold COP_min"
+        }
+      },
+      {
+        "id": "CR4",
+        "from_element_id": "e8",
+        "to_element_id": "f18",
+        "operator": "<=",
+        "expression": "U_facade <= U_max",
+        "description": "envelope code",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: U_facade <= U_max",
+        "upr_description": "envelope code",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 0.35,
+          "margin": 0.15,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "EN ISO 6946",
+          "location": null,
+          "note": "rule edge; provenance of its threshold U_max; paywalled standard"
+        }
+      },
+      {
+        "id": "CR5",
+        "from_element_id": "e12",
+        "to_element_id": "f19",
+        "operator": "<=",
+        "expression": "delta_P <= delta_P_max",
+        "description": "pump limit",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: delta_P <= delta_P_max",
+        "upr_description": "pump limit",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 45000.0,
+          "margin": 15000.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "rule edge; provenance of its threshold delta_P_max"
+        }
+      },
+      {
+        "id": "CR6",
+        "from_element_id": "e13",
+        "to_element_id": "f20",
+        "operator": ">=",
+        "expression": "Q_fire >= Q_fire_min",
+        "description": "detection",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: Q_fire >= Q_fire_min",
+        "upr_description": "detection",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 50.0,
+          "margin": 20.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "rule edge; provenance of its threshold Q_fire_min"
+        }
+      },
+      {
+        "id": "CR7",
+        "from_element_id": "e14",
+        "to_element_id": "f21",
+        "operator": "<=",
+        "expression": "t_bms <= t_max",
+        "description": "control latency",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: t_bms <= t_max",
+        "upr_description": "control latency",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 300.0,
+          "margin": 300.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "rule edge; provenance of its threshold t_max"
+        }
+      }
+    ],
+    "provenance": {
+      "created_by": "corpus propagation-depth rebuild (MMSCORE phase2-gate)",
+      "date": "2026-08-19",
+      "references": [
+        "https://github.com/NREL/BuildingsBench",
+        "https://episcope.eu/building-typology/webtool/",
+        "ASHRAE 62.1 CO2 mass balance; Persily 2017",
+        "EN ISO 6946 / ISO 13790"
+      ],
+      "purpose": "Affine-only rebuild: restore building-physics chains for every certified comfort/safety quantity; every propagating relation carries affine_coeff/affine_offset (operating-point linearization); no A!=[] root in this domain."
+    }
+  }
+]

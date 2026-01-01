@@ -1,0 +1,134 @@
+[
+ {
+  "scenario_id": "P02_source_Ab_rows",
+  "name": "P02_source_Ab_rows",
+  "description": "Root s declares G=[2,0.8] with xi1+xi2=0: its set is 10 +- 1.2, not 10 +- 2.8. e's own band also carries an A row.",
+  "models": [
+   {
+    "id": "M",
+    "name": "M",
+    "elements": [
+     {
+      "id": "e_s",
+      "name": "s",
+      "symbol": "s",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10,
+        "G": [
+         2,
+         0.8
+        ],
+        "A": [
+         [
+          1,
+          1
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_t",
+      "name": "t",
+      "symbol": "t",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0,
+        "G": [
+         1
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_e",
+      "name": "e",
+      "symbol": "e",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0,
+        "G": [
+         3,
+         1
+        ],
+        "A": [
+         [
+          1,
+          1
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "A1",
+    "from_element_id": "e_s",
+    "to_element_id": "e_e",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "e = 3*s + t - 30",
+    "affine_coeff": [
+     3
+    ],
+    "affine_offset": -30,
+    "description": "Phase-2 fixture"
+   },
+   {
+    "id": "A2",
+    "from_element_id": "e_t",
+    "to_element_id": "e_e",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "e = 3*s + t - 30",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-2 fixture"
+   }
+  ]
+ }
+]

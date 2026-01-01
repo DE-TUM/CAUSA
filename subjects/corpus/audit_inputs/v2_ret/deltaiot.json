@@ -1,0 +1,369 @@
+{
+ "provenance": "# provenance analysis=db8f72f57ce2 core=n/a declared=n/a python=3.14.3 at=2026-10-03T14:58:22 generator=audit/tools/v2_to_audit.py from=data/CPS-MMS-dataset/ev_powertrain_mms.json;data/CPS-MMS-dataset/railway_etcs_braking_mms.json;data/CPS-MMS-dataset/icu_hemodynamics_mms.json;data/CPS-MMS-dataset/cubesat_power_budget_mms.json;data/CPS-MMS-dataset/office_thermal_balance_mms.json;data/CPS-MMS-dataset/robot_welding_cell_mms.json;data/CPS-MMS-dataset/wind_turbine_fatigue_mms.json;data/CPS-MMS-dataset/grid_frequency_response_mms.json;data/CPS-MMS-dataset/water_dosing_thermal_mms.json;data/DeltaIOT-data/deltaiot_mms.json;data/CPS-MMS-dataset/brake_caliper_clearance_mms.json",
+ "id": "v2_ret_deltaiot",
+ "source_file": "data/DeltaIOT-data/deltaiot_mms.json",
+ "elements": [
+  {
+   "name": "h",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "I_m12_m3",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m3_gw",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m4_gw",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m8_gw",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m9_gw",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m2_m4",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m5_m9",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m6_m4",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m7_m2",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m7_m3",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m12_m7",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m12_m3",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m10_m6",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m10_m5",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m11_m7",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m14_m12",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m15_m12",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m13_m11",
+   "band": true,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "INT_SNR_m3_gw",
+   "kind": "physical",
+   "target": "SNR_m3_gw",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m4_gw",
+   "kind": "physical",
+   "target": "SNR_m4_gw",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m8_gw",
+   "kind": "physical",
+   "target": "SNR_m8_gw",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m9_gw",
+   "kind": "physical",
+   "target": "SNR_m9_gw",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m2_m4",
+   "kind": "physical",
+   "target": "SNR_m2_m4",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m5_m9",
+   "kind": "physical",
+   "target": "SNR_m5_m9",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m6_m4",
+   "kind": "physical",
+   "target": "SNR_m6_m4",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m7_m2",
+   "kind": "physical",
+   "target": "SNR_m7_m2",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m7_m3",
+   "kind": "physical",
+   "target": "SNR_m7_m3",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m12_m7",
+   "kind": "physical",
+   "target": "SNR_m12_m7",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m10_m6",
+   "kind": "physical",
+   "target": "SNR_m10_m6",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m10_m5",
+   "kind": "physical",
+   "target": "SNR_m10_m5",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m11_m7",
+   "kind": "physical",
+   "target": "SNR_m11_m7",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m14_m12",
+   "kind": "physical",
+   "target": "SNR_m14_m12",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m15_m12",
+   "kind": "physical",
+   "target": "SNR_m15_m12",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m13_m11",
+   "kind": "physical",
+   "target": "SNR_m13_m11",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "M12M3_P+M12M3_H",
+   "kind": "physical",
+   "target": "SNR_m12_m3",
+   "inputs": [
+    "I_m12_m3",
+    "h"
+   ],
+   "form": "nonlinear",
+   "expr": "SNR_m12_m3 = -4.0157894737 - max(I_m12_m3, h)"
+  }
+ ],
+ "rules": [
+  {
+   "id": "R-IOT-1",
+   "element": "SNR_m4_gw",
+   "phi": {
+    "op": "mag",
+    "k": "ret",
+    "eps": 0.3
+   }
+  },
+  {
+   "id": "R-IOT-2",
+   "element": "SNR_m4_gw",
+   "phi": {
+    "op": "and",
+    "args": [
+     {
+      "op": "mag",
+      "k": "ret",
+      "eps": 1.0
+     },
+     {
+      "op": "nondeg",
+      "k": "ret"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R-IOT-3",
+   "element": "SNR_m4_gw",
+   "phi": {
+    "op": "src",
+    "eps": [
+     {
+      "source": "SNR_m13_m11",
+      "eps": 0.2
+     },
+     {
+      "source": "SNR_m3_gw",
+      "eps": 0.5
+     }
+    ]
+   }
+  }
+ ]
+}

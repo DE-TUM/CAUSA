@@ -1,0 +1,5 @@
+2026-10-07 09:23:30 pid 1609 waiter start; yield='' grace=1800s allow_other_matlab=1
+2026-10-07 09:23:31 pid 1609 lock acquired
+2026-10-07 09:23:31 pid 1609 MMSCORE_IFS_CORE=<HOME>/AppData/Local/Temp/claude/ANON-WORK-MATLAB-source-workspace-MMSCORE/fbfe383e-6234-4e91-b9bc-d8043cb3f143/scratchpad/core_84262bf
+2026-10-07 19:28:42 pid 1609 matlab exited
+2026-10-07 19:28:42 pid 1609 lock released (content verified ours)

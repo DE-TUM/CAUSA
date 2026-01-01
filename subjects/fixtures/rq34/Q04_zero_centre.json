@@ -1,0 +1,184 @@
+[
+ {
+  "scenario_id": "Q04_zero_centre",
+  "name": "Q04_zero_centre",
+  "description": "Phase-3 RQ3 fixture",
+  "models": [
+   {
+    "id": "M1",
+    "name": "M1",
+    "elements": [
+     {
+      "id": "e_a",
+      "name": "a",
+      "symbol": "a",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-3 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10,
+        "G": [
+         1
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "M2",
+    "name": "M2",
+    "elements": [
+     {
+      "id": "e_b",
+      "name": "b",
+      "symbol": "b",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-3 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0,
+        "G": [
+         0.5
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_d",
+      "name": "d",
+      "symbol": "d",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-3 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 5,
+        "G": [
+         1.5
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "M3",
+    "name": "M3",
+    "elements": [
+     {
+      "id": "e_e",
+      "name": "e",
+      "symbol": "e",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-3 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0,
+        "G": [
+         100
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "E1",
+    "from_element_id": "e_a",
+    "to_element_id": "e_e",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "e = 2a + b + d",
+    "affine_coeff": [
+     2
+    ],
+    "affine_offset": 0,
+    "description": "Phase-3 fixture"
+   },
+   {
+    "id": "E2",
+    "from_element_id": "e_b",
+    "to_element_id": "e_e",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "e = 2a + b + d",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-3 fixture"
+   },
+   {
+    "id": "E3",
+    "from_element_id": "e_d",
+    "to_element_id": "e_e",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "e = 2a + b + d",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-3 fixture"
+   }
+  ]
+ }
+]

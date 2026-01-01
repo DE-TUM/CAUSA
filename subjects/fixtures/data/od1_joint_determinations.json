@@ -1,0 +1,163 @@
+[
+ {
+  "scenario_id": "fixture_od1_joint_determinations",
+  "name": "fixture_od1_joint_determinations",
+  "description": "OD1 fixture (b): e determined by two equations imposed jointly: x + y = x - y forces y = 0, so D_e = [-1, 1] (not [-2, 2]).",
+  "models": [
+   {
+    "id": "M",
+    "name": "M",
+    "elements": [
+     {
+      "id": "e1",
+      "name": "x",
+      "symbol": "x",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "hand-written fixture",
+       "min": -1.0,
+       "max": 1.0,
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e2",
+      "name": "y",
+      "symbol": "y",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "hand-written fixture",
+       "min": -1.0,
+       "max": 1.0,
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e3",
+      "name": "e",
+      "symbol": "e",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "hand-written fixture",
+       "min": -5.0,
+       "max": 5.0,
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         5.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "P1",
+    "from_element_id": "e1",
+    "to_element_id": "e3",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "e = x + y",
+    "affine_coeff": [
+     1.0
+    ],
+    "affine_offset": 0.0,
+    "description": "fixture"
+   },
+   {
+    "id": "P2",
+    "from_element_id": "e2",
+    "to_element_id": "e3",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "e = x + y",
+    "affine_coeff": [
+     1.0
+    ],
+    "affine_offset": 0.0,
+    "description": "fixture"
+   },
+   {
+    "id": "Q1",
+    "from_element_id": "e1",
+    "to_element_id": "e3",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "e = x - y",
+    "affine_coeff": [
+     1.0
+    ],
+    "affine_offset": 0.0,
+    "description": "fixture"
+   },
+   {
+    "id": "Q2",
+    "from_element_id": "e2",
+    "to_element_id": "e3",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "e = x - y",
+    "affine_coeff": [
+     -1.0
+    ],
+    "affine_offset": 0.0,
+    "description": "fixture"
+   }
+  ],
+  "correlations": []
+ }
+]

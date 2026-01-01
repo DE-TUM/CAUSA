@@ -1,0 +1,199 @@
+{
+ "id": "mut_v2_arr_M2_aadl_latency_cs_integration_i__L_etef0",
+ "source_file": "subjects/aadl/latency_cs/latency_cs_mms.json",
+ "elements": [
+  {
+   "name": "Lp_s1_sensor_source",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_p_processing_path0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_a_actuating_sink",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_etef0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_etef0_max",
+   "band": false,
+   "value": 30.0
+  },
+  {
+   "name": "Lp_s2_sensor_source",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_p_processing_path1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_etef1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_etef1_max",
+   "band": false,
+   "value": 30.0
+  }
+ ],
+ "relations": [
+  {
+   "id": "B_etef0",
+   "kind": "rule_edge",
+   "bounded": "L_etef0",
+   "bound": "L_etef0_max",
+   "operator": "<="
+  },
+  {
+   "id": "B_etef1",
+   "kind": "rule_edge",
+   "bounded": "L_etef1",
+   "bound": "L_etef1_max",
+   "operator": "<="
+  },
+  {
+   "id": "R_etef0_1+R_etef0_2+R_etef0_3",
+   "kind": "physical",
+   "target": "L_etef0",
+   "inputs": [
+    "Lp_a_actuating_sink",
+    "Lp_p_processing_path0",
+    "Lp_s1_sensor_source"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_etef1_1+R_etef1_2+R_etef1_3",
+   "kind": "physical",
+   "target": "L_etef1",
+   "inputs": [
+    "Lp_a_actuating_sink",
+    "Lp_p_processing_path1",
+    "Lp_s2_sensor_source"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  }
+ ],
+ "rules": [
+  {
+   "id": "aadl_latency_cs_integration_i/etef0/mag",
+   "element": "L_etef0",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 5.0
+   }
+  },
+  {
+   "id": "aadl_latency_cs_integration_i/etef1/mag",
+   "element": "L_etef1",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 5.0
+   }
+  },
+  {
+   "id": "MUT-M2-1",
+   "element": "L_etef0",
+   "phi": {
+    "op": "nondeg",
+    "k": "arr"
+   }
+  },
+  {
+   "id": "MUT-M2-2",
+   "element": "L_etef0",
+   "phi": {
+    "op": "src",
+    "eps": [
+     {
+      "source": "Lp_a_actuating_sink",
+      "eps": 0
+     },
+     {
+      "source": "Lp_p_processing_path0",
+      "eps": 0
+     },
+     {
+      "source": "Lp_s1_sensor_source",
+      "eps": 0
+     }
+    ]
+   }
+  }
+ ],
+ "mutation": {
+  "op": "M2",
+  "class": "contradiction",
+  "reading": "arr",
+  "domain": "aadl_latency_cs_integration_i",
+  "site_element": "L_etef0",
+  "base": "L_etef0",
+  "target_rule": null,
+  "injected": [
+   "MUT-M2-1",
+   "MUT-M2-2"
+  ],
+  "control": false,
+  "steps_closure": 3,
+  "steps_full": 8,
+  "subject": "latency_cs",
+  "variant": "A"
+ },
+ "expected": {
+  "rules": {
+   "aadl_latency_cs_integration_i/etef0/mag": {
+    "status": "defined",
+    "decision": "in_contradictory_group_not_in_mus"
+   },
+   "aadl_latency_cs_integration_i/etef1/mag": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "MUT-M2-1": {
+    "status": "defined",
+    "decision": "contradiction"
+   },
+   "MUT-M2-2": {
+    "status": "defined",
+    "decision": "contradiction"
+   }
+  },
+  "mutant_group": {
+   "base": "L_etef0",
+   "mus": [
+    [
+     "MUT-M2-1",
+     "MUT-M2-2"
+    ]
+   ],
+   "equivalence_classes_with_injected": []
+  },
+  "other_groups": "no MUS and no equivalence class (as at baseline)"
+ }
+}

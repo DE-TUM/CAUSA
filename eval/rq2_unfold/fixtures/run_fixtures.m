@@ -1,0 +1,19 @@
+function run_fixtures(outDir)
+%RUN_FIXTURES  Phase 2, V1: mmscore.state on P01-P11 (+P11b) and the reference
+%   fixtures. Writes <outDir>/fixtures_state.csv and JSON-lines exports.
+    here = fileparts(mfilename('fullpath'));
+    if nargin < 1, outDir = fullfile(causa_root(), 'results', 'rq2_unfold', 'rerun', 'fixtures'); end
+    if ~isfolder(outDir), mkdir(outDir); end
+    root = causa_root();
+    files = [dir(fullfile(root, 'subjects', 'fixtures', 'rq2', 'P*.json'))];
+    extra = {fullfile(root, 'subjects', 'fixtures', 'data', 'lp_joint_tiny.json'), ...
+             fullfile(root, 'subjects', 'fixtures', 'data', 'lp_tiny_contribution.json'), ...
+             fullfile(root, 'subjects', 'fixtures', 'data', 'od1_intermediate_narrow_band.json'), ...
+             fullfile(root, 'subjects', 'fixtures', 'data', 'od1_joint_determinations.json'), ...
+             fullfile(root, 'subjects', 'fixtures', 'data', 'od1_source_Ab_through_relation.json'), ...
+             fullfile(root, 'subjects', 'fixtures', 'data', 'two_model_shared_factor.json'), ...
+             fullfile(root, 'subjects', 'fixtures', 'data', 'corr_transitive_chain.json'), ...   % negative: loader refusal (OQ-2)
+             fullfile(root, 'subjects', 'cocome', 'cocome_mms.json')};
+    paths = [fullfile({files.folder}, {files.name}), extra];
+    run_list(outDir, 'fixtures', paths);
+end

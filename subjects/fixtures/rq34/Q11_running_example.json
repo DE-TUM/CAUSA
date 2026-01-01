@@ -1,0 +1,250 @@
+[
+ {
+  "scenario_id": "Q11_running_example",
+  "name": "Q11_running_example",
+  "description": "Phase-3 RQ3 fixture",
+  "models": [
+   {
+    "id": "M1",
+    "name": "M1",
+    "elements": [
+     {
+      "id": "e_q",
+      "name": "q",
+      "symbol": "q",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-3 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 20,
+        "G": [
+         4
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_u",
+      "name": "u",
+      "symbol": "u",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-3 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 6,
+        "G": [
+         0.75
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_n",
+      "name": "n",
+      "symbol": "n",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-3 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 6,
+        "G": [
+         0.5
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "M2",
+    "name": "M2",
+    "elements": [
+     {
+      "id": "e_delta",
+      "name": "delta",
+      "symbol": "delta",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-3 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0,
+        "G": [
+         100
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "M3",
+    "name": "M3",
+    "elements": [
+     {
+      "id": "e_T",
+      "name": "T",
+      "symbol": "T",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-3 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0,
+        "G": [
+         100
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "D1",
+    "from_element_id": "e_q",
+    "to_element_id": "e_delta",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "delta = 0.5*q",
+    "affine_coeff": [
+     0.5
+    ],
+    "affine_offset": 0,
+    "description": "Phase-3 fixture"
+   },
+   {
+    "id": "E1",
+    "from_element_id": "e_n",
+    "to_element_id": "e_T",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "T = n + 2u + q + delta",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-3 fixture"
+   },
+   {
+    "id": "E2",
+    "from_element_id": "e_u",
+    "to_element_id": "e_T",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "T = n + 2u + q + delta",
+    "affine_coeff": [
+     2
+    ],
+    "affine_offset": 0,
+    "description": "Phase-3 fixture"
+   },
+   {
+    "id": "E3",
+    "from_element_id": "e_q",
+    "to_element_id": "e_T",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "T = n + 2u + q + delta",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-3 fixture"
+   },
+   {
+    "id": "E4",
+    "from_element_id": "e_delta",
+    "to_element_id": "e_T",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "T = n + 2u + q + delta",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-3 fixture"
+   }
+  ],
+  "correlations": [
+   {
+    "id": "C1",
+    "sources": [
+     "q",
+     "n"
+    ],
+    "rho": 1,
+    "sign": -1
+   }
+  ]
+ }
+]

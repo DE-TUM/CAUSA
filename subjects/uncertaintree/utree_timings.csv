@@ -1,0 +1,16 @@
+scenario,seconds,part,r_e
+brakeDiscDiameterSingleUncertaintyTest,0.7208,overlap,0
+brakeDiscDiameterSingleUncertaintyVsumStateExplorationTest,0.2893,overlap,0
+brakeDiscDiameterTwoUncertaintiesVsumStateExplorationTest,0.3927,overlap,0
+brakeDiscTwoUncertaintiesTest,0.3375,overlap,0
+caliperBridgeBlockContCoordinateUncertaintyWithDiameterUIAndBooleanTest,0.6998,overlap,0
+caliperBridgeBlockCoordinateUncertaintyWithDiameterUIVsumStExpTest,0.6002,overlap,0
+caliperBridgeBlockGroupedCoordinateUncertaintyVsumStateExplorationTest,0.3507,overlap,0
+cps1DiameterUncertaintyTest,1.0972,overlap,3
+cps2DiscreteUncertaintiesNoInteractionTest,0.4213,overlap,3
+cps3ContUncertaintyInteractingWithSeveralObjectsUncertaintyTest,0.3665,overlap,0
+cps4DiscreteAndContinousUncertaintyTest,0.6230,overlap,8
+cps5ExistenceUncertaintyTest,0.3793,overlap,3
+cps6ContinuousUncertaintyTest,0.5628,overlap,3
+cps7StringUncertaintyTest,0.9894,overlap,1.75
+cps8CombinedUncertaintyExplorationTest,0.9057,overlap,1.75

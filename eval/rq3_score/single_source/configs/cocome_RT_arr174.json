@@ -1,0 +1,7 @@
+{
+ "tasks": "eval/common/harness/tasks_original/cocome_RT_arr174.json",
+ "tag": "cocome_RT_arr174",
+ "out": "results/rq3_score/rerun/single_source/cocome_RT_arr174",
+ "remainderMode": "fixed",
+ "note": "The CoCoME arriving bound mag_arr(1.74 ms) on RT (rule R-COCOME-RT, subjects/cocome/audit/cocome_arr.json), added 2026-10-24 so the RQ3 single-source arm covers it; same harness and remainder mode as cocome_RT.json (the 13.2 ms limit)."
+}

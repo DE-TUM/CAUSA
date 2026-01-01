@@ -1,0 +1,436 @@
+{
+ "id": "mut_v2_arr_M5_aadl_esweek_ex3_integration_distributed__L_etef0",
+ "source_file": "subjects/aadl/esweek_ex3/esweek_ex3_mms.json",
+ "elements": [
+  {
+   "name": "Lp_sensor0_f0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Ls_filtering_thr_raw_value0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_cooler_f0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_etef0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_etef0_max",
+   "band": false,
+   "value": 10000.0
+  },
+  {
+   "name": "Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb",
+   "band": false,
+   "value": 0.0
+  },
+  {
+   "name": "Lp_heater_f0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_etef1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_etef1_max",
+   "band": false,
+   "value": 10000.0
+  },
+  {
+   "name": "Lp_sensor1_f0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Ls_filtering_thr_raw_value1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75",
+   "band": false,
+   "value": 0.0
+  },
+  {
+   "name": "L_etef2",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_etef2_max",
+   "band": false,
+   "value": 10000.0
+  },
+  {
+   "name": "Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b",
+   "band": false,
+   "value": 0.0
+  },
+  {
+   "name": "Lbq_eth0_filtering_thr_corrected_value_ac_thr_co_97396d",
+   "band": false,
+   "value": 0.0
+  },
+  {
+   "name": "Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45",
+   "band": false,
+   "value": 0.0
+  },
+  {
+   "name": "L_etef3",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_etef3_max",
+   "band": false,
+   "value": 10000.0
+  },
+  {
+   "name": "TTf_discrete_sensor0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "TTb_discrete_sensor0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "TTf_eth0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "TTb_eth0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "TTf_discrete_cooler",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "TTf_discrete_heater",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "TTf_discrete_sensor1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "TTb_discrete_sensor1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_filtering_thr_f0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Ls_ac_thr_corrected_value",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_ac_thr_f0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_ac_thr_f1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_filtering_thr_f1",
+   "band": true,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "B_etef0",
+   "kind": "rule_edge",
+   "bounded": "L_etef0",
+   "bound": "L_etef0_max",
+   "operator": "<="
+  },
+  {
+   "id": "B_etef1",
+   "kind": "rule_edge",
+   "bounded": "L_etef1",
+   "bound": "L_etef1_max",
+   "operator": "<="
+  },
+  {
+   "id": "B_etef2",
+   "kind": "rule_edge",
+   "bounded": "L_etef2",
+   "bound": "L_etef2_max",
+   "operator": "<="
+  },
+  {
+   "id": "B_etef3",
+   "kind": "rule_edge",
+   "bounded": "L_etef3",
+   "bound": "L_etef3_max",
+   "operator": "<="
+  },
+  {
+   "id": "R_etef0_1+R_etef0_2+R_etef0_3+R_etef0_4+R_etef0_5+R_etef0_6+R_etef0_7+R_etef0_8+R_etef0_9+R_etef0_10+R_etef0_11",
+   "kind": "physical",
+   "target": "L_etef0",
+   "inputs": [
+    "Lp_ac_thr_f0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f0",
+    "Lp_sensor0_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value0",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor0",
+    "TTf_eth0",
+    "TTb_discrete_sensor0",
+    "TTb_eth0"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    4.0,
+    4.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_etef1_1+R_etef1_2+R_etef1_3+R_etef1_4+R_etef1_5+R_etef1_6+R_etef1_7+R_etef1_8+R_etef1_9+R_etef1_10+R_etef1_11+R_etef1_12",
+   "kind": "physical",
+   "target": "L_etef1",
+   "inputs": [
+    "Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb",
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f0",
+    "Lp_heater_f0",
+    "Lp_sensor0_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value0",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor0",
+    "TTf_eth0",
+    "TTb_discrete_sensor0",
+    "TTb_eth0"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    4.0,
+    4.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_etef2_1+R_etef2_2+R_etef2_3+R_etef2_4+R_etef2_5+R_etef2_6+R_etef2_7+R_etef2_8+R_etef2_9+R_etef2_10+R_etef2_11+R_etef2_12",
+   "kind": "physical",
+   "target": "L_etef2",
+   "inputs": [
+    "Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75",
+    "Lp_ac_thr_f0",
+    "Lp_cooler_f0",
+    "Lp_filtering_thr_f1",
+    "Lp_sensor1_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value1",
+    "TTf_discrete_cooler",
+    "TTf_discrete_sensor1",
+    "TTf_eth0",
+    "TTb_discrete_sensor1",
+    "TTb_eth0"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    4.0,
+    4.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_etef3_1+R_etef3_2+R_etef3_3+R_etef3_4+R_etef3_5+R_etef3_6+R_etef3_7+R_etef3_8+R_etef3_9+R_etef3_10+R_etef3_11+R_etef3_12+R_etef3_13+R_etef3_14",
+   "kind": "physical",
+   "target": "L_etef3",
+   "inputs": [
+    "Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45",
+    "Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b",
+    "Lbq_eth0_filtering_thr_corrected_value_ac_thr_co_97396d",
+    "Lp_ac_thr_f1",
+    "Lp_filtering_thr_f1",
+    "Lp_heater_f0",
+    "Lp_sensor1_f0",
+    "Ls_ac_thr_corrected_value",
+    "Ls_filtering_thr_raw_value1",
+    "TTf_discrete_heater",
+    "TTf_discrete_sensor1",
+    "TTf_eth0",
+    "TTb_discrete_sensor1",
+    "TTb_eth0"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    4.0,
+    4.0
+   ],
+   "offset": 0
+  }
+ ],
+ "rules": [
+  {
+   "id": "aadl_esweek_ex3_integration_distributed/etef0/mag",
+   "element": "L_etef0",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 2500.0
+   }
+  },
+  {
+   "id": "aadl_esweek_ex3_integration_distributed/etef1/mag",
+   "element": "L_etef1",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 2500.0
+   }
+  },
+  {
+   "id": "aadl_esweek_ex3_integration_distributed/etef2/mag",
+   "element": "L_etef2",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 2500.0
+   }
+  },
+  {
+   "id": "aadl_esweek_ex3_integration_distributed/etef3/mag",
+   "element": "L_etef3",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 2500.0
+   }
+  },
+  {
+   "id": "MUT-M5",
+   "element": "L_etef0",
+   "phi": {
+    "op": "src",
+    "eps": [
+     {
+      "source": "Lp_ac_thr_f1",
+      "eps": 0
+     }
+    ]
+   }
+  }
+ ],
+ "mutation": {
+  "op": "M5",
+  "class": "vacuous",
+  "reading": "arr",
+  "domain": "aadl_esweek_ex3_integration_distributed",
+  "site_element": "L_etef0",
+  "base": "L_etef0",
+  "target_rule": null,
+  "injected": [
+   "MUT-M5"
+  ],
+  "control": false,
+  "steps_closure": 11,
+  "steps_full": 53,
+  "subject": "esweek_ex3",
+  "variant": "A"
+ },
+ "expected": {
+  "rules": {
+   "aadl_esweek_ex3_integration_distributed/etef0/mag": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "aadl_esweek_ex3_integration_distributed/etef1/mag": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "aadl_esweek_ex3_integration_distributed/etef2/mag": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "aadl_esweek_ex3_integration_distributed/etef3/mag": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "MUT-M5": {
+    "status": "defined",
+    "decision": "vacuous"
+   }
+  },
+  "mutant_group": {
+   "base": "L_etef0",
+   "mus": [],
+   "equivalence_classes_with_injected": []
+  },
+  "other_groups": "no MUS and no equivalence class (as at baseline)"
+ }
+}

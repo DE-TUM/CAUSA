@@ -1,0 +1,11 @@
+[
+ {
+  "id": "v2/railway/R-RAIL-1",
+  "file": "data/CPS-MMS-dataset/railway_etcs_braking_mms.json",
+  "sid": "rail_mms_01_etcs_signalling_traction",
+  "element": "d_safe",
+  "kind": "mag",
+  "eps": 200,
+  "rule_element": "d_brake_max"
+ }
+]

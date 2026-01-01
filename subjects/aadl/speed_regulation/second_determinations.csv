@@ -1,0 +1,77 @@
+scenario,element,instance,flow_spec,property,lo,hi,file,line,role
+aadl_speed_regulation_integration_generic,proc:warning_alert:f0,warning_alert,f0,Compute_Execution_Time,20.0,50.0,speed-regulation/model/devices.aadl,262,designated
+aadl_speed_regulation_integration_generic,proc:warning_alert:f0,warning_alert,f0,Deadline,400.0,400.0,speed-regulation/model/devices.aadl,261,designated
+aadl_speed_regulation_integration_generic,proc:warning_alert:f0,warning_alert,f0,Compute_Execution_Time,20.0,50.0,speed-regulation/model/devices.aadl,262,designated
+aadl_speed_regulation_integration_generic,proc:warning_alert:f0,warning_alert,f0,Deadline,400.0,400.0,speed-regulation/model/devices.aadl,261,designated
+aadl_speed_regulation_integration_generic,proc:warning_alert:f0,warning_alert,f0,Compute_Execution_Time,20.0,50.0,speed-regulation/model/devices.aadl,262,designated
+aadl_speed_regulation_integration_generic,proc:warning_alert:f0,warning_alert,f0,Deadline,400.0,400.0,speed-regulation/model/devices.aadl,261,designated
+aadl_speed_regulation_integration_generic,proc:warning_alert:f0,warning_alert,f0,Compute_Execution_Time,20.0,50.0,speed-regulation/model/devices.aadl,262,designated
+aadl_speed_regulation_integration_generic,proc:warning_alert:f0,warning_alert,f0,Deadline,400.0,400.0,speed-regulation/model/devices.aadl,261,designated
+aadl_speed_regulation_integration_generic,proc:warning_alert:f0,warning_alert,f0,Compute_Execution_Time,20.0,50.0,speed-regulation/model/devices.aadl,262,designated
+aadl_speed_regulation_integration_generic,proc:warning_alert:f0,warning_alert,f0,Deadline,400.0,400.0,speed-regulation/model/devices.aadl,261,designated
+aadl_speed_regulation_integration_implementation1,tt:can,can,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,101,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation1,proc:warning_alert:f0,warning_alert,f0,Compute_Execution_Time,20.0,50.0,speed-regulation/model/devices.aadl,262,designated
+aadl_speed_regulation_integration_implementation1,proc:warning_alert:f0,warning_alert,f0,Deadline,400.0,400.0,speed-regulation/model/devices.aadl,261,designated
+aadl_speed_regulation_integration_implementation1,tt:can,can,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,101,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation1,tt:can,can,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,101,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation1,tt:can,can,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,101,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation1,tt:can,can,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,101,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation1,tt:can,can,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,101,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation1,tt:can,can,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,101,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation1,tt:can,can,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,101,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation1,tt:can,can,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,101,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation1,tt:can,can,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,101,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation1,tt:can,can,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,101,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation1,tt:can,can,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,101,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation1,tt:can,can,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,101,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation1,tt:can,can,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,101,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation1,tt:can,can,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,101,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation1,tt:can,can,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,101,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation1,tt:can,can,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,101,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation1,tt:can,can,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,101,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation1,tt:can,can,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,101,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation1,tt:can,can,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,101,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation1,proc:warning_alert:f0,warning_alert,f0,Compute_Execution_Time,20.0,50.0,speed-regulation/model/devices.aadl,262,designated
+aadl_speed_regulation_integration_implementation1,proc:warning_alert:f0,warning_alert,f0,Deadline,400.0,400.0,speed-regulation/model/devices.aadl,261,designated
+aadl_speed_regulation_integration_implementation1,tt:can,can,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,101,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation1,proc:warning_alert:f0,warning_alert,f0,Compute_Execution_Time,20.0,50.0,speed-regulation/model/devices.aadl,262,designated
+aadl_speed_regulation_integration_implementation1,proc:warning_alert:f0,warning_alert,f0,Deadline,400.0,400.0,speed-regulation/model/devices.aadl,261,designated
+aadl_speed_regulation_integration_implementation1,tt:can,can,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,101,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation1,proc:warning_alert:f0,warning_alert,f0,Compute_Execution_Time,20.0,50.0,speed-regulation/model/devices.aadl,262,designated
+aadl_speed_regulation_integration_implementation1,proc:warning_alert:f0,warning_alert,f0,Deadline,400.0,400.0,speed-regulation/model/devices.aadl,261,designated
+aadl_speed_regulation_integration_implementation1,tt:can,can,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,101,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation1,proc:warning_alert:f0,warning_alert,f0,Compute_Execution_Time,20.0,50.0,speed-regulation/model/devices.aadl,262,designated
+aadl_speed_regulation_integration_implementation1,proc:warning_alert:f0,warning_alert,f0,Deadline,400.0,400.0,speed-regulation/model/devices.aadl,261,designated
+aadl_speed_regulation_integration_implementation2,tt:bus1,bus1,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,109,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation2,proc:warning_alert:f0,warning_alert,f0,Compute_Execution_Time,20.0,50.0,speed-regulation/model/devices.aadl,262,designated
+aadl_speed_regulation_integration_implementation2,proc:warning_alert:f0,warning_alert,f0,Deadline,400.0,400.0,speed-regulation/model/devices.aadl,261,designated
+aadl_speed_regulation_integration_implementation2,tt:bus1,bus1,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,109,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation2,tt:bus1,bus1,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,109,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation2,tt:bus1,bus1,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,109,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation2,tt:bus1,bus1,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,109,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation2,tt:bus1,bus1,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,109,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation2,tt:bus1,bus1,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,109,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation2,tt:bus1,bus1,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,109,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation2,tt:bus1,bus1,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,109,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation2,tt:bus1,bus1,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,109,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation2,tt:bus1,bus1,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,109,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation2,tt:bus2,bus2,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,109,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation2,tt:bus2,bus2,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,109,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation2,tt:bus2,bus2,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,109,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation2,tt:bus2,bus2,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,109,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation2,tt:bus2,bus2,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,109,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation2,tt:bus2,bus2,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,109,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation2,tt:bus2,bus2,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,109,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation2,tt:bus2,bus2,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,109,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation2,tt:bus1,bus1,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,109,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation2,proc:warning_alert:f0,warning_alert,f0,Compute_Execution_Time,20.0,50.0,speed-regulation/model/devices.aadl,262,designated
+aadl_speed_regulation_integration_implementation2,proc:warning_alert:f0,warning_alert,f0,Deadline,400.0,400.0,speed-regulation/model/devices.aadl,261,designated
+aadl_speed_regulation_integration_implementation2,tt:bus1,bus1,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,109,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation2,proc:warning_alert:f0,warning_alert,f0,Compute_Execution_Time,20.0,50.0,speed-regulation/model/devices.aadl,262,designated
+aadl_speed_regulation_integration_implementation2,proc:warning_alert:f0,warning_alert,f0,Deadline,400.0,400.0,speed-regulation/model/devices.aadl,261,designated
+aadl_speed_regulation_integration_implementation2,tt:bus1,bus1,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,109,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation2,proc:warning_alert:f0,warning_alert,f0,Compute_Execution_Time,20.0,50.0,speed-regulation/model/devices.aadl,262,designated
+aadl_speed_regulation_integration_implementation2,proc:warning_alert:f0,warning_alert,f0,Deadline,400.0,400.0,speed-regulation/model/devices.aadl,261,designated
+aadl_speed_regulation_integration_implementation2,tt:bus1,bus1,,Latency (bus/protocol),1.0,1.0,speed-regulation/model/platform.aadl,109,second determination (Transmission_Time used)
+aadl_speed_regulation_integration_implementation2,proc:warning_alert:f0,warning_alert,f0,Compute_Execution_Time,20.0,50.0,speed-regulation/model/devices.aadl,262,designated
+aadl_speed_regulation_integration_implementation2,proc:warning_alert:f0,warning_alert,f0,Deadline,400.0,400.0,speed-regulation/model/devices.aadl,261,designated

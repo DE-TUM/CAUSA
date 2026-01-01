@@ -1,0 +1,156 @@
+{
+ "id": "mut_v2_arr_M4_aadl_patterns_sense_actuate_example_i__aadl_patterns_sense_actuate_example_i/f0/mag",
+ "source_file": "subjects/aadl/patterns/patterns_mms.json",
+ "elements": [
+  {
+   "name": "Lbq_eth0_sensor_sensing_val_processing_sensing_value_c0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lbq_eth0_processing_command_value_actuate_command_val_c1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f0_max",
+   "band": false,
+   "value": 50.0
+  },
+  {
+   "name": "Lp_sensor_f0",
+   "band": false,
+   "value": 0.0
+  },
+  {
+   "name": "TTf_eth0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "TTb_eth0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_actuate_f0",
+   "band": false,
+   "value": 0.0
+  },
+  {
+   "name": "Lp_processing_f0",
+   "band": false,
+   "value": 0.0
+  }
+ ],
+ "relations": [
+  {
+   "id": "B_f0",
+   "kind": "rule_edge",
+   "bounded": "L_f0",
+   "bound": "L_f0_max",
+   "operator": "<="
+  },
+  {
+   "id": "R_f0_1+R_f0_2+R_f0_3+R_f0_4+R_f0_5+R_f0_6+R_f0_7",
+   "kind": "physical",
+   "target": "L_f0",
+   "inputs": [
+    "Lbq_eth0_processing_command_value_actuate_command_val_c1",
+    "Lbq_eth0_sensor_sensing_val_processing_sensing_value_c0",
+    "Lp_actuate_f0",
+    "Lp_processing_f0",
+    "Lp_sensor_f0",
+    "TTf_eth0",
+    "TTb_eth0"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    2.0,
+    2.0
+   ],
+   "offset": 0
+  }
+ ],
+ "rules": [
+  {
+   "id": "aadl_patterns_sense_actuate_example_i/f0/mag",
+   "element": "L_f0",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 15.0
+   }
+  },
+  {
+   "id": "MUT-M4",
+   "element": "L_f0",
+   "phi": {
+    "op": "src",
+    "eps": [
+     {
+      "source": "Lbq_eth0_processing_command_value_actuate_command_val_c1",
+      "eps": 3.75
+     },
+     {
+      "source": "Lbq_eth0_sensor_sensing_val_processing_sensing_value_c0",
+      "eps": 3.75
+     },
+     {
+      "source": "TTb_eth0",
+      "eps": 3.75
+     },
+     {
+      "source": "TTf_eth0",
+      "eps": 3.75
+     }
+    ]
+   }
+  }
+ ],
+ "mutation": {
+  "op": "M4",
+  "class": "redundancy",
+  "reading": "arr",
+  "domain": "aadl_patterns_sense_actuate_example_i",
+  "site_element": "L_f0",
+  "base": "L_f0",
+  "target_rule": "aadl_patterns_sense_actuate_example_i/f0/mag",
+  "injected": [
+   "MUT-M4"
+  ],
+  "control": false,
+  "steps_closure": 7,
+  "steps_full": 8,
+  "subject": "patterns",
+  "variant": "A"
+ },
+ "expected": {
+  "rules": {
+   "aadl_patterns_sense_actuate_example_i/f0/mag": {
+    "status": "defined",
+    "decision": "redundant"
+   },
+   "MUT-M4": {
+    "status": "defined",
+    "decision": "irredundant"
+   }
+  },
+  "mutant_group": {
+   "base": "L_f0",
+   "mus": [],
+   "equivalence_classes_with_injected": []
+  },
+  "other_groups": "no MUS and no equivalence class (as at baseline)"
+ }
+}

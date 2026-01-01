@@ -1,0 +1,9 @@
+# A11 landscape at e01481aac5fd; records at tag icsa2027-eval:
+#   results_v21/a5/ut/ut_ov_info.jsonl  provenance analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-06T12:56:01
+#   results_v21/a5/ut/ut_ov_runs.jsonl  provenance analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-06T12:56:04
+#   results_v21/a5/ut/ut_ov_plan.json  analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T12:56:24 generator=eval_fix/phase3_build/p3_plan.py from=ut_ov_info.jsonl
+rule,eps,k_caliper_exact,k_disc_exact,k_caliper,k_disc
+UT-OV-1,2,0,2/3,0.0,0.6666666666666666
+UT-OV-1,2,2/5,0,0.4,0.0
+UT-OV-2,4,1/5,1,0.2,1.0
+UT-OV-2,4,4/5,0,0.8,0.0

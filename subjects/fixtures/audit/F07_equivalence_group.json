@@ -1,0 +1,168 @@
+{
+  "id": "F07_equivalence_group",
+  "covers": [
+    "equivalence group"
+  ],
+  "elements": [
+    {
+      "name": "s1",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "s2",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "x",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "x_lim",
+      "band": false,
+      "value": 100.0
+    }
+  ],
+  "relations": [
+    {
+      "id": "R1",
+      "kind": "physical",
+      "target": "x",
+      "inputs": [
+        "s1",
+        "s2"
+      ],
+      "form": "affine",
+      "coeffs": [
+        1,
+        1
+      ],
+      "offset": 0
+    },
+    {
+      "id": "L_x",
+      "kind": "rule_edge",
+      "bounded": "x",
+      "bound": "x_lim",
+      "operator": "<="
+    }
+  ],
+  "rules": [
+    {
+      "id": "q1",
+      "element": "x",
+      "phi": {
+        "op": "mag",
+        "k": "arr",
+        "eps": 1
+      }
+    },
+    {
+      "id": "q2",
+      "element": "x",
+      "phi": {
+        "op": "and",
+        "args": [
+          {
+            "op": "mag",
+            "k": "arr",
+            "eps": 1
+          },
+          {
+            "op": "mag",
+            "k": "ret",
+            "eps": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "element": "x",
+      "phi": {
+        "op": "or",
+        "args": [
+          {
+            "op": "mag",
+            "k": "arr",
+            "eps": 1
+          },
+          {
+            "op": "mag",
+            "k": "arr",
+            "eps": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "q4",
+      "element": "x",
+      "phi": {
+        "op": "nondeg",
+        "k": "arr"
+      }
+    }
+  ],
+  "expected": {
+    "rules": {
+      "q1": {
+        "status": "defined",
+        "group": [
+          "x"
+        ],
+        "redundancy": "redundant",
+        "conditional": true
+      },
+      "q2": {
+        "status": "defined",
+        "group": [
+          "x"
+        ],
+        "redundancy": "redundant",
+        "conditional": true
+      },
+      "q3": {
+        "status": "defined",
+        "group": [
+          "x"
+        ],
+        "redundancy": "redundant",
+        "conditional": true
+      },
+      "q4": {
+        "status": "defined",
+        "group": [
+          "x"
+        ],
+        "redundancy": "irredundant",
+        "conditional": false
+      }
+    },
+    "groups": [
+      {
+        "base_elements": [
+          "x"
+        ],
+        "rules": [
+          "q1",
+          "q2",
+          "q3",
+          "q4"
+        ],
+        "contradiction": false,
+        "mus": [],
+        "equivalence_classes": [
+          [
+            "q1",
+            "q2",
+            "q3"
+          ]
+        ]
+      }
+    ]
+  },
+  "derivation": "Sat at r=0.5, rho=0, a(s1)=0.5. q1 is r<=1. q2 is r<=1 AND rho<=1, and rho<=r<=1 makes the second conjunct follow from the first, so q2 is equivalent to r<=1. q3 is r<=1 OR r<=0.5, which is r<=1. So q1, q2 and q3 are pairwise equivalent under the facts: one class, and each is redundant because another member is present. None is vacuous: facts allow r=2. q4 irredundant: q1..q3 AND r<=0 is sat at r=0. q4 is in no class. [OQ-12 amendment 2026-10-01: retained readings need a declared value limit; limit added here so the tested facts are unchanged.] [P-A1 conditional_on_definedness: class {q1, q2, q3} has q2 (mag_ret conjunct), so every member is flagged; q4 is irredundant.]"
+}

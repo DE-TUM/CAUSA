@@ -1,0 +1,4 @@
+eq8        total 92.1575 (x1.0000 of Eq. 8)  more than Eq. 8 in 0 of 142 groups, max ratio 1, fails in 0
+greedy     total 92.061 (x0.9990 of Eq. 8)  more than Eq. 8 in 0 of 142 groups, max ratio 1, fails in 0
+tight      total 92.2149 (x1.0006 of Eq. 8)  more than Eq. 8 in 2 of 142 groups, max ratio 1.067, fails in 0
+exhaustive total 143 (x1.5517 of Eq. 8)  more than Eq. 8 in 142 of 142 groups, max ratio 16.51, fails in 0

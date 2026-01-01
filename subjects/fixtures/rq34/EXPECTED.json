@@ -1,0 +1,812 @@
+{
+ "Q01_basic": {
+  "element": "e",
+  "eps": 3,
+  "r_e": 4.0,
+  "R_e": [
+   "a",
+   "b",
+   "d"
+  ],
+  "path": [
+   "a",
+   "b",
+   "d"
+  ],
+  "rel_band": {
+   "a": 0.1,
+   "b": 0.5,
+   "d": 0.3
+  },
+  "a_e": {
+   "a": 2.0,
+   "b": 0.5,
+   "d": 1.5
+  },
+  "arm1": {
+   "causa": {
+    "choice": [
+     "a"
+    ],
+    "r": 2.0,
+    "resolved": 1
+   },
+   "largest_band": {
+    "choice": [
+     "b"
+    ],
+    "r": 3.5,
+    "resolved": 0
+   },
+   "affine": {
+    "choice": [
+     "a"
+    ],
+    "r": 2.0,
+    "resolved": 1
+   },
+   "causa_secondary": {
+    "k": 0.5,
+    "r": 3.0,
+    "resolved": 1
+   }
+  },
+  "arm2": {
+   "causa_joint": {
+    "k": {
+     "a": 0.5,
+     "b": 1,
+     "d": 1
+    },
+    "rhat": 3.0,
+    "r": 3.0,
+    "resolved": 1,
+    "cut": 0.5,
+    "revised": 1,
+    "models": 1
+   },
+   "coef_joint": {
+    "k": {
+     "a": 0.5,
+     "b": 1,
+     "d": 1
+    },
+    "r": 3.0,
+    "resolved": 1,
+    "cut": 0.5,
+    "revised": 1,
+    "models": 1
+   },
+   "tighten_all": {
+    "f": 0.75,
+    "r": 3.0,
+    "resolved": 1,
+    "cut": 0.75,
+    "revised": 3,
+    "models": 2
+   },
+   "exhaustive": {
+    "size": 1,
+    "subsets": [
+     [
+      "a"
+     ],
+     [
+      "d"
+     ]
+    ],
+    "props": 4
+   },
+   "greedy_lb": {
+    "order": [
+     "b",
+     "d",
+     "a"
+    ],
+    "removed": [
+     "b"
+    ],
+    "last": "d",
+    "k_last": 0.6666666666666666,
+    "cut": 1.3333333333333333,
+    "revised": 2,
+    "models": 1,
+    "resolved": 1
+   },
+   "greedy_contrib": {
+    "order": [
+     "a",
+     "d",
+     "b"
+    ],
+    "removed": [],
+    "last": "a",
+    "k_last": 0.5,
+    "cut": 0.5,
+    "revised": 1,
+    "resolved": 1
+   }
+  },
+  "derivation": "Box. r = 2k_a + 0.5k_b + 1.5k_d. Removal: a -> 2.0, b -> 3.5, d -> 2.5. Max sum k s.t. r <= 3: the excess 1 is cheapest on a (2 per unit cut): k_a = 0.5. Tighten-all 4f <= 3: f = 0.75 (dyadic, bisection hits it). Greedy: b (0.5) removed -> 3.5; d last: 2 + 1.5k_d <= 3, k_d = 2/3."
+ },
+ "Q02_coupling_reversal": {
+  "element": "e",
+  "eps": 0.4,
+  "r_e": 0.5,
+  "R_e": [
+   "s1",
+   "s2",
+   "t"
+  ],
+  "path": [
+   "s1",
+   "s2",
+   "t"
+  ],
+  "rel_band": {
+   "s1": 0.1,
+   "s2": 0.1,
+   "t": 0.5
+  },
+  "a_e": {
+   "s1": 1.0,
+   "s2": 1.0,
+   "t": 0.5
+  },
+  "arm1": {
+   "causa": {
+    "choice": [
+     "s1",
+     "s2"
+    ],
+    "r": 1.5,
+    "resolved": 0,
+    "tie": "expected over {s1,s2}: r 1.5, resolved 0"
+   },
+   "largest_band": {
+    "choice": [
+     "t"
+    ],
+    "r": 0.0,
+    "resolved": 1
+   },
+   "affine": {
+    "choice": [
+     "s1",
+     "s2"
+    ],
+    "r": 1.5,
+    "resolved": 0
+   },
+   "causa_secondary": {
+    "k": null,
+    "note": "none: |k1 - 1| + 0.5 >= 0.5 > 0.4 for either tied s*"
+   }
+  },
+  "arm2": {
+   "causa_joint": {
+    "k": {
+     "s1": 1,
+     "s2": 1,
+     "t": 0.8
+    },
+    "rhat": 0.4,
+    "r": 0.4,
+    "resolved": 1,
+    "cut": 0.2,
+    "revised": 1,
+    "models": 1
+   },
+   "coef_joint": {
+    "k": {
+     "s1": 0,
+     "s2": 0,
+     "t": 0.8
+    },
+    "r": 0.4,
+    "resolved": 1,
+    "cut": 2.2,
+    "revised": 3,
+    "models": 2
+   },
+   "tighten_all": {
+    "f": 0.8,
+    "r": 0.4,
+    "resolved": 1,
+    "cut": 0.6,
+    "revised": 3,
+    "models": 2
+   },
+   "exhaustive": {
+    "size": 1,
+    "subsets": [
+     [
+      "t"
+     ]
+    ],
+    "props": 4
+   },
+   "greedy_lb": {
+    "order": [
+     "t",
+     "s1",
+     "s2"
+    ],
+    "removed": [],
+    "last": "t",
+    "k_last": 0.8,
+    "cut": 0.2,
+    "revised": 1,
+    "models": 1,
+    "resolved": 1
+   },
+   "greedy_contrib": {
+    "order": [
+     "s1",
+     "s2",
+     "t"
+    ],
+    "removed": [
+     "s1",
+     "s2"
+    ],
+    "last": "t",
+    "k_last": 0.8,
+    "cut": 2.2,
+    "revised": 3,
+    "resolved": 1
+   }
+  },
+  "derivation": "rho 1, sign -1: s1 = a1, s2 = a2, a1 + a2 = 0, so e = t and r_e = 0.5 > 0.4. a_e(s1) = a_e(s2) = 1 (masked over Xi) > a_e(t) = 0.5, but removing s1 (or s2) breaks the cancellation: r = 1 + 0.5 = 1.5. r_hat(k) = |k1 - k2| + 0.5k_t: CAUSA-joint k = (1, 1, 0.8). Coefficient-joint ignores the row: k1 + k2 + 0.5k_t <= 0.4 forces k1 = k2 = 0, k_t = 0.8. Tighten-all: r(f) = 0.5f, f = 0.8. Greedy: t first, removing it meets the bound; t is the last, bisected to 0.8."
+ },
+ "Q03_coupling_only_source": {
+  "element": "e",
+  "eps": 1.5,
+  "r_e": 2.0,
+  "R_e": [
+   "s1",
+   "s2",
+   "s3"
+  ],
+  "path": [
+   "s1",
+   "s2"
+  ],
+  "coupling_only": [
+   "s3"
+  ],
+  "rel_band": {
+   "s1": 0.3333333333333333,
+   "s2": 0.25,
+   "s3": 0.2
+  },
+  "a_e": {
+   "s1": 1.0,
+   "s2": 1.0,
+   "s3": 0.0
+  },
+  "arm1": {
+   "causa": {
+    "choice": [
+     "s1",
+     "s2"
+    ],
+    "r": 1.0,
+    "resolved": 1,
+    "tie": "expected: r 1.0, resolved 1"
+   },
+   "largest_band": {
+    "choice": [
+     "s1"
+    ],
+    "r": 1.0,
+    "resolved": 1
+   },
+   "affine": {
+    "choice": [
+     "s1",
+     "s2"
+    ],
+    "r": 1.0,
+    "resolved": 1
+   },
+   "causa_secondary": {
+    "k": 0.5,
+    "r": 1.5,
+    "resolved": 1
+   }
+  },
+  "arm2": {
+   "causa_joint": {
+    "sum_k": 2.5,
+    "k_s3": 1,
+    "rhat": 1.5,
+    "r": 1.5,
+    "resolved": 1,
+    "cut": 0.5
+   },
+   "coef_joint": {
+    "sum_k": 2.5,
+    "k_s3": 1,
+    "r": 1.5,
+    "resolved": 1,
+    "cut": 0.5
+   },
+   "tighten_all": {
+    "f": 0.75,
+    "r": 1.5,
+    "resolved": 1,
+    "cut": 0.75,
+    "revised": 3,
+    "models": 2,
+    "note": "s3 scaled without effect"
+   },
+   "exhaustive": {
+    "size": 1,
+    "subsets": [
+     [
+      "s1"
+     ],
+     [
+      "s2"
+     ]
+    ],
+    "props": 4
+   },
+   "greedy_lb": {
+    "order": [
+     "s1",
+     "s2",
+     "s3"
+    ],
+    "removed": [],
+    "last": "s1",
+    "k_last": 0.5,
+    "cut": 0.5,
+    "revised": 1,
+    "models": 1,
+    "resolved": 1
+   }
+  },
+  "derivation": "s2 = 0.5p2 + 0.5b2, s3 = 0.5p3 + 0.5b3, row b2 - b3 = 0. e = s1 + s2 has g = (1 [p1], 0.5 [p2], 0.5 [b2]) and the row brings b3 (s3's column) into Xi_e: R_e = {s1, s2, s3}, path {s1, s2}. r_e = 2 (b2 = b3 is free). k_s3 cannot change r_e. CAUSA-joint: k1 + k2 <= 1.5, k3 = 1 (it maximises the sum). The split of k1 and k2 is degenerate; only the sum is asserted. Tighten-all on R_e: 2f <= 1.5, f = 0.75, cut 0.75 (0.5 on the path set)."
+ },
+ "Q04_zero_centre": {
+  "element": "e",
+  "eps": 3,
+  "r_e": 4.0,
+  "R_e": [
+   "a",
+   "b",
+   "d"
+  ],
+  "arm1": {
+   "largest_band": {
+    "status": "inapplicable_zero_centre",
+    "zero_centre": [
+     "b"
+    ]
+   },
+   "largest_band_evaldefs": {
+    "choice": [
+     "b"
+    ],
+    "flag": "rel_undefined_centre_zero",
+    "r": 3.5,
+    "resolved": 0
+   },
+   "causa": {
+    "choice": [
+     "a"
+    ],
+    "r": 2.0,
+    "resolved": 1
+   }
+  },
+  "arm2": {
+   "greedy_lb": {
+    "status": "inapplicable_zero_centre"
+   },
+   "causa_joint": {
+    "k": {
+     "a": 0.5,
+     "b": 1,
+     "d": 1
+    },
+    "r": 3.0,
+    "resolved": 1
+   }
+  },
+  "derivation": "Q01 with c_b = 0. User text: inapplicable, counted. EVAL_DEFINITIONS 1: b ranked by its absolute half-width 0.5 (flagged) above d (0.3) and a (0.1), so b is removed: 3.5. Other strategies as Q01."
+ },
+ "Q05_nonlinear_readback": {
+  "element": "e",
+  "eps": 1.5,
+  "r_e": 2.75000000000875,
+  "R_e": [
+   "u",
+   "v"
+  ],
+  "a_lambda": 0.25000000000875,
+  "rel_band": {
+   "u": 0.25,
+   "v": 0.16666666666666666
+  },
+  "a_e": {
+   "u": 1.5,
+   "v": 1.0
+  },
+  "arm1": {
+   "causa": {
+    "choice": [
+     "u"
+    ],
+    "r": 1.0,
+    "resolved": 1,
+    "note": "+ inflation ~6e-12"
+   },
+   "largest_band": {
+    "choice": [
+     "u"
+    ],
+    "r": 1.0,
+    "resolved": 1
+   },
+   "affine": {
+    "choice": [
+     "u"
+    ],
+    "r": 1.0,
+    "resolved": 1
+   },
+   "causa_secondary": {
+    "status": "undecided_architecture",
+    "note": "A4d (2026-10-03, pre-registered before the code): the secondary scales u, a source on the path through the nonlinear relation e = u*v, and the element holds a remainder (a_e(lambda) = 0.25); Proposition 1 condition (ii) (SEMANTICS.md section 13, paper Sec. 4.5) fails, so the secondary is undecided for the architecture"
+   },
+   "causa_secondary_preA4d": {
+    "k": 0.16666666666083332,
+    "r": 1.2916666666666667,
+    "resolved": 1
+   }
+  },
+  "arm2": {
+   "causa_joint": {
+    "status": "undecided_architecture",
+    "note": "A4c (2026-10-03, pre-registered before the code): e = u*v is a nonlinear relation on the path of the revised source u; Proposition 1 condition (ii) fails, so Eq. (counterfactual) is not exact (renewed analysis gives r' = 1.2917 vs r_hat = 1.5) and the revision is undecided for the architecture (paper Sec. 4.5)"
+   },
+   "coef_joint": {
+    "status": "undecided_architecture",
+    "note": "A4c (2026-10-03, pre-registered before the code): e = u*v is a nonlinear relation on the path of the revised source u; Proposition 1 condition (ii) fails, so Eq. (counterfactual) is not exact (renewed analysis gives r' = 1.2917 vs r_hat = 1.5) and the revision is undecided for the architecture (paper Sec. 4.5)"
+   },
+   "tighten_all": {
+    "f": 0.5677643628300219,
+    "resolved": 1,
+    "note": "0.25f^2 + 2.5f = 1.5 (inflation shifts it ~1e-12)"
+   },
+   "exhaustive": {
+    "size": 1,
+    "subsets": [
+     [
+      "u"
+     ]
+    ],
+    "props": 3,
+    "note": "removing v gives 1.5 + 7.5e-12 (inflation, M = 6 + 1.5): not resolved"
+   },
+   "greedy_lb": {
+    "order": [
+     "u",
+     "v"
+    ],
+    "removed": [],
+    "last": "u",
+    "k_last": 0.2857142857142857,
+    "resolved": 1,
+    "note": "1.75k_u + 1.0 <= 1.5 (rem 0.25k_u), minus the inflation"
+   },
+   "causa_joint_preA4c": {
+    "k": {
+     "u": 0.16666666666083332,
+     "v": 1
+    },
+    "rhat": 1.5,
+    "r": 1.2916666666666667,
+    "resolved": 1,
+    "readback": "reported r must equal a second re-propagation (bitwise) and differ from rhat(k*) = 1.5 by ~0.2083"
+   },
+   "coef_joint_preA4c": {
+    "k": {
+     "u": 0.16666666666083332,
+     "v": 1
+    },
+    "r": 1.2916666666666667,
+    "resolved": 1
+   }
+  },
+  "derivation": "e = uv at (2, 3): g_u = 3*0.5 = 1.5, g_v = 2*0.5 = 1.0, remainder (du)(dv) in +-0.25, inflation 8.75e-12 (M = 6 + 1.5 + 1 + 0.25). r_hat holds the remainder: 1.5k_u + k_v + 0.25 <= 1.5 gives k_v = 1, k_u = 1/6. Re-propagated at k*: g_u = 0.25, g_v = 1, remainder (0.5/6)(0.5) = 0.041667, r' = 1.291667 != r_hat(k*) = 1.5. A strategy that read r_hat back would report 1.5."
+ },
+ "Q08_exhaustive_cap": {
+  "element": "e",
+  "eps": 5.5,
+  "r_e": 12.0,
+  "arm1": {
+   "causa": {
+    "r": 11.0,
+    "resolved": 0,
+    "tie": "all 12 tie"
+   },
+   "largest_band": {
+    "choice": [
+     "s01"
+    ],
+    "r": 11.0,
+    "resolved": 0
+   }
+  },
+  "arm2": {
+   "causa_joint": {
+    "sum_k": 5.5,
+    "r": 5.5,
+    "resolved": 1,
+    "cut": 6.5,
+    "note": "vertex: cardinality as returned"
+   },
+   "tighten_all": {
+    "f": 0.4583333333333333,
+    "resolved": 1,
+    "cut": 6.5
+   },
+   "exhaustive": {
+    "size": 7,
+    "n_subsets": 792,
+    "props": 3302,
+    "note": "sizes 1..7 searched: 1 + 12 + 66 + 220 + 495 + 792 + 924 + 792 = 3302; every 7-subset meets (5 left -> 5 <= 5.5), so all C(12,7) = 792 are hits"
+   },
+   "greedy_lb": {
+    "removed": [
+     "s01",
+     "s02",
+     "s03",
+     "s04",
+     "s05",
+     "s06"
+    ],
+    "last": "s07",
+    "k_last": 0.5,
+    "cut": 6.5,
+    "revised": 7,
+    "resolved": 1
+   }
+  },
+  "derivation": "12 independent unit sources, eps 5.5: at least 7 must go (5 left -> 5 <= 5.5; 6 left -> 6). Sizes 0..4 cost 1+12+66+220+495 = 794 propagations; size 5 adds 792 -> 1586 > 1024: skipped. Greedy by name (all relative bands 1): s01..s06 removed (r 6), s07 last at 0.5."
+ },
+ "Q06_cocome": {
+  "element": "RT",
+  "limit_hi": 13.2,
+  "source": "data/CoCoME-data/cocome_mms.json",
+  "arm2": {
+   "causa_joint": {
+    "status": "undecided_architecture",
+    "note": "level (i) unrealizable: min upsilon_RT = 14.3689 > 13.2 under held remainders"
+   },
+   "coef_joint": {
+    "status": "undecided_architecture",
+    "note": "L1 bound >= the held one: also no witness"
+   },
+   "tighten_all": {
+    "f": 0.317362380392296,
+    "note": "COCOME_COUNTERFACTUALS.md run 8 (export 834161b)"
+   }
+  },
+  "arm1": {
+   "note": "no single removal meets the limit (cocome_counterfactual run 6 table)"
+  },
+  "derivation": "From the unrealizability report and COCOME_COUNTERFACTUALS.md; the exhaustive and greedy outcomes are measured, not hand-derived (no expectation is stated for them)."
+ },
+ "Q09_unrepresentable_k": {
+  "element": "e",
+  "eps": 3,
+  "r_e": 4.0,
+  "R_e": [
+   "a",
+   "b"
+  ],
+  "arm2": {
+   "coef_joint": {
+    "status_only": "ok",
+    "k_a_exact": 0.6666666666656667,
+    "rounding": "down: largest double <= 2/3 - 1e-12",
+    "resolved": 1
+   },
+   "causa_joint": {
+    "sum_k": 1.6666666666666667,
+    "resolved": 1
+   }
+  },
+  "derivation": "Box, L1 = (3, 1), cap 3: excess 1 is cut on a (largest L1): k_a = 2/3 exactly, not a double. Rounded down, 3*k_a + 1 <= 3 holds exactly. Before A2 this came out no_certificate (the corpus case: 6 of 9 coefficient-joint elements)."
+ },
+ "Q10_codeviating_rounding": {
+  "element": "e",
+  "eps": 1.75,
+  "r_e": 2.5,
+  "R_e": [
+   "s1",
+   "s2",
+   "t"
+  ],
+  "arm2": {
+   "coef_joint": {
+    "k": {
+     "s1": 0.08333333333333333,
+     "s2": 1,
+     "t": 1
+    },
+    "r": 1.25,
+    "resolved": 1,
+    "revised": 1,
+    "verified_rhat": true,
+    "note": "r_e = 1 - 3k1 + 0.5 on k1 < 1/3: rounding k1 DOWN raises r_e (by ulps)"
+   },
+   "causa_joint": {
+    "k": {
+     "s1": 0.75,
+     "s2": 1,
+     "t": 1
+    },
+    "r": 1.75,
+    "resolved": 1,
+    "revised": 1
+   },
+   "greedy_contrib": {
+    "order": [
+     "s1",
+     "s2",
+     "t"
+    ],
+    "removed": [],
+    "last": "s1",
+    "k_last": 0.75,
+    "cut": 0.25,
+    "revised": 1,
+    "resolved": 1,
+    "status": "non_monotone"
+   }
+  },
+  "derivation": "rho 1, sign -1: s1 = 3a1, s2 = a2, a1 + a2 = 0, so e = 3k1 a1 - k2 a1 + 0.5k_t tau: r_hat = |3k1 - k2| + 0.5k_t, r_e = 2.5 > 1.75. Coefficient-joint ignores the row: L1 = (3, 1, 0.5), excess 4.5 - 1.75 = 2.75 cut on s1: k1 = 1 - 2.75/3 = 1/12 (not a double; rounded down, minus the 1e-12 interior margin). Re-propagated: |3/12 - 1| + 0.5 = 1.25; decreasing k1 increases |3k1 - 1|, so the rounding raises r_e by ulps: the exact r_hat re-verification must still pass. CAUSA-joint: k2 = k_t = 1, |3k1 - 1| <= 1.25 gives k1 = 0.75 (minus the margin), r' = 1.75 - ~1.75e-12."
+ },
+ "Q11_running_example": {
+  "element": "T",
+  "eps": 5,
+  "r_e": 7.0,
+  "R_e": [
+   "n",
+   "q",
+   "u"
+  ],
+  "a_e": {
+   "q": 6.0,
+   "u": 1.5,
+   "n": 0.5
+  },
+  "rel_band": {
+   "q": 0.2,
+   "u": 0.125,
+   "n": 0.08333333333333333
+  },
+  "removal": {
+   "q": 2.0,
+   "u": 5.5,
+   "n": 7.5
+  },
+  "arm1": {
+   "causa": {
+    "choice": [
+     "q"
+    ],
+    "r": 2.0,
+    "resolved": 1
+   },
+   "largest_band": {
+    "choice": [
+     "q"
+    ],
+    "r": 2.0,
+    "resolved": 1
+   },
+   "affine": {
+    "choice": [
+     "q"
+    ],
+    "r": 2.0,
+    "resolved": 1
+   },
+   "causa_secondary": {
+    "k": 0.6666666666666666,
+    "r": 5.0,
+    "resolved": 1
+   }
+  },
+  "arm2": {
+   "causa_joint": {
+    "k": {
+     "q": 0.6666666666666666,
+     "u": 1,
+     "n": 1
+    },
+    "rhat": 5.0,
+    "r": 5.0,
+    "resolved": 1,
+    "cut": 0.3333333333333333,
+    "revised": 1,
+    "models": 1
+   },
+   "coef_joint": {
+    "k": {
+     "q": 0.5,
+     "u": 1,
+     "n": 1
+    },
+    "r": 4.0,
+    "resolved": 1,
+    "cut": 0.5,
+    "revised": 1,
+    "models": 1
+   },
+   "tighten_all": {
+    "f": 0.7142857142857143,
+    "resolved": 1,
+    "cut": 0.8571428571428571
+   },
+   "exhaustive": {
+    "size": 1,
+    "subsets": [
+     [
+      "q"
+     ]
+    ],
+    "props": 4
+   },
+   "greedy_lb": {
+    "order": [
+     "q",
+     "u",
+     "n"
+    ],
+    "removed": [],
+    "last": "q",
+    "k_last": 0.6666666666666666,
+    "cut": 0.3333333333333333,
+    "revised": 1,
+    "resolved": 1
+   },
+   "greedy_contrib": {
+    "order": [
+     "q",
+     "u",
+     "n"
+    ],
+    "removed": [],
+    "last": "q",
+    "k_last": 0.6666666666666666,
+    "cut": 0.3333333333333333,
+    "revised": 1,
+    "resolved": 1,
+    "status": "non_monotone",
+    "correction": "A5-1 (2026-10-06, documented correction of a pre-registration error): r(k_q) = |6k_q - 0.5| + 1.5 is not monotone on [0,1] (minimum at k_q = 1/12), so the 21-point grid is not monotone and bisect reports non_monotone (kept, flagged; D5), as for Q10. The bisected value k_q = 2/3 is unchanged. Original expectation: greedy_contrib_preA5_1 (status ok)."
+   },
+   "greedy_contrib_preA5_1": {
+    "order": [
+     "q",
+     "u",
+     "n"
+    ],
+    "removed": [],
+    "last": "q",
+    "k_last": 0.6666666666666666,
+    "cut": 0.3333333333333333,
+    "revised": 1,
+    "resolved": 1
+   }
+  },
+  "derivation": "Paper Sec. 4.5 checkout variant: g_T = (q 6 = 4*(1+0.5), u 1.5, n 0.5), xi_n = -xi_q, r = |6 - 0.5| + 1.5 = 7. Removing n gives 6 + 1.5 = 7.5 > 7 (removal increases r). CAUSA-joint k_q = 2/3; ablation k_q = 0.5 (r' 4.0); tighten-all 7f <= 5; greedy (band and contribution) q last at 2/3."
+ }
+}

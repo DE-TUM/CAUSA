@@ -1,0 +1,14 @@
+MMSCORE 0.1.0-phase1 ready. iFS core pin 84262bf68497 @ <HOME>/AppData/Local/Temp/claude/ANON-WORK-MATLAB-source-workspace-MMSCORE/acd8169f-197d-42d7-99b9-1bd898f74985/scratchpad/core_84262bf
+MMSCORE 0.1.0-phase1 ready. iFS core pin 84262bf68497 @ <HOME>/AppData/Local/Temp/claude/ANON-WORK-MATLAB-source-workspace-MMSCORE/acd8169f-197d-42d7-99b9-1bd898f74985/scratchpad/core_84262bf
+# provenance analysis=e84ad8516285 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-13T15:49:30
+MSL BasicMachines_IMS_Start: 14 elements
+MSL DCPM_CurrentControlled: 3 elements
+MSL IMS_Characteristics: 8 elements
+MSL IMS_Start: 15 elements
+MSL IMS_Start_Polyphase: 14 elements
+MSL Machines_IMS_Start: 10 elements
+MSL PartialControlledDCPM: 5 elements
+MSL Polyphase_TestSensors: 4 elements
+MSL QuasiStatic_Polyphase_TestSensors: 4 elements
+MSL SignalGenerator: 3 elements
+MSL Vehicle: 2 elements

@@ -1,0 +1,145 @@
+{
+  "id": "F17_slack_below_tolerance",
+  "covers": [
+    "P-A2: a satisfiable strict system with a tiny coefficient is certified satisfiable by an exact point, not left undecided and never infeasible",
+    "P-A1 (superseded): slack below tolerance; the file name keeps that history"
+  ],
+  "elements": [
+    {
+      "name": "s1",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "s2",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "u",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "v",
+      "band": true,
+      "value": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "R1",
+      "kind": "physical",
+      "target": "u",
+      "inputs": [
+        "s1",
+        "s2"
+      ],
+      "form": "affine",
+      "coeffs": [
+        1,
+        1
+      ],
+      "offset": 0
+    },
+    {
+      "id": "R2",
+      "kind": "physical",
+      "target": "v",
+      "inputs": [
+        "u"
+      ],
+      "form": "affine",
+      "coeffs": [
+        1e-12
+      ],
+      "offset": 0
+    }
+  ],
+  "rules": [
+    {
+      "id": "q1",
+      "element": "v",
+      "phi": {
+        "op": "nondeg",
+        "k": "arr"
+      }
+    },
+    {
+      "id": "q2",
+      "element": "u",
+      "phi": {
+        "op": "mag",
+        "k": "arr",
+        "eps": 1
+      }
+    }
+  ],
+  "expected": {
+    "rules": {
+      "q1": {
+        "status": "defined",
+        "group": [
+          "u"
+        ],
+        "redundancy": "irredundant",
+        "conditional": false
+      },
+      "q2": {
+        "status": "defined",
+        "group": [
+          "u"
+        ],
+        "redundancy": "irredundant",
+        "conditional": false
+      }
+    },
+    "groups": [
+      {
+        "base_elements": [
+          "u"
+        ],
+        "rules": [
+          "q1",
+          "q2"
+        ],
+        "contradiction": false,
+        "mus": [],
+        "equivalence_classes": []
+      }
+    ],
+    "superseded_by_P-A2": {
+      "rules": {
+        "q1": {
+          "status": "defined",
+          "group": [
+            "u"
+          ],
+          "redundancy": "undecided"
+        },
+        "q2": {
+          "status": "defined",
+          "group": [
+            "u"
+          ],
+          "redundancy": "undecided"
+        }
+      },
+      "groups": [
+        {
+          "base_elements": [
+            "u"
+          ],
+          "rules": [
+            "q1",
+            "q2"
+          ],
+          "contradiction": "undecided",
+          "mus": [],
+          "equivalence_classes": []
+        }
+      ]
+    }
+  },
+  "derivation": "v = 1e-12 * u is v's only equation, so r_v = 1e-12 r_u and both rules map to base u. All-rules query: q1 is 1e-12 r_u > 0, q2 is r_u <= 1, facts r_u <= a(s1) + a(s2), all >= 0. It is feasible (r_u = 1, a(s1) = 1 gives 1e-12 > 0), but with rows as written (no normalisation) the maximum common slack is t* = max 1e-12 r_u = 1e-12 (at r_u = 1), which lies in (0, TOL_T = 1e-9]. So the clause, the query and the group are undecided: never 'infeasible', and not 'feasible' either. MUS enumeration and redundancy are not run; both rules' decisions are 'undecided'. The exact cross-check would call the set consistent; the MATLAB checker must not call it a contradiction. [P-A2 re-derivation, 2026-10-01, before any P-A2 run: the verdict is CONSISTENT, not undecided. All-rules query: q1 is -1e-12 r_u < 0, q2 is r_u <= 1; facts r_u <= a(s1) + a(s2) + a(lambda), a(lambda) = 0, all >= 0. Candidate C2 divides the strict row by its coefficient norm 1e-12: -r_u + t <= 0, so max t gives t = 1 at r_u = 1 with a(s1) + a(s2) >= 1 (a vertex such as a(s1) = 1, a(s2) = 0). Exact check on the ORIGINAL rows: -1e-12 * 1 < 0 holds, 1 <= 1 holds, 1 - 1 - 0 - 0 <= 0 holds, and a(lambda) = 0 holds. So the clause is certified satisfiable and the group is not contradictory. q1 redundancy: q2 AND NOT q1 = r_u <= 1 AND 1e-12 r_u <= 0 (non-strict), point r_u = 0, a = 0 verifies exactly, so q1 is irredundant. q2 redundancy: q1 AND NOT q2 = 1e-12 r_u > 0 AND r_u > 1; C1 or C2 gives e.g. r_u = 2, a(s1) = 2, which verifies exactly (1e-12 * 2 > 0, 2 > 1), so q2 is irredundant. Equivalence: neither implication holds (both witnesses above), so there are no classes. No ret atom, so conditional = false. This equals B exact (rule-audit-py 7234634). The earlier expectation (undecided) is kept under superseded_by_P-A2.]"
+}

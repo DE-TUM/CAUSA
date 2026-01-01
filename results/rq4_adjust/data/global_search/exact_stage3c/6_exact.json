@@ -1,0 +1,38 @@
+{
+ "task": "R-MSL-SignalGenerator-r2__i__start-eps2",
+ "kind": "mag",
+ "eps": 0.0002,
+ "sources": [
+  "R1",
+  "VAmp",
+  "Vps"
+ ],
+ "status": "box_cap",
+ "boxes": 100000,
+ "gap": 0.36492318809632707,
+ "lower_bound": 1.6001598704606295,
+ "unresolved_lower_bound": 1.6001598704606295,
+ "incumbent_objective": 1.9650830585569565,
+ "k": {
+  "R1": 0.03491694144304347,
+  "VAmp": 0.0,
+  "Vps": 1.0
+ },
+ "incumbent_from": "seed",
+ "rule_i_used": false,
+ "wall_s": 167.36796930001583,
+ "replays": 50202,
+ "true_evals": 20800000,
+ "pruned_i": 0,
+ "pruned_ii": 2429,
+ "solved": 0,
+ "split": 52418,
+ "dive": 7298,
+ "unresolved": 45153,
+ "replay_value_at_incumbent": 0.00019999999999947317,
+ "true_inner_at_incumbent": 1.7458523934788493e-05,
+ "cora_hw_at_incumbent": 0.00019999999999947317,
+ "true_inner_hw_at_incumbent": 1.7458523934788493e-05,
+ "tape_stamp": "# provenance analysis=2cfa809ef56c core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-08T15:53:01",
+ "code": "5d0d0c74166a"
+}

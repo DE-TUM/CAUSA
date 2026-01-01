@@ -1,0 +1,37 @@
+{
+  "id": "M05_multi_edge_bound_max",
+  "covers": ["mapping: spec bound with several rule edges, r = max encoded as a disjunction", "not_modelled: ret on a multi-edge bound"],
+  "elements": [
+    {"name": "s1", "band": true,  "value": null},
+    {"name": "s2", "band": true,  "value": null},
+    {"name": "s3", "band": true,  "value": null},
+    {"name": "s4", "band": true,  "value": null},
+    {"name": "x",  "band": true,  "value": null},
+    {"name": "y",  "band": true,  "value": null},
+    {"name": "t",  "band": false, "value": 1.0}
+  ],
+  "relations": [
+    {"id": "R1",  "kind": "physical",  "target": "x", "inputs": ["s1", "s2"], "form": "affine", "coeffs": [1, 1], "offset": 0},
+    {"id": "R2",  "kind": "physical",  "target": "y", "inputs": ["s3", "s4"], "form": "affine", "coeffs": [1, 1], "offset": 0},
+    {"id": "CR1", "kind": "rule_edge", "bounded": "x", "bound": "t", "operator": "<="},
+    {"id": "CR2", "kind": "rule_edge", "bounded": "y", "bound": "t", "operator": "<="}
+  ],
+  "rules": [
+    {"id": "q1", "element": "t", "phi": {"op": "nondeg", "k": "arr"}},
+    {"id": "q2", "element": "x", "phi": {"op": "mag", "k": "arr", "eps": 0}},
+    {"id": "q3", "element": "y", "phi": {"op": "mag", "k": "arr", "eps": 0}},
+    {"id": "q4", "element": "t", "phi": {"op": "mag", "k": "ret", "eps": 1}}
+  ],
+  "expected": {
+    "rules": {
+      "q1": {"status": "defined", "group": ["x", "y"], "redundancy": "not_assessed"},
+      "q2": {"status": "defined", "group": ["x", "y"], "redundancy": "not_assessed"},
+      "q3": {"status": "defined", "group": ["x", "y"], "redundancy": "not_assessed"},
+      "q4": {"status": "not_modelled", "group": null, "redundancy": null}
+    },
+    "groups": [
+      {"base_elements": ["x", "y"], "rules": ["q1", "q2", "q3"], "contradiction": true, "mus": [["q1", "q2", "q3"]], "equivalence_classes": []}
+    ]
+  },
+  "derivation": "t is the bound of two rule edges, so r_t = max(r_x, r_y), and q1 (r_t > 0) becomes r_x > 0 OR r_y > 0. q1 mentions both x and y, which puts q1, q2 and q3 in one group {x,y}. The rules unsat together: q2 and q3 force r_x = r_y = 0, and then both disjuncts of q1 fail. Every proper subset is sat: {q1,q2} at r_y=1; {q1,q3} at r_x=1; {q2,q3} at 0. So the only MUS is all three. q4 uses rho_t on a multi-edge bound, which is unspecified, so q4 is not_modelled [C]. It is not decided and is not a premise."
+}

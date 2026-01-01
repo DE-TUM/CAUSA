@@ -1,0 +1,197 @@
+{
+  "id": "F08_eps_zero_edges",
+  "covers": [
+    "eps = 0 edge cases",
+    "vacuous rule (unreachable named source)",
+    "one-directional chain"
+  ],
+  "elements": [
+    {
+      "name": "s1",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "s2",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "s3",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "x",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "y",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "y_lim",
+      "band": false,
+      "value": 100.0
+    }
+  ],
+  "relations": [
+    {
+      "id": "R1",
+      "kind": "physical",
+      "target": "x",
+      "inputs": [
+        "s1",
+        "s2"
+      ],
+      "form": "affine",
+      "coeffs": [
+        1,
+        1
+      ],
+      "offset": 0
+    },
+    {
+      "id": "R2",
+      "kind": "physical",
+      "target": "y",
+      "inputs": [
+        "x",
+        "s3"
+      ],
+      "form": "affine",
+      "coeffs": [
+        1,
+        1
+      ],
+      "offset": 0
+    },
+    {
+      "id": "L_y",
+      "kind": "rule_edge",
+      "bounded": "y",
+      "bound": "y_lim",
+      "operator": "<="
+    }
+  ],
+  "rules": [
+    {
+      "id": "q1",
+      "element": "x",
+      "phi": {
+        "op": "mag",
+        "k": "arr",
+        "eps": 0
+      }
+    },
+    {
+      "id": "q2",
+      "element": "x",
+      "phi": {
+        "op": "src",
+        "eps": {
+          "s1": 0,
+          "s2": 0
+        }
+      }
+    },
+    {
+      "id": "q3",
+      "element": "x",
+      "phi": {
+        "op": "src",
+        "eps": {
+          "s3": 0
+        }
+      }
+    },
+    {
+      "id": "q4",
+      "element": "y",
+      "phi": {
+        "op": "mag",
+        "k": "ret",
+        "eps": 0
+      }
+    },
+    {
+      "id": "q5",
+      "element": "y",
+      "phi": {
+        "op": "nondeg",
+        "k": "arr"
+      }
+    }
+  ],
+  "expected": {
+    "rules": {
+      "q1": {
+        "status": "defined",
+        "group": [
+          "x"
+        ],
+        "redundancy": "redundant",
+        "conditional": false
+      },
+      "q2": {
+        "status": "defined",
+        "group": [
+          "x"
+        ],
+        "redundancy": "irredundant"
+      },
+      "q3": {
+        "status": "defined",
+        "group": [
+          "x"
+        ],
+        "redundancy": "vacuous",
+        "conditional": false
+      },
+      "q4": {
+        "status": "defined",
+        "group": [
+          "y"
+        ],
+        "redundancy": "irredundant"
+      },
+      "q5": {
+        "status": "defined",
+        "group": [
+          "y"
+        ],
+        "redundancy": "irredundant"
+      }
+    },
+    "groups": [
+      {
+        "base_elements": [
+          "x"
+        ],
+        "rules": [
+          "q1",
+          "q2",
+          "q3"
+        ],
+        "contradiction": false,
+        "mus": [],
+        "equivalence_classes": []
+      },
+      {
+        "base_elements": [
+          "y"
+        ],
+        "rules": [
+          "q4",
+          "q5"
+        ],
+        "contradiction": false,
+        "mus": [],
+        "equivalence_classes": []
+      }
+    ]
+  },
+  "derivation": "Group x. Sat at all zero; eps=0 makes each bound an equality at the boundary, which is still sat. q1 redundant: q2 gives r <= a(s1)+a(s2) = 0, so r>0 is unsat. Not vacuous: facts allow r=1. q2 irredundant: q1, q3 AND a(s1)>0 is sat at a(s1)=1, r=0. Only r <= sum a holds, not r = sum a. q3 vacuous: s3 does not reach x, so a_x(s3)=0 by the facts alone and a(s3)>0 is unsat. No equivalences: q1 does not imply q2, and neither q1 nor q2 is implied by the facts alone, as q3 is. Group y (sources s1, s2, s3). Sat at rho=0, r=1, a(s3)=1: rho <= r is one-directional, so mag_ret(0) does not force r=0. q4 irredundant: q5 AND rho>0 is sat at rho=0.5, r=1, a(s1)=1. q5 irredundant: q4 AND r<=0 is sat at 0. [OQ-12 amendment 2026-10-01: retained readings need a declared value limit; limit added here so the tested facts are unchanged.] [P-A1 conditional_on_definedness: q1 (mag_arr) and q3 (src) have no ret atom.]"
+}

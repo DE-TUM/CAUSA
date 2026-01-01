@@ -1,0 +1,38 @@
+{
+ "task": "cocome/RT-arr174",
+ "kind": "mag",
+ "eps": 1.74,
+ "sources": [
+  "D_db",
+  "D_logic",
+  "D_sess",
+  "lambda"
+ ],
+ "status": "box_cap",
+ "boxes": 100000,
+ "gap": 0.10823975734638225,
+ "lower_bound": 1.706560868769884,
+ "unresolved_lower_bound": 1.706560868769884,
+ "incumbent_objective": 1.8148006261162664,
+ "k": {
+  "D_db": 0.18519937388373364,
+  "D_logic": 0.0,
+  "D_sess": 1.0,
+  "lambda": 1.0
+ },
+ "incumbent_from": "seed",
+ "rule_i_used": true,
+ "wall_s": 154.64505120000103,
+ "replays": 75392,
+ "true_evals": 21512952,
+ "pruned_i": 378,
+ "pruned_ii": 10485,
+ "solved": 25,
+ "split": 85693,
+ "dive": 62884,
+ "unresolved": 3419,
+ "replay_value_at_incumbent": 1.7399999999988847,
+ "true_inner_at_incumbent": 1.5961562809809404,
+ "cora_hw_at_incumbent": 1.7399999999988847,
+ "true_inner_hw_at_incumbent": 1.5961562809809404
+}

@@ -1,0 +1,88 @@
+[
+ {
+  "n": 1,
+  "task": "cocome/RT",
+  "k": {
+   "D_db": 0.98876953125,
+   "D_logic": 0.00048828125,
+   "D_sess": 0.99658203125,
+   "lambda": 0.14111328125
+  },
+  "replay_value": 13.199884023892054,
+  "eps": 13.2
+ },
+ {
+  "n": 2,
+  "task": "R-MSL-SignalGenerator-r2__i__start-eps10",
+  "k": {
+   "R1": 1.0,
+   "VAmp": 0.04462605931348662,
+   "Vps": 1.0
+  },
+  "replay_value": 0.000999999999999385,
+  "eps": 0.001
+ },
+ {
+  "n": 3,
+  "task": "R-MSL-SignalGenerator-r2__i__start-eps5",
+  "k": {
+   "R1": 0.45012428641621227,
+   "VAmp": 0.0,
+   "Vps": 1.0
+  },
+  "replay_value": 0.0004999999999993829,
+  "eps": 0.0005
+ },
+ {
+  "n": 4,
+  "task": "R-MSL-SignalGenerator-C-eps10",
+  "k": {
+   "R": 0.0,
+   "VAmp": 0.0,
+   "Vps": 0.9999999999881766
+  },
+  "replay_value": 3.749999999996913e-06,
+  "eps": 3.7499999999999997e-06
+ },
+ {
+  "n": 5,
+  "task": "R-MSL-DCPM_CurrentControlled-k-eps10",
+  "k": {
+   "Ts": 0.0,
+   "dcpmData__La": 0.6712157551382916,
+   "dcpmData__Ra": 1.0
+  },
+  "replay_value": 0.07499999999998219,
+  "eps": 0.07500000000000001
+ },
+ {
+  "n": 6,
+  "task": "R-MSL-SignalGenerator-r2__i__start-eps2",
+  "k": {
+   "R1": 0.03491694144304347,
+   "VAmp": 0.0,
+   "Vps": 1.0
+  },
+  "replay_value": 0.00019999999999947317,
+  "eps": 0.0002
+ },
+ {
+  "n": 7,
+  "task": "L03_square",
+  "k": {
+   "x": 0.19080441379310348
+  },
+  "replay_value": 0.39981198974908994,
+  "eps": 0.4
+ },
+ {
+  "n": 8,
+  "task": "L05_product",
+  "k": {
+   "x": 0.9931640625,
+   "z": 0.0009765625
+  },
+  "replay_value": 0.24950504303009713,
+  "eps": 0.25
+ }
+]

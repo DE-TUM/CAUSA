@@ -1,0 +1,32 @@
+{
+  "provenance": {
+    "analysis_commit": "174be7f7b4b3",
+    "analysis_dirty": false,
+    "core_path": "<HOME>/AppData/Local/Temp/claude/ANON-WORK-MATLAB-source-workspace-MMSCORE/acd8169f-197d-42d7-99b9-1bd898f74985/scratchpad/core_84262bf",
+    "core_commit": "84262bf68497",
+    "core_declared": "84262bf68497",
+    "pin_ok": true,
+    "matlab": "25.1.0.2973910 (R2025a) Update 1",
+    "timestamp": "2026-10-13T16:06:07"
+  },
+  "groups": {
+    "base_elements": [
+      "overlap"
+    ],
+    "rules": [
+      "UT-A-mag2",
+      "UT-A-mag4",
+      "UT-A-mag10",
+      "UT-A-nondeg"
+    ],
+    "contradiction": "0",
+    "mus": [],
+    "equivalence_classes": [],
+    "dnf_all": 1,
+    "dnf_max": 1,
+    "n_lp": 19,
+    "runtime_s": 6.9222606,
+    "near": false,
+    "undecided_subsets": []
+  }
+}

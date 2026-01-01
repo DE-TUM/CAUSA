@@ -1,0 +1,5 @@
+run,scenario,group,element,rule_id,status,reasons,decision,group_contradiction,minimal_unsat_subsets,equivalence_class,near_boundary,dnf_size_all_rules,dnf_size_max_query,n_lp,runtime_s,assumption,corpus_issue,note,conditional_on_definedness,undecided_subsets,flags
+a11,utree_cps4,"overlap",overlap,UT-A-mag2,defined,"",irredundant,0,"","",0,1,1,19,6.92226,"",0,"",0,"",""
+a11,utree_cps4,"overlap",overlap,UT-A-mag4,defined,"",redundant,0,"","",0,1,1,19,6.92226,"",0,"",0,"",""
+a11,utree_cps4,"overlap",overlap,UT-A-mag10,defined,"",redundant,0,"","",0,1,1,19,6.92226,"",0,"",0,"",""
+a11,utree_cps4,"overlap",overlap,UT-A-nondeg,defined,"",irredundant,0,"","",0,1,1,19,6.92226,"",0,"",0,"",""

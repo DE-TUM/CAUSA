@@ -1,0 +1,17 @@
+M3   ion_functional_b__aadl_esweek_ex3_integration_functional_b_etef0_mag_b.json {'aadl_esweek_ex3_integration_functional_b/etef0/mag_b': 'vacuous', 'MUT-M3': 'vacuous'} contradiction=False EQUIVALENT
+M3   ion_functional_b__aadl_esweek_ex3_integration_functional_b_etef1_mag_b.json {'aadl_esweek_ex3_integration_functional_b/etef1/mag_b': 'vacuous', 'MUT-M3': 'vacuous'} contradiction=False EQUIVALENT
+M3   ion_functional_b__aadl_esweek_ex3_integration_functional_b_etef2_mag_b.json {'aadl_esweek_ex3_integration_functional_b/etef2/mag_b': 'vacuous', 'MUT-M3': 'vacuous'} contradiction=False EQUIVALENT
+M3   ion_functional_b__aadl_esweek_ex3_integration_functional_b_etef3_mag_b.json {'aadl_esweek_ex3_integration_functional_b/etef3/mag_b': 'vacuous', 'MUT-M3': 'vacuous'} contradiction=False EQUIVALENT
+M7   ion_functional_b__aadl_esweek_ex3_integration_functional_b_etef0_mag_b.json {'aadl_esweek_ex3_integration_functional_b/etef0/mag_b': 'vacuous', 'MUT-M7': 'vacuous'} contradiction=False EQUIVALENT
+M7   ion_functional_b__aadl_esweek_ex3_integration_functional_b_etef1_mag_b.json {'aadl_esweek_ex3_integration_functional_b/etef1/mag_b': 'vacuous', 'MUT-M7': 'vacuous'} contradiction=False EQUIVALENT
+M7   ion_functional_b__aadl_esweek_ex3_integration_functional_b_etef2_mag_b.json {'aadl_esweek_ex3_integration_functional_b/etef2/mag_b': 'vacuous', 'MUT-M7': 'vacuous'} contradiction=False EQUIVALENT
+M7   ion_functional_b__aadl_esweek_ex3_integration_functional_b_etef3_mag_b.json {'aadl_esweek_ex3_integration_functional_b/etef3/mag_b': 'vacuous', 'MUT-M7': 'vacuous'} contradiction=False EQUIVALENT
+M3   uted_b__aadl_latency_distributed_latencytest_distributed_b_etef0_mag_b.json {'aadl_latency_distributed_latencytest_distributed_b/etef0/mag_b': 'vacuous', 'MUT-M3': 'vacuous'} contradiction=False EQUIVALENT
+M7   uted_b__aadl_latency_distributed_latencytest_distributed_b_etef0_mag_b.json {'aadl_latency_distributed_latencytest_distributed_b/etef0/mag_b': 'vacuous', 'MUT-M7': 'vacuous'} contradiction=False EQUIVALENT
+M3   _generic_b__aadl_latency_distributed_latencytest_generic_b_etef0_mag_b.json {'aadl_latency_distributed_latencytest_generic_b/etef0/mag_b': 'vacuous', 'MUT-M3': 'vacuous'} contradiction=False EQUIVALENT
+M7   _generic_b__aadl_latency_distributed_latencytest_generic_b_etef0_mag_b.json {'aadl_latency_distributed_latencytest_generic_b/etef0/mag_b': 'vacuous', 'MUT-M7': 'vacuous'} contradiction=False EQUIVALENT
+M3   test_nobus_b__aadl_latency_distributed_latencytest_nobus_b_etef0_mag_b.json {'aadl_latency_distributed_latencytest_nobus_b/etef0/mag_b': 'vacuous', 'MUT-M3': 'vacuous'} contradiction=False EQUIVALENT
+M7   test_nobus_b__aadl_latency_distributed_latencytest_nobus_b_etef0_mag_b.json {'aadl_latency_distributed_latencytest_nobus_b/etef0/mag_b': 'vacuous', 'MUT-M7': 'vacuous'} contradiction=False EQUIVALENT
+M3   _unbound_b__aadl_latency_distributed_latencytest_unbound_b_etef0_mag_b.json {'aadl_latency_distributed_latencytest_unbound_b/etef0/mag_b': 'vacuous', 'MUT-M3': 'vacuous'} contradiction=False EQUIVALENT
+M7   _unbound_b__aadl_latency_distributed_latencytest_unbound_b_etef0_mag_b.json {'aadl_latency_distributed_latencytest_unbound_b/etef0/mag_b': 'vacuous', 'MUT-M7': 'vacuous'} contradiction=False EQUIVALENT
+implementation B confirms 16 of 16 as equivalent (all rules of the mutated group vacuous, no MUS)

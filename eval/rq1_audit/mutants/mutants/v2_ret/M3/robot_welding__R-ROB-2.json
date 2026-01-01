@@ -1,0 +1,601 @@
+{
+ "provenance": "# provenance analysis=bfa3f8078e35 core=n/a declared=n/a python=3.14.3 at=2026-10-03T15:02:15 generator=audit/tools/mutate_v2.py from=audit/out_v21run/v2_arr.csv;audit/out_v21run/v2_ret.csv;audit/inputs/v2_arr/*.json;audit/inputs/v2_ret/*.json",
+ "id": "mut_v2_ret_M3_robot_welding__R-ROB-2",
+ "source_file": "data/CPS-MMS-dataset/robot_welding_cell_mms.json",
+ "elements": [
+  {
+   "name": "theta_1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_reach",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "theta_kin_x",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "theta_kin_y",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "err_x",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "err_y",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "r_tcp",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "tau_max_j1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "m_arm",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_cg",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "alpha",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "I_arm",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "tau_grav",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "tau_dyn",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "tau_1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "v_weld",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "I_weld",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "eta_arc",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "V_arc",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "k_F",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "F_preload",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_arc",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "H_weld",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "F_weld",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "epsilon_vis",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "t_ctrl",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "t_path",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "n_cycles",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "t_ctrl_total",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "delta_t",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "b_grip",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "b_tool",
+   "band": false,
+   "value": 1.0
+  },
+  {
+   "name": "m_tool_base",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "m_tool_extra",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "m_grip",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "m_tool",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "m_eff",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "tol_r",
+   "band": false,
+   "value": 1.0
+  },
+  {
+   "name": "tau_max",
+   "band": false,
+   "value": 150.0
+  },
+  {
+   "name": "F_max",
+   "band": false,
+   "value": 80.0
+  },
+  {
+   "name": "H_max",
+   "band": false,
+   "value": 700.0
+  },
+  {
+   "name": "m_max",
+   "band": false,
+   "value": 5.0
+  },
+  {
+   "name": "t_cycle_max",
+   "band": false,
+   "value": 1.0
+  }
+ ],
+ "relations": [
+  {
+   "id": "CR1",
+   "kind": "rule_edge",
+   "bounded": "r_tcp",
+   "bound": "tol_r",
+   "operator": "<="
+  },
+  {
+   "id": "CR2",
+   "kind": "rule_edge",
+   "bounded": "tau_1",
+   "bound": "tau_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR3",
+   "kind": "rule_edge",
+   "bounded": "F_weld",
+   "bound": "F_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR4",
+   "kind": "rule_edge",
+   "bounded": "H_weld",
+   "bound": "H_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR5",
+   "kind": "rule_edge",
+   "bounded": "m_eff",
+   "bound": "m_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR6",
+   "kind": "rule_edge",
+   "bounded": "delta_t",
+   "bound": "t_cycle_max",
+   "operator": "<="
+  },
+  {
+   "id": "MGRIP1",
+   "kind": "physical",
+   "target": "m_grip",
+   "inputs": [
+    "b_grip"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.01000000000084267
+   ],
+   "offset": 0
+  },
+  {
+   "id": "MTOOL1+MTOOL2",
+   "kind": "physical",
+   "target": "m_tool",
+   "inputs": [
+    "m_tool_base",
+    "m_tool_extra"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9999999999362371,
+    1.0000000000287557
+   ],
+   "offset": 0
+  },
+  {
+   "id": "MEFF1+MEFF2",
+   "kind": "physical",
+   "target": "m_eff",
+   "inputs": [
+    "m_tool",
+    "m_grip"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0000000000287557,
+    1.000000000139778
+   ],
+   "offset": 0
+  },
+  {
+   "id": "IARM1+IARM2+IARM3",
+   "kind": "physical",
+   "target": "I_arm",
+   "inputs": [
+    "m_eff",
+    "m_arm",
+    "L_cg"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.3599999999437387,
+    0.35999999998814763,
+    27.00000000022129
+   ],
+   "offset": 0
+  },
+  {
+   "id": "TGRAV1+TGRAV2+TGRAV3",
+   "kind": "physical",
+   "target": "tau_grav",
+   "inputs": [
+    "m_eff",
+    "m_arm",
+    "L_cg"
+   ],
+   "form": "affine",
+   "coeffs": [
+    5.885999996735337,
+    5.885999999577508,
+    220.7249999959989
+   ],
+   "offset": 0
+  },
+  {
+   "id": "TDYN1+TDYN2",
+   "kind": "physical",
+   "target": "tau_dyn",
+   "inputs": [
+    "I_arm",
+    "alpha"
+   ],
+   "form": "affine",
+   "coeffs": [
+    2.170000000156495,
+    8.100000000584151
+   ],
+   "offset": 0
+  },
+  {
+   "id": "TAU11+TAU12",
+   "kind": "physical",
+   "target": "tau_1",
+   "inputs": [
+    "tau_grav",
+    "tau_dyn"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0000000000891773,
+    0.9999999996678717
+   ],
+   "offset": 0
+  },
+  {
+   "id": "ERRX1+ERRX2+ERRX3+ERRX4",
+   "kind": "physical",
+   "target": "err_x",
+   "inputs": [
+    "L_reach",
+    "theta_kin_x",
+    "theta_1",
+    "epsilon_vis"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.4710000000476017,
+    850.0000000000174,
+    850.0000000000174,
+    1.0000000000287557
+   ],
+   "offset": 0
+  },
+  {
+   "id": "ERRY1+ERRY2+ERRY3+ERRY4",
+   "kind": "physical",
+   "target": "err_y",
+   "inputs": [
+    "L_reach",
+    "theta_kin_y",
+    "theta_1",
+    "epsilon_vis"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.2939999999987234,
+    850.0000000000174,
+    850.0000000000174,
+    0.5000000000143778
+   ],
+   "offset": 0
+  },
+  {
+   "id": "RTCP1+RTCP2",
+   "kind": "physical",
+   "target": "r_tcp",
+   "inputs": [
+    "err_x",
+    "err_y"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.857727286151986,
+    0.5141049527108298
+   ],
+   "offset": 0
+  },
+  {
+   "id": "PARC1+PARC2+PARC3",
+   "kind": "physical",
+   "target": "P_arc",
+   "inputs": [
+    "eta_arc",
+    "V_arc",
+    "I_weld"
+   ],
+   "form": "affine",
+   "coeffs": [
+    2940.0000002009197,
+    169.9999999961502,
+    12.49499999971704
+   ],
+   "offset": 0
+  },
+  {
+   "id": "HWELD1+HWELD2",
+   "kind": "physical",
+   "target": "H_weld",
+   "inputs": [
+    "P_arc",
+    "v_weld"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.20000000001139334,
+    -99.95999999432571
+   ],
+   "offset": 0
+  },
+  {
+   "id": "FWELD1+FWELD2+FWELD3",
+   "kind": "physical",
+   "target": "F_weld",
+   "inputs": [
+    "F_preload",
+    "k_F",
+    "I_weld"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0000000003174137,
+    200.00000001019203,
+    0.20000000001019205
+   ],
+   "offset": 0
+  },
+  {
+   "id": "TCTRL1+TCTRL2",
+   "kind": "physical",
+   "target": "t_ctrl_total",
+   "inputs": [
+    "n_cycles",
+    "t_ctrl"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.00799999999995249,
+    0.004999999999970306
+   ],
+   "offset": 0
+  },
+  {
+   "id": "DELT1+DELT2",
+   "kind": "physical",
+   "target": "delta_t",
+   "inputs": [
+    "t_path",
+    "t_ctrl_total"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9999999999563498,
+    1.0000000003063114
+   ],
+   "offset": 0
+  }
+ ],
+ "rules": [
+  {
+   "id": "R-ROB-1",
+   "element": "tol_r",
+   "phi": {
+    "op": "mag",
+    "k": "ret",
+    "eps": 0.5
+   }
+  },
+  {
+   "id": "R-ROB-2",
+   "element": "m_max",
+   "phi": {
+    "op": "and",
+    "args": [
+     {
+      "op": "mag",
+      "k": "ret",
+      "eps": 0.3
+     },
+     {
+      "op": "nondeg",
+      "k": "ret"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R-ROB-3",
+   "element": "tol_r",
+   "phi": {
+    "op": "src",
+    "eps": [
+     {
+      "source": "tau_1",
+      "eps": 0.2
+     },
+     {
+      "source": "err_y",
+      "eps": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "MUT-M3",
+   "element": "m_max",
+   "phi": {
+    "op": "mag",
+    "k": "ret",
+    "eps": 0.6
+   }
+  }
+ ],
+ "mutation": {
+  "op": "M3",
+  "class": "redundancy",
+  "reading": "ret",
+  "domain": "robot_welding",
+  "site_element": "m_max",
+  "base": "m_eff",
+  "target_rule": "R-ROB-2",
+  "injected": [
+   "MUT-M3"
+  ],
+  "control": false,
+  "steps_closure": 6,
+  "steps_full": 43
+ },
+ "expected": {
+  "rules": {
+   "R-ROB-1": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "R-ROB-2": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "R-ROB-3": {
+    "status": "undefined",
+    "decision": "undefined"
+   },
+   "MUT-M3": {
+    "status": "defined",
+    "decision": "redundant"
+   }
+  },
+  "mutant_group": {
+   "base": "m_eff",
+   "mus": [],
+   "equivalence_classes_with_injected": []
+  },
+  "other_groups": "no MUS and no equivalence class (as at baseline)"
+ }
+}

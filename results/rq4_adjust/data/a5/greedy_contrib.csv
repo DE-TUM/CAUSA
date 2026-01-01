@@ -1,0 +1,23 @@
+# provenance analysis=beeefa8f8ebb core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-07T20:01:12 generator=eval_fix/a5/greedy_table.py from=cocome_RT_runs.jsonl;v2_automotive_R_AUTO_1_runs.jsonl;v2_building_hvac_R_HVAC_1_runs.jsonl;v2_building_hvac_R_HVAC_2_runs.jsonl;v2_medical_R_MED_1_runs.jsonl;v2_medical_R_MED_2_runs.jsonl;v2_railway_R_RAIL_1_runs.jsonl;v2_railway_R_RAIL_2_runs.jsonl;v2_satellite_R_SAT_2_runs.jsonl;v2_smart_grid_R_GRID_1_runs.jsonl;v21_runs.jsonl;ut_ov_runs.jsonl
+pair,task,set,causa_status,causa_tightening,causa_revised,greedy_contrib_status,greedy_contrib_tightening,greedy_contrib_revised,greedy_contrib_resolved,greedy_contrib_propagations,greedy_contrib_last,greedy_contrib_removed,causa_candidate,gamma,tie_tolerance,a5_1_applied,ratio,diff,tie
+R-AUTO-1,v2/automotive/R-AUTO-1,main,ok,0.42052129209639044,1,ok,0.4205212920951453,1,1,63,eta_nom,,C2_interior,,1e-06,0,0.9999999999970391,-1.245115122117113e-12,1
+R-BRAKE-1,v21/brake_caliper/R-BRAKE-1,main,ok,0.8451115884698239,1,ok,0.8451115884681712,1,1,63,d_disc_cold,,C2_interior,,1e-06,0,0.9999999999980445,-1.652677994457008e-12,1
+R-GRID-1,v2/smart_grid/R-GRID-1,main,ok,1.0375045446335092,2,ok,1.0375045446289732,2,1,64,c_arr,P_imb,C2_interior,,1e-06,0,0.999999999995628,-4.5359271894085396e-12,1
+R-HVAC-1,v2/building_hvac/R-HVAC-1,main,ok,8.703454920146223,9,ok,8.703454920143486,9,1,71,K_zone,dT_coil T_supply mdot_air I_solar N_occ deltaT_env q_person d_ins,C2_interior,,1e-06,0,0.9999999999996855,-2.737365889515786e-12,1
+R-HVAC-2,v2/building_hvac/R-HVAC-2,main,ok,1.4137550998954014,2,ok,1.4137550998948427,2,1,64,lambda_ins,d_ins,C2_interior,,1e-06,0,0.9999999999996049,-5.586642259913788e-13,1
+R-MED-1,v2/medical/R-MED-1,main,ok,3.7306821358098228,4,ok,3.73068213580882,4,1,66,HR,EDV ESV SVR,C2_interior,,1e-06,0,0.9999999999997312,-1.0027534358414414e-12,1
+R-MED-2,v2/medical/R-MED-2,main,ok,1.778222222187516,2,ok,1.7782222221867414,2,1,64,ESV,EDV,C2_interior,,1e-06,0,0.9999999999995645,-7.744915819785092e-13,1
+R-RAIL-2,v2/railway/R-RAIL-2,main,ok,6.706810742358675,7,ok,6.7068107423574475,7,1,69,m_car,P_panto a_roll n_cars R_curve C_aero eta_drive,C2_interior,,1e-06,0,0.999999999999817,-1.227462576025573e-12,1
+R-ROB-2,v21/robot_welding/R-ROB-2,main,ok,1.0000012000098017,2,ok,1.0000000000100044,2,1,64,m_tool_base,m_tool_extra,C3_retry_1e-6,1.2000016336360979e-06,2.2000016336360976e-06,1,0.9999988000016427,-1.1999997973077825e-06,1
+R-SAT-2,v2/satellite/R-SAT-2,main,ok,1.5689381069498056,2,ok,1.5689381069496449,2,1,64,N_orbit,R_payload,C2_interior,,1e-06,0,0.9999999999998975,-1.6076029396572267e-13,1
+R-WATER-1,v21/water_process/R-WATER-1,main,ok,0.5120000000894115,1,ok,0.5120000000888467,1,1,63,pH_raw,,C2_interior,,1e-06,0,0.9999999999988969,-5.647704526268171e-13,1
+R-WATER-2,v21/water_process/R-WATER-2,main,ok,1.1874999998728488,2,ok,1.1874999998717612,2,1,64,R_dose,Cl_demand,C2_interior,,1e-06,0,0.9999999999990842,-1.0875744749228033e-12,1
+R-WIND-2,v21/wind_turbine/R-WIND-2,main,ok,0.9416794748418382,1,ok,0.941679474841294,1,1,63,v_hub,,C2_interior,,1e-06,0,0.999999999999422,-5.442313266712517e-13,1
+R-RAIL-1,v2/railway/R-RAIL-1,main,ok,8.373462099978907,9,ok,8.373462099976678,9,1,71,m_car,P_panto f_contam k_adh a_roll n_cars C_aero mu_dry eta_drive,C2_interior,,1e-06,0,0.9999999999997338,-2.2293278334473143e-12,1
+R-ROB-1,v21/robot_welding/R-ROB-1,main,ok,1.5473455285948516,2,ok,1.5473455285937234,2,1,64,theta_kin_x,theta_1,C2_interior,,1e-06,0,0.9999999999992709,-1.128208637624084e-12,1
+UT-OV-1,utree/cps4/UT-OV-1,main,ok,1.333333333334,2,ok,1.3333333333339397,2,1,64,d_disc,caliper_x,C2_interior,,1e-06,0,0.9999999999999547,-6.039613253960852e-14,1
+UT-OV-2,utree/cps4/UT-OV-2,main,ok,0.8000000000008,1,ok,0.8000000000001819,1,1,63,caliper_x,,C2_interior,,1e-06,0,0.9999999999992274,-6.180611578088246e-13,1
+RT,cocome/RT,main,undecided_architecture,,,ok,1.884790387598514,2,1,64,D_db,D_logic,C1,,1e-06,0,,,
+R-WIND-1,v21/wind_turbine/R-WIND-1,also run,undecided_architecture,,,ok,1.7665434158070639,2,1,64,Cp_op,v_hub,C1,,1e-06,0,,,
+R-IOT-1,v21/deltaiot/R-IOT-1,also run,ok,0.88000000000012,1,ok,0.8800000000001091,1,1,63,h,,C2_interior,,1e-06,0,0.9999999999999877,-1.0880185641326534e-14,1
+R-IOT-2,v21/deltaiot/R-IOT-2,also run,ok,0.6000000000004,1,ok,0.6000000000003638,1,1,63,h,,C2_interior,,1e-06,0,0.9999999999999397,-3.6193270602780103e-14,1

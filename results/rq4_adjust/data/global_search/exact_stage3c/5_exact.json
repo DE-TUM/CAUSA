@@ -1,0 +1,38 @@
+{
+ "task": "R-MSL-DCPM_CurrentControlled-k-eps10",
+ "kind": "mag",
+ "eps": 0.07500000000000001,
+ "sources": [
+  "Ts",
+  "dcpmData__La",
+  "dcpmData__Ra"
+ ],
+ "status": "box_cap",
+ "boxes": 100000,
+ "gap": 0.32884528001795843,
+ "lower_bound": 0.99993896484375,
+ "unresolved_lower_bound": 1.0000915499404073,
+ "incumbent_objective": 1.3287842448617084,
+ "k": {
+  "Ts": 0.0,
+  "dcpmData__La": 0.6712157551382916,
+  "dcpmData__Ra": 1.0
+ },
+ "incumbent_from": "seed",
+ "rule_i_used": false,
+ "wall_s": 265.1899667000398,
+ "replays": 87459,
+ "true_evals": 20799792,
+ "pruned_i": 0,
+ "pruned_ii": 3887,
+ "solved": 1,
+ "split": 94722,
+ "dive": 82897,
+ "unresolved": 1390,
+ "replay_value_at_incumbent": 0.07499999999998219,
+ "true_inner_at_incumbent": 0.05034118163537182,
+ "cora_hw_at_incumbent": 0.07499999999998219,
+ "true_inner_hw_at_incumbent": 0.05034118163537182,
+ "tape_stamp": "# provenance analysis=2cfa809ef56c core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-08T15:53:01",
+ "code": "5d0d0c74166a"
+}

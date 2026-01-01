@@ -1,0 +1,9 @@
+scenario,element,instance,flow_spec,property,lo,hi,file,line,role
+aadl_samplework_sensorprocessing_impl,proc:datasetProcessing.tg.taskA:flowThruThreadA,datasetProcessing.tg.taskA,flowThruThreadA,Compute_Execution_Time,40.0,50.0,core-examples/flowlatencyexamples/sampleWork.aadl,20,designated
+aadl_samplework_sensorprocessing_impl,proc:datasetProcessing.tg.taskA:flowThruThreadA,datasetProcessing.tg.taskA,flowThruThreadA,Latency (flow spec),400.0,500.0,core-examples/flowlatencyexamples/sampleWork.aadl,19,second determination
+aadl_samplework_sensorprocessing_impl,proc:datasetProcessing.tg.taskB:flowThruThreadB,datasetProcessing.tg.taskB,flowThruThreadB,Compute_Execution_Time,20.0,30.0,core-examples/flowlatencyexamples/sampleWork.aadl,35,designated
+aadl_samplework_sensorprocessing_impl,proc:datasetProcessing.tg.taskB:flowThruThreadB,datasetProcessing.tg.taskB,flowThruThreadB,Latency (flow spec),200.0,300.0,core-examples/flowlatencyexamples/sampleWork.aadl,34,second determination
+aadl_samplework_sensorprocessing_impl,proc:datasetProcessing.tg.taskC:flowThruThreadC,datasetProcessing.tg.taskC,flowThruThreadC,Compute_Execution_Time,10.0,20.0,core-examples/flowlatencyexamples/sampleWork.aadl,47,designated
+aadl_samplework_sensorprocessing_impl,proc:datasetProcessing.tg.taskC:flowThruThreadC,datasetProcessing.tg.taskC,flowThruThreadC,Latency (flow spec),100.0,200.0,core-examples/flowlatencyexamples/sampleWork.aadl,46,second determination
+aadl_samplework_sensorprocessing_impl,proc:datasetProcessing.tg.taskD:flowThruThreadD,datasetProcessing.tg.taskD,flowThruThreadD,Compute_Execution_Time,20.0,30.0,core-examples/flowlatencyexamples/sampleWork.aadl,59,designated
+aadl_samplework_sensorprocessing_impl,proc:datasetProcessing.tg.taskD:flowThruThreadD,datasetProcessing.tg.taskD,flowThruThreadD,Latency (flow spec),200.0,300.0,core-examples/flowlatencyexamples/sampleWork.aadl,58,second determination

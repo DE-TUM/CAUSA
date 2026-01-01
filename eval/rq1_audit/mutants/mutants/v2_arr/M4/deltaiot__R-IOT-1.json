@@ -1,0 +1,423 @@
+{
+ "provenance": "# provenance analysis=bfa3f8078e35 core=n/a declared=n/a python=3.14.3 at=2026-10-03T15:02:15 generator=audit/tools/mutate_v2.py from=audit/out_v21run/v2_arr.csv;audit/out_v21run/v2_ret.csv;audit/inputs/v2_arr/*.json;audit/inputs/v2_ret/*.json",
+ "id": "mut_v2_arr_M4_deltaiot__R-IOT-1",
+ "source_file": "data/DeltaIOT-data/deltaiot_mms.json",
+ "elements": [
+  {
+   "name": "h",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "I_m12_m3",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m3_gw",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m4_gw",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m8_gw",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m9_gw",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m2_m4",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m5_m9",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m6_m4",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m7_m2",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m7_m3",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m12_m7",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m12_m3",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m10_m6",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m10_m5",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m11_m7",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m14_m12",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m15_m12",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SNR_m13_m11",
+   "band": true,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "INT_SNR_m3_gw",
+   "kind": "physical",
+   "target": "SNR_m3_gw",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m4_gw",
+   "kind": "physical",
+   "target": "SNR_m4_gw",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m8_gw",
+   "kind": "physical",
+   "target": "SNR_m8_gw",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m9_gw",
+   "kind": "physical",
+   "target": "SNR_m9_gw",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m2_m4",
+   "kind": "physical",
+   "target": "SNR_m2_m4",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m5_m9",
+   "kind": "physical",
+   "target": "SNR_m5_m9",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m6_m4",
+   "kind": "physical",
+   "target": "SNR_m6_m4",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m7_m2",
+   "kind": "physical",
+   "target": "SNR_m7_m2",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m7_m3",
+   "kind": "physical",
+   "target": "SNR_m7_m3",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m12_m7",
+   "kind": "physical",
+   "target": "SNR_m12_m7",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m10_m6",
+   "kind": "physical",
+   "target": "SNR_m10_m6",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m10_m5",
+   "kind": "physical",
+   "target": "SNR_m10_m5",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m11_m7",
+   "kind": "physical",
+   "target": "SNR_m11_m7",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m14_m12",
+   "kind": "physical",
+   "target": "SNR_m14_m12",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m15_m12",
+   "kind": "physical",
+   "target": "SNR_m15_m12",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INT_SNR_m13_m11",
+   "kind": "physical",
+   "target": "SNR_m13_m11",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "M12M3_P+M12M3_H",
+   "kind": "physical",
+   "target": "SNR_m12_m3",
+   "inputs": [
+    "I_m12_m3",
+    "h"
+   ],
+   "form": "nonlinear",
+   "expr": "SNR_m12_m3 = -4.0157894737 - max(I_m12_m3, h)"
+  }
+ ],
+ "rules": [
+  {
+   "id": "R-IOT-1",
+   "element": "SNR_m4_gw",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.3
+   }
+  },
+  {
+   "id": "R-IOT-2",
+   "element": "SNR_m4_gw",
+   "phi": {
+    "op": "and",
+    "args": [
+     {
+      "op": "mag",
+      "k": "arr",
+      "eps": 1.0
+     },
+     {
+      "op": "nondeg",
+      "k": "arr"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R-IOT-3",
+   "element": "SNR_m4_gw",
+   "phi": {
+    "op": "src",
+    "eps": [
+     {
+      "source": "SNR_m13_m11",
+      "eps": 0.2
+     },
+     {
+      "source": "SNR_m3_gw",
+      "eps": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "MUT-M4",
+   "element": "SNR_m4_gw",
+   "phi": {
+    "op": "src",
+    "eps": [
+     {
+      "source": "h",
+      "eps": 0.3
+     }
+    ]
+   }
+  }
+ ],
+ "mutation": {
+  "op": "M4",
+  "class": "redundancy",
+  "reading": "arr",
+  "domain": "deltaiot",
+  "site_element": "SNR_m4_gw",
+  "base": "h",
+  "target_rule": "R-IOT-1",
+  "injected": [
+   "MUT-M4"
+  ],
+  "control": false,
+  "steps_closure": 1,
+  "steps_full": 18
+ },
+ "expected": {
+  "rules": {
+   "R-IOT-1": {
+    "status": "defined",
+    "decision": "redundant"
+   },
+   "R-IOT-2": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "R-IOT-3": {
+    "status": "undefined",
+    "decision": "undefined"
+   },
+   "MUT-M4": {
+    "status": "defined",
+    "decision": "irredundant"
+   }
+  },
+  "mutant_group": {
+   "base": "h",
+   "mus": [],
+   "equivalence_classes_with_injected": []
+  },
+  "other_groups": "no MUS and no equivalence class (as at baseline)"
+ }
+}

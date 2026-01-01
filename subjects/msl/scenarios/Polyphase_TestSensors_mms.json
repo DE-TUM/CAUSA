@@ -1,0 +1,487 @@
+[
+ {
+  "scenario_id": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "name": "Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "description": "MSL parameter-binding layer of Modelica.Electrical.Polyphase.Examples.TestSensors (ICSA package v0.1); intervals from the overlay.",
+  "nl_description": "",
+  "models": [
+   {
+    "id": "SYSTEM",
+    "name": "SYSTEM",
+    "type": "SystemParameters",
+    "elements": [
+     {
+      "id": "IRMS",
+      "name": "IRMS",
+      "symbol": "IRMS",
+      "unit": "A",
+      "uncertainty": {
+       "min": 100.0,
+       "max": 100.0,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 100.0,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 14.999999999989058,
+      "value_source": "consumer-evaluated",
+      "inferred": false
+     },
+     {
+      "id": "P",
+      "name": "P",
+      "symbol": "P",
+      "unit": "W",
+      "uncertainty": {
+       "min": 21213.203435596424,
+       "max": 21213.203435596424,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 21213.203435596424,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 4242.640687119287,
+      "value_source": "consumer-evaluated",
+      "inferred": false
+     },
+     {
+      "id": "Q",
+      "name": "Q",
+      "symbol": "Q",
+      "unit": "var",
+      "uncertainty": {
+       "min": 21213.203435596428,
+       "max": 21213.203435596428,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 21213.203435596428,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 6363.961030674287,
+      "value_source": "consumer-evaluated",
+      "inferred": false
+     },
+     {
+      "id": "R",
+      "name": "R",
+      "symbol": "R",
+      "unit": "Ohm",
+      "uncertainty": {
+       "min": 0.6363961030680474,
+       "max": 0.7778174593050475,
+       "type": "interval",
+       "source": "default tier, rule D1: default rule",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.7071067811865475,
+        "G": [
+         0.07071067811850001
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "modelica_msl"
+      },
+      "value_source": "package:compiler",
+      "inferred": false
+     },
+     {
+      "id": "S",
+      "name": "S",
+      "symbol": "S",
+      "unit": "V.A",
+      "uncertainty": {
+       "min": 30000.0,
+       "max": 30000.0,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 30000.0,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 7499.999999996718,
+      "value_source": "consumer-evaluated",
+      "inferred": false
+     },
+     {
+      "id": "VRMS",
+      "name": "VRMS",
+      "symbol": "VRMS",
+      "unit": "V",
+      "uncertainty": {
+       "min": 90.0,
+       "max": 110.0,
+       "type": "interval",
+       "source": "default tier, rule D1: default rule",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 100.0,
+        "G": [
+         10.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "modelica_msl"
+      },
+      "value_source": "package:compiler",
+      "inferred": false
+     },
+     {
+      "id": "Z",
+      "name": "Z",
+      "symbol": "Z",
+      "unit": "Ohm",
+      "uncertainty": {
+       "min": 1.0,
+       "max": 1.0,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1.0,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.049999999999890576,
+      "value_source": "consumer-evaluated",
+      "inferred": false
+     }
+    ]
+   },
+   {
+    "id": "constI",
+    "name": "constI",
+    "type": "Modelica.Blocks.Sources.Constant",
+    "elements": [
+     {
+      "id": "constI__k",
+      "name": "constI.k",
+      "symbol": "constI__k",
+      "unit": "",
+      "uncertainty": {
+       "min": 100.0,
+       "max": 100.0,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 100.0,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 14.999999999989058,
+      "value_source": "consumer-evaluated",
+      "inferred": false
+     }
+    ]
+   },
+   {
+    "id": "constV",
+    "name": "constV",
+    "type": "Modelica.Blocks.Sources.Constant",
+    "elements": [
+     {
+      "id": "constV__k",
+      "name": "constV.k",
+      "symbol": "constV__k",
+      "unit": "",
+      "uncertainty": {
+       "min": 100.0,
+       "max": 100.0,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 100.0,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 10.0,
+      "value_source": "package:inlined",
+      "inferred": false
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "CR1",
+    "from_element_id": "VRMS",
+    "to_element_id": "IRMS",
+    "operator": "nonlinear",
+    "expression": "IRMS = VRMS/Z",
+    "description": "binding IRMS = VRMS/Z",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "VRMS/Z"
+    },
+    "operator_note": "nonlinear:taylor_enclosure; operators=division by parameter",
+    "upr_sigma": "nonlinear binding; Taylor enclosure required",
+    "inferred": false
+   },
+   {
+    "id": "CR2",
+    "from_element_id": "Z",
+    "to_element_id": "IRMS",
+    "operator": "nonlinear",
+    "expression": "IRMS = VRMS/Z",
+    "description": "binding IRMS = VRMS/Z",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "VRMS/Z"
+    },
+    "operator_note": "nonlinear:taylor_enclosure; operators=division by parameter",
+    "upr_sigma": "nonlinear binding; Taylor enclosure required",
+    "inferred": false
+   },
+   {
+    "id": "CR3",
+    "from_element_id": "IRMS",
+    "to_element_id": "P",
+    "operator": "nonlinear",
+    "expression": "P = 3*IRMS^2*R",
+    "description": "binding P = 3*R*IRMS^2",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "3*R*IRMS^2"
+    },
+    "operator_note": "nonlinear:taylor_enclosure; operators=power,product",
+    "upr_sigma": "nonlinear binding; Taylor enclosure required",
+    "inferred": false
+   },
+   {
+    "id": "CR4",
+    "from_element_id": "R",
+    "to_element_id": "P",
+    "operator": "nonlinear",
+    "expression": "P = 3*IRMS^2*R",
+    "description": "binding P = 3*R*IRMS^2",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "3*R*IRMS^2"
+    },
+    "operator_note": "nonlinear:taylor_enclosure; operators=power,product",
+    "upr_sigma": "nonlinear binding; Taylor enclosure required",
+    "inferred": false
+   },
+   {
+    "id": "CR5",
+    "from_element_id": "IRMS",
+    "to_element_id": "Q",
+    "operator": "nonlinear",
+    "expression": "Q = 3*sqrt(2)*IRMS^2/2",
+    "description": "binding Q = 3*(2*pi*f*L)*IRMS^2",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "3*(2*pi*f*L)*IRMS^2"
+    },
+    "operator_note": "nonlinear:taylor_enclosure; operators=power",
+    "upr_sigma": "nonlinear binding; Taylor enclosure required",
+    "inferred": false
+   },
+   {
+    "id": "CR6",
+    "from_element_id": "IRMS",
+    "to_element_id": "S",
+    "operator": "nonlinear",
+    "expression": "S = 3*IRMS^2*Z",
+    "description": "binding S = 3*Z*IRMS^2",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "3*Z*IRMS^2"
+    },
+    "operator_note": "nonlinear:taylor_enclosure; operators=power,product",
+    "upr_sigma": "nonlinear binding; Taylor enclosure required",
+    "inferred": false
+   },
+   {
+    "id": "CR7",
+    "from_element_id": "Z",
+    "to_element_id": "S",
+    "operator": "nonlinear",
+    "expression": "S = 3*IRMS^2*Z",
+    "description": "binding S = 3*Z*IRMS^2",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "3*Z*IRMS^2"
+    },
+    "operator_note": "nonlinear:taylor_enclosure; operators=power,product",
+    "upr_sigma": "nonlinear binding; Taylor enclosure required",
+    "inferred": false
+   },
+   {
+    "id": "CR8",
+    "from_element_id": "R",
+    "to_element_id": "Z",
+    "operator": "nonlinear",
+    "expression": "Z = sqrt(R^2 + 1/2)",
+    "description": "binding Z = sqrt(R^2 + (2*pi*f*L)^2)",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "sqrt(R^2 + (2*pi*f*L)^2)"
+    },
+    "operator_note": "nonlinear:taylor_enclosure; operators=function sqrt,power",
+    "upr_sigma": "nonlinear binding; Taylor enclosure required",
+    "inferred": false
+   },
+   {
+    "id": "CR9",
+    "from_element_id": "IRMS",
+    "to_element_id": "constI__k",
+    "operator": "affine",
+    "expression": "constI__k = 1.0*IRMS + 0.0",
+    "description": "binding constI.k = IRMS",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "IRMS"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(IRMS) = 1.0*IRMS affine",
+    "inferred": false
+   },
+   {
+    "id": "CR10",
+    "from_element_id": "VRMS",
+    "to_element_id": "constV__k",
+    "operator": "affine",
+    "expression": "constV__k = 1.0*VRMS + 0.0",
+    "description": "binding constV.k = VRMS",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "VRMS"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(VRMS) = 1.0*VRMS affine",
+    "inferred": false
+   }
+  ],
+  "provenance": {
+   "created_by": "msl_to_mmscore.py",
+   "library": "MSL 4.2.0 dev",
+   "library_commit": "4c40388dde27ccb6702cea876adbf54c76d75b97",
+   "core_only": true,
+   "hypothetical_eps": null,
+   "unfilled_fields": [
+    "derived elements: native half-width not set (G empty); propagation must supply the arrival. Predicted linear arrival is stored in expected_linear_arriving_half_width for validation only.",
+    "record-valued bindings (component.material=material, medium=...) omitted: record internals are not exposed by the package.",
+    "connect() relations omitted (acausal; out of scope).",
+    "nonlinear relations carry no affine_coeff/affine_offset; the propagator must Taylor-enclose from the expression.",
+    "fixed (interval-free) parameters are folded to nominal constants inside expressions and are not elements."
+   ],
+   "n_elements": 9,
+   "n_relations": 10,
+   "n_fixed_edges_folded": 5,
+   "source_package": "icsa_reconvergence_scenarios_v0.2.2 (sha256 0b945b0eaf7aae80a137470063c1d23f6378ddf1091f50384953ba892498dcec, commit ec7641b)",
+   "unresolved_nodes": 5,
+   "inferred_vectorgroup": [],
+   "pairs_status": {
+    "modelled": 2
+   },
+   "notes": [
+    "INFERRED: element depends on a VectorGroup string read off the component type name; not a producer-supplied value"
+   ]
+  }
+ }
+]

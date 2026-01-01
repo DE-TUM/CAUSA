@@ -1,0 +1,36 @@
+{
+ "task": "L05_product",
+ "kind": "mag",
+ "eps": 0.25,
+ "sources": [
+  "x",
+  "z"
+ ],
+ "status": "gap_reached",
+ "boxes": 71,
+ "gap": 0.009765625,
+ "lower_bound": 0.99609375,
+ "unresolved_lower_bound": null,
+ "incumbent_objective": 1.005859375,
+ "k": {
+  "x": 0.9931640625,
+  "z": 0.0009765625
+ },
+ "incumbent_from": "bnb",
+ "rule_i_used": false,
+ "wall_s": 0.05728519998956472,
+ "replays": 30,
+ "true_evals": 14280,
+ "pruned_i": 0,
+ "pruned_ii": 24,
+ "solved": 1,
+ "split": 46,
+ "dive": 6,
+ "unresolved": 0,
+ "replay_value_at_incumbent": 0.24950504303009713,
+ "true_inner_at_incumbent": 0.24926090240478516,
+ "cora_hw_at_incumbent": 0.24950504303009713,
+ "true_inner_hw_at_incumbent": 0.24926090240478516,
+ "tape_stamp": "# provenance analysis=2cfa809ef56c core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-08T15:53:01",
+ "code": "5d0d0c74166a"
+}

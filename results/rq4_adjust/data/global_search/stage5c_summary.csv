@@ -1,0 +1,5 @@
+# A9 follow-up stage 5 summary at 036e023e58b6
+mode,subjects_with_exact,median_ratio_to_exact,max_ratio_to_exact,median_ratio_to_greedy,max_ratio_to_greedy,median_wall_s,n,won_A8_seed,won_greedy_seed,improved_on_greedy_seed
+shaped,6,1.3338323691857337,1.6704203216442859,1.0536988760489536,1.6704203216442859,0.06382715000654571,64,,,
+refined,6,1.0,1.0062697376959742,1.0,1.0,36.1949085,64,0,64,0
+exact,6,1.0,1.0,1.0,1.0,141.5610343500157,6,,,

@@ -1,0 +1,3229 @@
+[
+ {
+  "gid": "AixLib.Airflow.WindowVentilation.Examples.OpeningArea#1",
+  "L": "AixLib",
+  "key": "AixLib.Airflow.WindowVentilation.Examples.OpeningArea",
+  "verdict": "realizable",
+  "n": 30,
+  "quantities": [
+   "opnSasAngBtmHunInGeo.winClrHeight",
+   "opnSasBtmHunInDIN16798.winClrHeight",
+   "opnSasBtmHunInDIN4108.winClrHeight",
+   "opnSasBtmHunInEff.winClrHeight",
+   "opnSasBtmHunInEqv.winClrHeight",
+   "opnSasBtmHunInGeo.winClrHeight",
+   "opnSasBtmHunInHall.winClrHeight",
+   "opnSasBtmHunInPrj.winClrHeight",
+   "opnSasBtmHunInVDI2078.winClrHeight",
+   "opnSasPivHorDIN4108.winClrHeight",
+   "opnSasPivHorEff.winClrHeight",
+   "opnSasPivHorEffPre.winClrHeight",
+   "opnSasPivHorEqv.winClrHeight",
+   "opnSasPivHorGeo.winClrHeight",
+   "opnSasPivHorPrj.winClrHeight",
+   "opnSasPivVerEff.winClrHeight",
+   "opnSasPivVerEqv.winClrHeight",
+   "opnSasPivVerGeo.winClrHeight",
+   "opnSasPivVerPrj.winClrHeight",
+   "opnSasSdHunInDIN4108.winClrHeight",
+   "opnSasSdHunInEff.winClrHeight",
+   "opnSasSdHunInEqv.winClrHeight",
+   "opnSasSdHunInGeo.winClrHeight",
+   "opnSasSdHunInPrj.winClrHeight",
+   "opnSasSdHunOutGeo.winClrHeight",
+   "opnSasSldHorGeo.winClrHeight",
+   "opnSasSldVerGeo.winClrHeight",
+   "opnSasTopHunOutPrj.winClrHeight",
+   "opnSimp.winClrHeight",
+   "opnSimpVDI2078.winClrHeight"
+  ],
+  "k": [
+   "4611686013815701/1152921504606846976"
+  ],
+  "srcs": [
+   "winClrHeight"
+  ],
+  "gamma": "1557689043439918644562951/389422264390112072139787224691507200"
+ },
+ {
+  "gid": "AixLib.Airflow.WindowVentilation.Examples.OpeningArea#2",
+  "L": "AixLib",
+  "key": "AixLib.Airflow.WindowVentilation.Examples.OpeningArea",
+  "verdict": "realizable",
+  "n": 30,
+  "quantities": [
+   "opnSasAngBtmHunInGeo.winClrWidth",
+   "opnSasBtmHunInDIN16798.winClrWidth",
+   "opnSasBtmHunInDIN4108.winClrWidth",
+   "opnSasBtmHunInEff.winClrWidth",
+   "opnSasBtmHunInEqv.winClrWidth",
+   "opnSasBtmHunInGeo.winClrWidth",
+   "opnSasBtmHunInHall.winClrWidth",
+   "opnSasBtmHunInPrj.winClrWidth",
+   "opnSasBtmHunInVDI2078.winClrWidth",
+   "opnSasPivHorDIN4108.winClrWidth",
+   "opnSasPivHorEff.winClrWidth",
+   "opnSasPivHorEffPre.winClrWidth",
+   "opnSasPivHorEqv.winClrWidth",
+   "opnSasPivHorGeo.winClrWidth",
+   "opnSasPivHorPrj.winClrWidth",
+   "opnSasPivVerEff.winClrWidth",
+   "opnSasPivVerEqv.winClrWidth",
+   "opnSasPivVerGeo.winClrWidth",
+   "opnSasPivVerPrj.winClrWidth",
+   "opnSasSdHunInDIN4108.winClrWidth",
+   "opnSasSdHunInEff.winClrWidth",
+   "opnSasSdHunInEqv.winClrWidth",
+   "opnSasSdHunInGeo.winClrWidth",
+   "opnSasSdHunInPrj.winClrWidth",
+   "opnSasSdHunOutGeo.winClrWidth",
+   "opnSasSldHorGeo.winClrWidth",
+   "opnSasSldVerGeo.winClrWidth",
+   "opnSasTopHunOutPrj.winClrWidth",
+   "opnSimp.winClrWidth",
+   "opnSimpVDI2078.winClrWidth"
+  ],
+  "k": [
+   "4611686018427389/1152921504606846976"
+  ],
+  "srcs": [
+   "winClrWidth"
+  ],
+  "gamma": "460666000124324653/10384593717069655257060992658440192"
+ },
+ {
+  "gid": "AixLib.Airflow.WindowVentilation.Examples.OpeningArea#3",
+  "L": "AixLib",
+  "key": "AixLib.Airflow.WindowVentilation.Examples.OpeningArea",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "opnSasBtmHunInHall.sWinSas",
+   "opnSasBtmHunInVDI2078.sWinSas",
+   "opnSasPivHorDIN4108.sWinSas"
+  ],
+  "k": [
+   "5404319547440275/288230376151711744"
+  ],
+  "srcs": [
+   "sWinSas"
+  ],
+  "gamma": "3458764589/184467440737095516160"
+ },
+ {
+  "gid": "AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSashOpening#1",
+  "L": "AixLib",
+  "key": "AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSashOpening",
+  "verdict": "realizable",
+  "n": 15,
+  "quantities": [
+   "ashrae.winClrHeight",
+   "caciolo.winClrHeight",
+   "din16798_1.winClrHeight",
+   "din16798_2.winClrHeight",
+   "din4108_1.winClrHeight",
+   "gidsPhaff.winClrHeight",
+   "hall.winClrHeight",
+   "jiang.winClrHeight",
+   "larsenHeiselberg.winClrHeight",
+   "maas.winClrHeight",
+   "tang.winClrHeight",
+   "vdi2078_1.winClrHeight",
+   "vdi2078_2.winClrHeight",
+   "vdi2078_3.winClrHeight",
+   "warrenParkins.winClrHeight"
+  ],
+  "k": [
+   "7686143356359501/2305843009213693952"
+  ],
+  "srcs": [
+   "winClrHeight"
+  ],
+  "gamma": "173076555737611967025249/51922968585348276285304963292200960"
+ },
+ {
+  "gid": "AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSashOpening#2",
+  "L": "AixLib",
+  "key": "AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSashOpening",
+  "verdict": "realizable",
+  "n": 15,
+  "quantities": [
+   "ashrae.winClrWidth",
+   "caciolo.winClrWidth",
+   "din16798_1.winClrWidth",
+   "din16798_2.winClrWidth",
+   "din4108_1.winClrWidth",
+   "gidsPhaff.winClrWidth",
+   "hall.winClrWidth",
+   "jiang.winClrWidth",
+   "larsenHeiselberg.winClrWidth",
+   "maas.winClrWidth",
+   "tang.winClrWidth",
+   "vdi2078_1.winClrWidth",
+   "vdi2078_2.winClrWidth",
+   "vdi2078_3.winClrWidth",
+   "warrenParkins.winClrWidth"
+  ],
+  "k": [
+   "4611686018427389/1152921504606846976"
+  ],
+  "srcs": [
+   "winClrWidth"
+  ],
+  "gamma": "460666000124324653/10384593717069655257060992658440192"
+ },
+ {
+  "gid": "AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSimpleOpening#1",
+  "L": "AixLib",
+  "key": "AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSimpleOpening",
+  "verdict": "realizable",
+  "n": 12,
+  "quantities": [
+   "ashrae.winClrHeight",
+   "caciolo.winClrHeight",
+   "din16798_1.winClrHeight",
+   "din16798_2.winClrHeight",
+   "din4108_1.winClrHeight",
+   "gidsPhaff.winClrHeight",
+   "larsenHeiselberg.winClrHeight",
+   "tang.winClrHeight",
+   "vdi2078_1.winClrHeight",
+   "vdi2078_2.winClrHeight",
+   "vdi2078_3.winClrHeight",
+   "warrenParkins.winClrHeight"
+  ],
+  "k": [
+   "7686143356359501/2305843009213693952"
+  ],
+  "srcs": [
+   "winClrHeight"
+  ],
+  "gamma": "173076555737611967025249/51922968585348276285304963292200960"
+ },
+ {
+  "gid": "AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSimpleOpening#2",
+  "L": "AixLib",
+  "key": "AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSimpleOpening",
+  "verdict": "realizable",
+  "n": 12,
+  "quantities": [
+   "ashrae.winClrWidth",
+   "caciolo.winClrWidth",
+   "din16798_1.winClrWidth",
+   "din16798_2.winClrWidth",
+   "din4108_1.winClrWidth",
+   "gidsPhaff.winClrWidth",
+   "larsenHeiselberg.winClrWidth",
+   "tang.winClrWidth",
+   "vdi2078_1.winClrWidth",
+   "vdi2078_2.winClrWidth",
+   "vdi2078_3.winClrWidth",
+   "warrenParkins.winClrWidth"
+  ],
+  "k": [
+   "4611686018427389/1152921504606846976"
+  ],
+  "srcs": [
+   "winClrWidth"
+  ],
+  "gamma": "460666000124324653/10384593717069655257060992658440192"
+ },
+ {
+  "gid": "Buildings.Electrical.AC.ThreePhasesUnbalanced.Lines.Examples.ACLine_RLC#1",
+  "L": "Buildings",
+  "key": "Buildings.Electrical.AC.ThreePhasesUnbalanced.Lines.Examples.ACLine_RLC",
+  "verdict": "realizable",
+  "n": 6,
+  "quantities": [
+   "RLCLine_1.C",
+   "RLCLine_2a.C",
+   "RLCLine_2b.C",
+   "RLCLine_3a.C",
+   "RLCLine_3b.C",
+   "RLCLine_sc.C"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "CBase"
+  ],
+  "gamma": "661915224090927927487577802673/100876429569865448177172572740917356653654835200"
+ },
+ {
+  "gid": "Buildings.Electrical.AC.ThreePhasesUnbalanced.Lines.Examples.ACLine_RLC#2",
+  "L": "Buildings",
+  "key": "Buildings.Electrical.AC.ThreePhasesUnbalanced.Lines.Examples.ACLine_RLC",
+  "verdict": "realizable",
+  "n": 6,
+  "quantities": [
+   "RLCLine_1.R",
+   "RLCLine_2a.R",
+   "RLCLine_2b.R",
+   "RLCLine_3a.R",
+   "RLCLine_3b.R",
+   "RLCLine_sc.R"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "RBase"
+  ],
+  "gamma": "3/72057594037927936"
+ },
+ {
+  "gid": "Buildings.Electrical.AC.ThreePhasesUnbalanced.Lines.Examples.ACLine_RLC_N#1",
+  "L": "Buildings",
+  "key": "Buildings.Electrical.AC.ThreePhasesUnbalanced.Lines.Examples.ACLine_RLC_N",
+  "verdict": "realizable",
+  "n": 12,
+  "quantities": [
+   "RLCLine_1.C",
+   "RLCLine_1.Cn",
+   "RLCLine_2a.C",
+   "RLCLine_2a.Cn",
+   "RLCLine_2b.C",
+   "RLCLine_2b.Cn",
+   "RLCLine_3a.C",
+   "RLCLine_3a.Cn",
+   "RLCLine_3b.C",
+   "RLCLine_3b.Cn",
+   "RLCLine_sc.C",
+   "RLCLine_sc.Cn"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "CBase"
+  ],
+  "gamma": "661915224090927927487577802673/100876429569865448177172572740917356653654835200"
+ },
+ {
+  "gid": "Buildings.Electrical.AC.ThreePhasesUnbalanced.Lines.Examples.ACLine_RLC_N#2",
+  "L": "Buildings",
+  "key": "Buildings.Electrical.AC.ThreePhasesUnbalanced.Lines.Examples.ACLine_RLC_N",
+  "verdict": "realizable",
+  "n": 12,
+  "quantities": [
+   "RLCLine_1.R",
+   "RLCLine_1.Rn",
+   "RLCLine_2a.R",
+   "RLCLine_2a.Rn",
+   "RLCLine_2b.R",
+   "RLCLine_2b.Rn",
+   "RLCLine_3a.R",
+   "RLCLine_3a.Rn",
+   "RLCLine_3b.R",
+   "RLCLine_3b.Rn",
+   "RLCLine_sc.R",
+   "RLCLine_sc.Rn"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "RBase"
+  ],
+  "gamma": "3/72057594037927936"
+ },
+ {
+  "gid": "Buildings.Fluid.FixedResistances.BuriedPipes.Examples.DiscretizedBuriedPipe#1",
+  "L": "Buildings",
+  "key": "Buildings.Fluid.FixedResistances.BuriedPipes.Examples.DiscretizedBuriedPipe",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "pip.dIns",
+   "pipRev.dIns"
+  ],
+  "k": [
+   "900719925474099/72057594037927936"
+  ],
+  "srcs": [
+   "dIns"
+  ],
+  "gamma": "2592271945514458577403332367745/2596148429267414463302355481463501566312041152512"
+ },
+ {
+  "gid": "Buildings.Fluid.FixedResistances.BuriedPipes.Examples.TwoPipesConduit#1",
+  "L": "Buildings",
+  "key": "Buildings.Fluid.FixedResistances.BuriedPipes.Examples.TwoPipesConduit",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "con.r_a",
+   "con.r_b"
+  ],
+  "k": [
+   "4803839602528529/576460752303423488"
+  ],
+  "srcs": [
+   "dCon"
+  ],
+  "gamma": "12457456969265389/16225927682921336339157801028812800"
+ },
+ {
+  "gid": "IDEAS.Examples.PPD12.Structure#1",
+  "L": "IDEAS",
+  "key": "IDEAS.Examples.PPD12.Structure",
+  "verdict": "unrealizable",
+  "n": 6,
+  "quantities": [
+   "Diner.h",
+   "bathRoom.hFloor",
+   "bedRoom1.hFloor",
+   "hallway.h",
+   "living.h",
+   "stairWay.hFloor"
+  ],
+  "k": null,
+  "srcs": [
+   "hFloor0"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "IDEAS.Examples.PPD12.Structure#2",
+  "L": "IDEAS",
+  "key": "IDEAS.Examples.PPD12.Structure",
+  "verdict": "realizable",
+  "n": 1,
+  "quantities": [
+   "Porch.w"
+  ],
+  "k": [
+   "3458764510361777/1152921504606846976"
+  ],
+  "srcs": [
+   "lPorch"
+  ],
+  "gamma": "31154239848050316778081/10384593717069655257060992658440192"
+ },
+ {
+  "gid": "IDEAS.Examples.PPD12.Structure#3",
+  "L": "IDEAS",
+  "key": "IDEAS.Examples.PPD12.Structure",
+  "verdict": "unrealizable",
+  "n": 3,
+  "quantities": [
+   "bathRoom.h",
+   "bedRoom1.h",
+   "stairWay.h"
+  ],
+  "k": null,
+  "srcs": [
+   "hFloor1"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "IDEAS.Examples.PPD12.Structure#4",
+  "L": "IDEAS",
+  "key": "IDEAS.Examples.PPD12.Structure",
+  "verdict": "unrealizable",
+  "n": 5,
+  "quantities": [
+   "bathRoom.w",
+   "bedRoom1.w",
+   "bedRoom2.w",
+   "bedRoom3.w",
+   "stairWay.w"
+  ],
+  "k": null,
+  "srcs": [
+   "lHalfBuilding"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "IDEAS.Examples.PPD12.Structure#5",
+  "L": "IDEAS",
+  "key": "IDEAS.Examples.PPD12.Structure",
+  "verdict": "unrealizable",
+  "n": 2,
+  "quantities": [
+   "bedRoom2.h",
+   "bedRoom3.h"
+  ],
+  "k": null,
+  "srcs": [
+   "hFloor2"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "IDEAS.Examples.PPD12.Structure#6",
+  "L": "IDEAS",
+  "key": "IDEAS.Examples.PPD12.Structure",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "wHallwayAvg",
+   "hallway.l",
+   "stairWay.l"
+  ],
+  "k": [
+   "311157792436507/36028797018963968",
+   "2058788401083655/1152921504606846976"
+  ],
+  "srcs": [
+   "wHallway1",
+   "wHallway2"
+  ],
+  "gamma": "467427206179870741645726212285391/14538431203897519956033818989230083065248164610048"
+ },
+ {
+  "gid": "IDEAS.Examples.PPD12.Structure#7",
+  "L": "IDEAS",
+  "key": "IDEAS.Examples.PPD12.Structure",
+  "verdict": "unrealizable",
+  "n": 2,
+  "quantities": [
+   "wPorch",
+   "Porch.l"
+  ],
+  "k": null,
+  "srcs": [
+   "wBuilding",
+   "wKitchen"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "IDEAS.Examples.PPD12.Structure#8",
+  "L": "IDEAS",
+  "key": "IDEAS.Examples.PPD12.Structure",
+  "verdict": "unrealizable",
+  "n": 3,
+  "quantities": [
+   "wZon",
+   "bathRoom.l",
+   "living.l"
+  ],
+  "k": null,
+  "srcs": [
+   "wBathroom",
+   "wZonStr"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse5#1",
+  "L": "IDEAS",
+  "key": "IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse5",
+  "verdict": "unrealizable",
+  "n": 2,
+  "quantities": [
+   "recZon.h",
+   "recZon1.h"
+  ],
+  "k": null,
+  "srcs": [
+   "h"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse5#2",
+  "L": "IDEAS",
+  "key": "IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse5",
+  "verdict": "unrealizable",
+  "n": 2,
+  "quantities": [
+   "recZon.l",
+   "recZon1.l"
+  ],
+  "k": null,
+  "srcs": [
+   "w"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse5#3",
+  "L": "IDEAS",
+  "key": "IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse5",
+  "verdict": "unrealizable",
+  "n": 2,
+  "quantities": [
+   "recZon.w",
+   "recZon1.w"
+  ],
+  "k": null,
+  "srcs": [
+   "l"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "Modelica.Blocks.Examples.Noise.Utilities.Parts.MotorWithCurrentControl#1",
+  "L": "MSL",
+  "key": "Modelica.Blocks.Examples.Noise.Utilities.Parts.MotorWithCurrentControl",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "smpm.Jr",
+   "smpm.Js",
+   "smpmData.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "smpmData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Blocks.Examples.Noise.Utilities.Parts.MotorWithCurrentControl#2",
+  "L": "MSL",
+  "key": "Modelica.Blocks.Examples.Noise.Utilities.Parts.MotorWithCurrentControl",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "smpm.Rrd",
+   "smpm.Rrq",
+   "smpmData.Rrq"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "smpmData.Rrd"
+  ],
+  "gamma": "3/720575940379279360"
+ },
+ {
+  "gid": "Modelica.Electrical.Analog.Examples.CauerLowPassAnalog#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Analog.Examples.CauerLowPassAnalog",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "c2",
+   "C2.C"
+  ],
+  "k": [
+   "2066313830427945/4503599627370496"
+  ],
+  "srcs": [
+   "l1"
+  ],
+  "gamma": "14392847614032168892375828873491697097/34126789836337771822225567437480332920241520640"
+ },
+ {
+  "gid": "Modelica.Electrical.Analog.Examples.CauerLowPassAnalog#2",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Analog.Examples.CauerLowPassAnalog",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "c4",
+   "C4.C"
+  ],
+  "k": [
+   "4132627660855889/9007199254740992"
+  ],
+  "srcs": [
+   "l2"
+  ],
+  "gamma": "2673134512856437111521/6338253001141147007483516026880"
+ },
+ {
+  "gid": "Modelica.Electrical.Analog.Examples.CauerLowPassOPV#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Analog.Examples.CauerLowPassOPV",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "c2",
+   "C2.C",
+   "C5.C"
+  ],
+  "k": [
+   "2115430926611797/2251799813685248"
+  ],
+  "srcs": [
+   "l1"
+  ],
+  "gamma": "1839179070896153/126765060022822940149670320537600"
+ },
+ {
+  "gid": "Modelica.Electrical.Analog.Examples.CauerLowPassOPV#2",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Analog.Examples.CauerLowPassOPV",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "c4",
+   "C4.C",
+   "C8.C"
+  ],
+  "k": [
+   "8461723698454193/9007199254740992"
+  ],
+  "srcs": [
+   "l2"
+  ],
+  "gamma": "224982888106028374997823/253530120045645880299340641075200"
+ },
+ {
+  "gid": "Modelica.Electrical.Analog.Examples.CauerLowPassSC#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Analog.Examples.CauerLowPassSC",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "c2",
+   "C2.C",
+   "C5.C"
+  ],
+  "k": [
+   "2115430926611797/2251799813685248"
+  ],
+  "srcs": [
+   "l1"
+  ],
+  "gamma": "1839179070896153/126765060022822940149670320537600"
+ },
+ {
+  "gid": "Modelica.Electrical.Analog.Examples.CauerLowPassSC#2",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Analog.Examples.CauerLowPassSC",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "c4",
+   "C4.C",
+   "C8.C"
+  ],
+  "k": [
+   "8461723698454193/9007199254740992"
+  ],
+  "srcs": [
+   "l2"
+  ],
+  "gamma": "224982888106028374997823/253530120045645880299340641075200"
+ },
+ {
+  "gid": "Modelica.Electrical.Analog.Examples.OpAmps.LCOscillator#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Analog.Examples.OpAmps.LCOscillator",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "C",
+   "c.C"
+  ],
+  "k": [
+   "258289228803493/562949953421312"
+  ],
+  "srcs": [
+   "L"
+  ],
+  "gamma": "8554030000534374185577/20282409603651670423947251286016"
+ },
+ {
+  "gid": "Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "verdict": "unrealizable",
+  "n": 5,
+  "quantities": [
+   "C",
+   "R2",
+   "c.C",
+   "r.R",
+   "r2.R"
+  ],
+  "k": null,
+  "srcs": [
+   "R",
+   "R1",
+   "VAmp",
+   "Vps"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.DCMachines.DCPM_Drive#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.DCMachines.DCPM_Drive",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "dcpm1.Jr",
+   "dcpm1.Js",
+   "dcpm2.Jr",
+   "dcpm2.Js",
+   "dcpmData.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "dcpmData.Jr"
+  ],
+  "gamma": "172637985715869/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.DCMachines.DCPM_Drive#2",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.DCMachines.DCPM_Drive",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "dcpm1.Ra",
+   "dcpm2.Ra"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "dcpmData.Ra"
+  ],
+  "gamma": "1693353459891306129172956216033/162259276829213403956397217591468847894502572032"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.DCMachines.DCPM_QuasiStatic#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.DCMachines.DCPM_QuasiStatic",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "dcpm1.Jr",
+   "dcpm1.Js",
+   "dcpm2.Jr",
+   "dcpm2.Js",
+   "dcpmData.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "dcpmData.Jr"
+  ],
+  "gamma": "172637985715869/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.DCMachines.DCPM_QuasiStatic#2",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.DCMachines.DCPM_QuasiStatic",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "dcpm1.Ra",
+   "dcpm2.Ra"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "dcpmData.Ra"
+  ],
+  "gamma": "1693353459891306129172956216033/162259276829213403956397217591468847894502572032"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.DCMachines.DCPM_QuasiStatic#3",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.DCMachines.DCPM_QuasiStatic",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "loadInertia1.J",
+   "loadInertia2.J"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "JLoad"
+  ],
+  "gamma": "172637985715869/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.DCMachines.DCPM_withLosses#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.DCMachines.DCPM_withLosses",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "dcpm1.Jr",
+   "dcpm1.Js",
+   "dcpmData1.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "dcpmData1.Jr"
+  ],
+  "gamma": "172637985715869/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.DCMachines.DCPM_withLosses#2",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.DCMachines.DCPM_withLosses",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "dcpm2.Jr",
+   "dcpm2.Js",
+   "dcpmData2.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "dcpmData2.Jr"
+  ],
+  "gamma": "172637985715869/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.DCMachines.DCPM_withLosses#3",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.DCMachines.DCPM_withLosses",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "loadInertia1.J",
+   "loadInertia2.J"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "JLoad"
+  ],
+  "gamma": "172637985715869/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.DCMachines.DC_CompareCharacteristics#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.DCMachines.DC_CompareCharacteristics",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "dcee.Jr",
+   "dcee.Js",
+   "dceeData.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "dceeData.Jr"
+  ],
+  "gamma": "172637985715869/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.DCMachines.DC_CompareCharacteristics#2",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.DCMachines.DC_CompareCharacteristics",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "dcpm.Jr",
+   "dcpm.Js",
+   "dcpmData.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "dcpmData.Jr"
+  ],
+  "gamma": "172637985715869/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.DCMachines.DC_CompareCharacteristics#3",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.DCMachines.DC_CompareCharacteristics",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "dcse.Jr",
+   "dcse.Js",
+   "dcseData.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "dcseData.Jr"
+  ],
+  "gamma": "172637985715869/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.DCMachines.DC_CompareCharacteristics#4",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.DCMachines.DC_CompareCharacteristics",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "loadInertia1.J",
+   "loadInertia2.J",
+   "loadInertia3.J"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "JLoad"
+  ],
+  "gamma": "172637985715869/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.InductionMachines.IMC_Steinmetz#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.InductionMachines.IMC_Steinmetz",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "aimc.Jr",
+   "aimc.Js",
+   "aimcData.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "aimcData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.InductionMachines.IMS_Start#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.InductionMachines.IMS_Start",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "aims.Jr",
+   "aims.Js",
+   "aimsData.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "aimsData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.InductionMachines.IMS_Start#2",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.InductionMachines.IMS_Start",
+  "verdict": "realizable",
+  "n": 1,
+  "quantities": [
+   "aims.Rs"
+  ],
+  "k": [
+   "4503599627370497/18014398509481984"
+  ],
+  "srcs": [
+   "aimsData.Rs"
+  ],
+  "gamma": "8093343830353731/405648192073033408478945025720320"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_Braking#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_Braking",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "smpm.Jr",
+   "smpm.Js",
+   "smpmData.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "smpmData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_Braking#2",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_Braking",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "smpm.Rrd",
+   "smpm.Rrq",
+   "smpmData.Rrq"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "smpmData.Rrd"
+  ],
+  "gamma": "3/720575940379279360"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_CurrentSource#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_CurrentSource",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "smpm.Jr",
+   "smpm.Js",
+   "smpmData.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "smpmData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_CurrentSource#2",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_CurrentSource",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "smpm.Rrd",
+   "smpm.Rrq",
+   "smpmData.Rrq"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "smpmData.Rrd"
+  ],
+  "gamma": "3/720575940379279360"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_Inverter#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_Inverter",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "smpm.Jr",
+   "smpm.Js",
+   "smpmData.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "smpmData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_Inverter#2",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_Inverter",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "smpm.Rrd",
+   "smpm.Rrq",
+   "smpmData.Rrq"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "smpmData.Rrd"
+  ],
+  "gamma": "3/720575940379279360"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_ResistiveBraking#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_ResistiveBraking",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "JLoad",
+   "inertiaLoad.J",
+   "smpm.Jr",
+   "smpm.Js",
+   "smpmData.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "smpmData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_ResistiveBraking#2",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_ResistiveBraking",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "smpm.Rrd",
+   "smpm.Rrq",
+   "smpmData.Rrq"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "smpmData.Rrd"
+  ],
+  "gamma": "3/720575940379279360"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_VoltageSource#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_VoltageSource",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "smpm.Jr",
+   "smpm.Js",
+   "smpmData.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "smpmData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_VoltageSource#2",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_VoltageSource",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "smpm.Rrd",
+   "smpm.Rrq",
+   "smpmData.Rrq"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "smpmData.Rrd"
+  ],
+  "gamma": "3/720575940379279360"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMR_DOL#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMR_DOL",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "smr.Jr",
+   "smr.Js",
+   "smrData.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "smrData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMR_DOL#2",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMR_DOL",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "smr.Rrd",
+   "smr.Rrq",
+   "smrData.Rrq"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "smrData.Rrd"
+  ],
+  "gamma": "3/720575940379279360"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMR_Inverter#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMR_Inverter",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "smr.Jr",
+   "smr.Js",
+   "smrData.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "smrData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMR_Inverter#2",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMR_Inverter",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "smr.Rrd",
+   "smr.Rrq",
+   "smrData.Rrq"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "smrData.Rrd"
+  ],
+  "gamma": "3/720575940379279360"
+ },
+ {
+  "gid": "Modelica.Electrical.Polyphase.Examples.PolyphaseRectifier#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Polyphase.Examples.PolyphaseRectifier",
+  "verdict": "unrealizable",
+  "n": 3,
+  "quantities": [
+   "analysatorAC.f",
+   "analysatorDC.f",
+   "analysatorDCload.f"
+  ],
+  "k": null,
+  "srcs": [
+   "data.f"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "Modelica.Electrical.Polyphase.Examples.PolyphaseRectifier#2",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Polyphase.Examples.PolyphaseRectifier",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "multiStar.R",
+   "resistor2ground.R"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "data.RGnd"
+  ],
+  "gamma": "221/23058430092136939520"
+ },
+ {
+  "gid": "Modelica.Electrical.PowerConverters.Examples.ACDC.RectifierBridge2Pulse.ThyristorBridge2Pulse_DC_Drive#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.PowerConverters.Examples.ACDC.RectifierBridge2Pulse.ThyristorBridge2Pulse_DC_Drive",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "LMains",
+   "RMains",
+   "ZMains",
+   "lMains.L",
+   "rMains.R"
+  ],
+  "k": [
+   "2150731599426485/9007199254740992"
+  ],
+  "srcs": [
+   "SMains"
+  ],
+  "gamma": "10146028402484207/405648192073033408478945025720320"
+ },
+ {
+  "gid": "Modelica.Electrical.PowerConverters.Examples.ACDC.RectifierBridge2Pulse.ThyristorBridge2Pulse_DC_Drive#2",
+  "L": "MSL",
+  "key": "Modelica.Electrical.PowerConverters.Examples.ACDC.RectifierBridge2Pulse.ThyristorBridge2Pulse_DC_Drive",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "dcpm.Jr",
+   "dcpm.Js",
+   "dcpmData.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "dcpmData.Jr"
+  ],
+  "gamma": "172637985715869/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Electrical.PowerConverters.Examples.ACDC.RectifierBridge2mPulse.ThyristorBridge2mPulse_DC_Drive#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.PowerConverters.Examples.ACDC.RectifierBridge2mPulse.ThyristorBridge2mPulse_DC_Drive",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "dcpm.Jr",
+   "dcpm.Js",
+   "dcpmData.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "dcpmData.Jr"
+  ],
+  "gamma": "172637985715869/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Electrical.PowerConverters.Examples.DCDC.HBridge.HBridge_DC_Drive#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.PowerConverters.Examples.DCDC.HBridge.HBridge_DC_Drive",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "dcpm.Jr",
+   "dcpm.Js",
+   "dcpmData.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "dcpmData.Jr"
+  ],
+  "gamma": "172637985715869/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Electrical.QuasiStatic.SinglePhase.Examples.MultipleResonance#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.QuasiStatic.SinglePhase.Examples.MultipleResonance",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "M",
+   "transformer.M"
+  ],
+  "k": [
+   "7142462350996271/9007199254740992",
+   "7142462350996269/9007199254740992"
+  ],
+  "srcs": [
+   "L1",
+   "L2"
+  ],
+  "gamma": "1074511362127996902780241/811296384146066816957890051440640"
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap",
+  "verdict": "unrealizable",
+  "n": 4,
+  "quantities": [
+   "leftLeg.l",
+   "lowerYoke.l",
+   "rightLeg.l",
+   "upperYoke.l"
+  ],
+  "k": null,
+  "srcs": [
+   "a",
+   "delta",
+   "l"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "airGap.r",
+   "core.r"
+  ],
+  "k": [
+   "8646911275904439/288230376151711744"
+  ],
+  "srcs": [
+   "r"
+  ],
+  "gamma": "155768902577379889568657220357038591391/5192296858534828926604710962927003132624082305024"
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "airGap.r_i",
+   "core.r_i"
+  ],
+  "k": [
+   "300239975158033/9007199254740992"
+  ],
+  "srcs": [
+   "r_i"
+  ],
+  "gamma": "16945043797960799/19471113219505603606989361234575360"
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "airGap.r_o",
+   "core.r_o"
+  ],
+  "k": [
+   "7860828432640399/288230376151711744"
+  ],
+  "srcs": [
+   "r_o"
+  ],
+  "gamma": "1947111201817349912420543/71394081804853879892294324526776320"
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer1PhaseWithHysteresis#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer1PhaseWithHysteresis",
+  "verdict": "unrealizable",
+  "n": 4,
+  "quantities": [
+   "L1",
+   "L2",
+   "resistor1.R",
+   "resistor2.R"
+  ],
+  "k": null,
+  "srcs": [
+   "a",
+   "b",
+   "d1",
+   "rho1"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis",
+  "verdict": "unrealizable",
+  "n": 9,
+  "quantities": [
+   "L1",
+   "L2",
+   "leakage.a",
+   "resistor11.R",
+   "resistor12.R",
+   "resistor13.R",
+   "resistor21.R",
+   "resistor22.R",
+   "resistor23.R"
+  ],
+  "k": null,
+  "srcs": [
+   "a",
+   "b",
+   "d1",
+   "rho1"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "core1.l",
+   "core3.l"
+  ],
+  "k": [
+   "6004799503160683/9007199254740992",
+   "1/2"
+  ],
+  "srcs": [
+   "l1",
+   "l2"
+  ],
+  "gamma": "38346274327207/2535301200456458802993406410752"
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis#3",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "winding11.L",
+   "winding12.L",
+   "winding13.L"
+  ],
+  "k": [
+   "3602879698293517/36028797018963968"
+  ],
+  "srcs": [
+   "L_l1"
+  ],
+  "gamma": "4611686317/46116860184273879040"
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis#4",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "winding21.L",
+   "winding22.L",
+   "winding23.L"
+  ],
+  "k": [
+   "3602879698293517/36028797018963968"
+  ],
+  "srcs": [
+   "L_l2"
+  ],
+  "gamma": "4611686317/46116860184273879040"
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.MovingCoilActuator.Components.PermeanceActuator#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.MovingCoilActuator.Components.PermeanceActuator",
+  "verdict": "unrealizable",
+  "n": 5,
+  "quantities": [
+   "g_mLeak1.r_1",
+   "g_mLeak1.r_2",
+   "g_mLeak2.l",
+   "g_ma.r_o",
+   "g_mb.r_o"
+  ],
+  "k": null,
+  "srcs": [
+   "l_PM",
+   "l_air",
+   "r_core"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid",
+  "verdict": "unrealizable",
+  "n": 12,
+  "quantities": [
+   "G_mLeakRad.r_i",
+   "g_mAirPar.r_i",
+   "g_mAirPar.r_o",
+   "g_mAirWork.r_o",
+   "g_mFeArm.r_o",
+   "g_mFePole.r_o",
+   "g_mFePoleBot.r_i",
+   "g_mFeYokeBot.r_i",
+   "g_mLeak1.l",
+   "g_mLeak2.l",
+   "g_mLeak3.l",
+   "g_mLeakWork.w"
+  ],
+  "k": null,
+  "srcs": [
+   "r_arm",
+   "t_airPar"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid",
+  "verdict": "unrealizable",
+  "n": 2,
+  "quantities": [
+   "armature.x_max",
+   "g_mFeArm.l"
+  ],
+  "k": null,
+  "srcs": [
+   "l_pole",
+   "l_yoke",
+   "t_poleBot",
+   "t_yokeBot",
+   "x_max",
+   "x_min"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid",
+  "verdict": "unrealizable",
+  "n": 3,
+  "quantities": [
+   "armature.x_max",
+   "g_mFeArm.l",
+   "g_mFeYokeSide.l"
+  ],
+  "k": null,
+  "srcs": [
+   "l_pole",
+   "l_yoke",
+   "t_poleBot",
+   "t_yokeBot",
+   "x_max",
+   "x_min"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid",
+  "verdict": "unrealizable",
+  "n": 10,
+  "quantities": [
+   "g_mAirPar.r_i",
+   "g_mAirPar.r_o",
+   "g_mAirWork.r_o",
+   "g_mFeArm.r_o",
+   "g_mFePole.r_o",
+   "g_mFePoleBot.r_i",
+   "g_mFeYokeBot.r_i",
+   "g_mLeak1.l",
+   "g_mLeak2.l",
+   "g_mLeakWork.w"
+  ],
+  "k": null,
+  "srcs": [
+   "r_arm",
+   "t_airPar"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMC_DOL_CommonLeakage#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMC_DOL_CommonLeakage",
+  "verdict": "realizable",
+  "n": 7,
+  "quantities": [
+   "aimc0.Jr",
+   "aimc0.Js",
+   "aimc1.Jr",
+   "aimc1.Js",
+   "aimcData.Js",
+   "aimcH.Jr",
+   "aimcH.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "aimcData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMC_DOL_CommonLeakage#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMC_DOL_CommonLeakage",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "aimc0.Rr",
+   "aimc1.Rr",
+   "aimcH.Rr"
+  ],
+  "k": [
+   "4503599627370487/18014398509481984"
+  ],
+  "srcs": [
+   "aimcData.Rr"
+  ],
+  "gamma": "10237244902967235/162259276829213363391578010288128"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMC_DOL_CommonLeakage#3",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMC_DOL_CommonLeakage",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "aimc0.Rs",
+   "aimc1.Rs",
+   "aimcH.Rs"
+  ],
+  "k": [
+   "562949953421311/2251799813685248"
+  ],
+  "srcs": [
+   "aimcData.Rs"
+  ],
+  "gamma": "2074470578357549/101412048018258352119736256430080"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMC_DOL_CommonLeakage#4",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMC_DOL_CommonLeakage",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "loadInertia0.J",
+   "loadInertia1.J",
+   "loadInertiaH.J"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "J_Load"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMC_DOL_Polyphase#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMC_DOL_Polyphase",
+  "verdict": "realizable",
+  "n": 4,
+  "quantities": [
+   "aimc3.Jr",
+   "aimc3.Js",
+   "aimcData3.Js",
+   "aimcM.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "aimcData3.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMC_DOL_Polyphase#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMC_DOL_Polyphase",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "loadInertia3.J",
+   "loadInertiaM.J"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "J_Load"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMS_Start_Polyphase#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMS_Start_Polyphase",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "aims3.Jr",
+   "aims3.Js",
+   "aimsData3.Js",
+   "aimsM.Jr",
+   "aimsM.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "aimsData3.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMS_Start_Polyphase#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMS_Start_Polyphase",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "aims3.Rs",
+   "aimsM.Rs"
+  ],
+  "k": [
+   "9007199245733795/36028797018963968"
+  ],
+  "srcs": [
+   "aimsData3.Rs"
+  ],
+  "gamma": "101412053243473590855491/405648192073033408478945025720320"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMS_Start_Polyphase#3",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMS_Start_Polyphase",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "loadInertia3.J",
+   "loadInertiaM.J"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "J_Load"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "aimcData.Js",
+   "aimcE.Jr",
+   "aimcE.Js",
+   "aimcM.Jr",
+   "aimcM.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "aimcData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "aimcE.Rr",
+   "aimcM.Rr"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "aimcData.Rr"
+  ],
+  "gamma": "3/720575940379279360"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL#3",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "aimcE.Rs",
+   "aimcM.Rs"
+  ],
+  "k": [
+   "4503599627370497/18014398509481984"
+  ],
+  "srcs": [
+   "aimcData.Rs"
+  ],
+  "gamma": "8093343830353731/405648192073033408478945025720320"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL#4",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "loadInertiaE.J",
+   "loadInertiaM.J"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "J_Load"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Steinmetz#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Steinmetz",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "aimc.Jr",
+   "aimc.Js",
+   "aimcData.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "aimcData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "aimsData.Js",
+   "aimsE.Jr",
+   "aimsE.Js",
+   "aimsM.Jr",
+   "aimsM.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "aimsData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "aimsE.Rs",
+   "aimsM.Rs"
+  ],
+  "k": [
+   "4503599627370497/18014398509481984"
+  ],
+  "srcs": [
+   "aimsData.Rs"
+  ],
+  "gamma": "8093343830353731/405648192073033408478945025720320"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start#3",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "loadInertiaE.J",
+   "loadInertiaM.J"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "J_Load"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMPM_Inverter_Polyphase#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMPM_Inverter_Polyphase",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "loadInertia3.J",
+   "loadInertiaM.J"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "J_Load"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMPM_Inverter_Polyphase#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMPM_Inverter_Polyphase",
+  "verdict": "realizable",
+  "n": 4,
+  "quantities": [
+   "smpm3.Jr",
+   "smpm3.Js",
+   "smpmData3.Js",
+   "smpmM.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "smpmData3.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMPM_Inverter_Polyphase#3",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMPM_Inverter_Polyphase",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "smpm3.Rrd",
+   "smpm3.Rrq",
+   "smpmData3.Rrq",
+   "smpmM.Rrd",
+   "smpmM.Rrq"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "smpmData3.Rrd"
+  ],
+  "gamma": "3/720575940379279360"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMR_Inverter_Polyphase#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMR_Inverter_Polyphase",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "loadInertia3.J",
+   "loadInertiaM.J"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "J_Load"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMR_Inverter_Polyphase#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMR_Inverter_Polyphase",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "smr3.Jr",
+   "smr3.Js",
+   "smrData.Js",
+   "smrM.Jr",
+   "smrM.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "smrData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMR_Inverter_Polyphase#3",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMR_Inverter_Polyphase",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "smr3.Rrd",
+   "smr3.Rrq",
+   "smrData.Rrq",
+   "smrM.Rrd",
+   "smrM.Rrq"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "smrData.Rrd"
+  ],
+  "gamma": "3/720575940379279360"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMR_Inverter_Polyphase#4",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMR_Inverter_Polyphase",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "smr3.Rs",
+   "smrM.Rs"
+  ],
+  "k": [
+   "9007199245733795/36028797018963968"
+  ],
+  "srcs": [
+   "smrData.Rs"
+  ],
+  "gamma": "101412053243473590855491/405648192073033408478945025720320"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Braking#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Braking",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "smpm.Jr",
+   "smpm.Js",
+   "smpmData.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "smpmData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Braking#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Braking",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "smpm.Rrd",
+   "smpm.Rrq",
+   "smpmData.Rrq"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "smpmData.Rrd"
+  ],
+  "gamma": "3/720575940379279360"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_CurrentSource#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_CurrentSource",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "smpm.Jr",
+   "smpm.Js",
+   "smpmData.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "smpmData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_CurrentSource#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_CurrentSource",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "smpm.Rrd",
+   "smpm.Rrq",
+   "smpmData.Rrq"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "smpmData.Rrd"
+  ],
+  "gamma": "3/720575940379279360"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Inverter#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Inverter",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "loadInertiaE.J",
+   "loadInertiaM.J"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "J_Load"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Inverter#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Inverter",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "smpmData.Js",
+   "smpmE.Jr",
+   "smpmE.Js",
+   "smpmM.Jr",
+   "smpmM.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "smpmData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Inverter#3",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Inverter",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "smpmData.Rrq",
+   "smpmE.Rrd",
+   "smpmE.Rrq",
+   "smpmM.Rrd",
+   "smpmM.Rrq"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "smpmData.Rrd"
+  ],
+  "gamma": "3/720575940379279360"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Inverter#4",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Inverter",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "smpmE.Rs",
+   "smpmM.Rs"
+  ],
+  "k": [
+   "4503599627370497/18014398509481984"
+  ],
+  "srcs": [
+   "smpmData.Rs"
+  ],
+  "gamma": "8093343830353731/405648192073033408478945025720320"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_VoltageSource#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_VoltageSource",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "smpm.Jr",
+   "smpm.Js",
+   "smpmData.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "smpmData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_VoltageSource#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_VoltageSource",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "smpm.Rrd",
+   "smpm.Rrq",
+   "smpmData.Rrq"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "smpmData.Rrd"
+  ],
+  "gamma": "3/720575940379279360"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_Inverter#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_Inverter",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "loadInertiaE.J",
+   "loadInertiaM.J"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "J_Load"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_Inverter#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_Inverter",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "smrData.Js",
+   "smrE.Jr",
+   "smrE.Js",
+   "smrM.Jr",
+   "smrM.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "smrData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_Inverter#3",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_Inverter",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "smrData.Rrq",
+   "smrE.Rrd",
+   "smrE.Rrq",
+   "smrM.Rrd",
+   "smrM.Rrq"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "smrData.Rrd"
+  ],
+  "gamma": "3/720575940379279360"
+ },
+ {
+  "gid": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_Inverter#4",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_Inverter",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "smrE.Rs",
+   "smrM.Rs"
+  ],
+  "k": [
+   "4503599627370497/18014398509481984"
+  ],
+  "srcs": [
+   "smrData.Rs"
+  ],
+  "gamma": "8093343830353731/405648192073033408478945025720320"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap",
+  "verdict": "unrealizable",
+  "n": 4,
+  "quantities": [
+   "leftLeg.l",
+   "lowerYoke.l",
+   "rightLeg.l",
+   "upperYoke.l"
+  ],
+  "k": null,
+  "srcs": [
+   "a",
+   "delta",
+   "l"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "airGap.r",
+   "core.r"
+  ],
+  "k": [
+   "8646911275904439/288230376151711744"
+  ],
+  "srcs": [
+   "r"
+  ],
+  "gamma": "155768902577379889568657220357038591391/5192296858534828926604710962927003132624082305024"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "airGap.r_i",
+   "core.r_i"
+  ],
+  "k": [
+   "300239975158033/9007199254740992"
+  ],
+  "srcs": [
+   "r_i"
+  ],
+  "gamma": "16945043797960799/19471113219505603606989361234575360"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "airGap.r_o",
+   "core.r_o"
+  ],
+  "k": [
+   "7860828432640399/288230376151711744"
+  ],
+  "srcs": [
+   "r_o"
+  ],
+  "gamma": "1947111201817349912420543/71394081804853879892294324526776320"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Conveyor#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Conveyor",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "imc.Jr",
+   "imc.Js",
+   "imcData.Js",
+   "imcQS.Jr",
+   "imcQS.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "imcData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Conveyor#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Conveyor",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "imc.Rr",
+   "imcQS.Rr"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "imcData.Rr"
+  ],
+  "gamma": "3/720575940379279360"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Conveyor#3",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Conveyor",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "imc.Rs",
+   "imcQS.Rs"
+  ],
+  "k": [
+   "4503599627370497/18014398509481984"
+  ],
+  "srcs": [
+   "imcData.Rs"
+  ],
+  "gamma": "8093343830353731/405648192073033408478945025720320"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "imc.Jr",
+   "imc.Js",
+   "imcData.Js",
+   "imcQS.Jr",
+   "imcQS.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "imcData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "imc.Rr",
+   "imcQS.Rr"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "imcData.Rr"
+  ],
+  "gamma": "3/720575940379279360"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL#3",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "imc.Rs",
+   "imcQS.Rs"
+  ],
+  "k": [
+   "4503599627370497/18014398509481984"
+  ],
+  "srcs": [
+   "imcData.Rs"
+  ],
+  "gamma": "8093343830353731/405648192073033408478945025720320"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL#4",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "loadInertia.J",
+   "loadInertiaQS.J"
+  ],
+  "k": [
+   "4503599627370497/9007199254740992"
+  ],
+  "srcs": [
+   "J_Load"
+  ],
+  "gamma": "2026619832316725/40564819207303340847894502572032"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Initialize#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Initialize",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "imc.Jr",
+   "imc.Js",
+   "imcData.Js",
+   "imcQS.Jr",
+   "imcQS.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "imcData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Initialize#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Initialize",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "imc.Rr",
+   "imcQS.Rr"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "imcData.Rr"
+  ],
+  "gamma": "3/720575940379279360"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Initialize#3",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Initialize",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "imc.Rs",
+   "imcQS.Rs"
+  ],
+  "k": [
+   "4503599627370497/18014398509481984"
+  ],
+  "srcs": [
+   "imcData.Rs"
+  ],
+  "gamma": "8093343830353731/405648192073033408478945025720320"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Initialize#4",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Initialize",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "loadInertia.J",
+   "loadInertiaQS.J"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "JLoad"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Transformer#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Transformer",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "imc.Jr",
+   "imc.Js",
+   "imcData.Js",
+   "imcQS.Jr",
+   "imcQS.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "imcData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Transformer#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Transformer",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "loadInertia.J",
+   "loadInertiaQS.J"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "JLoad"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_YD#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_YD",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "imc.Jr",
+   "imc.Js",
+   "imcData.Js",
+   "imcQS.Jr",
+   "imcQS.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "imcData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_YD#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_YD",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "loadInertia.J",
+   "loadInertiaQS.J"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "JLoad"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Characteristics#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Characteristics",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "imsData.Js",
+   "imsQS.Jr",
+   "imsQS.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "imsData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Characteristics#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Characteristics",
+  "verdict": "realizable",
+  "n": 1,
+  "quantities": [
+   "imsQS.Rs"
+  ],
+  "k": [
+   "4503599627370497/18014398509481984"
+  ],
+  "srcs": [
+   "imsData.Rs"
+  ],
+  "gamma": "8093343830353731/405648192073033408478945025720320"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "ims.Jr",
+   "ims.Js",
+   "imsData.Js",
+   "imsQS.Jr",
+   "imsQS.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "imsData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "ims.Rs",
+   "imsQS.Rs"
+  ],
+  "k": [
+   "4503599627370497/18014398509481984"
+  ],
+  "srcs": [
+   "imsData.Rs"
+  ],
+  "gamma": "8093343830353731/405648192073033408478945025720320"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start#3",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "loadInertia.J",
+   "loadInertiaQS.J"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "J_Load"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_CurrentSource#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_CurrentSource",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "smpm.Jr",
+   "smpm.Js",
+   "smpmData.Js",
+   "smpmQS.Jr",
+   "smpmQS.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "smpmData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_CurrentSource#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_CurrentSource",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "smpm.Rrd",
+   "smpm.Rrq",
+   "smpmData.Rrq",
+   "smpmQS.Rrd",
+   "smpmQS.Rrq"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "smpmData.Rrd"
+  ],
+  "gamma": "3/720575940379279360"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_CurrentSource#3",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_CurrentSource",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "smpm.Rs",
+   "smpmQS.Rs"
+  ],
+  "k": [
+   "4503599627370497/18014398509481984"
+  ],
+  "srcs": [
+   "smpmData.Rs"
+  ],
+  "gamma": "8093343830353731/405648192073033408478945025720320"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_MTPA#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_MTPA",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "smpmData.Js",
+   "smpmQS.Jr",
+   "smpmQS.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "smpmData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_MTPA#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_MTPA",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "smpmData.Rrq",
+   "smpmQS.Rrd",
+   "smpmQS.Rrq"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "smpmData.Rrd"
+  ],
+  "gamma": "3/720575940379279360"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Mains#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Mains",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "loadInertiaM.J",
+   "loadInertiaMQS.J"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "J_Load"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Mains#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Mains",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "smpm.Jr",
+   "smpm.Js",
+   "smpmData.Js",
+   "smpmQS.Jr",
+   "smpmQS.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "smpmData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Mains#3",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Mains",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "smpm.Rrd",
+   "smpm.Rrq",
+   "smpmData.Rrq",
+   "smpmQS.Rrd",
+   "smpmQS.Rrq"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "smpmData.Rrd"
+  ],
+  "gamma": "3/720575940379279360"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Mains#4",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Mains",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "smpm.Rs",
+   "smpmQS.Rs"
+  ],
+  "k": [
+   "4503599627370497/18014398509481984"
+  ],
+  "srcs": [
+   "smpmData.Rs"
+  ],
+  "gamma": "8093343830353731/405648192073033408478945025720320"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_OpenCircuit#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_OpenCircuit",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "smpm.Jr",
+   "smpm.Js",
+   "smpmData.Js",
+   "smpmQS.Jr",
+   "smpmQS.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "smpmData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_OpenCircuit#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_OpenCircuit",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "smpm.Rrd",
+   "smpm.Rrq",
+   "smpmData.Rrq",
+   "smpmQS.Rrd",
+   "smpmQS.Rrq"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "smpmData.Rrd"
+  ],
+  "gamma": "3/720575940379279360"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_OpenCircuit#3",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_OpenCircuit",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "smpm.Rs",
+   "smpmQS.Rs"
+  ],
+  "k": [
+   "4503599627370497/18014398509481984"
+  ],
+  "srcs": [
+   "smpmData.Rs"
+  ],
+  "gamma": "8093343830353731/405648192073033408478945025720320"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_CurrentSource#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_CurrentSource",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "smr.Jr",
+   "smr.Js",
+   "smrData.Js",
+   "smrQS.Jr",
+   "smrQS.Js"
+  ],
+  "k": [
+   "1/2"
+  ],
+  "srcs": [
+   "smrData.Jr"
+  ],
+  "gamma": "118957148778131/12676506002282294014967032053760"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_CurrentSource#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_CurrentSource",
+  "verdict": "realizable",
+  "n": 5,
+  "quantities": [
+   "smr.Rrd",
+   "smr.Rrq",
+   "smrData.Rrq",
+   "smrQS.Rrd",
+   "smrQS.Rrq"
+  ],
+  "k": [
+   "1/4"
+  ],
+  "srcs": [
+   "smrData.Rrd"
+  ],
+  "gamma": "3/720575940379279360"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_CurrentSource#3",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_CurrentSource",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "smr.Rs",
+   "smrQS.Rs"
+  ],
+  "k": [
+   "4503599627370497/18014398509481984"
+  ],
+  "srcs": [
+   "smrData.Rs"
+  ],
+  "gamma": "8093343830353731/405648192073033408478945025720320"
+ },
+ {
+  "gid": "Modelica.Mechanics.Translational.Examples.Vehicle#1",
+  "L": "MSL",
+  "key": "Modelica.Mechanics.Translational.Examples.Vehicle",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "trailer.R",
+   "vehicle.R",
+   "vehicle1.R"
+  ],
+  "k": [
+   "1441151880758559/144115188075855872"
+  ],
+  "srcs": [
+   "R"
+  ],
+  "gamma": "28850059212935423/649037107316853453566312041152512"
+ }
+]

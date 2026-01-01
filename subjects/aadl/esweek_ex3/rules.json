@@ -1,0 +1,674 @@
+[
+ {
+  "scenario": "aadl_esweek_ex3_integration_functional",
+  "root": "integration.functional",
+  "etef": "etef0",
+  "element": "L_etef0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 5000.0,
+  "req_hi": 10000.0,
+  "req_file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+  "req_line": 32,
+  "rules": [
+   {
+    "id": "aadl_esweek_ex3_integration_functional/etef0/valhi",
+    "kind": "limit_hi",
+    "limit": 10000.0
+   },
+   {
+    "id": "aadl_esweek_ex3_integration_functional/etef0/mag",
+    "kind": "mag",
+    "eps": 2500.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_esweek_ex3_integration_functional",
+  "root": "integration.functional",
+  "etef": "etef1",
+  "element": "L_etef1",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 5000.0,
+  "req_hi": 10000.0,
+  "req_file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+  "req_line": 33,
+  "rules": [
+   {
+    "id": "aadl_esweek_ex3_integration_functional/etef1/valhi",
+    "kind": "limit_hi",
+    "limit": 10000.0
+   },
+   {
+    "id": "aadl_esweek_ex3_integration_functional/etef1/mag",
+    "kind": "mag",
+    "eps": 2500.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_esweek_ex3_integration_functional",
+  "root": "integration.functional",
+  "etef": "etef2",
+  "element": "L_etef2",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 5000.0,
+  "req_hi": 10000.0,
+  "req_file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+  "req_line": 34,
+  "rules": [
+   {
+    "id": "aadl_esweek_ex3_integration_functional/etef2/valhi",
+    "kind": "limit_hi",
+    "limit": 10000.0
+   },
+   {
+    "id": "aadl_esweek_ex3_integration_functional/etef2/mag",
+    "kind": "mag",
+    "eps": 2500.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_esweek_ex3_integration_functional",
+  "root": "integration.functional",
+  "etef": "etef3",
+  "element": "L_etef3",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 5000.0,
+  "req_hi": 10000.0,
+  "req_file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+  "req_line": 35,
+  "rules": [
+   {
+    "id": "aadl_esweek_ex3_integration_functional/etef3/valhi",
+    "kind": "limit_hi",
+    "limit": 10000.0
+   },
+   {
+    "id": "aadl_esweek_ex3_integration_functional/etef3/mag",
+    "kind": "mag",
+    "eps": 2500.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_esweek_ex3_integration_functional_b",
+  "root": "integration.functional",
+  "etef": "etef0",
+  "element": "L_etef0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 5000.0,
+  "req_hi": 10000.0,
+  "req_file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+  "req_line": 32,
+  "rules": [
+   {
+    "id": "aadl_esweek_ex3_integration_functional_b/etef0/valhi",
+    "kind": "limit_hi",
+    "limit": 10000.0
+   },
+   {
+    "id": "aadl_esweek_ex3_integration_functional_b/etef0/mag",
+    "kind": "mag",
+    "eps": 2500.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_esweek_ex3_integration_functional_b",
+  "root": "integration.functional",
+  "etef": "etef1",
+  "element": "L_etef1",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 5000.0,
+  "req_hi": 10000.0,
+  "req_file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+  "req_line": 33,
+  "rules": [
+   {
+    "id": "aadl_esweek_ex3_integration_functional_b/etef1/valhi",
+    "kind": "limit_hi",
+    "limit": 10000.0
+   },
+   {
+    "id": "aadl_esweek_ex3_integration_functional_b/etef1/mag",
+    "kind": "mag",
+    "eps": 2500.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_esweek_ex3_integration_functional_b",
+  "root": "integration.functional",
+  "etef": "etef2",
+  "element": "L_etef2",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 5000.0,
+  "req_hi": 10000.0,
+  "req_file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+  "req_line": 34,
+  "rules": [
+   {
+    "id": "aadl_esweek_ex3_integration_functional_b/etef2/valhi",
+    "kind": "limit_hi",
+    "limit": 10000.0
+   },
+   {
+    "id": "aadl_esweek_ex3_integration_functional_b/etef2/mag",
+    "kind": "mag",
+    "eps": 2500.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_esweek_ex3_integration_functional_b",
+  "root": "integration.functional",
+  "etef": "etef3",
+  "element": "L_etef3",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 5000.0,
+  "req_hi": 10000.0,
+  "req_file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+  "req_line": 35,
+  "rules": [
+   {
+    "id": "aadl_esweek_ex3_integration_functional_b/etef3/valhi",
+    "kind": "limit_hi",
+    "limit": 10000.0
+   },
+   {
+    "id": "aadl_esweek_ex3_integration_functional_b/etef3/mag",
+    "kind": "mag",
+    "eps": 2500.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_esweek_ex3_integration_local",
+  "root": "integration.local",
+  "etef": "etef0",
+  "element": "L_etef0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": true,
+  "order_dependent": false,
+  "req_lo": 5000.0,
+  "req_hi": 10000.0,
+  "req_file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+  "req_line": 32,
+  "rules": [
+   {
+    "id": "aadl_esweek_ex3_integration_local/etef0/valhi",
+    "kind": "limit_hi",
+    "limit": 10000.0
+   },
+   {
+    "id": "aadl_esweek_ex3_integration_local/etef0/mag",
+    "kind": "mag",
+    "eps": 2500.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_esweek_ex3_integration_local",
+  "root": "integration.local",
+  "etef": "etef1",
+  "element": "L_etef1",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": true,
+  "order_dependent": false,
+  "req_lo": 5000.0,
+  "req_hi": 10000.0,
+  "req_file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+  "req_line": 33,
+  "rules": [
+   {
+    "id": "aadl_esweek_ex3_integration_local/etef1/valhi",
+    "kind": "limit_hi",
+    "limit": 10000.0
+   },
+   {
+    "id": "aadl_esweek_ex3_integration_local/etef1/mag",
+    "kind": "mag",
+    "eps": 2500.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_esweek_ex3_integration_local",
+  "root": "integration.local",
+  "etef": "etef2",
+  "element": "L_etef2",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": true,
+  "order_dependent": false,
+  "req_lo": 5000.0,
+  "req_hi": 10000.0,
+  "req_file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+  "req_line": 34,
+  "rules": [
+   {
+    "id": "aadl_esweek_ex3_integration_local/etef2/valhi",
+    "kind": "limit_hi",
+    "limit": 10000.0
+   },
+   {
+    "id": "aadl_esweek_ex3_integration_local/etef2/mag",
+    "kind": "mag",
+    "eps": 2500.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_esweek_ex3_integration_local",
+  "root": "integration.local",
+  "etef": "etef3",
+  "element": "L_etef3",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": true,
+  "order_dependent": false,
+  "req_lo": 5000.0,
+  "req_hi": 10000.0,
+  "req_file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+  "req_line": 35,
+  "rules": [
+   {
+    "id": "aadl_esweek_ex3_integration_local/etef3/valhi",
+    "kind": "limit_hi",
+    "limit": 10000.0
+   },
+   {
+    "id": "aadl_esweek_ex3_integration_local/etef3/mag",
+    "kind": "mag",
+    "eps": 2500.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_esweek_ex3_integration_local_b",
+  "root": "integration.local",
+  "etef": "etef0",
+  "element": "L_etef0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": true,
+  "order_dependent": false,
+  "req_lo": 5000.0,
+  "req_hi": 10000.0,
+  "req_file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+  "req_line": 32,
+  "rules": [
+   {
+    "id": "aadl_esweek_ex3_integration_local_b/etef0/valhi",
+    "kind": "limit_hi",
+    "limit": 10000.0
+   },
+   {
+    "id": "aadl_esweek_ex3_integration_local_b/etef0/mag",
+    "kind": "mag",
+    "eps": 2500.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_esweek_ex3_integration_local_b",
+  "root": "integration.local",
+  "etef": "etef1",
+  "element": "L_etef1",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": true,
+  "order_dependent": false,
+  "req_lo": 5000.0,
+  "req_hi": 10000.0,
+  "req_file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+  "req_line": 33,
+  "rules": [
+   {
+    "id": "aadl_esweek_ex3_integration_local_b/etef1/valhi",
+    "kind": "limit_hi",
+    "limit": 10000.0
+   },
+   {
+    "id": "aadl_esweek_ex3_integration_local_b/etef1/mag",
+    "kind": "mag",
+    "eps": 2500.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_esweek_ex3_integration_local_b",
+  "root": "integration.local",
+  "etef": "etef2",
+  "element": "L_etef2",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": true,
+  "order_dependent": false,
+  "req_lo": 5000.0,
+  "req_hi": 10000.0,
+  "req_file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+  "req_line": 34,
+  "rules": [
+   {
+    "id": "aadl_esweek_ex3_integration_local_b/etef2/valhi",
+    "kind": "limit_hi",
+    "limit": 10000.0
+   },
+   {
+    "id": "aadl_esweek_ex3_integration_local_b/etef2/mag",
+    "kind": "mag",
+    "eps": 2500.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_esweek_ex3_integration_local_b",
+  "root": "integration.local",
+  "etef": "etef3",
+  "element": "L_etef3",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": true,
+  "order_dependent": false,
+  "req_lo": 5000.0,
+  "req_hi": 10000.0,
+  "req_file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+  "req_line": 35,
+  "rules": [
+   {
+    "id": "aadl_esweek_ex3_integration_local_b/etef3/valhi",
+    "kind": "limit_hi",
+    "limit": 10000.0
+   },
+   {
+    "id": "aadl_esweek_ex3_integration_local_b/etef3/mag",
+    "kind": "mag",
+    "eps": 2500.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_esweek_ex3_integration_distributed",
+  "root": "integration.distributed",
+  "etef": "etef0",
+  "element": "L_etef0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 5000.0,
+  "req_hi": 10000.0,
+  "req_file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+  "req_line": 32,
+  "rules": [
+   {
+    "id": "aadl_esweek_ex3_integration_distributed/etef0/valhi",
+    "kind": "limit_hi",
+    "limit": 10000.0
+   },
+   {
+    "id": "aadl_esweek_ex3_integration_distributed/etef0/mag",
+    "kind": "mag",
+    "eps": 2500.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_esweek_ex3_integration_distributed",
+  "root": "integration.distributed",
+  "etef": "etef1",
+  "element": "L_etef1",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 5000.0,
+  "req_hi": 10000.0,
+  "req_file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+  "req_line": 33,
+  "rules": [
+   {
+    "id": "aadl_esweek_ex3_integration_distributed/etef1/valhi",
+    "kind": "limit_hi",
+    "limit": 10000.0
+   },
+   {
+    "id": "aadl_esweek_ex3_integration_distributed/etef1/mag",
+    "kind": "mag",
+    "eps": 2500.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_esweek_ex3_integration_distributed",
+  "root": "integration.distributed",
+  "etef": "etef2",
+  "element": "L_etef2",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 5000.0,
+  "req_hi": 10000.0,
+  "req_file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+  "req_line": 34,
+  "rules": [
+   {
+    "id": "aadl_esweek_ex3_integration_distributed/etef2/valhi",
+    "kind": "limit_hi",
+    "limit": 10000.0
+   },
+   {
+    "id": "aadl_esweek_ex3_integration_distributed/etef2/mag",
+    "kind": "mag",
+    "eps": 2500.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_esweek_ex3_integration_distributed",
+  "root": "integration.distributed",
+  "etef": "etef3",
+  "element": "L_etef3",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 5000.0,
+  "req_hi": 10000.0,
+  "req_file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+  "req_line": 35,
+  "rules": [
+   {
+    "id": "aadl_esweek_ex3_integration_distributed/etef3/valhi",
+    "kind": "limit_hi",
+    "limit": 10000.0
+   },
+   {
+    "id": "aadl_esweek_ex3_integration_distributed/etef3/mag",
+    "kind": "mag",
+    "eps": 2500.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_esweek_ex3_integration_distributed_b",
+  "root": "integration.distributed",
+  "etef": "etef0",
+  "element": "L_etef0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 5000.0,
+  "req_hi": 10000.0,
+  "req_file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+  "req_line": 32,
+  "rules": [
+   {
+    "id": "aadl_esweek_ex3_integration_distributed_b/etef0/valhi",
+    "kind": "limit_hi",
+    "limit": 10000.0
+   },
+   {
+    "id": "aadl_esweek_ex3_integration_distributed_b/etef0/mag",
+    "kind": "mag",
+    "eps": 2500.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_esweek_ex3_integration_distributed_b",
+  "root": "integration.distributed",
+  "etef": "etef1",
+  "element": "L_etef1",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 5000.0,
+  "req_hi": 10000.0,
+  "req_file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+  "req_line": 33,
+  "rules": [
+   {
+    "id": "aadl_esweek_ex3_integration_distributed_b/etef1/valhi",
+    "kind": "limit_hi",
+    "limit": 10000.0
+   },
+   {
+    "id": "aadl_esweek_ex3_integration_distributed_b/etef1/mag",
+    "kind": "mag",
+    "eps": 2500.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_esweek_ex3_integration_distributed_b",
+  "root": "integration.distributed",
+  "etef": "etef2",
+  "element": "L_etef2",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 5000.0,
+  "req_hi": 10000.0,
+  "req_file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+  "req_line": 34,
+  "rules": [
+   {
+    "id": "aadl_esweek_ex3_integration_distributed_b/etef2/valhi",
+    "kind": "limit_hi",
+    "limit": 10000.0
+   },
+   {
+    "id": "aadl_esweek_ex3_integration_distributed_b/etef2/mag",
+    "kind": "mag",
+    "eps": 2500.0
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_esweek_ex3_integration_distributed_b",
+  "root": "integration.distributed",
+  "etef": "etef3",
+  "element": "L_etef3",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 5000.0,
+  "req_hi": 10000.0,
+  "req_file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+  "req_line": 35,
+  "rules": [
+   {
+    "id": "aadl_esweek_ex3_integration_distributed_b/etef3/valhi",
+    "kind": "limit_hi",
+    "limit": 10000.0
+   },
+   {
+    "id": "aadl_esweek_ex3_integration_distributed_b/etef3/mag",
+    "kind": "mag",
+    "eps": 2500.0
+   }
+  ]
+ }
+]

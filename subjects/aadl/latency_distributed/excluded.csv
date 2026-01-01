@@ -1,0 +1,4 @@
+root,etef,reason
+latencytest.partitioned_sei,*,"MAPPING.md section 7: partitions declared by SEI::Is_Partition / SEI::Partition_Latency (osate2 d1aa7f7 reads partitions only from bound virtual processors and would analyse this root like latencytest.generic; excluded as committed, see MAPPING.md section 9)"
+latencytest.partitioned_local,*,MAPPING.md section 7 (partition): s.task1 is bound to virtual processor module.part1 (partition)
+latencytest.partitioned_distributed,*,MAPPING.md section 7 (partition): s.task1 is bound to virtual processor module1.part1 (partition)

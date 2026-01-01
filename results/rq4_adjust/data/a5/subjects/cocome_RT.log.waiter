@@ -1,0 +1,5 @@
+2026-10-06 14:05:22 pid 1153 waiter start; yield='' grace=1800s allow_other_matlab=1
+2026-10-06 14:05:23 pid 1153 lock acquired
+2026-10-06 14:05:23 pid 1153 MMSCORE_IFS_CORE=<HOME>/AppData/Local/Temp/claude/ANON-WORK-MATLAB-source-workspace-MMSCORE/fbfe383e-6234-4e91-b9bc-d8043cb3f143/scratchpad/core_84262bf
+2026-10-06 14:09:25 pid 1153 matlab exited
+2026-10-06 14:09:26 pid 1153 lock released (content verified ours)

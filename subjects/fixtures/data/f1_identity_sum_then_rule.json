@@ -1,0 +1,143 @@
+[
+ {
+  "scenario_id": "fixture_f1_identity_sum_then_rule",
+  "name": "fixture_f1_identity_sum_then_rule",
+  "description": "OD2 F1 test: an identity relation that parses as a sum (g = d + w) gives the dispatch an identity_sum; runScenario used to overwrite the scoping rule S with it, so the LATER rule edge g <= c_max was admitted although S protects c_max. With scoping_rule({'c_max'}) the edge into c_max must be BLOCKED.",
+  "models": [
+   {
+    "id": "M",
+    "name": "M",
+    "elements": [
+     {
+      "id": "e1",
+      "name": "d_disc",
+      "symbol": "d_disc",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "hand-written fixture",
+       "min": 47.5,
+       "max": 48.5,
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 48.0,
+        "G": [
+         0.5
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e2",
+      "name": "w_pad",
+      "symbol": "w_pad",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "hand-written fixture",
+       "min": 2.8,
+       "max": 3.2,
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 3.0,
+        "G": [
+         0.2
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e3",
+      "name": "g_bridge",
+      "symbol": "g_bridge",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "hand-written fixture",
+       "min": 49.0,
+       "max": 53.0,
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 51.0,
+        "G": [
+         2.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "f1",
+      "name": "c_max",
+      "symbol": "c_max",
+      "unit": "-",
+      "fixed_value": 54.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "fixture"
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "CR4",
+    "from_element_id": "e2",
+    "to_element_id": "e3",
+    "operator": "parametric",
+    "expression": "g_bridge = d_disc + w_pad",
+    "description": "sum, slot w_pad (identity -> identity_sum)",
+    "upr_type": "identity"
+   },
+   {
+    "id": "CR5",
+    "from_element_id": "e3",
+    "to_element_id": "f1",
+    "operator": "<=",
+    "expression": "g_bridge <= c_max",
+    "description": "rule edge after the identity_sum relation",
+    "upr_type": "constraint_based",
+    "consistency_check_result": {
+     "note": "requirement check"
+    }
+   }
+  ],
+  "correlations": []
+ }
+]

@@ -1,0 +1,3 @@
+source   results_v21/fixtures_final/check_stdout.txt at refs/tags/icsa2027-eval-a12 (commit ffe23af48e31)
+last change of this path at that ref: 5ce38ff9a405254fcbe3f9ec84bce0dde508adfc 2026-10-03
+stamp    none in the source record (unstamped); this sidecar was written at import into the CAUSA package

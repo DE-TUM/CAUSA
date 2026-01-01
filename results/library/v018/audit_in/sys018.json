@@ -1,0 +1,127 @@
+{
+ "id": "MSL/Modelica.Electrical.Analog.Examples.ResonanceCircuits",
+ "elements": [
+  {
+   "name": "C",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q__capacitor1_C",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__capacitor2_C",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__inductor1_L",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__inductor2_L",
+   "band": false,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "kind": "physical",
+   "target": "q__capacitor1_C",
+   "inputs": [
+    "C"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R2",
+   "kind": "physical",
+   "target": "q__capacitor2_C",
+   "inputs": [
+    "C"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R3",
+   "kind": "physical",
+   "target": "q__inductor1_L",
+   "inputs": [
+    "L"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R4",
+   "kind": "physical",
+   "target": "q__inductor2_L",
+   "inputs": [
+    "L"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  }
+ ],
+ "rules": [
+  {
+   "id": "B2__capacitor1_C",
+   "element": "q__capacitor1_C",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.001
+   }
+  },
+  {
+   "id": "B2__capacitor2_C",
+   "element": "q__capacitor2_C",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.001
+   }
+  },
+  {
+   "id": "B3__inductor1_L",
+   "element": "q__inductor1_L",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B3__inductor2_L",
+   "element": "q__inductor2_L",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  }
+ ]
+}

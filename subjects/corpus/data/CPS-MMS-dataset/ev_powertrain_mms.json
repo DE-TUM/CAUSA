@@ -1,0 +1,1718 @@
+[
+  {
+    "scenario_id": "auto_mms_01_electric_racing_vehicle",
+    "name": "KA-RaceIng Electric Racing Vehicle",
+    "description": "Electric Formula Student powertrain/chassis, affine-only: motor loss -> radiator/coolant thermal -> motor temperature -> derated efficiency -> useful power; DC bus -> accumulator current -> pack thermal; rear-wing angle -> drag & downforce; tyre -> chassis stiffness. Each certified quantity is the endpoint of a real chain and every propagating relation is an operating-point linearization (affine).",
+    "nl_description": "Rebuilt affine-only so motor temperature, battery temperature, drag, downforce, efficiency and useful power are computed through their real physical chains (operating-point linearizations) before being certified, exercising propagation rather than only checking root variables.",
+    "models": [
+      {
+        "id": "M1",
+        "name": "Motor & Battery Thermal Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e21",
+            "name": "Ambient Temperature",
+            "symbol": "T_amb",
+            "unit": "C",
+            "uncertainty": {
+              "min": 22.0,
+              "max": 28.0,
+              "source": "ROOT: paddock/track ambient air (shared by radiator and accumulator).",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 25.0,
+                "G": [
+                  3.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          },
+          {
+            "id": "e22",
+            "name": "Motor Thermal Resistance",
+            "symbol": "R_th_motor",
+            "unit": "C/kW",
+            "uncertainty": {
+              "min": 14.083,
+              "max": 15.083,
+              "source": "ROOT: lumped motor winding-to-coolant thermal resistance (C per kW of loss).",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 14.583,
+                "G": [
+                  0.5
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          },
+          {
+            "id": "e30",
+            "name": "Radiator Thermal Resistance",
+            "symbol": "R_rad",
+            "unit": "C/kW",
+            "uncertainty": {
+              "min": 3.22,
+              "max": 3.72,
+              "source": "ROOT: radiator heat-rejection thermal resistance (coolant rise per kW rejected).",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 3.47,
+                "G": [
+                  0.25
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          },
+          {
+            "id": "e29",
+            "name": "Radiator Heat Rejection",
+            "symbol": "Q_reject",
+            "unit": "kW",
+            "uncertainty": {
+              "min": 3.52,
+              "max": 5.12,
+              "source": "Q_reject = 0.9 * P_loss",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 4.320000000000004,
+                "G": [
+                  0.8
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          },
+          {
+            "id": "e20",
+            "name": "Coolant Inlet Temperature",
+            "symbol": "T_cool",
+            "unit": "C",
+            "uncertainty": {
+              "min": 36.9904,
+              "max": 42.9904,
+              "source": "T_cool = T_amb + R_rad * Q_reject",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 39.990400000000015,
+                "G": [
+                  3.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          },
+          {
+            "id": "e1",
+            "name": "Motor Temperature",
+            "symbol": "T_motor",
+            "unit": "C",
+            "uncertainty": {
+              "min": 101.9888,
+              "max": 117.9888,
+              "source": "T_motor = T_cool + R_th_motor * P_loss",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 109.98880000000008,
+                "G": [
+                  8.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          },
+          {
+            "id": "e2",
+            "name": "Battery Pack Temperature",
+            "symbol": "T_batt",
+            "unit": "C",
+            "uncertainty": {
+              "min": 30.0002,
+              "max": 40.0002,
+              "source": "T_batt = T_amb + k_batt * I_batt (I^2R heating, linearized)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 35.00023272727273,
+                "G": [
+                  5.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M2",
+        "name": "Aerodynamics Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e23",
+            "name": "Rear Wing Angle of Attack",
+            "symbol": "alpha_wing",
+            "unit": "deg",
+            "uncertainty": {
+              "min": 8.0,
+              "max": 12.0,
+              "source": "ROOT (correlated, A!=[]): rear-wing setup angle with correlated setup/measured tolerance -> LP attribution. The common driver of both drag and downforce.",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 10.0,
+                "G": [
+                  2.0,
+                  0.8
+                ],
+                "A": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "design"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          },
+          {
+            "id": "e3",
+            "name": "Drag Coefficient",
+            "symbol": "C_D",
+            "unit": "-",
+            "uncertainty": {
+              "min": 1.12,
+              "max": 1.28,
+              "source": "C_D = C_D0 + k_D * alpha_wing",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1.2000000000000002,
+                "G": [
+                  0.08
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          },
+          {
+            "id": "e4",
+            "name": "Lift Coefficient (downforce)",
+            "symbol": "C_L",
+            "unit": "-",
+            "uncertainty": {
+              "min": 2.65,
+              "max": 2.95,
+              "source": "C_L = C_L0 + k_L * alpha_wing (shared driver with C_D)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2.8,
+                "G": [
+                  0.15
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M3",
+        "name": "Powertrain Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e6",
+            "name": "Motor Mechanical Power",
+            "symbol": "P_motor",
+            "unit": "kW",
+            "uncertainty": {
+              "min": 75.0,
+              "max": 85.0,
+              "source": "ROOT: motor mechanical power operating point (FS <=80kW rules envelope).",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 80.0,
+                "G": [
+                  5.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          },
+          {
+            "id": "e24",
+            "name": "Nominal Efficiency (loss calc)",
+            "symbol": "eta_nom",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.93,
+              "max": 0.95,
+              "source": "ROOT: datasheet peak efficiency used for the loss estimate P_loss=(1-eta_nom)P_motor.",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.94,
+                "G": [
+                  0.01
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          },
+          {
+            "id": "e26",
+            "name": "Accumulator Bus Voltage",
+            "symbol": "V_batt",
+            "unit": "V",
+            "uncertainty": {
+              "min": 535.0,
+              "max": 565.0,
+              "source": "ROOT: HV accumulator bus voltage (FS <=600V).",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 550.0,
+                "G": [
+                  15.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          },
+          {
+            "id": "e25",
+            "name": "Motor Loss Power",
+            "symbol": "P_loss",
+            "unit": "kW",
+            "uncertainty": {
+              "min": 3.9,
+              "max": 5.7,
+              "source": "P_loss = (1 - eta_nom) * P_motor",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 4.800000000000004,
+                "G": [
+                  0.9
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          },
+          {
+            "id": "e28",
+            "name": "DC Bus Power",
+            "symbol": "P_dc",
+            "unit": "kW",
+            "uncertainty": {
+              "min": 79.6,
+              "max": 90.0,
+              "source": "P_dc = P_motor + P_loss",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 84.80000000000001,
+                "G": [
+                  5.2
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          },
+          {
+            "id": "e27",
+            "name": "Accumulator Current",
+            "symbol": "I_batt",
+            "unit": "A",
+            "uncertainty": {
+              "min": 142.1818,
+              "max": 166.1818,
+              "source": "I_batt = 1000 * P_dc / V_batt",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 154.18181818181822,
+                "G": [
+                  12.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          },
+          {
+            "id": "e5",
+            "name": "Delivered Motor Efficiency",
+            "symbol": "eta_motor",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.89,
+              "max": 0.95,
+              "source": "eta_motor = 0.94 - 0.001 * (T_motor - 90)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.9200111999999998,
+                "G": [
+                  0.03
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          },
+          {
+            "id": "e7",
+            "name": "Useful Drive Power",
+            "symbol": "P_useful",
+            "unit": "kW",
+            "uncertainty": {
+              "min": 67.6009,
+              "max": 79.6009,
+              "source": "P_useful = eta_motor * P_motor",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 73.60089599999998,
+                "G": [
+                  6.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M4",
+        "name": "Chassis and Suspension Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e8",
+            "name": "Tyre Vertical Stiffness",
+            "symbol": "k_tyre",
+            "unit": "N/mm",
+            "uncertainty": {
+              "min": 185.0,
+              "max": 215.0,
+              "source": "ROOT: tyre vertical stiffness (Hoosier FS tyre).",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 200.0,
+                "G": [
+                  15.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          },
+          {
+            "id": "e10",
+            "name": "Vehicle Mass",
+            "symbol": "m_vehicle",
+            "unit": "kg",
+            "uncertainty": {
+              "min": 222.0,
+              "max": 238.0,
+              "source": "ROOT: total vehicle mass incl. driver.",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 230.0,
+                "G": [
+                  8.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          },
+          {
+            "id": "e9",
+            "name": "Chassis Roll Stiffness",
+            "symbol": "K_chassis",
+            "unit": "Nm/deg",
+            "uncertainty": {
+              "min": 22.0,
+              "max": 28.0,
+              "source": "K_chassis = ratio * k_tyre",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 25.0,
+                "G": [
+                  3.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M6",
+        "name": "Safety and Performance Requirements",
+        "type": "RequirementModel",
+        "elements": [
+          {
+            "id": "f12",
+            "name": "Max Motor Temperature",
+            "symbol": "T_motor_max",
+            "unit": "C",
+            "fixed_value": 120.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "insulation class / KA-RaceIng thermal limit"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          },
+          {
+            "id": "f13",
+            "name": "Max Battery Temperature",
+            "symbol": "T_batt_max",
+            "unit": "C",
+            "fixed_value": 60.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "FS accumulator rule"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          },
+          {
+            "id": "f14",
+            "name": "Max Drag Coefficient",
+            "symbol": "C_D_max",
+            "unit": "-",
+            "fixed_value": 1.4,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "aero package envelope"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          },
+          {
+            "id": "f15",
+            "name": "Min Downforce Coefficient",
+            "symbol": "C_L_min",
+            "unit": "-",
+            "fixed_value": 2.5,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "min downforce target"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          },
+          {
+            "id": "f16",
+            "name": "Min Efficiency",
+            "symbol": "eta_min",
+            "unit": "-",
+            "fixed_value": 0.85,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "energy budget"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          },
+          {
+            "id": "f17",
+            "name": "Min Chassis Stiffness",
+            "symbol": "K_min",
+            "unit": "Nm/deg",
+            "fixed_value": 20.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "handling target"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          },
+          {
+            "id": "f18",
+            "name": "Min Useful Power",
+            "symbol": "P_min",
+            "unit": "kW",
+            "fixed_value": 65.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "acceleration target"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Anonymous et al. 2026; <anonymized-repository>",
+              "location": null,
+              "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+            }
+          }
+        ]
+      }
+    ],
+    "consistency_relations": [
+      {
+        "id": "CP_PLOSS1",
+        "from_element_id": "e24",
+        "to_element_id": "e25",
+        "operator": "affine",
+        "expression": "e25 = -80*e24 + 0.06*e6 + 75.2",
+        "description": "P_loss = (1 - eta_nom) * P_motor",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -79.99999999568637
+        ],
+        "affine_offset": 75.19999999580716,
+        "upr_sigma": "sigma(e24) affine: coeff=-80 offset=75.2",
+        "upr_description": "P_loss = (1 - eta_nom) * P_motor",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      },
+      {
+        "id": "CP_PLOSS2",
+        "from_element_id": "e6",
+        "to_element_id": "e25",
+        "operator": "affine",
+        "expression": "e25 = -80*e24 + 0.06*e6 + 75.2",
+        "description": "P_loss = (1 - eta_nom) * P_motor",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.06000000000172535
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e6) affine: coeff=0.06 offset=0",
+        "upr_description": "P_loss = (1 - eta_nom) * P_motor",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      },
+      {
+        "id": "CP_QREJ1",
+        "from_element_id": "e25",
+        "to_element_id": "e29",
+        "operator": "affine",
+        "expression": "e29 = 0.9*e25 + -3.90674e-10",
+        "description": "Q_reject = 0.9 * P_loss",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9000000000813905
+        ],
+        "affine_offset": -3.906741596892971e-10,
+        "upr_sigma": "sigma(e25) affine: coeff=0.9 offset=-3.90674e-10",
+        "upr_description": "Q_reject = 0.9 * P_loss",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      },
+      {
+        "id": "CP_TCOOL1",
+        "from_element_id": "e21",
+        "to_element_id": "e20",
+        "operator": "affine",
+        "expression": "e20 = 1*e21 + 4.32*e30 + 3.47*e29 + -14.9904",
+        "description": "T_cool = T_amb + R_rad * Q_reject",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.0000000000331966
+        ],
+        "affine_offset": -14.990399998105552,
+        "upr_sigma": "sigma(e21) affine: coeff=1 offset=-14.9904",
+        "upr_description": "T_cool = T_amb + R_rad * Q_reject",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      },
+      {
+        "id": "CP_TCOOL2",
+        "from_element_id": "e30",
+        "to_element_id": "e20",
+        "operator": "affine",
+        "expression": "e20 = 1*e21 + 4.32*e30 + 3.47*e29 + -14.9904",
+        "description": "T_cool = T_amb + R_rad * Q_reject",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          4.319999999095524
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e30) affine: coeff=4.32 offset=0",
+        "upr_description": "T_cool = T_amb + R_rad * Q_reject",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      },
+      {
+        "id": "CP_TCOOL3",
+        "from_element_id": "e29",
+        "to_element_id": "e20",
+        "operator": "affine",
+        "expression": "e20 = 1*e21 + 4.32*e30 + 3.47*e29 + -14.9904",
+        "description": "T_cool = T_amb + R_rad * Q_reject",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          3.470000000095873
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e29) affine: coeff=3.47 offset=0",
+        "upr_description": "T_cool = T_amb + R_rad * Q_reject",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      },
+      {
+        "id": "CP_TMOT1",
+        "from_element_id": "e20",
+        "to_element_id": "e1",
+        "operator": "affine",
+        "expression": "e1 = 1*e20 + 4.8*e22 + 14.583*e25 + -69.9984",
+        "description": "T_motor = T_cool + R_th_motor * P_loss",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999999422703
+        ],
+        "affine_offset": -69.99839998502102,
+        "upr_sigma": "sigma(e20) affine: coeff=1 offset=-69.9984",
+        "upr_description": "T_motor = T_cool + R_th_motor * P_loss",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      },
+      {
+        "id": "CP_TMOT2",
+        "from_element_id": "e22",
+        "to_element_id": "e1",
+        "operator": "affine",
+        "expression": "e1 = 1*e20 + 4.8*e22 + 14.583*e25 + -69.9984",
+        "description": "T_motor = T_cool + R_th_motor * P_loss",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          4.799999999565581
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e22) affine: coeff=4.8 offset=0",
+        "upr_description": "T_motor = T_cool + R_th_motor * P_loss",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      },
+      {
+        "id": "CP_TMOT3",
+        "from_element_id": "e25",
+        "to_element_id": "e1",
+        "operator": "affine",
+        "expression": "e1 = 1*e20 + 4.8*e22 + 14.583*e25 + -69.9984",
+        "description": "T_motor = T_cool + R_th_motor * P_loss",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          14.582999998680167
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e25) affine: coeff=14.583 offset=0",
+        "upr_description": "T_motor = T_cool + R_th_motor * P_loss",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      },
+      {
+        "id": "CP_PDC1",
+        "from_element_id": "e6",
+        "to_element_id": "e28",
+        "operator": "affine",
+        "expression": "e28 = 1*e6 + 1*e25 + -3.32666e-09",
+        "description": "P_dc = P_motor + P_loss",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999999621424
+        ],
+        "affine_offset": -3.3266616128457827e-09,
+        "upr_sigma": "sigma(e6) affine: coeff=1 offset=-3.32666e-09",
+        "upr_description": "P_dc = P_motor + P_loss",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      },
+      {
+        "id": "CP_PDC2",
+        "from_element_id": "e25",
+        "to_element_id": "e28",
+        "operator": "affine",
+        "expression": "e28 = 1*e6 + 1*e25 + -3.32666e-09",
+        "description": "P_dc = P_motor + P_loss",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.0000000013240151
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e25) affine: coeff=1 offset=0",
+        "upr_description": "P_dc = P_motor + P_loss",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      },
+      {
+        "id": "CP_IBAT1",
+        "from_element_id": "e28",
+        "to_element_id": "e27",
+        "operator": "affine",
+        "expression": "e27 = 1.81818*e28 + -0.280331*e26 + 154.182",
+        "description": "I_batt = 1000 * P_dc / V_batt",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.8181818181007983
+        ],
+        "affine_offset": 154.18181818181822,
+        "upr_sigma": "sigma(e28) affine: coeff=1.81818 offset=154.182",
+        "upr_description": "I_batt = 1000 * P_dc / V_batt",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      },
+      {
+        "id": "CP_IBAT2",
+        "from_element_id": "e26",
+        "to_element_id": "e27",
+        "operator": "affine",
+        "expression": "e27 = 1.81818*e28 + -0.280331*e26 + 154.182",
+        "description": "I_batt = 1000 * P_dc / V_batt",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -0.28033057849990495
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e26) affine: coeff=-0.280331 offset=0",
+        "upr_description": "I_batt = 1000 * P_dc / V_batt",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      },
+      {
+        "id": "CP_TBAT1",
+        "from_element_id": "e21",
+        "to_element_id": "e2",
+        "operator": "affine",
+        "expression": "e2 = 1*e21 + 0.06486*e27 + -7.93563e-10",
+        "description": "T_batt = T_amb + k_batt * I_batt (I^2R heating, linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.0000000000331966
+        ],
+        "affine_offset": -7.935625490063103e-10,
+        "upr_sigma": "sigma(e21) affine: coeff=1 offset=-7.93563e-10",
+        "upr_description": "T_batt = T_amb + k_batt * I_batt (I^2R heating, linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      },
+      {
+        "id": "CP_TBAT2",
+        "from_element_id": "e27",
+        "to_element_id": "e2",
+        "operator": "affine",
+        "expression": "e2 = 1*e21 + 0.06486*e27 + -7.93563e-10",
+        "description": "T_batt = T_amb + k_batt * I_batt (I^2R heating, linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.06485999999976425
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e27) affine: coeff=0.06486 offset=0",
+        "upr_description": "T_batt = T_amb + k_batt * I_batt (I^2R heating, linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      },
+      {
+        "id": "CP_ETA1",
+        "from_element_id": "e1",
+        "to_element_id": "e5",
+        "operator": "affine",
+        "expression": "e5 = -0.001*e1 + 1.03",
+        "description": "eta_motor = 0.94 - 0.001 * (T_motor - 90)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -0.0010000000001111782
+        ],
+        "affine_offset": 1.0300000000122282,
+        "upr_sigma": "sigma(e1) affine: coeff=-0.001 offset=1.03",
+        "upr_description": "eta_motor = 0.94 - 0.001 * (T_motor - 90)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      },
+      {
+        "id": "CP_PUSE1",
+        "from_element_id": "e5",
+        "to_element_id": "e7",
+        "operator": "affine",
+        "expression": "e7 = 80*e5 + 0.920011*e6 + -73.6009",
+        "description": "P_useful = eta_motor * P_motor",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          79.99999999427168
+        ],
+        "affine_offset": -73.60089598945976,
+        "upr_sigma": "sigma(e5) affine: coeff=80 offset=-73.6009",
+        "upr_description": "P_useful = eta_motor * P_motor",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      },
+      {
+        "id": "CP_PUSE2",
+        "from_element_id": "e6",
+        "to_element_id": "e7",
+        "operator": "affine",
+        "expression": "e7 = 80*e5 + 0.920011*e6 + -73.6009",
+        "description": "P_useful = eta_motor * P_motor",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9200111999341233
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e6) affine: coeff=0.920011 offset=0",
+        "upr_description": "P_useful = eta_motor * P_motor",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      },
+      {
+        "id": "CP_CD1",
+        "from_element_id": "e23",
+        "to_element_id": "e3",
+        "operator": "affine",
+        "expression": "e3 = 0.04*e23 + 0.8",
+        "description": "C_D = C_D0 + k_D * alpha_wing",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.040000000001150234
+        ],
+        "affine_offset": 0.7999999999884979,
+        "upr_sigma": "sigma(e23) affine: coeff=0.04 offset=0.8",
+        "upr_description": "C_D = C_D0 + k_D * alpha_wing",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      },
+      {
+        "id": "CP_CL1",
+        "from_element_id": "e23",
+        "to_element_id": "e4",
+        "operator": "affine",
+        "expression": "e4 = 0.075*e23 + 2.05",
+        "description": "C_L = C_L0 + k_L * alpha_wing (shared driver with C_D)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.07499999998827889
+        ],
+        "affine_offset": 2.050000000117211,
+        "upr_sigma": "sigma(e23) affine: coeff=0.075 offset=2.05",
+        "upr_description": "C_L = C_L0 + k_L * alpha_wing (shared driver with C_D)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      },
+      {
+        "id": "CP_KCH1",
+        "from_element_id": "e8",
+        "to_element_id": "e9",
+        "operator": "affine",
+        "expression": "e9 = 0.125*e8 + -8.29914e-10",
+        "description": "K_chassis = ratio * k_tyre",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.12500000000414957
+        ],
+        "affine_offset": -8.29913915367797e-10,
+        "upr_sigma": "sigma(e8) affine: coeff=0.125 offset=-8.29914e-10",
+        "upr_description": "K_chassis = ratio * k_tyre",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      },
+      {
+        "id": "CR1",
+        "from_element_id": "e1",
+        "to_element_id": "f12",
+        "operator": "<=",
+        "expression": "T_motor <= T_motor_max",
+        "description": "Motor thermal limit.",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: T_motor <= T_motor_max",
+        "upr_description": "Motor thermal limit.",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 110.0,
+          "margin": 10.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "rule edge; provenance of its threshold T_motor_max; cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      },
+      {
+        "id": "CR2",
+        "from_element_id": "e2",
+        "to_element_id": "f13",
+        "operator": "<=",
+        "expression": "T_batt <= T_batt_max",
+        "description": "Battery thermal limit.",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: T_batt <= T_batt_max",
+        "upr_description": "Battery thermal limit.",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 35.0,
+          "margin": 25.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "rule edge; provenance of its threshold T_batt_max; cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      },
+      {
+        "id": "CR3",
+        "from_element_id": "e3",
+        "to_element_id": "f14",
+        "operator": "<=",
+        "expression": "C_D <= C_D_max",
+        "description": "Drag envelope.",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: C_D <= C_D_max",
+        "upr_description": "Drag envelope.",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 1.2,
+          "margin": 0.2,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "rule edge; provenance of its threshold C_D_max; cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      },
+      {
+        "id": "CR4",
+        "from_element_id": "e4",
+        "to_element_id": "f15",
+        "operator": ">=",
+        "expression": "C_L >= C_L_min",
+        "description": "Downforce target.",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: C_L >= C_L_min",
+        "upr_description": "Downforce target.",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 2.8,
+          "margin": 0.3,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "rule edge; provenance of its threshold C_L_min; cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      },
+      {
+        "id": "CR5",
+        "from_element_id": "e5",
+        "to_element_id": "f16",
+        "operator": ">=",
+        "expression": "eta_motor >= eta_min",
+        "description": "Efficiency target.",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: eta_motor >= eta_min",
+        "upr_description": "Efficiency target.",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 0.92,
+          "margin": 0.07,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "rule edge; provenance of its threshold eta_min; cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      },
+      {
+        "id": "CR6",
+        "from_element_id": "e9",
+        "to_element_id": "f17",
+        "operator": ">=",
+        "expression": "K_chassis >= K_min",
+        "description": "Handling stiffness target.",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: K_chassis >= K_min",
+        "upr_description": "Handling stiffness target.",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 25.0,
+          "margin": 5.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "rule edge; provenance of its threshold K_min; cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      },
+      {
+        "id": "CR7",
+        "from_element_id": "e7",
+        "to_element_id": "f18",
+        "operator": ">=",
+        "expression": "P_useful >= P_min",
+        "description": "Acceleration power target.",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: P_useful >= P_min",
+        "upr_description": "Acceleration power target.",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 73.6,
+          "margin": 8.6,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Anonymous et al. 2026; <anonymized-repository>",
+          "location": null,
+          "note": "rule edge; provenance of its threshold P_min; cited repository returns 404; Anonymous et al. 2026 not accessible"
+        }
+      }
+    ],
+    "provenance": {
+      "created_by": "corpus propagation-depth rebuild (MMSCORE phase2-gate)",
+      "date": "2026-08-19",
+      "references": [
+        "<anonymized-repository>",
+        "KA-RaceIng Inconsistency Scenarios (Anonymous et al., 2026)",
+        "docs/kit_sources (KIT_SCENARIOS_REPORT.md)"
+      ],
+      "purpose": "Increase the share of genuinely propagating UPRs by restoring real intermediate physical stages; requirement checks preserved verbatim, affine-only rebuild (every propagating relation carries affine_coeff/affine_offset; alpha_wing LP-attribution root A!=[] preserved)."
+    }
+  }
+]

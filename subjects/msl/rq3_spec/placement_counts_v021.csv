@@ -1,0 +1,16 @@
+system,folder,uncertain_derived,placed,placed_inferred,placed_component,placed_system_value,placed_record_field
+Modelica.Electrical.Machines.Examples.Transformers.AsymmetricalLoad,AsymmetricalLoad,17,10,8,5,0,5
+Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start,BasicMachines_IMS_Start,32,0,0,0,0,0
+Modelica.Electrical.Machines.Examples.DCMachines.DCPM_CurrentControlled,DCPM_CurrentControlled,19,5,0,2,3,0
+Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Characteristics,IMS_Characteristics,14,0,0,0,0,0
+Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start,IMS_Start,32,0,0,0,0,0
+Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMS_Start_Polyphase,IMS_Start_Polyphase,33,0,0,0,0,0
+Modelica.Electrical.Machines.Examples.InductionMachines.IMS_Start,Machines_IMS_Start,21,0,0,0,0,0
+Modelica.Electrical.Machines.Examples.ControlledDCDrives.Utilities.PartialControlledDCPM,PartialControlledDCPM,11,0,0,0,0,0
+Modelica.Electrical.Polyphase.Examples.TestSensors,Polyphase_TestSensors,7,5,0,1,4,0
+Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors,QuasiStatic_Polyphase_TestSensors,7,5,0,1,4,0
+Modelica.Electrical.Machines.Examples.Transformers.Rectifier12pulse,Rectifier12pulse,16,10,8,5,0,5
+Modelica.Electrical.Machines.Examples.Transformers.Rectifier6pulse,Rectifier6pulse,22,10,8,5,0,5
+Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator,SignalGenerator,12,5,0,3,2,0
+Modelica.Electrical.Machines.Examples.Transformers.TransformerTestbench,Transformers_TransformerTestbench,16,10,8,5,0,5
+Modelica.Mechanics.Translational.Examples.Vehicle,Vehicle,13,2,0,1,1,0

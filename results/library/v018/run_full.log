@@ -1,0 +1,10 @@
+LibraryCorpus 3e5ed1facaca955ea3a71e1395ebfc459c6ea866; rules.csv and kmin.csv hashes verified
+Characterize/Audit: 779 requirements in 74 systems; reach own 65 / other 803 (source-quantity pairs)
+  Score multi-source   n= 53 holds   4 at_bound   2 violated  47
+  Score single-source  n=726 holds  45 at_bound 327 violated 354
+  Score all default    n=631 holds  42 at_bound 235 violated 354
+  Score all standard   n=129 holds   7 at_bound  94 violated  28
+  Score mixed          n= 19 holds   0 at_bound   0 violated  19
+  Score all            n=779 holds  49 at_bound 329 violated 401
+Adjust: 96 groups (93 with more than one rule): {'realizable': 78, 'unrealizable': 18}
+revisions of nonlinear quantities to re-propagate: 25

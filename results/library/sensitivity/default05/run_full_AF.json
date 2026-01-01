@@ -1,0 +1,95 @@
+{
+ "A": {
+  "systems": 82,
+  "models": 1430,
+  "elements": 6186,
+  "physical_relations": 1688,
+  "connections": 1815,
+  "sources_nonzero": 259,
+  "sources": 259,
+  "traced_quantities": 927,
+  "scoped": 779,
+  "rules": 779,
+  "rule_types": 6,
+  "rule_systems": 74
+ },
+ "F": {
+  "n": 27,
+  "shaped_realizable": 27,
+  "ordered_ok": 27,
+  "picked": {
+   "ordered": 25,
+   "shrinking": 2
+  },
+  "confirmed": 27,
+  "ratio_median": 1.0181048066282457,
+  "ratio_max": 1.1552161692626324,
+  "ratio_min": 0.9602410585371819
+ },
+ "Fmix": {
+  "single-source": {
+   "n": 15,
+   "shaped_realizable": 15,
+   "ordered_ok": 15,
+   "picked": {
+    "ordered": 15
+   },
+   "confirmed": 15,
+   "ratio_median": 1.0181047917096915,
+   "ratio_max": 1.0181048066282457,
+   "ratio_min": 1.0047303469171611
+  },
+  "multi-source": {
+   "n": 12,
+   "shaped_realizable": 12,
+   "ordered_ok": 12,
+   "picked": {
+    "shrinking": 2,
+    "ordered": 10
+   },
+   "confirmed": 12,
+   "ratio_median": 1.1552161692626324,
+   "ratio_max": 1.1552161692626324,
+   "ratio_min": 0.9602410585371819
+  }
+ },
+ "Ftier": {
+  "all default": {
+   "n": 5,
+   "shaped_realizable": 5,
+   "ordered_ok": 5,
+   "picked": {
+    "shrinking": 2,
+    "ordered": 3
+   },
+   "confirmed": 5,
+   "ratio_median": 1.0047303469171611,
+   "ratio_max": 1.0047303813743795,
+   "ratio_min": 0.9602410585371819
+  },
+  "all standard": {
+   "n": 12,
+   "shaped_realizable": 12,
+   "ordered_ok": 12,
+   "picked": {
+    "ordered": 12
+   },
+   "confirmed": 12,
+   "ratio_median": 1.0181047991689685,
+   "ratio_max": 1.0181048066282457,
+   "ratio_min": 1.0181047917096915
+  },
+  "mixed": {
+   "n": 10,
+   "shaped_realizable": 10,
+   "ordered_ok": 10,
+   "picked": {
+    "ordered": 10
+   },
+   "confirmed": 10,
+   "ratio_median": 1.1552161692626324,
+   "ratio_max": 1.1552161692626324,
+   "ratio_min": 1.0040803111504912
+  }
+ }
+}

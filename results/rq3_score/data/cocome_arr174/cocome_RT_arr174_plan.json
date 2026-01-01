@@ -1,0 +1,81 @@
+{
+ "provenance": "analysis=dda4a8937cfc core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-24T10:53:12 generator=eval_fix/phase3_build/p3_plan.py from=cocome_RT_arr174_info.jsonl",
+ "tasks": [
+  {
+   "id": "cocome/RT-arr174",
+   "element": "RT",
+   "kind": "mag",
+   "R_e": [
+    "D_db",
+    "D_logic",
+    "D_sess",
+    "lambda"
+   ],
+   "path": [
+    "D_db",
+    "D_sess",
+    "D_logic",
+    "lambda"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 6.80569792103595,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "D_logic"
+   ],
+   "affine": [
+    "D_logic"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "D_sess"
+   },
+   "largest_band_evaldefs": {
+    "choice": "D_sess",
+    "flagged": []
+   },
+   "greedy_order": [
+    "D_sess",
+    "D_db",
+    "D_logic",
+    "lambda"
+   ],
+   "rel_band": {
+    "D_db": 0.19978593727861266,
+    "D_logic": 0.192016353564587,
+    "D_sess": 0.3552659452777013,
+    "lambda": 0.15000000000000002
+   },
+   "contrib_order": [
+    "D_logic",
+    "D_db",
+    "lambda",
+    "D_sess"
+   ],
+   "causa_secondary": [
+    {
+     "source": "D_logic",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "D_db": "m_dem",
+    "D_logic": "m_dem",
+    "D_sess": "m_dem",
+    "lambda": "m_wl"
+   }
+  }
+ ]
+}

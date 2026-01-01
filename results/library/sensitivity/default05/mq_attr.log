@@ -1,0 +1,13 @@
+
+Error using tbxmanager>tbx_addPath (line 649)
+Toolbox "sedlcp:1.0.3:pcwin64" is not installed.
+
+{Error using tbxmanager (line 150)
+Cannot continue, see message above.
+
+Error in startup (line 1)
+tbxmanager restorepath
+^^^^^^^^^^
+} 
+CAUSA ready: root <WORK>\CAUSA, core 84262bf68497, CORA v2025.2.0
+mq_attr: 927 tasks done

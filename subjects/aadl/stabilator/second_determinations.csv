@@ -1,0 +1,3 @@
+scenario,element,instance,flow_spec,property,lo,hi,file,line,role
+aadl_stabilator_aircraftstabilator_i,path:StabilatorController:fp,StabilatorController,fp,"Latency (flow spec, expanded)",3.0,5.0,PSSAFlightControlEGI/AircraftStabilator.aadl,156,second determination (budget of a flow spec that the instance replaces by its flow implementation; OSATE uses the realisation)
+aadl_stabilator_aircraftstabilator_i,path:StabilatorController:fp,StabilatorController,fp,"Latency (flow spec, expanded)",3.0,5.0,PSSAFlightControlEGI/AircraftStabilator.aadl,156,second determination (budget of a flow spec that the instance replaces by its flow implementation; OSATE uses the realisation)

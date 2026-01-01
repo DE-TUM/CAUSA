@@ -1,0 +1,23 @@
+# Anonymization denylist (design rule 8).
+# One case-insensitive regular expression per line; '#' starts a comment.
+# This tracked file ships ONLY placeholder patterns and generic leak shapes.
+# Put concrete personal values (real usernames, institution names, hostnames)
+# into tools/denylist.local.txt, which is gitignored and merged at check time.
+
+# --- placeholders: replace locally, never commit the replacements ----------
+<USERNAME>
+<INSTITUTION>
+<HOSTNAME>
+
+# --- generic leak shapes ---------------------------------------------------
+# absolute Windows user paths
+[A-Za-z]:\\Users\\
+# absolute POSIX home paths
+/home/[A-Za-z0-9_.-]+
+/Users/[A-Za-z0-9_.-]+
+# cloud-anchored paths
+cloud
+# email addresses
+[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}
+# desktop-anchored path fragments
+Desktop\\

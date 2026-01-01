@@ -1,0 +1,51 @@
+[
+ {
+  "id": "A1",
+  "file": "MD_A.json",
+  "sid": "MD_A",
+  "k": {
+   "s4": 0.5
+  },
+  "expect": "pass (row untouched)"
+ },
+ {
+  "id": "A2",
+  "file": "MD_A.json",
+  "sid": "MD_A",
+  "k": {
+   "s1": 0.5,
+   "s2": 0.5,
+   "s3": 0.5
+  },
+  "expect": "pass (common factor, rhs 0)"
+ },
+ {
+  "id": "B1",
+  "file": "MD_A.json",
+  "sid": "MD_A",
+  "k": {
+   "s1": 0.5
+  },
+  "expect": "fail (no common factor)"
+ },
+ {
+  "id": "B2",
+  "file": "MD_B.json",
+  "sid": "MD_B",
+  "k": {
+   "s1": 0.5,
+   "s2": 0.5,
+   "s3": 0.5
+  },
+  "expect": "fail (rhs != 0)"
+ },
+ {
+  "id": "B3",
+  "file": "MD_C.json",
+  "sid": "MD_C",
+  "k": {
+   "s3": 0.5
+  },
+  "expect": "fail (no common factor; rhs 0)"
+ }
+]

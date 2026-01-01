@@ -1,0 +1,161 @@
+{
+  "id": "M02_affine_translation",
+  "covers": [
+    "mapping: rule on v = m*u + c translated to u with eps/|m| (negative m)",
+    "equivalence across elements after mapping"
+  ],
+  "elements": [
+    {
+      "name": "s1",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "s2",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "u",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "v",
+      "band": true,
+      "value": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "R1",
+      "kind": "physical",
+      "target": "u",
+      "inputs": [
+        "s1",
+        "s2"
+      ],
+      "form": "affine",
+      "coeffs": [
+        1,
+        1
+      ],
+      "offset": 0
+    },
+    {
+      "id": "R2",
+      "kind": "physical",
+      "target": "v",
+      "inputs": [
+        "u"
+      ],
+      "form": "affine",
+      "coeffs": [
+        -2
+      ],
+      "offset": 1
+    }
+  ],
+  "rules": [
+    {
+      "id": "q1",
+      "element": "v",
+      "phi": {
+        "op": "mag",
+        "k": "arr",
+        "eps": 3
+      }
+    },
+    {
+      "id": "q2",
+      "element": "u",
+      "phi": {
+        "op": "mag",
+        "k": "arr",
+        "eps": 1.5
+      }
+    },
+    {
+      "id": "q3",
+      "element": "v",
+      "phi": {
+        "op": "src",
+        "eps": {
+          "s1": 1
+        }
+      }
+    },
+    {
+      "id": "q4",
+      "element": "u",
+      "phi": {
+        "op": "src",
+        "eps": {
+          "s1": 0.5
+        }
+      }
+    }
+  ],
+  "expected": {
+    "rules": {
+      "q1": {
+        "status": "defined",
+        "group": [
+          "u"
+        ],
+        "redundancy": "redundant",
+        "conditional": false
+      },
+      "q2": {
+        "status": "defined",
+        "group": [
+          "u"
+        ],
+        "redundancy": "redundant",
+        "conditional": false
+      },
+      "q3": {
+        "status": "defined",
+        "group": [
+          "u"
+        ],
+        "redundancy": "redundant",
+        "conditional": false
+      },
+      "q4": {
+        "status": "defined",
+        "group": [
+          "u"
+        ],
+        "redundancy": "redundant",
+        "conditional": false
+      }
+    },
+    "groups": [
+      {
+        "base_elements": [
+          "u"
+        ],
+        "rules": [
+          "q1",
+          "q2",
+          "q3",
+          "q4"
+        ],
+        "contradiction": false,
+        "mus": [],
+        "equivalence_classes": [
+          [
+            "q1",
+            "q2"
+          ],
+          [
+            "q3",
+            "q4"
+          ]
+        ]
+      }
+    ]
+  },
+  "derivation": "v's only equation is R2, v = -2u + 1, with one input, so |m| = 2. r_v = 2 r_u and a_v(s1) = 2 a_u(s1). q1 becomes 2 r_u <= 3, i.e. r_u <= 1.5, which is exactly q2: q1 ~ q2. q3 becomes 2 a_u(s1) <= 1, i.e. a_u(s1) <= 0.5, which is exactly q4: q3 ~ q4. Every rule has an equivalent partner in the group, so all four are redundant. None is vacuous (facts allow r_u=5, a_u(s1)=5). The two classes are distinct: q2 AND a(s1)>0.5 is sat at r=1, a(s1)=1. A sign error shows up here: using m instead of |m| gives -2 r_u <= 3, which holds for every r_u >= 0. q1 would then be vacuous and not equivalent to q2. [P-A1 conditional_on_definedness: arr and src only.]"
+}

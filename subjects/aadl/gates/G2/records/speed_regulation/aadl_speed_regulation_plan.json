@@ -1,0 +1,971 @@
+{
+ "provenance": "analysis=2a6b44e021d0 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-22T11:56:14 generator=eval_fix/phase3_build/p3_plan.py from=aadl_speed_regulation_info.jsonl",
+ "tasks": [
+  {
+   "id": "aadl/speed_regulation/aadl_speed_regulation_integration_generic/f0/mag",
+   "element": "L_f0",
+   "kind": "mag",
+   "R_e": [
+    "Lp_emergency_detection_thr_f1",
+    "Lp_image_acquisition_thr_acq_f0",
+    "Lp_obstacle_camera_f0",
+    "Lp_obstacle_detection_thr_f0",
+    "Lp_obstacle_distance_evaluation_thr_f1",
+    "Lp_warning_activation_thr_f0",
+    "Lp_warning_alert_f0",
+    "Ls_emergency_detection_thr_obstacle_distance",
+    "Ls_image_acquisition_thr_acq_picture",
+    "Ls_obstacle_detection_thr_camera",
+    "Ls_obstacle_distance_evaluation_thr_obstacle_detected",
+    "Ls_warning_activation_thr_emergency_detected",
+    "Ls_warning_alert_warning"
+   ],
+   "path": [
+    "Lp_obstacle_camera_f0",
+    "Lp_warning_alert_f0",
+    "Ls_image_acquisition_thr_acq_picture",
+    "Lp_image_acquisition_thr_acq_f0",
+    "Ls_obstacle_detection_thr_camera",
+    "Lp_obstacle_detection_thr_f0",
+    "Ls_obstacle_distance_evaluation_thr_obstacle_detected",
+    "Lp_obstacle_distance_evaluation_thr_f1",
+    "Ls_emergency_detection_thr_obstacle_distance",
+    "Lp_emergency_detection_thr_f1",
+    "Ls_warning_activation_thr_emergency_detected",
+    "Lp_warning_activation_thr_f0",
+    "Ls_warning_alert_warning"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 302,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_emergency_detection_thr_f1": 1.0,
+     "Lp_image_acquisition_thr_acq_f0": 1.0,
+     "Lp_obstacle_camera_f0": 1.0,
+     "Lp_obstacle_detection_thr_f0": 1.0,
+     "Lp_obstacle_distance_evaluation_thr_f1": 1.0,
+     "Lp_warning_activation_thr_f0": 1.0,
+     "Lp_warning_alert_f0": 0.0,
+     "Ls_emergency_detection_thr_obstacle_distance": 1.0,
+     "Ls_image_acquisition_thr_acq_picture": 0.5199999999959999,
+     "Ls_obstacle_detection_thr_camera": 1.0,
+     "Ls_obstacle_distance_evaluation_thr_obstacle_detected": 1.0,
+     "Ls_warning_activation_thr_emergency_detected": 1.0,
+     "Ls_warning_alert_warning": 1.0
+    },
+    "rhat_cert": 99.9999999999,
+    "sum_k": 11.519999999996,
+    "sum_k_upper_bound": 11.52,
+    "gap": 4.000147435512247e-12,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_emergency_detection_thr_f1": 1.0,
+     "Lp_image_acquisition_thr_acq_f0": 1.0,
+     "Lp_obstacle_camera_f0": 1.0,
+     "Lp_obstacle_detection_thr_f0": 1.0,
+     "Lp_obstacle_distance_evaluation_thr_f1": 1.0,
+     "Lp_warning_activation_thr_f0": 1.0,
+     "Lp_warning_alert_f0": 0.0,
+     "Ls_emergency_detection_thr_obstacle_distance": 1.0,
+     "Ls_image_acquisition_thr_acq_picture": 0.519999999996,
+     "Ls_obstacle_detection_thr_camera": 1.0,
+     "Ls_obstacle_distance_evaluation_thr_obstacle_detected": 1.0,
+     "Ls_warning_activation_thr_emergency_detected": 1.0,
+     "Ls_warning_alert_warning": 1.0
+    },
+    "sum_k": 11.519999999996,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 11.52,
+    "gap": 4.000004771853582e-12,
+    "rounding_loss": 4.771853582577441e-18,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Lp_warning_alert_f0"
+   ],
+   "affine": [
+    "Lp_warning_alert_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_emergency_detection_thr_f1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_emergency_detection_thr_f1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_emergency_detection_thr_f1",
+    "Lp_obstacle_distance_evaluation_thr_f1",
+    "Lp_warning_activation_thr_f0",
+    "Ls_emergency_detection_thr_obstacle_distance",
+    "Ls_image_acquisition_thr_acq_picture",
+    "Ls_obstacle_detection_thr_camera",
+    "Ls_obstacle_distance_evaluation_thr_obstacle_detected",
+    "Ls_warning_activation_thr_emergency_detected",
+    "Ls_warning_alert_warning",
+    "Lp_warning_alert_f0",
+    "Lp_image_acquisition_thr_acq_f0",
+    "Lp_obstacle_camera_f0",
+    "Lp_obstacle_detection_thr_f0"
+   ],
+   "rel_band": {
+    "Lp_emergency_detection_thr_f1": 1.0,
+    "Lp_image_acquisition_thr_acq_f0": 0.6,
+    "Lp_obstacle_camera_f0": 0.42857142857142855,
+    "Lp_obstacle_detection_thr_f0": 0.42857142857142855,
+    "Lp_obstacle_distance_evaluation_thr_f1": 1.0,
+    "Lp_warning_activation_thr_f0": 1.0,
+    "Lp_warning_alert_f0": 0.9047619047619048,
+    "Ls_emergency_detection_thr_obstacle_distance": 1.0,
+    "Ls_image_acquisition_thr_acq_picture": 1.0,
+    "Ls_obstacle_detection_thr_camera": 1.0,
+    "Ls_obstacle_distance_evaluation_thr_obstacle_detected": 1.0,
+    "Ls_warning_activation_thr_emergency_detected": 1.0,
+    "Ls_warning_alert_warning": 1.0
+   },
+   "contrib_order": [
+    "Lp_warning_alert_f0",
+    "Ls_image_acquisition_thr_acq_picture",
+    "Ls_obstacle_detection_thr_camera",
+    "Lp_image_acquisition_thr_acq_f0",
+    "Lp_obstacle_camera_f0",
+    "Lp_obstacle_detection_thr_f0",
+    "Lp_obstacle_distance_evaluation_thr_f1",
+    "Ls_obstacle_distance_evaluation_thr_obstacle_detected",
+    "Lp_emergency_detection_thr_f1",
+    "Ls_emergency_detection_thr_obstacle_distance",
+    "Lp_warning_activation_thr_f0",
+    "Ls_warning_activation_thr_emergency_detected",
+    "Ls_warning_alert_warning"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_warning_alert_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_emergency_detection_thr_f1": "software",
+    "Lp_image_acquisition_thr_acq_f0": "software",
+    "Lp_obstacle_camera_f0": "devices",
+    "Lp_obstacle_detection_thr_f0": "software",
+    "Lp_obstacle_distance_evaluation_thr_f1": "software",
+    "Lp_warning_activation_thr_f0": "software",
+    "Lp_warning_alert_f0": "devices",
+    "Ls_emergency_detection_thr_obstacle_distance": "software",
+    "Ls_image_acquisition_thr_acq_picture": "software",
+    "Ls_obstacle_detection_thr_camera": "software",
+    "Ls_obstacle_distance_evaluation_thr_obstacle_detected": "software",
+    "Ls_warning_activation_thr_emergency_detected": "software",
+    "Ls_warning_alert_warning": "software"
+   }
+  },
+  {
+   "id": "aadl/speed_regulation/aadl_speed_regulation_integration_implementation1/f0/mag",
+   "element": "L_f0",
+   "kind": "mag",
+   "R_e": [
+    "Lp_emergency_detection_thr_f1",
+    "Lp_image_acquisition_thr_acq_f0",
+    "Lp_obstacle_camera_f0",
+    "Lp_obstacle_detection_thr_f0",
+    "Lp_obstacle_distance_evaluation_thr_f1",
+    "Lp_warning_activation_thr_f0",
+    "Lp_warning_alert_f0",
+    "Ls_emergency_detection_thr_obstacle_distance",
+    "Ls_image_acquisition_thr_acq_picture",
+    "Ls_obstacle_detection_thr_camera",
+    "Ls_obstacle_distance_evaluation_thr_obstacle_detected",
+    "Ls_warning_activation_thr_emergency_detected",
+    "Ls_warning_alert_warning",
+    "TTb_can",
+    "TTf_can"
+   ],
+   "path": [
+    "Lp_obstacle_camera_f0",
+    "Lp_warning_alert_f0",
+    "TTf_can",
+    "TTb_can",
+    "Ls_image_acquisition_thr_acq_picture",
+    "Lp_image_acquisition_thr_acq_f0",
+    "Ls_obstacle_detection_thr_camera",
+    "Lp_obstacle_detection_thr_f0",
+    "Ls_obstacle_distance_evaluation_thr_obstacle_detected",
+    "Lp_obstacle_distance_evaluation_thr_f1",
+    "Ls_emergency_detection_thr_obstacle_distance",
+    "Lp_emergency_detection_thr_f1",
+    "Ls_warning_activation_thr_emergency_detected",
+    "Lp_warning_activation_thr_f0",
+    "Ls_warning_alert_warning"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 312.0005625,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_emergency_detection_thr_f1": 1.0,
+     "Lp_image_acquisition_thr_acq_f0": 1.0,
+     "Lp_obstacle_camera_f0": 1.0,
+     "Lp_obstacle_detection_thr_f0": 1.0,
+     "Lp_obstacle_distance_evaluation_thr_f1": 1.0,
+     "Lp_warning_activation_thr_f0": 1.0,
+     "Lp_warning_alert_f0": 0.0,
+     "Ls_emergency_detection_thr_obstacle_distance": 1.0,
+     "Ls_image_acquisition_thr_acq_picture": 0.1199774999959999,
+     "Ls_obstacle_detection_thr_camera": 1.0,
+     "Ls_obstacle_distance_evaluation_thr_obstacle_detected": 1.0,
+     "Ls_warning_activation_thr_emergency_detected": 1.0,
+     "Ls_warning_alert_warning": 1.0,
+     "TTb_can": 1.0,
+     "TTf_can": 1.0
+    },
+    "rhat_cert": 99.9999999999,
+    "sum_k": 13.119977499996,
+    "sum_k_upper_bound": 13.1199775,
+    "gap": 4.00012830538074e-12,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_emergency_detection_thr_f1": 1.0,
+     "Lp_image_acquisition_thr_acq_f0": 1.0,
+     "Lp_obstacle_camera_f0": 1.0,
+     "Lp_obstacle_detection_thr_f0": 1.0,
+     "Lp_obstacle_distance_evaluation_thr_f1": 1.0,
+     "Lp_warning_activation_thr_f0": 1.0,
+     "Lp_warning_alert_f0": 0.0,
+     "Ls_emergency_detection_thr_obstacle_distance": 1.0,
+     "Ls_image_acquisition_thr_acq_picture": 0.11997749999599999,
+     "Ls_obstacle_detection_thr_camera": 1.0,
+     "Ls_obstacle_distance_evaluation_thr_obstacle_detected": 1.0,
+     "Ls_warning_activation_thr_emergency_detected": 1.0,
+     "Ls_warning_alert_warning": 1.0,
+     "TTb_can": 1.0,
+     "TTf_can": 1.0
+    },
+    "sum_k": 13.119977499996,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 13.1199775,
+    "gap": 4.000007846650944e-12,
+    "rounding_loss": 7.846650943746331e-18,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Lp_warning_alert_f0"
+   ],
+   "affine": [
+    "Lp_warning_alert_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_emergency_detection_thr_f1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_emergency_detection_thr_f1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_emergency_detection_thr_f1",
+    "Lp_obstacle_distance_evaluation_thr_f1",
+    "Lp_warning_activation_thr_f0",
+    "Ls_emergency_detection_thr_obstacle_distance",
+    "Ls_image_acquisition_thr_acq_picture",
+    "Ls_obstacle_detection_thr_camera",
+    "Ls_obstacle_distance_evaluation_thr_obstacle_detected",
+    "Ls_warning_activation_thr_emergency_detected",
+    "Ls_warning_alert_warning",
+    "Lp_warning_alert_f0",
+    "TTb_can",
+    "Lp_image_acquisition_thr_acq_f0",
+    "TTf_can",
+    "Lp_obstacle_camera_f0",
+    "Lp_obstacle_detection_thr_f0"
+   ],
+   "rel_band": {
+    "Lp_emergency_detection_thr_f1": 1.0,
+    "Lp_image_acquisition_thr_acq_f0": 0.6,
+    "Lp_obstacle_camera_f0": 0.42857142857142855,
+    "Lp_obstacle_detection_thr_f0": 0.42857142857142855,
+    "Lp_obstacle_distance_evaluation_thr_f1": 1.0,
+    "Lp_warning_activation_thr_f0": 1.0,
+    "Lp_warning_alert_f0": 0.9047619047619048,
+    "Ls_emergency_detection_thr_obstacle_distance": 1.0,
+    "Ls_image_acquisition_thr_acq_picture": 1.0,
+    "Ls_obstacle_detection_thr_camera": 1.0,
+    "Ls_obstacle_distance_evaluation_thr_obstacle_detected": 1.0,
+    "Ls_warning_activation_thr_emergency_detected": 1.0,
+    "Ls_warning_alert_warning": 1.0,
+    "TTb_can": 0.818181818181818,
+    "TTf_can": 0.5
+   },
+   "contrib_order": [
+    "Lp_warning_alert_f0",
+    "Ls_image_acquisition_thr_acq_picture",
+    "Ls_obstacle_detection_thr_camera",
+    "Lp_image_acquisition_thr_acq_f0",
+    "Lp_obstacle_camera_f0",
+    "Lp_obstacle_detection_thr_f0",
+    "TTf_can",
+    "Lp_obstacle_distance_evaluation_thr_f1",
+    "Ls_obstacle_distance_evaluation_thr_obstacle_detected",
+    "Lp_emergency_detection_thr_f1",
+    "Ls_emergency_detection_thr_obstacle_distance",
+    "Lp_warning_activation_thr_f0",
+    "Ls_warning_activation_thr_emergency_detected",
+    "Ls_warning_alert_warning",
+    "TTb_can"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_warning_alert_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_emergency_detection_thr_f1": "software",
+    "Lp_image_acquisition_thr_acq_f0": "software",
+    "Lp_obstacle_camera_f0": "devices",
+    "Lp_obstacle_detection_thr_f0": "software",
+    "Lp_obstacle_distance_evaluation_thr_f1": "software",
+    "Lp_warning_activation_thr_f0": "software",
+    "Lp_warning_alert_f0": "devices",
+    "Ls_emergency_detection_thr_obstacle_distance": "software",
+    "Ls_image_acquisition_thr_acq_picture": "software",
+    "Ls_obstacle_detection_thr_camera": "software",
+    "Ls_obstacle_distance_evaluation_thr_obstacle_detected": "software",
+    "Ls_warning_activation_thr_emergency_detected": "software",
+    "Ls_warning_alert_warning": "software",
+    "TTb_can": "platform",
+    "TTf_can": "platform"
+   }
+  },
+  {
+   "id": "aadl/speed_regulation/aadl_speed_regulation_integration_implementation2/f0/valhi",
+   "element": "L_f0",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_emergency_detection_thr_f1",
+    "Lp_image_acquisition_thr_acq_f0",
+    "Lp_obstacle_camera_f0",
+    "Lp_obstacle_detection_thr_f0",
+    "Lp_obstacle_distance_evaluation_thr_f1",
+    "Lp_warning_activation_thr_f0",
+    "Lp_warning_alert_f0",
+    "Ls_emergency_detection_thr_obstacle_distance",
+    "Ls_image_acquisition_thr_acq_picture",
+    "Ls_obstacle_detection_thr_camera",
+    "Ls_obstacle_distance_evaluation_thr_obstacle_detected",
+    "Ls_warning_activation_thr_emergency_detected",
+    "Ls_warning_alert_warning",
+    "TTb_bus1",
+    "TTf_bus1"
+   ],
+   "path": [
+    "Lp_obstacle_camera_f0",
+    "Lp_warning_alert_f0",
+    "TTf_bus1",
+    "TTb_bus1",
+    "Ls_image_acquisition_thr_acq_picture",
+    "Lp_image_acquisition_thr_acq_f0",
+    "Ls_obstacle_detection_thr_camera",
+    "Lp_obstacle_detection_thr_f0",
+    "Ls_obstacle_distance_evaluation_thr_obstacle_detected",
+    "Lp_obstacle_distance_evaluation_thr_f1",
+    "Ls_emergency_detection_thr_obstacle_distance",
+    "Lp_emergency_detection_thr_f1",
+    "Ls_warning_activation_thr_emergency_detected",
+    "Lp_warning_activation_thr_f0",
+    "Ls_warning_alert_warning"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 452.1875,
+   "causa_joint": {
+    "lps": 4,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_emergency_detection_thr_f1": 1.0,
+     "Lp_image_acquisition_thr_acq_f0": 1.0,
+     "Lp_obstacle_camera_f0": 1.0,
+     "Lp_obstacle_detection_thr_f0": 1.0,
+     "Lp_obstacle_distance_evaluation_thr_f1": 1.0,
+     "Lp_warning_activation_thr_f0": 1.0,
+     "Lp_warning_alert_f0": 0.0,
+     "Ls_emergency_detection_thr_obstacle_distance": 1.0,
+     "Ls_image_acquisition_thr_acq_picture": 1.0,
+     "Ls_obstacle_detection_thr_camera": 1.0,
+     "Ls_obstacle_distance_evaluation_thr_obstacle_detected": 1.0,
+     "Ls_warning_activation_thr_emergency_detected": 1.0,
+     "Ls_warning_alert_warning": 1.0,
+     "TTb_bus1": 1.0,
+     "TTf_bus1": 0.4358333333321497
+    },
+    "rhat_cert": 899.9999999998224,
+    "sum_k": 13.43583333333215,
+    "sum_k_upper_bound": 13.435833333333333,
+    "gap": 1.1836752281460527e-12,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_emergency_detection_thr_f1": 1.0,
+     "Lp_image_acquisition_thr_acq_f0": 1.0,
+     "Lp_obstacle_camera_f0": 1.0,
+     "Lp_obstacle_detection_thr_f0": 1.0,
+     "Lp_obstacle_distance_evaluation_thr_f1": 1.0,
+     "Lp_warning_activation_thr_f0": 1.0,
+     "Lp_warning_alert_f0": 0.0,
+     "Ls_emergency_detection_thr_obstacle_distance": 1.0,
+     "Ls_image_acquisition_thr_acq_picture": 1.0,
+     "Ls_obstacle_detection_thr_camera": 1.0,
+     "Ls_obstacle_distance_evaluation_thr_obstacle_detected": 1.0,
+     "Ls_warning_activation_thr_emergency_detected": 1.0,
+     "Ls_warning_alert_warning": 1.0,
+     "TTb_bus1": 1.0,
+     "TTf_bus1": 0.4358333333321496
+    },
+    "sum_k": 13.43583333333215,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 13.435833333333333,
+    "gap": 1.1837582765868622e-12,
+    "rounding_loss": 8.276586862265969e-18,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Lp_warning_alert_f0"
+   ],
+   "affine": [
+    "Lp_warning_alert_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_emergency_detection_thr_f1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_emergency_detection_thr_f1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_emergency_detection_thr_f1",
+    "Lp_obstacle_distance_evaluation_thr_f1",
+    "Lp_warning_activation_thr_f0",
+    "Ls_emergency_detection_thr_obstacle_distance",
+    "Ls_image_acquisition_thr_acq_picture",
+    "Ls_obstacle_detection_thr_camera",
+    "Ls_obstacle_distance_evaluation_thr_obstacle_detected",
+    "Ls_warning_activation_thr_emergency_detected",
+    "Ls_warning_alert_warning",
+    "Lp_warning_alert_f0",
+    "Lp_image_acquisition_thr_acq_f0",
+    "Lp_obstacle_camera_f0",
+    "Lp_obstacle_detection_thr_f0",
+    "TTb_bus1",
+    "TTf_bus1"
+   ],
+   "rel_band": {
+    "Lp_emergency_detection_thr_f1": 1.0,
+    "Lp_image_acquisition_thr_acq_f0": 0.6,
+    "Lp_obstacle_camera_f0": 0.42857142857142855,
+    "Lp_obstacle_detection_thr_f0": 0.42857142857142855,
+    "Lp_obstacle_distance_evaluation_thr_f1": 1.0,
+    "Lp_warning_activation_thr_f0": 1.0,
+    "Lp_warning_alert_f0": 0.9047619047619048,
+    "Ls_emergency_detection_thr_obstacle_distance": 1.0,
+    "Ls_image_acquisition_thr_acq_picture": 1.0,
+    "Ls_obstacle_detection_thr_camera": 1.0,
+    "Ls_obstacle_distance_evaluation_thr_obstacle_detected": 1.0,
+    "Ls_warning_activation_thr_emergency_detected": 1.0,
+    "Ls_warning_alert_warning": 1.0,
+    "TTb_bus1": 0.42857142857142855,
+    "TTf_bus1": 0.42857142857142855
+   },
+   "contrib_order": [
+    "Lp_warning_alert_f0",
+    "TTf_bus1",
+    "Ls_image_acquisition_thr_acq_picture",
+    "Ls_obstacle_detection_thr_camera",
+    "Lp_image_acquisition_thr_acq_f0",
+    "Lp_obstacle_camera_f0",
+    "Lp_obstacle_detection_thr_f0",
+    "Lp_obstacle_distance_evaluation_thr_f1",
+    "Ls_obstacle_distance_evaluation_thr_obstacle_detected",
+    "Lp_emergency_detection_thr_f1",
+    "Ls_emergency_detection_thr_obstacle_distance",
+    "Lp_warning_activation_thr_f0",
+    "Ls_warning_activation_thr_emergency_detected",
+    "Ls_warning_alert_warning",
+    "TTb_bus1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_warning_alert_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_emergency_detection_thr_f1": "software",
+    "Lp_image_acquisition_thr_acq_f0": "software",
+    "Lp_obstacle_camera_f0": "devices",
+    "Lp_obstacle_detection_thr_f0": "software",
+    "Lp_obstacle_distance_evaluation_thr_f1": "software",
+    "Lp_warning_activation_thr_f0": "software",
+    "Lp_warning_alert_f0": "devices",
+    "Ls_emergency_detection_thr_obstacle_distance": "software",
+    "Ls_image_acquisition_thr_acq_picture": "software",
+    "Ls_obstacle_detection_thr_camera": "software",
+    "Ls_obstacle_distance_evaluation_thr_obstacle_detected": "software",
+    "Ls_warning_activation_thr_emergency_detected": "software",
+    "Ls_warning_alert_warning": "software",
+    "TTb_bus1": "platform",
+    "TTf_bus1": "platform"
+   }
+  },
+  {
+   "id": "aadl/speed_regulation/aadl_speed_regulation_integration_implementation2/f0/mag",
+   "element": "L_f0",
+   "kind": "mag",
+   "R_e": [
+    "Lp_emergency_detection_thr_f1",
+    "Lp_image_acquisition_thr_acq_f0",
+    "Lp_obstacle_camera_f0",
+    "Lp_obstacle_detection_thr_f0",
+    "Lp_obstacle_distance_evaluation_thr_f1",
+    "Lp_warning_activation_thr_f0",
+    "Lp_warning_alert_f0",
+    "Ls_emergency_detection_thr_obstacle_distance",
+    "Ls_image_acquisition_thr_acq_picture",
+    "Ls_obstacle_detection_thr_camera",
+    "Ls_obstacle_distance_evaluation_thr_obstacle_detected",
+    "Ls_warning_activation_thr_emergency_detected",
+    "Ls_warning_alert_warning",
+    "TTb_bus1",
+    "TTf_bus1"
+   ],
+   "path": [
+    "Lp_obstacle_camera_f0",
+    "Lp_warning_alert_f0",
+    "TTf_bus1",
+    "TTb_bus1",
+    "Ls_image_acquisition_thr_acq_picture",
+    "Lp_image_acquisition_thr_acq_f0",
+    "Ls_obstacle_detection_thr_camera",
+    "Lp_obstacle_detection_thr_f0",
+    "Ls_obstacle_distance_evaluation_thr_obstacle_detected",
+    "Lp_obstacle_distance_evaluation_thr_f1",
+    "Ls_emergency_detection_thr_obstacle_distance",
+    "Lp_emergency_detection_thr_f1",
+    "Ls_warning_activation_thr_emergency_detected",
+    "Lp_warning_activation_thr_f0",
+    "Ls_warning_alert_warning"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 452.1875,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_emergency_detection_thr_f1": 1.0,
+     "Lp_image_acquisition_thr_acq_f0": 1.0,
+     "Lp_obstacle_camera_f0": 1.0,
+     "Lp_obstacle_detection_thr_f0": 1.0,
+     "Lp_obstacle_distance_evaluation_thr_f1": 1.0,
+     "Lp_warning_activation_thr_f0": 1.0,
+     "Lp_warning_alert_f0": 0.0,
+     "Ls_emergency_detection_thr_obstacle_distance": 1.0,
+     "Ls_image_acquisition_thr_acq_picture": 0.5124999999959999,
+     "Ls_obstacle_detection_thr_camera": 1.0,
+     "Ls_obstacle_distance_evaluation_thr_obstacle_detected": 1.0,
+     "Ls_warning_activation_thr_emergency_detected": 1.0,
+     "Ls_warning_alert_warning": 1.0,
+     "TTb_bus1": 1.0,
+     "TTf_bus1": 0.0
+    },
+    "rhat_cert": 99.9999999999,
+    "sum_k": 12.512499999996,
+    "sum_k_upper_bound": 12.5125,
+    "gap": 4.0000984295740505e-12,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_emergency_detection_thr_f1": 1.0,
+     "Lp_image_acquisition_thr_acq_f0": 1.0,
+     "Lp_obstacle_camera_f0": 1.0,
+     "Lp_obstacle_detection_thr_f0": 1.0,
+     "Lp_obstacle_distance_evaluation_thr_f1": 1.0,
+     "Lp_warning_activation_thr_f0": 1.0,
+     "Lp_warning_alert_f0": 0.0,
+     "Ls_emergency_detection_thr_obstacle_distance": 1.0,
+     "Ls_image_acquisition_thr_acq_picture": 0.5124999999959999,
+     "Ls_obstacle_detection_thr_camera": 1.0,
+     "Ls_obstacle_distance_evaluation_thr_obstacle_detected": 1.0,
+     "Ls_warning_activation_thr_emergency_detected": 1.0,
+     "Ls_warning_alert_warning": 1.0,
+     "TTb_bus1": 1.0,
+     "TTf_bus1": 0.0
+    },
+    "sum_k": 12.512499999996,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 12.5125,
+    "gap": 4.000066944342962e-12,
+    "rounding_loss": 6.694434296158621e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Lp_warning_alert_f0"
+   ],
+   "affine": [
+    "Lp_warning_alert_f0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_emergency_detection_thr_f1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_emergency_detection_thr_f1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_emergency_detection_thr_f1",
+    "Lp_obstacle_distance_evaluation_thr_f1",
+    "Lp_warning_activation_thr_f0",
+    "Ls_emergency_detection_thr_obstacle_distance",
+    "Ls_image_acquisition_thr_acq_picture",
+    "Ls_obstacle_detection_thr_camera",
+    "Ls_obstacle_distance_evaluation_thr_obstacle_detected",
+    "Ls_warning_activation_thr_emergency_detected",
+    "Ls_warning_alert_warning",
+    "Lp_warning_alert_f0",
+    "Lp_image_acquisition_thr_acq_f0",
+    "Lp_obstacle_camera_f0",
+    "Lp_obstacle_detection_thr_f0",
+    "TTb_bus1",
+    "TTf_bus1"
+   ],
+   "rel_band": {
+    "Lp_emergency_detection_thr_f1": 1.0,
+    "Lp_image_acquisition_thr_acq_f0": 0.6,
+    "Lp_obstacle_camera_f0": 0.42857142857142855,
+    "Lp_obstacle_detection_thr_f0": 0.42857142857142855,
+    "Lp_obstacle_distance_evaluation_thr_f1": 1.0,
+    "Lp_warning_activation_thr_f0": 1.0,
+    "Lp_warning_alert_f0": 0.9047619047619048,
+    "Ls_emergency_detection_thr_obstacle_distance": 1.0,
+    "Ls_image_acquisition_thr_acq_picture": 1.0,
+    "Ls_obstacle_detection_thr_camera": 1.0,
+    "Ls_obstacle_distance_evaluation_thr_obstacle_detected": 1.0,
+    "Ls_warning_activation_thr_emergency_detected": 1.0,
+    "Ls_warning_alert_warning": 1.0,
+    "TTb_bus1": 0.42857142857142855,
+    "TTf_bus1": 0.42857142857142855
+   },
+   "contrib_order": [
+    "Lp_warning_alert_f0",
+    "TTf_bus1",
+    "Ls_image_acquisition_thr_acq_picture",
+    "Ls_obstacle_detection_thr_camera",
+    "Lp_image_acquisition_thr_acq_f0",
+    "Lp_obstacle_camera_f0",
+    "Lp_obstacle_detection_thr_f0",
+    "Lp_obstacle_distance_evaluation_thr_f1",
+    "Ls_obstacle_distance_evaluation_thr_obstacle_detected",
+    "Lp_emergency_detection_thr_f1",
+    "Ls_emergency_detection_thr_obstacle_distance",
+    "Lp_warning_activation_thr_f0",
+    "Ls_warning_activation_thr_emergency_detected",
+    "Ls_warning_alert_warning",
+    "TTb_bus1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_warning_alert_f0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_emergency_detection_thr_f1": "software",
+    "Lp_image_acquisition_thr_acq_f0": "software",
+    "Lp_obstacle_camera_f0": "devices",
+    "Lp_obstacle_detection_thr_f0": "software",
+    "Lp_obstacle_distance_evaluation_thr_f1": "software",
+    "Lp_warning_activation_thr_f0": "software",
+    "Lp_warning_alert_f0": "devices",
+    "Ls_emergency_detection_thr_obstacle_distance": "software",
+    "Ls_image_acquisition_thr_acq_picture": "software",
+    "Ls_obstacle_detection_thr_camera": "software",
+    "Ls_obstacle_distance_evaluation_thr_obstacle_detected": "software",
+    "Ls_warning_activation_thr_emergency_detected": "software",
+    "Ls_warning_alert_warning": "software",
+    "TTb_bus1": "platform",
+    "TTf_bus1": "platform"
+   }
+  },
+  {
+   "id": "aadl/speed_regulation/aadl_speed_regulation_integration_implementation2_b/f0/valhi",
+   "element": "L_f0",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_image_acquisition_thr_acq_f0",
+    "Lp_obstacle_camera_f0",
+    "Lp_obstacle_detection_thr_f0",
+    "TTb_bus1",
+    "TTf_bus1"
+   ],
+   "path": [
+    "Lp_obstacle_camera_f0",
+    "TTf_bus1",
+    "TTb_bus1",
+    "Lp_image_acquisition_thr_acq_f0",
+    "Lp_obstacle_detection_thr_f0"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 195.1875,
+   "causa_joint": {
+    "lps": 4,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_image_acquisition_thr_acq_f0": 1.0,
+     "Lp_obstacle_camera_f0": 1.0,
+     "Lp_obstacle_detection_thr_f0": 1.0,
+     "TTb_bus1": 1.0,
+     "TTf_bus1": 0.8824999999988163
+    },
+    "rhat_cert": 899.9999999998224,
+    "sum_k": 4.882499999998816,
+    "sum_k_upper_bound": 4.8825,
+    "gap": 1.1837142594242622e-12,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_image_acquisition_thr_acq_f0": 1.0,
+     "Lp_obstacle_camera_f0": 1.0,
+     "Lp_obstacle_detection_thr_f0": 1.0,
+     "TTb_bus1": 1.0,
+     "TTf_bus1": 0.8824999999988162
+    },
+    "sum_k": 4.882499999998816,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 4.8825,
+    "gap": 1.1837686386684255e-12,
+    "rounding_loss": 1.8638668425434097e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "TTf_bus1"
+   ],
+   "affine": [
+    "TTf_bus1"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_image_acquisition_thr_acq_f0"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_image_acquisition_thr_acq_f0",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_image_acquisition_thr_acq_f0",
+    "Lp_obstacle_camera_f0",
+    "Lp_obstacle_detection_thr_f0",
+    "TTb_bus1",
+    "TTf_bus1"
+   ],
+   "rel_band": {
+    "Lp_image_acquisition_thr_acq_f0": 0.6,
+    "Lp_obstacle_camera_f0": 0.42857142857142855,
+    "Lp_obstacle_detection_thr_f0": 0.42857142857142855,
+    "TTb_bus1": 0.42857142857142855,
+    "TTf_bus1": 0.42857142857142855
+   },
+   "contrib_order": [
+    "TTf_bus1",
+    "Lp_image_acquisition_thr_acq_f0",
+    "Lp_obstacle_camera_f0",
+    "Lp_obstacle_detection_thr_f0",
+    "TTb_bus1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "TTf_bus1",
+     "status": "ok",
+     "k": 0.8824999999988163,
+     "lps": 3,
+     "candidate": "C2_interior",
+     "rhat_cert": 899.9999999998224,
+     "prop1_ii": "pass"
+    }
+   ],
+   "models": {
+    "Lp_image_acquisition_thr_acq_f0": "software",
+    "Lp_obstacle_camera_f0": "devices",
+    "Lp_obstacle_detection_thr_f0": "software",
+    "TTb_bus1": "platform",
+    "TTf_bus1": "platform"
+   }
+  },
+  {
+   "id": "aadl/speed_regulation/aadl_speed_regulation_integration_implementation2_b/f0/mag",
+   "element": "L_f0",
+   "kind": "mag",
+   "R_e": [
+    "Lp_image_acquisition_thr_acq_f0",
+    "Lp_obstacle_camera_f0",
+    "Lp_obstacle_detection_thr_f0",
+    "TTb_bus1",
+    "TTf_bus1"
+   ],
+   "path": [
+    "Lp_obstacle_camera_f0",
+    "TTf_bus1",
+    "TTb_bus1",
+    "Lp_image_acquisition_thr_acq_f0",
+    "Lp_obstacle_detection_thr_f0"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 195.1875,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_image_acquisition_thr_acq_f0": 1.0,
+     "Lp_obstacle_camera_f0": 1.0,
+     "Lp_obstacle_detection_thr_f0": 1.0,
+     "TTb_bus1": 1.0,
+     "TTf_bus1": 0.365416666666
+    },
+    "rhat_cert": 99.9999999999,
+    "sum_k": 4.365416666666,
+    "sum_k_upper_bound": 4.3654166666666665,
+    "gap": 6.667116403229201e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_image_acquisition_thr_acq_f0": 1.0,
+     "Lp_obstacle_camera_f0": 1.0,
+     "Lp_obstacle_detection_thr_f0": 1.0,
+     "TTb_bus1": 1.0,
+     "TTf_bus1": 0.365416666666
+    },
+    "sum_k": 4.365416666666,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 4.3654166666666665,
+    "gap": 6.666881861387234e-13,
+    "rounding_loss": 2.1519472056765828e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "TTf_bus1"
+   ],
+   "affine": [
+    "TTf_bus1"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_image_acquisition_thr_acq_f0"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_image_acquisition_thr_acq_f0",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_image_acquisition_thr_acq_f0",
+    "Lp_obstacle_camera_f0",
+    "Lp_obstacle_detection_thr_f0",
+    "TTb_bus1",
+    "TTf_bus1"
+   ],
+   "rel_band": {
+    "Lp_image_acquisition_thr_acq_f0": 0.6,
+    "Lp_obstacle_camera_f0": 0.42857142857142855,
+    "Lp_obstacle_detection_thr_f0": 0.42857142857142855,
+    "TTb_bus1": 0.42857142857142855,
+    "TTf_bus1": 0.42857142857142855
+   },
+   "contrib_order": [
+    "TTf_bus1",
+    "Lp_image_acquisition_thr_acq_f0",
+    "Lp_obstacle_camera_f0",
+    "Lp_obstacle_detection_thr_f0",
+    "TTb_bus1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "TTf_bus1",
+     "status": "ok",
+     "k": 0.365416666666,
+     "lps": 4,
+     "candidate": "C2_interior",
+     "rhat_cert": 99.9999999999,
+     "prop1_ii": "pass"
+    }
+   ],
+   "models": {
+    "Lp_image_acquisition_thr_acq_f0": "software",
+    "Lp_obstacle_camera_f0": "devices",
+    "Lp_obstacle_detection_thr_f0": "software",
+    "TTb_bus1": "platform",
+    "TTf_bus1": "platform"
+   }
+  }
+ ]
+}

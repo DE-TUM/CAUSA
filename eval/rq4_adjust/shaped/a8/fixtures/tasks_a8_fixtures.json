@@ -1,0 +1,18 @@
+[
+ {
+  "id": "L03_square",
+  "file": "eval_fix/a6/fixtures/L03_square.json",
+  "sid": "L03_square",
+  "element": "y",
+  "kind": "mag",
+  "eps": 0.4
+ },
+ {
+  "id": "L04_min_off_kink",
+  "file": "eval_fix/a8/fixtures/L04_min_off_kink.json",
+  "sid": "L04_min_off_kink",
+  "element": "y",
+  "kind": "mag",
+  "eps": 0.2
+ }
+]

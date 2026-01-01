@@ -1,0 +1,261 @@
+# k_min per source (Eq. 8); LibraryCorpus ee7ed650
+library,system_key,source,unit,tier,rule,halfwidth,basis,k_min,k_min_exact,capped_at_1
+MSL,Modelica.Blocks.Examples.Noise.Utilities.Parts.MotorWithCurrentControl,smpmData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Blocks.Examples.Noise.Utilities.Parts.MotorWithCurrentControl,smpmData.Rrd,Ohm,default,D1,0.004,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassAnalog,l1,H,default,D1,0.1304,IEC 60062 code J (+-5 %),0.5,1/2,0
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassAnalog,l2,H,default,D1,0.08586,IEC 60062 code J (+-5 %),0.5,1/2,0
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassOPV,l1,F,standard,R3,0.1304,IEC 60062 code G (+-2 %),0.2,1/5,0
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassOPV,l2,F,standard,R3,0.08586,IEC 60062 code G (+-2 %),0.2,1/5,0
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassSC,l1,F,standard,R3,0.1304,IEC 60062 code G (+-2 %),0.2,1/5,0
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassSC,l2,F,standard,R3,0.08586,IEC 60062 code G (+-2 %),0.2,1/5,0
+MSL,Modelica.Electrical.Analog.Examples.Lines.CompareLineTrunks,Rload,Ohm,standard,R1,50.0,IEC 60062 code F (+-1 %),0.2,1/5,0
+MSL,Modelica.Electrical.Analog.Examples.Lines.CompareLineTrunks,len,m,default,D1,10000.0,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.Analog.Examples.Lines.SmoothStep,Rload,Ohm,standard,R1,50.0,IEC 60062 code F (+-1 %),0.2,1/5,0
+MSL,Modelica.Electrical.Analog.Examples.Lines.SmoothStep,len,m,default,D1,10000.0,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.Analog.Examples.OpAmps.LCOscillator,L,H,default,D1,0.0001,IEC 60062 code J (+-5 %),0.5,1/2,0
+MSL,Modelica.Electrical.Analog.Examples.OpAmps.LCOscillator,R1,Ohm,standard,R1,500.0,IEC 60062 code F (+-1 %),0.2,1/5,0
+MSL,Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator,R,Ohm,default,D1,100.0,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator,R1,Ohm,standard,R1,50.0,IEC 60062 code F (+-1 %),0.2,1/5,0
+MSL,Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator,VAmp,V,default,D1,1.0,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator,Vps,V,default,D1,1.5,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.Analog.Examples.Rectifier,CDC,F,standard,R3,0.0015,IEC 60062 code G (+-2 %),0.2,1/5,0
+MSL,Modelica.Electrical.Analog.Examples.Rectifier,LAC,H,standard,R4,1.2e-05,IEC 60062 code J (+-5 %),0.25,1/4,0
+MSL,Modelica.Electrical.Analog.Examples.ResonanceCircuits,C,F,standard,R3,0.001,IEC 60062 code G (+-2 %),0.2,1/5,0
+MSL,Modelica.Electrical.Analog.Examples.ResonanceCircuits,L,H,standard,R4,0.002,IEC 60062 code J (+-5 %),0.25,1/4,0
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DCPM_Drive,dcpmData.Jr,kg.m2,default,R6,0.015,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DCPM_Drive,dcpmData.La,H,default,D1,0.00015,IEC 60062 code J (+-5 %),0.5,1/2,0
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DCPM_Drive,dcpmData.Ra,Ohm,default,D1,0.005,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DCPM_QuasiStatic,dcpmData.Jr,kg.m2,default,R6,0.015,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DCPM_QuasiStatic,dcpmData.La,H,default,D1,0.00015,IEC 60062 code J (+-5 %),0.5,1/2,0
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DCPM_QuasiStatic,dcpmData.Ra,Ohm,default,D1,0.005,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DCPM_QuasiStatic,JLoad,kg.m2,default,D1,0.015,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DCPM_withLosses,dcpmData1.Jr,kg.m2,default,R6,0.015,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DCPM_withLosses,dcpmData2.Jr,kg.m2,default,R6,0.015,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DCPM_withLosses,JLoad,kg.m2,default,D1,0.015,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DC_CompareCharacteristics,dceeData.Jr,kg.m2,default,R6,0.015,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DC_CompareCharacteristics,dcpmData.Jr,kg.m2,default,R6,0.015,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DC_CompareCharacteristics,dcseData.Jr,kg.m2,default,R6,0.015,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DC_CompareCharacteristics,JLoad,kg.m2,default,D1,0.015,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.InductionMachines.IMC_Steinmetz,aimcData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.InductionMachines.IMC_Steinmetz,Cr,F,standard,R3,0.00035,IEC 60062 code G (+-2 %),0.2,1/5,0
+MSL,Modelica.Electrical.Machines.Examples.InductionMachines.IMS_Start,aimsData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.InductionMachines.IMS_Start,aimsData.Rs,Ohm,default,D1,0.003,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_Braking,smpmData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_Braking,smpmData.Rrd,Ohm,default,D1,0.004,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_CurrentSource,smpmData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_CurrentSource,smpmData.Rrd,Ohm,default,D1,0.004,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_Inverter,smpmData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_Inverter,smpmData.Rrd,Ohm,default,D1,0.004,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_ResistiveBraking,smpmData.Jr,kg.m2,default,D1,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_ResistiveBraking,smpmData.Rrd,Ohm,default,D1,0.004,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_VoltageSource,smpmData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_VoltageSource,smpmData.Rrd,Ohm,default,D1,0.004,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMR_DOL,smrData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMR_DOL,smrData.Rrd,Ohm,default,D1,0.004,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMR_Inverter,smrData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMR_Inverter,smrData.Rrd,Ohm,default,D1,0.004,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Electrical.Polyphase.Examples.PolyphaseRectifier,data.LDC,H,standard,R4,0.0006,IEC 60062 code J (+-5 %),0.25,1/4,0
+MSL,Modelica.Electrical.Polyphase.Examples.PolyphaseRectifier,data.RDC,Ohm,standard,R1,5e-05,IEC 60062 code F (+-1 %),0.2,1/5,0
+MSL,Modelica.Electrical.Polyphase.Examples.PolyphaseRectifier,data.RGnd,Ohm,default,D1,10000.0,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Electrical.Polyphase.Examples.PolyphaseRectifier,data.f,Hz,default,D1,5.0,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.PowerConverters.Examples.ACDC.RectifierBridge2Pulse.ThyristorBridge2Pulse_DC_Drive,dcpmData.Jr,kg.m2,default,R6,0.015,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.PowerConverters.Examples.ACDC.RectifierBridge2Pulse.ThyristorBridge2Pulse_DC_Drive,dcpmData.La,H,default,D1,0.00015,IEC 60062 code J (+-5 %),0.5,1/2,0
+MSL,Modelica.Electrical.PowerConverters.Examples.ACDC.RectifierBridge2Pulse.ThyristorBridge2Pulse_DC_Drive,SMains,V.A,default,D1,25000.0,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.PowerConverters.Examples.ACDC.RectifierBridge2mPulse.ThyristorBridge2mPulse_DC_Drive,dcpmData.Jr,kg.m2,default,R6,0.015,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.PowerConverters.Examples.ACDC.RectifierBridge2mPulse.ThyristorBridge2mPulse_DC_Drive,dcpmData.La,H,default,D1,0.00015,IEC 60062 code J (+-5 %),0.5,1/2,0
+MSL,Modelica.Electrical.PowerConverters.Examples.DCDC.HBridge.HBridge_DC_Drive,dcpmData.Jr,kg.m2,default,R6,0.015,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Electrical.PowerConverters.Examples.DCDC.HBridge.HBridge_DC_Drive,dcpmData.La,H,default,D1,0.00015,IEC 60062 code J (+-5 %),0.5,1/2,0
+MSL,Modelica.Electrical.QuasiStatic.SinglePhase.Examples.MultipleResonance,L1,H,default,D1,3e-06,IEC 60062 code J (+-5 %),0.5,1/2,0
+MSL,Modelica.Electrical.QuasiStatic.SinglePhase.Examples.MultipleResonance,L2,H,default,D1,1e-07,IEC 60062 code J (+-5 %),0.5,1/2,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap,a,m,standard,R5,0.0002,ISO 2768-1 class f (+-0.1 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap,delta,m,standard,R5,0.0001,ISO 2768-1 class f (+-0.05 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap,l,m,standard,R5,0.0003,ISO 2768-1 class f (+-0.15 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap,d,m,standard,R5,0.0002,ISO 2768-1 class f (+-0.1 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap,delta,m,default,D1,0.0001,ISO 2768-1 class f (+-0.05 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap,r,m,default,D1,0.005,ISO 2768-1 class f (+-0.15 mm),0.03,3/100,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection,delta,m,default,D1,0.0001,ISO 2768-1 class f (+-0.05 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection,l,m,standard,R5,0.0002,ISO 2768-1 class f (+-0.1 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection,r_i,m,default,D1,0.0045,ISO 2768-1 class f (+-0.15 mm),0.03333333333333333,1/30,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection,r_o,m,default,D1,0.0055,ISO 2768-1 class f (+-0.15 mm),0.02727272727272727,3/110,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer1PhaseWithHysteresis,a,m,default,D1,0.0015,ISO 2768-1 class f (+-0.1 mm),0.06666666666666667,1/15,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer1PhaseWithHysteresis,b,m,default,D1,0.001,ISO 2768-1 class f (+-0.1 mm),0.1,1/10,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer1PhaseWithHysteresis,d1,m,standard,R1,2.5e-05,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer1PhaseWithHysteresis,rho1,Ohm.m,standard,R1,8.39e-10,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,mat.sigma,S/m,default,D1,0.1,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,A_l1,m2,default,D1,1e-06,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,A_l2,m2,default,D1,1e-06,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,L_l1,m,default,D1,0.001,ISO 2768-1 class f (+-0.1 mm),0.1,1/10,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,L_l2,m,default,D1,0.001,ISO 2768-1 class f (+-0.1 mm),0.1,1/10,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,a,m,default,D1,0.0015,ISO 2768-1 class f (+-0.1 mm),0.06666666666666667,1/15,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,b,m,default,D1,0.001,ISO 2768-1 class f (+-0.1 mm),0.1,1/10,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,d1,m,standard,R1,2.5e-05,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,l1,m,standard,R5,0.0003,ISO 2768-1 class f (+-0.15 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,l2,m,standard,R5,0.0003,ISO 2768-1 class f (+-0.15 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,rho1,Ohm.m,standard,R1,8.39e-10,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,t,m,standard,R5,0.0001,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.MovingCoilActuator.Components.PermeanceActuator,l_PM,m,standard,R5,0.0001,ISO 2768-1 class f (+-0.05 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.MovingCoilActuator.Components.PermeanceActuator,l_air,m,standard,R5,0.0001,ISO 2768-1 class f (+-0.05 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.MovingCoilActuator.Components.PermeanceActuator,r_core,m,standard,R5,0.0002,ISO 2768-1 class f (+-0.1 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid,C_par,F,standard,R3,1e-10,IEC 60062 code G (+-2 %),0.2,1/5,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid,R,Ohm,standard,R1,0.25,IEC 60062 code F (+-1 %),0.2,1/5,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid,R_par,Ohm,standard,R1,5000.0,IEC 60062 code F (+-1 %),0.2,1/5,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid,l_pole,m,standard,R5,0.0002,ISO 2768-1 class f (+-0.1 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid,l_yoke,m,standard,R5,0.0003,ISO 2768-1 class f (+-0.15 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid,r_arm,m,default,D1,0.0005,ISO 2768-1 class f (+-0.05 mm),0.1,1/10,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid,r_yokeIn,m,standard,R5,0.0002,ISO 2768-1 class f (+-0.1 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid,r_yokeOut,m,standard,R5,0.0002,ISO 2768-1 class f (+-0.1 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid,t_airPar,m,standard,R5,0.0001,ISO 2768-1 class f (+-0.05 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid,t_poleBot,m,standard,R5,0.0001,ISO 2768-1 class f (+-0.05 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid,t_yokeBot,m,standard,R5,0.0001,ISO 2768-1 class f (+-0.05 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid,x_max,m,default,D1,0.0005,ISO 2768-1 class f (+-0.05 mm),0.1,1/10,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid,x_min,m,default,D1,2.5e-05,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid,l_pole,m,standard,R5,0.0002,ISO 2768-1 class f (+-0.1 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid,l_yoke,m,standard,R5,0.0003,ISO 2768-1 class f (+-0.15 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid,r_arm,m,default,D1,0.0005,ISO 2768-1 class f (+-0.05 mm),0.1,1/10,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid,r_yokeIn,m,standard,R5,0.0002,ISO 2768-1 class f (+-0.1 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid,t_airPar,m,standard,R5,0.0001,ISO 2768-1 class f (+-0.05 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid,t_poleBot,m,standard,R5,0.0001,ISO 2768-1 class f (+-0.05 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid,t_yokeBot,m,standard,R5,0.0001,ISO 2768-1 class f (+-0.05 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid,x_max,m,default,D1,0.0005,ISO 2768-1 class f (+-0.05 mm),0.1,1/10,0
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid,x_min,m,default,D1,2.5e-05,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMC_DOL_CommonLeakage,aimcData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMC_DOL_CommonLeakage,aimcData.Rr,Ohm,default,D1,0.004,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMC_DOL_CommonLeakage,aimcData.Rs,Ohm,default,D1,0.003,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMC_DOL_CommonLeakage,J_Load,kg.m2,default,D1,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMC_DOL_Polyphase,aimcData3.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMC_DOL_Polyphase,J_Load,kg.m2,default,D1,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMS_Start_Polyphase,aimsData3.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMS_Start_Polyphase,aimsData3.Rs,Ohm,default,D1,0.003,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMS_Start_Polyphase,J_Load,kg.m2,default,D1,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMS_Start_Polyphase,tRheostat,s,default,D1,0.1,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL,aimcData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL,aimcData.Rr,Ohm,default,D1,0.004,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL,aimcData.Rs,Ohm,default,D1,0.003,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL,J_Load,kg.m2,default,D1,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Steinmetz,aimcData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Steinmetz,Cr,F,standard,R3,0.00035,IEC 60062 code G (+-2 %),0.2,1/5,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start,aimsData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start,aimsData.Rs,Ohm,default,D1,0.003,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start,J_Load,kg.m2,default,D1,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start,tRheostat,s,default,D1,0.1,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMPM_Inverter_Polyphase,smpmData3.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMPM_Inverter_Polyphase,smpmData3.Rrd,Ohm,default,D1,0.004,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMPM_Inverter_Polyphase,J_Load,kg.m2,default,D1,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMR_Inverter_Polyphase,smrData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMR_Inverter_Polyphase,smrData.Rrd,Ohm,default,D1,0.004,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMR_Inverter_Polyphase,smrData.Rs,Ohm,default,D1,0.003,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMR_Inverter_Polyphase,J_Load,kg.m2,default,D1,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Braking,smpmData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Braking,smpmData.Rrd,Ohm,default,D1,0.004,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_CurrentSource,smpmData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_CurrentSource,smpmData.Rrd,Ohm,default,D1,0.004,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Inverter,smpmData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Inverter,smpmData.Rrd,Ohm,default,D1,0.004,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Inverter,smpmData.Rs,Ohm,default,D1,0.003,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Inverter,J_Load,kg.m2,default,D1,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_VoltageSource,smpmData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_VoltageSource,smpmData.Rrd,Ohm,default,D1,0.004,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_Inverter,smrData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_Inverter,smrData.Rrd,Ohm,default,D1,0.004,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_Inverter,smrData.Rs,Ohm,default,D1,0.003,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_Inverter,J_Load,kg.m2,default,D1,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap,a,m,standard,R5,0.0002,ISO 2768-1 class f (+-0.1 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap,delta,m,standard,R5,0.0001,ISO 2768-1 class f (+-0.05 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap,l,m,standard,R5,0.0003,ISO 2768-1 class f (+-0.15 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap,d,m,standard,R5,0.0002,ISO 2768-1 class f (+-0.1 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap,delta,m,default,D1,0.0001,ISO 2768-1 class f (+-0.05 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap,r,m,default,D1,0.005,ISO 2768-1 class f (+-0.15 mm),0.03,3/100,0
+MSL,Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection,delta,m,default,D1,0.0001,ISO 2768-1 class f (+-0.05 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection,l,m,standard,R5,0.0002,ISO 2768-1 class f (+-0.1 mm),0.5,1/2,0
+MSL,Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection,r_i,m,default,D1,0.0045,ISO 2768-1 class f (+-0.15 mm),0.03333333333333333,1/30,0
+MSL,Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection,r_o,m,default,D1,0.0055,ISO 2768-1 class f (+-0.15 mm),0.02727272727272727,3/110,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Conveyor,imcData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Conveyor,imcData.Rr,Ohm,default,D1,0.004,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Conveyor,imcData.Rs,Ohm,default,D1,0.003,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Conveyor,JLoad,kg.m2,default,D1,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Conveyor,r,m,default,D1,0.005,ISO 2768-1 class f (+-0.15 mm),0.03,3/100,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL,imcData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL,imcData.Rr,Ohm,default,D1,0.004,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL,imcData.Rs,Ohm,default,D1,0.003,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL,J_Load,kg.m2,default,D1,0.05,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Initialize,imcData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Initialize,imcData.Rr,Ohm,default,D1,0.004,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Initialize,imcData.Rs,Ohm,default,D1,0.003,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Initialize,JLoad,kg.m2,default,D1,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Transformer,imcData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Transformer,JLoad,kg.m2,default,D1,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_YD,imcData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_YD,JLoad,kg.m2,default,D1,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Characteristics,imsData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Characteristics,imsData.Rs,Ohm,default,D1,0.003,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start,imsData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start,imsData.Rs,Ohm,default,D1,0.003,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start,J_Load,kg.m2,default,D1,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start,tRheostat,s,default,D1,0.1,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_CurrentSource,smpmData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_CurrentSource,smpmData.Rrd,Ohm,default,D1,0.004,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_CurrentSource,smpmData.Rs,Ohm,default,D1,0.003,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_MTPA,smpmData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_MTPA,smpmData.Rrd,Ohm,default,D1,0.004,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Mains,smpmData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Mains,smpmData.Rrd,Ohm,default,D1,0.004,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Mains,smpmData.Rs,Ohm,default,D1,0.003,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Mains,J_Load,kg.m2,default,D1,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_OpenCircuit,smpmData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_OpenCircuit,smpmData.Rrd,Ohm,default,D1,0.004,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_OpenCircuit,smpmData.Rs,Ohm,default,D1,0.003,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_CurrentSource,smrData.Jr,kg.m2,default,R6,0.029,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_CurrentSource,smrData.Rrd,Ohm,default,D1,0.004,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_CurrentSource,smrData.Rs,Ohm,default,D1,0.003,IEC 60062 code F (+-1 %),0.1,1/10,0
+MSL,Modelica.Mechanics.Translational.Examples.Vehicle,A,m2,default,D1,0.1,no tighter standard class: 0.1,0.1,1/10,0
+MSL,Modelica.Mechanics.Translational.Examples.Vehicle,R,m,default,D1,0.025,ISO 2768-1 class f (+-0.2 mm),0.008,1/125,0
+MSL,Modelica.Mechanics.Translational.Examples.Vehicle,m,kg,default,D1,10.0,no tighter standard class: 0.1,0.1,1/10,0
+Buildings,Buildings.Electrical.AC.ThreePhasesUnbalanced.Lines.Examples.ACLine_RLC,CBase,F,default,D1,7.95774715455e-05,IEC 60062 code G (+-2 %),0.20000000000112517,2652582384864923/13262911924250000,0
+Buildings,Buildings.Electrical.AC.ThreePhasesUnbalanced.Lines.Examples.ACLine_RLC,RBase,Ohm,default,D1,3.0,IEC 60062 code F (+-1 %),0.1,1/10,0
+Buildings,Buildings.Electrical.AC.ThreePhasesUnbalanced.Lines.Examples.ACLine_RLC_N,CBase,F,default,D1,7.95774715455e-05,IEC 60062 code G (+-2 %),0.20000000000112517,2652582384864923/13262911924250000,0
+Buildings,Buildings.Electrical.AC.ThreePhasesUnbalanced.Lines.Examples.ACLine_RLC_N,RBase,Ohm,default,D1,3.0,IEC 60062 code F (+-1 %),0.1,1/10,0
+Buildings,Buildings.Fluid.FixedResistances.BuriedPipes.Examples.DiscretizedBuriedPipe,soiDat.k,W/(m.K),default,D1,0.158,no tighter standard class: 0.1,0.1,1/10,0
+Buildings,Buildings.Fluid.FixedResistances.BuriedPipes.Examples.DiscretizedBuriedPipe,dIns,m,default,D1,0.02,ISO 2768-1 class f (+-0.2 mm),0.01,1/100,0
+Buildings,Buildings.Fluid.FixedResistances.BuriedPipes.Examples.PipeGroundCoupling,Tin,K,default,D1,28.465,no tighter standard class: 0.1,0.1,1/10,0
+Buildings,Buildings.Fluid.FixedResistances.BuriedPipes.Examples.PipeGroundCoupling,length,m,default,D1,10.0,no tighter standard class: 0.1,0.1,1/10,0
+Buildings,Buildings.Fluid.FixedResistances.BuriedPipes.Examples.TwoBuriedPipes,TChW,K,default,D1,28.315,no tighter standard class: 0.1,0.1,1/10,0
+Buildings,Buildings.Fluid.FixedResistances.BuriedPipes.Examples.TwoBuriedPipes,THotW,K,default,D1,35.315,no tighter standard class: 0.1,0.1,1/10,0
+Buildings,Buildings.Fluid.FixedResistances.BuriedPipes.Examples.TwoPipesConduit,dCon,m,default,D1,0.03,ISO 2768-1 class f (+-0.2 mm),0.006666666666666667,1/150,0
+Buildings,Buildings.Fluid.FixedResistances.BuriedPipes.Examples.TwoPipesConduit,len,m,default,D1,100.0,no tighter standard class: 0.1,0.1,1/10,0
+Buildings,Buildings.Fluid.SolarCollectors.Examples.FlatPlateWithTank,azi,rad,default,D1,0.03,no tighter standard class: 0.1,0.1,1/10,0
+Buildings,Buildings.Fluid.SolarCollectors.Examples.FlatPlateWithTank,til,rad,default,D1,0.0785398163395,no tighter standard class: 0.1,0.1,1/10,0
+Buildings,Buildings.HeatTransfer.Windows.Examples.Window,A,m2,default,D1,0.1,no tighter standard class: 0.1,0.1,1/10,0
+Buildings,Buildings.HeatTransfer.Windows.Examples.Window,til,rad,default,D1,0.157079632675,no tighter standard class: 0.1,0.1,1/10,0
+Buildings,Buildings.ThermalZones.Detailed.Constructions.Examples.ExteriorWallWithWindow,hWin,m,default,D1,0.2,ISO 2768-1 class f (+-0.5 mm),0.0025,1/400,0
+Buildings,Buildings.ThermalZones.Detailed.Constructions.Examples.ExteriorWallWithWindow,wWin,m,default,D1,0.3,no tighter standard class: 0.1,0.1,1/10,0
+Buildings,Buildings.Utilities.IO.BCVTB.Examples.TwoRooms,Q_flow_nom,W,default,D1,10.0,no tighter standard class: 0.1,0.1,1/10,0
+Buildings,Buildings.Utilities.IO.BCVTB.Examples.TwoRooms,tau,s,default,D1,720.0,no tighter standard class: 0.1,0.1,1/10,0
+AixLib,AixLib.Airflow.WindowVentilation.Examples.OpeningArea,sWinSas,m,default,D1,0.008,ISO 2768-1 class f (+-0.15 mm),0.01875,3/160,0
+AixLib,AixLib.Airflow.WindowVentilation.Examples.OpeningArea,winClrHeight,m,default,D1,0.15,ISO 2768-1 class f (+-0.5 mm),0.0033333333333333335,1/300,0
+AixLib,AixLib.Airflow.WindowVentilation.Examples.OpeningArea,winClrWidth,m,default,D1,0.1,ISO 2768-1 class f (+-0.3 mm),0.003,3/1000,0
+AixLib,AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSashOpening,winClrHeight,m,default,D1,0.18,ISO 2768-1 class f (+-0.5 mm),0.002777777777777778,1/360,0
+AixLib,AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSashOpening,winClrWidth,m,default,D1,0.1,ISO 2768-1 class f (+-0.3 mm),0.003,3/1000,0
+AixLib,AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSimpleOpening,winClrHeight,m,default,D1,0.18,ISO 2768-1 class f (+-0.5 mm),0.002777777777777778,1/360,0
+AixLib,AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSimpleOpening,winClrWidth,m,default,D1,0.1,ISO 2768-1 class f (+-0.3 mm),0.003,3/1000,0
+IDEAS,IDEAS.Buildings.Examples.ZoneExample,h,m,default,D1,0.27,no tighter standard class: 0.1,0.1,1/10,0
+IDEAS,IDEAS.Buildings.Examples.ZoneExample,l,m,default,D1,0.4,no tighter standard class: 0.1,0.1,1/10,0
+IDEAS,IDEAS.Buildings.Examples.ZoneExample,w,m,default,D1,0.4,no tighter standard class: 0.1,0.1,1/10,0
+IDEAS,IDEAS.Examples.PPD12.Structure,hFloor0,m,default,D1,0.29,no tighter standard class: 0.1,0.1,1/10,0
+IDEAS,IDEAS.Examples.PPD12.Structure,hFloor1,m,default,D1,0.27,no tighter standard class: 0.1,0.1,1/10,0
+IDEAS,IDEAS.Examples.PPD12.Structure,hFloor2,m,default,D1,0.25,no tighter standard class: 0.1,0.1,1/10,0
+IDEAS,IDEAS.Examples.PPD12.Structure,lBuilding,m,default,D1,0.8,no tighter standard class: 0.1,0.1,1/10,0
+IDEAS,IDEAS.Examples.PPD12.Structure,lHalfBuilding,m,default,D1,0.375,no tighter standard class: 0.1,0.1,1/10,0
+IDEAS,IDEAS.Examples.PPD12.Structure,lHallway,m,default,D1,0.8,no tighter standard class: 0.1,0.1,1/10,0
+IDEAS,IDEAS.Examples.PPD12.Structure,lPorch,m,default,D1,0.2,ISO 2768-1 class f (+-0.5 mm),0.0025,1/400,0
+IDEAS,IDEAS.Examples.PPD12.Structure,wBathroom,m,default,D1,0.285,no tighter standard class: 0.1,0.1,1/10,0
+IDEAS,IDEAS.Examples.PPD12.Structure,wBedroom,m,default,D1,0.44,no tighter standard class: 0.1,0.1,1/10,0
+IDEAS,IDEAS.Examples.PPD12.Structure,wBuilding,m,default,D1,0.46,no tighter standard class: 0.1,0.1,1/10,0
+IDEAS,IDEAS.Examples.PPD12.Structure,wHallway1,m,default,D1,0.11,ISO 2768-1 class f (+-0.5 mm),0.004545454545454545,1/220,0
+IDEAS,IDEAS.Examples.PPD12.Structure,wHallway2,m,default,D1,0.14,ISO 2768-1 class f (+-0.5 mm),0.0035714285714285713,1/280,0
+IDEAS,IDEAS.Examples.PPD12.Structure,wKitchen,m,default,D1,0.14,ISO 2768-1 class f (+-0.5 mm),0.0035714285714285713,1/280,0
+IDEAS,IDEAS.Examples.PPD12.Structure,wZonStr,m,default,D1,0.32,no tighter standard class: 0.1,0.1,1/10,0
+IDEAS,IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse1,l,m,default,D1,0.8,no tighter standard class: 0.1,0.1,1/10,0
+IDEAS,IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse1,w,m,default,D1,0.4,no tighter standard class: 0.1,0.1,1/10,0
+IDEAS,IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse5,h,m,default,D1,0.28,no tighter standard class: 0.1,0.1,1/10,0
+IDEAS,IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse5,l,m,default,D1,0.8,no tighter standard class: 0.1,0.1,1/10,0
+IDEAS,IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse5,w,m,default,D1,0.4,no tighter standard class: 0.1,0.1,1/10,0

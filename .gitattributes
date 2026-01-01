@@ -1,0 +1,2 @@
+# store every file byte for byte (records and the vendored core are checked against blob ids and a SHA-256 manifest)
+* -text

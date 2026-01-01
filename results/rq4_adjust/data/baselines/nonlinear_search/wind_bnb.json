@@ -1,0 +1,54 @@
+{
+ "task": "v21/wind_turbine/R-WIND-1",
+ "kind": "mag",
+ "eps": 2000.0,
+ "sources": [
+  "Cp_op",
+  "eta_dt",
+  "rho_air",
+  "v_hub"
+ ],
+ "status": "propagation_cap",
+ "boxes": 1820,
+ "gap": 0.864742306493099,
+ "lower_bound": 0.9018011093139648,
+ "incumbent_objective": 1.7665434158070639,
+ "k": {
+  "Cp_op": 0.23345658419293613,
+  "eta_dt": 1.0,
+  "rho_air": 1.0,
+  "v_hub": 0.0
+ },
+ "incumbent_from": "CAUSA confirmed (ordered revision)",
+ "seed_causa": {
+  "Cp_op": 0.23345658419293613,
+  "eta_dt": 1.0,
+  "rho_air": 1.0,
+  "v_hub": 0.0
+ },
+ "seed_causa_objective": 1.7665434158070639,
+ "seed_refined": {
+  "Cp_op": 0.3084117918370197,
+  "eta_dt": 0.10629974970465511,
+  "rho_air": 1,
+  "v_hub": 0
+ },
+ "q_at_incumbent": 1999.9999999986221,
+ "checks": {
+  "model_at_centre": 14999.999999999995,
+  "q_at_1": 19218.076513889366,
+  "true_hw_at_1": 5394.644771895073,
+  "D_at_1": [
+   -6915.398899836911,
+   31520.754127941822
+  ]
+ },
+ "wall_s": 6891.397503899992,
+ "propagations": 1500,
+ "true_evals": 393336,
+ "pruned": 102,
+ "solved": 0,
+ "split": 1706,
+ "dive": 1392,
+ "unresolved": 12
+}

@@ -1,0 +1,10 @@
+# A11 landscape at e01481aac5fd; records at tag icsa2027-eval:
+#   results_v21/a5/ut/ut_ov_info.jsonl  provenance analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-06T12:56:01
+#   results_v21/a5/ut/ut_ov_runs.jsonl  provenance analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-06T12:56:04
+#   results_v21/a5/ut/ut_ov_plan.json  analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T12:56:24 generator=eval_fix/phase3_build/p3_plan.py from=ut_ov_info.jsonl
+kind,rule,eps,k_caliper,k_disc,r_hat,total_tightening,certificate
+declared,declared,0,1,1,8.0,0,
+least_tightening,UT-OV-1,2,0.0,0.666666666666,1.9999999999980003,1.333333333334,candidate C2_interior; gap 6.666334151361752e-13; re-propagated 1.9999999999980003; readback_equal True
+least_tightening,UT-OV-2,4,0.1999999999992,1.0,3.999999999996,0.8000000000008,candidate C2_interior; gap 7.999989559692722e-13; re-propagated 3.9999999999959996; readback_equal True
+# line
+# mount_fixed k_caliper = 1 from (1, 0) to (1, 1)

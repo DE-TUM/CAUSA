@@ -1,0 +1,17 @@
+# provenance analysis=cdc00f5ea58c core=n/a declared=n/a python=3.14.3 at=2026-10-03T14:57:29 generator=audit/tools/score_mutants.py from=audit/mutants/index.csv;audit/out_v2run/mutants_arr.csv;audit/out_v2run/mutants_ret.csv;audit/out_v2run/v2_arr.csv;audit/out_v2run/v2_ret.csv
+reading op  kind     mutants detected not_det false undec near steps_closure steps_full
+arr     M1  defect        11       11       0     0     0    0           105        425
+arr     M2  control        1        1       0     0     0    0             0          0
+arr     M2  defect        19       19       0     0     0    0           224        804
+arr     M3  defect        22       22       0     0     0    0           254        850
+arr     M4  control        1        1       0     0     0    0             0          0
+arr     M4  defect        10       10       0     0     0    0           140        408
+arr     M5  defect        25       25       0     0     0    0           280       1064
+arr     M6  defect        10       10       0     0     0    0           140        408
+arr     M7  defect        23       23       0     0     0    0           268        880
+ret     M1  defect        10       10       0     0     0    0            96        408
+ret     M2  defect        19       19       0     0     0    0           224        804
+ret     M3  defect        20       20       0     0     0    0           236        816
+ret     M4  defect        10       10       0     0     0    0           140        408
+ret     M5  defect        25       24       1     0     3    0           280       1064
+ret     M7  defect        21       21       0     0     0    0           250        846

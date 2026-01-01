@@ -1,0 +1,7 @@
+Adjust multi-source   violated quantities  49: realizable 6, unrealizable 43, undecided 0 | Prop. 1: {'exact': 4, 'n/a': 43, 'confirmed': 2}
+Adjust single-source  violated quantities 591: realizable 546, unrealizable 45, undecided 0 | Prop. 1: {'exact': 523, 'n/a': 45, 'confirmed': 23}
+Adjust all default    violated quantities 593: realizable 538, unrealizable 55, undecided 0 | Prop. 1: {'exact': 525, 'n/a': 55, 'confirmed': 13}
+Adjust all standard   violated quantities  28: realizable 14, unrealizable 14, undecided 0 | Prop. 1: {'confirmed': 12, 'n/a': 14, 'exact': 2}
+Adjust mixed          violated quantities  19: realizable 0, unrealizable 19, undecided 0 | Prop. 1: {'n/a': 19}
+systems: {'realizable': 142, 'unrealizable': 20}; gamma median 9.38e-18 max 1.32e-09 (exact, in units of k)
+nonlinear revisions: 25, confirmed 25, not confirmed 0

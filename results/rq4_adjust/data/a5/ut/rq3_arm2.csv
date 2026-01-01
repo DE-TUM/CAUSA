@@ -1,0 +1,16 @@
+# provenance analysis=beeefa8f8ebb core=n/a declared=n/a python=3.14.3 at=2026-10-07T20:01:01 generator=eval_fix/phase3_build/p3_report.py
+task,code_commit,corpus_status,element,kind,bound,baseline,n_R_e,n_path,n_coupling_only,lambda_held,strategy,status,candidate,lps,r_after,resolved,resolved_rule,cut,revised,models,rhat,readback_equal,r_minus_rhat,sum_k,sum_k_ub,gap,sum_k_opt,verified_rhat,rounding_loss,monotone,f,resolution,size,resumed_from,worst_case_props,worst_case_over_2h,subsets,sizes_completed,propagations,last,k_last,removed
+utree/cps4/UT-OV-1,3b24467,stands for v2.1,overlap,mag,2,8,2,2,0,0,causa_joint,ok,C2_interior,5,1.9999999999980003,1,1,1.333333333334,2,2,1.9999999999980003,True,0,0.666666666666,0.6666666666666667,6.666334151361752e-13,,,,,,,,,,,,,,,,
+utree/cps4/UT-OV-1,3b24467,stands for v2.1,overlap,mag,2,8,2,2,0,0,coef_joint,ok,C2_interior,1,1.9999999999979998,1,1,1.333333333334,2,2,,,,0.6666666666659999,,6.667259337215606e-13,0.6666666666666666,True,5.926705489402115e-17,,,,,,,,,,,,,
+utree/cps4/UT-OV-1,3b24467,stands for v2.1,overlap,mag,2,8,2,2,0,0,tighten_all,ok,,,2,1,1,1.5,2,2,,,,,,,,,,True,0.25,9.094947017729282e-13,,,,,,,,,,
+utree/cps4/UT-OV-1,3b24467,stands for v2.1,overlap,mag,2,8,2,2,0,0,exhaustive,ok,,,,,,2,,,,,,,,,,,,,,,2,1,4,False,caliper_x d_disc,2,4,,,
+utree/cps4/UT-OV-1,3b24467,stands for v2.1,overlap,mag,2,8,2,2,0,0,greedy_largest_band,ok,,,1.999999999998181,1,1,1.3333333333339397,2,2,,,,,,,,,,,,,,,,,,,,d_disc,0.6666666666660603,caliper_x
+utree/cps4/UT-OV-1,3b24467,stands for v2.1,overlap,mag,2,8,2,2,0,0,greedy_contrib,ok,,,1.999999999998181,1,1,1.3333333333339397,2,2,,,,,,,,,,,,,,,,,,,64,d_disc,0.6666666666660603,caliper_x
+utree/cps4/UT-OV-1,3b24467,stands for v2.1,overlap,mag,2,8,2,2,0,0,"(propagations, all strategies)",,,,,,,,,,,,,,,,,,,,,,,,,,,,135,,,
+utree/cps4/UT-OV-2,3b24467,stands for v2.1,overlap,mag,4,8,2,2,0,0,causa_joint,ok,C2_interior,5,3.9999999999959996,1,1,0.8000000000008,1,1,3.999999999996,True,-4.440892098500626e-16,1.1999999999992,1.2,7.999989559692722e-13,,,,,,,,,,,,,,,,
+utree/cps4/UT-OV-2,3b24467,stands for v2.1,overlap,mag,4,8,2,2,0,0,coef_joint,ok,C2_interior,1,3.9999999999959996,1,1,0.8000000000008001,1,1,,,,1.1999999999992,,8.000156093146415e-13,1.2,True,1.5609314641567553e-17,,,,,,,,,,,,,
+utree/cps4/UT-OV-2,3b24467,stands for v2.1,overlap,mag,4,8,2,2,0,0,tighten_all,ok,,,4,1,1,1.0,2,2,,,,,,,,,,True,0.5,9.094947017729282e-13,,,,,,,,,,
+utree/cps4/UT-OV-2,3b24467,stands for v2.1,overlap,mag,4,8,2,2,0,0,exhaustive,ok,,,,,,1,,,,,,,,,,,,,,,1,1,4,False,caliper_x,1,3,,,
+utree/cps4/UT-OV-2,3b24467,stands for v2.1,overlap,mag,4,8,2,2,0,0,greedy_largest_band,ok,,,3.9999999999990905,1,1,0.8000000000001819,1,1,,,,,,,,,,,,,,,,,,,,caliper_x,0.1999999999998181,
+utree/cps4/UT-OV-2,3b24467,stands for v2.1,overlap,mag,4,8,2,2,0,0,greedy_contrib,ok,,,3.9999999999990905,1,1,0.8000000000001819,1,1,,,,,,,,,,,,,,,,,,,63,caliper_x,0.1999999999998181,
+utree/cps4/UT-OV-2,3b24467,stands for v2.1,overlap,mag,4,8,2,2,0,0,"(propagations, all strategies)",,,,,,,,,,,,,,,,,,,,,,,,,,,,134,,,

@@ -1,0 +1,809 @@
+[
+  {
+    "scenario_id": "brake_mms_01_karacing_caliper_clearance",
+    "name": "KA-RaceIng Brake Caliper Clearance",
+    "description": "Brake caliper clearance, affine-only: braking energy -> disc temperature -> thermal growth -> hot disc thickness, plus pad wear, feeding the bridge-gap stack-up certified against the caliper opening. Every relation is an operating-point linearization (affine).",
+    "nl_description": "Brake caliper clearance, affine-only: braking energy -> disc temperature -> thermal growth -> hot disc thickness, plus pad wear, feeding the bridge-gap stack-up certified against the caliper opening. Every relation is an operating-point linearization (affine).",
+    "models": [
+      {
+        "id": "M1",
+        "name": "Disc Model (CAD + Thermal)",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e6",
+            "name": "Disc Thickness (cold, machined)",
+            "symbol": "d_disc_cold",
+            "unit": "mm",
+            "uncertainty": {
+              "min": 27.91,
+              "max": 31.91,
+              "source": "ROOT (correlated A!=[]): machined cold disc thickness, correlated thermal+machining tolerance (KA-RaceIng Scenario 1/16) -> LP attribution.",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 29.91,
+                "G": [
+                  2.0,
+                  0.8
+                ],
+                "A": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "manufacturing"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "KA-RaceIng Scenario 1/16 (Anonymous et al. 2026)",
+              "location": null,
+              "note": "Anonymous et al. 2026 (KA-RaceIng scenarios) not accessible"
+            }
+          },
+          {
+            "id": "e7",
+            "name": "Braking Energy per Stop",
+            "symbol": "E_brake",
+            "unit": "MJ",
+            "uncertainty": {
+              "min": 1.7,
+              "max": 2.3,
+              "source": "ROOT: kinetic energy dissipated per heavy braking event (~2 MJ).",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2.0,
+                "G": [
+                  0.3
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": "v2 named a source that does not state this value; citation removed"
+            }
+          },
+          {
+            "id": "e8",
+            "name": "Disc Temperature",
+            "symbol": "T_disc",
+            "unit": "C",
+            "uncertainty": {
+              "min": 270.0,
+              "max": 330.0,
+              "source": "disc heating",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 300.0,
+                "G": [
+                  30.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e9",
+            "name": "Thermal Growth",
+            "symbol": "d_growth",
+            "unit": "mm",
+            "uncertainty": {
+              "min": 0.0755,
+              "max": 0.1055,
+              "source": "thermal growth (bilinear->affine)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.09047775,
+                "G": [
+                  0.015
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e1",
+            "name": "Disc Thickness (hot)",
+            "symbol": "d_disc",
+            "unit": "mm",
+            "uncertainty": {
+              "min": 28.0005,
+              "max": 32.0005,
+              "source": "d_disc = cold + growth",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 30.00047775,
+                "G": [
+                  2.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "sourced",
+              "citation": "KIT SAM brake model, CPS-Uncertainty-Propagation-Framework (local clone d533462; cited GitHub URL 404)",
+              "location": "docs/kit_sources/sam_brake/BD_CPS1Test.java:33 (disc mu = 30)",
+              "note": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "M2",
+        "name": "Pad Assembly Model (CAD + BOM + Wear)",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e3",
+            "name": "Backing Plate Thickness",
+            "symbol": "d_back",
+            "unit": "mm",
+            "uncertainty": {
+              "min": 1.5,
+              "max": 2.5,
+              "source": "ROOT: steel backing plate stamping tolerance (Scenario 2).",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2.0,
+                "G": [
+                  0.5
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "manufacturing"
+            },
+            "provenance": {
+              "status": "sourced",
+              "citation": "KIT SAM brake model, CPS-Uncertainty-Propagation-Framework (local clone d533462; cited GitHub URL 404)",
+              "location": "docs/kit_sources/sam_brake/BD_CPS1Test.java:35 (backing plate mu = 2.0)",
+              "note": null
+            }
+          },
+          {
+            "id": "e10",
+            "name": "Pad Thickness (new)",
+            "symbol": "d_pad_new",
+            "unit": "mm",
+            "uncertainty": {
+              "min": 7.5,
+              "max": 9.5,
+              "source": "ROOT: new pad thickness; centre set so that d_pad is centred on the KIT pad thickness 8.0 mm; width kept from v2.",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 8.5,
+                "G": [
+                  1.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "manufacturing"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": "centre = KIT pad 8.0 mm (BD_CPS1Test.java:34) + assumed wear centre 0.5 mm; the v2 citation (KA-RaceIng Scenario 17, not accessible) no longer carries the value"
+            }
+          },
+          {
+            "id": "e11",
+            "name": "Pad Wear",
+            "symbol": "d_wear",
+            "unit": "mm",
+            "uncertainty": {
+              "min": 0.2,
+              "max": 0.8,
+              "source": "ROOT: friction-material wear over a stint.",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.5,
+                "G": [
+                  0.3
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e2",
+            "name": "Brake Pad Thickness (worn)",
+            "symbol": "d_pad",
+            "unit": "mm",
+            "uncertainty": {
+              "min": 6.5,
+              "max": 9.5,
+              "source": "d_pad = new - wear",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 8.0,
+                "G": [
+                  1.5
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "assembly"
+            },
+            "provenance": {
+              "status": "sourced",
+              "citation": "KIT SAM brake model, CPS-Uncertainty-Propagation-Framework (local clone d533462; cited GitHub URL 404)",
+              "location": "docs/kit_sources/sam_brake/BD_CPS1Test.java:34 (thicknessPadInMM, mu 8.0)",
+              "note": "width kept from v2"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M3",
+        "name": "Assembly Clearance Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e4",
+            "name": "Pad Width (pad + backing)",
+            "symbol": "w_pad",
+            "unit": "mm",
+            "uncertainty": {
+              "min": 8.0,
+              "max": 12.0,
+              "source": "w_pad = d_pad + d_back",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 10.0,
+                "G": [
+                  2.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "assembly"
+            },
+            "provenance": {
+              "status": "sourced",
+              "citation": "KIT SAM brake model, CPS-Uncertainty-Propagation-Framework (local clone d533462; cited GitHub URL 404)",
+              "location": "oracle_summary.md:3 (C=A+B); BD_CPS1Test.java:34-35 (8.0 + 2.0)",
+              "note": "width kept from v2"
+            }
+          },
+          {
+            "id": "e5",
+            "name": "Bridge Gap (disc + pad width)",
+            "symbol": "g_bridge",
+            "unit": "mm",
+            "uncertainty": {
+              "min": 35.0005,
+              "max": 45.0005,
+              "source": "g_bridge = d_disc + w_pad",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 40.00047775,
+                "G": [
+                  5.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "assembly"
+            },
+            "provenance": {
+              "status": "sourced",
+              "citation": "KIT SAM brake model, CPS-Uncertainty-Propagation-Framework (local clone d533462; cited GitHub URL 404)",
+              "location": "oracle_summary.md:12-17 (E mean 40.00); BD_CPS1Test.java:42",
+              "note": "width kept from v2"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M4",
+        "name": "Caliper Requirements (Specification)",
+        "type": "RequirementModel",
+        "elements": [
+          {
+            "id": "f1",
+            "name": "Caliper Opening (max bridge gap)",
+            "symbol": "c_max",
+            "unit": "mm",
+            "fixed_value": 54.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "Scenario 2/16 Bauraum constraint"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "KA-RaceIng Scenario 2/16 Bauraum (Anonymous et al. 2026)",
+              "location": null,
+              "note": "Anonymous et al. 2026 (KA-RaceIng scenarios) not accessible"
+            }
+          }
+        ]
+      }
+    ],
+    "consistency_relations": [
+      {
+        "id": "TG1",
+        "from_element_id": "e7",
+        "to_element_id": "e8",
+        "operator": "affine",
+        "expression": "e8 = 137.5*e7 + 25",
+        "description": "disc heating",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          137.49999997969553
+        ],
+        "affine_offset": 25.00000004060894,
+        "upr_sigma": "sigma(e7) affine: coeff=137.5 offset=25",
+        "upr_description": "disc heating",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "GR1",
+        "from_element_id": "e6",
+        "to_element_id": "e9",
+        "operator": "affine",
+        "expression": "e9 = 0.003025*e6 + 0.00032901*e8 + -0.098703",
+        "description": "thermal growth (bilinear->affine)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.003025000000016177
+        ],
+        "affine_offset": -0.09870299999596524,
+        "upr_sigma": "sigma(e6) affine: coeff=0.003025 offset=-0.098703",
+        "upr_description": "thermal growth (bilinear->affine)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "GR2",
+        "from_element_id": "e8",
+        "to_element_id": "e9",
+        "operator": "affine",
+        "expression": "e9 = 0.003025*e6 + 0.00032901*e8 + -0.098703",
+        "description": "thermal growth (bilinear->affine)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.00032900999998493796
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e8) affine: coeff=0.00032901 offset=0",
+        "upr_description": "thermal growth (bilinear->affine)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DD1",
+        "from_element_id": "e6",
+        "to_element_id": "e1",
+        "operator": "affine",
+        "expression": "e1 = 1*e6 + 1*e9 + 2.02682e-09",
+        "description": "d_disc = cold + growth",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999999506206
+        ],
+        "affine_offset": 2.026816048328328e-09,
+        "upr_sigma": "sigma(e6) affine: coeff=1 offset=2.02682e-09",
+        "upr_description": "d_disc = cold + growth",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DD2",
+        "from_element_id": "e9",
+        "to_element_id": "e1",
+        "operator": "affine",
+        "expression": "e1 = 1*e6 + 1*e9 + 2.02682e-09",
+        "description": "d_disc = cold + growth",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.999999993922529
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e9) affine: coeff=1 offset=0",
+        "upr_description": "d_disc = cold + growth",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PD1",
+        "from_element_id": "e10",
+        "to_element_id": "e2",
+        "operator": "affine",
+        "expression": "e2 = 1*e10 + -1*e11 + -7.39647e-10",
+        "description": "d_pad = new - wear",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999999717443
+        ],
+        "affine_offset": -7.396465662168339e-10,
+        "upr_sigma": "sigma(e10) affine: coeff=1 offset=-7.39647e-10",
+        "upr_description": "d_pad = new - wear",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PD2",
+        "from_element_id": "e11",
+        "to_element_id": "e2",
+        "operator": "affine",
+        "expression": "e2 = 1*e10 + -1*e11 + -7.39647e-10",
+        "description": "d_pad = new - wear",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -0.9999999974752427
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e11) affine: coeff=-1 offset=0",
+        "upr_description": "d_pad = new - wear",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "WP1",
+        "from_element_id": "e2",
+        "to_element_id": "e4",
+        "operator": "affine",
+        "expression": "e4 = 1*e2 + 1*e3 + 7.57158e-10",
+        "description": "w_pad = d_pad + d_back",
+        "upr_type": "structural",
+        "affine_coeff": [
+          1.0000000000410914
+        ],
+        "affine_offset": 7.571578919396416e-10,
+        "upr_sigma": "sigma(e2) affine: coeff=1 offset=7.57158e-10",
+        "upr_description": "w_pad = d_pad + d_back",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "KIT SAM brake model, CPS-Uncertainty-Propagation-Framework (local clone d533462; cited GitHub URL 404)",
+          "location": "docs/kit_sources/sam_brake/oracle_summary.md:3 (C=A+B, E=A+B+D); BrakeDiscBridgeGapTestBase.java:172",
+          "note": null
+        }
+      },
+      {
+        "id": "WP2",
+        "from_element_id": "e3",
+        "to_element_id": "e4",
+        "operator": "affine",
+        "expression": "e4 = 1*e2 + 1*e3 + 7.57158e-10",
+        "description": "w_pad = d_pad + d_back",
+        "upr_type": "structural",
+        "affine_coeff": [
+          0.9999999992515995
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e3) affine: coeff=1 offset=0",
+        "upr_description": "w_pad = d_pad + d_back",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "KIT SAM brake model, CPS-Uncertainty-Propagation-Framework (local clone d533462; cited GitHub URL 404)",
+          "location": "docs/kit_sources/sam_brake/oracle_summary.md:3 (C=A+B, E=A+B+D); BrakeDiscBridgeGapTestBase.java:172",
+          "note": null
+        }
+      },
+      {
+        "id": "GB1",
+        "from_element_id": "e1",
+        "to_element_id": "e5",
+        "operator": "affine",
+        "expression": "e5 = 1*e1 + 1*e4 + 7.20931e-10",
+        "description": "g_bridge = d_disc + w_pad",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.0000000000012075
+        ],
+        "affine_offset": 7.209308705569129e-10,
+        "upr_sigma": "sigma(e1) affine: coeff=1 offset=7.20931e-10",
+        "upr_description": "g_bridge = d_disc + w_pad",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "KIT SAM brake model, CPS-Uncertainty-Propagation-Framework (local clone d533462; cited GitHub URL 404)",
+          "location": "docs/kit_sources/sam_brake/oracle_summary.md:3 (C=A+B, E=A+B+D); BrakeDiscBridgeGapTestBase.java:172",
+          "note": null
+        }
+      },
+      {
+        "id": "GB2",
+        "from_element_id": "e4",
+        "to_element_id": "e5",
+        "operator": "affine",
+        "expression": "e5 = 1*e1 + 1*e4 + 7.20931e-10",
+        "description": "g_bridge = d_disc + w_pad",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999999621424
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e4) affine: coeff=1 offset=0",
+        "upr_description": "g_bridge = d_disc + w_pad",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "KIT SAM brake model, CPS-Uncertainty-Propagation-Framework (local clone d533462; cited GitHub URL 404)",
+          "location": "docs/kit_sources/sam_brake/oracle_summary.md:3 (C=A+B, E=A+B+D); BrakeDiscBridgeGapTestBase.java:172",
+          "note": null
+        }
+      },
+      {
+        "id": "CR5",
+        "from_element_id": "e5",
+        "to_element_id": "f1",
+        "operator": "<=",
+        "expression": "g_bridge <= c_max",
+        "description": "Bridge gap must fit the caliper opening (Scenario 16 Bauraum).",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: g_bridge <= c_max",
+        "upr_description": "Bridge gap must fit the caliper opening (Scenario 16 Bauraum).",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 40.0005,
+          "margin": 13.9995,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "KA-RaceIng Scenario 2/16 Bauraum (Anonymous et al. 2026)",
+          "location": null,
+          "note": "rule edge; provenance of its threshold c_max; Anonymous et al. 2026 (KA-RaceIng scenarios) not accessible"
+        }
+      }
+    ],
+    "provenance": {
+      "created_by": "corpus propagation-depth rebuild (MMSCORE phase2-gate)",
+      "date": "2026-08-19",
+      "references": [
+        "<anonymized-repository>",
+        "KA-RaceIng Inconsistency Scenarios (Anonymous et al., 2026)",
+        "docs/kit_sources/sam_brake (oracle_summary.md)"
+      ],
+      "purpose": "Affine-only rebuild: all propagating relations carry explicit affine_coeff/affine_offset (operating-point linearization); single certified check and disc LP-attribution root preserved."
+    }
+  }
+]

@@ -1,0 +1,15 @@
+LibraryCorpus commit 3e5ed1facaca955ea3a71e1395ebfc459c6ea866
+run (a): 927 quantities attributed, 0 failed in the remainder computation
+  linear 828, nonlinear 99 (flagged NONLINEAR; a(lambda) = half-width of the order-1 taylm remainder)
+  nonlinear: a(lambda) share of r: median 6.42e-02, max 3.38e-01
+  centre value differs from the exported value (rel 1e-6) for 0 of 927 quantities with a value
+summary: 82 systems, 259 sources (259 reach >=1 quantity), 927 quantities, 1073 traced source->quantity paths
+  sources per quantity: {1: 829, 2: 64, 3: 24, 4: 8, 6: 2}
+  multi-source quantities: 98; top-source share distribution (deciles): {'20-30%': 2, '30-40%': 14, '40-50%': 43, '50-60%': 11, '60-70%': 13, '70-80%': 8, '80-90%': 4, '90-100%': 3}
+  attribution mass by interval tier: {'default': '84.5%', 'standard': '15.5%'}
+run (a) restricted to the 52 standard-informed sources: 22 systems, 156 quantities; top source same as full run: 147 of 156
+RUN (b), synthetic bounds (separate): 927 quantities with a nonzero default value
+  +-5%: violated margin in 810 of 927; exactly at the bound (within 1e-9) 20
+  +-10%: violated margin in 92 of 927; exactly at the bound (within 1e-9) 708
+  +-20%: violated margin in 47 of 927; exactly at the bound (within 1e-9) 10
+  top-ranked source per quantity across the three levels: identical in 927 of 927 (the bound does not enter a(s))

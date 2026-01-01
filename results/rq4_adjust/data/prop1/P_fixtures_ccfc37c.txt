@@ -1,0 +1,18 @@
+P01_equation_two_sources_rhs0            revision {"s1": 0.5, "s2": 0.5}     fail 0 expected 0 OK
+P01_equation_two_sources_rhs0            revision {"s1": 0, "s2": 1}         fail 1 expected 1 OK
+P01_equation_two_sources_rhs0            revision {}                         fail 0 expected 0 OK
+P01_equation_two_sources_rhs0            box      {"s1": 0, "s2": 0}         fail 1 expected 1 OK
+P01_equation_two_sources_rhs0            box      {}                         fail 0 expected 0 OK
+P02_equation_one_source_rhs_nonzero      revision {}                         fail 1 expected 1 OK
+P02_equation_one_source_rhs_nonzero      revision {"s1": 0.5}                fail 1 expected 1 OK
+P02_equation_one_source_rhs_nonzero      box      {"s1": 0}                  fail 1 expected 1 OK
+P03_equation_one_source_and_lambda_rhs0  revision {"s1": 0, "s2": 1}         fail 0 expected 0 OK
+P03_equation_one_source_and_lambda_rhs0  box      {"s1": 0, "s2": 0}         fail 0 expected 0 OK
+P04_factor_space_rows_unequal_k          revision {"s1": 0, "s2": 1}         fail 0 expected 0 OK
+P04_factor_space_rows_unequal_k          box      {"s1": 0, "s2": 0}         fail 0 expected 0 OK
+P05_equation_held_and_revisable          revision {"s2": 0.5}                fail 1 expected 1 OK
+P05_equation_held_and_revisable          box      {"s2": 0}                  fail 1 expected 1 OK
+P05_equation_held_and_revisable          box      {"s1": 1, "s2": 1}         fail 0 expected 0 OK
+P06_zero_row_entry_does_not_touch        revision {"s1": 0, "s2": 0.5}       fail 0 expected 0 OK
+P06_zero_row_entry_does_not_touch        box      {"s1": 0, "s2": 0}         fail 0 expected 0 OK
+mismatches: 0

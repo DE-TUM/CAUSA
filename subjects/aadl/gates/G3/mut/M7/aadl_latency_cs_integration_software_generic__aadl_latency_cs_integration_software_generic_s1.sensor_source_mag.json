@@ -1,0 +1,417 @@
+{
+ "id": "mut_v2_arr_M7_aadl_latency_cs_integration_software_generic__aadl_latency_cs_integration_software_generic/s1.sensor_source/mag",
+ "source_file": "subjects/aadl/latency_cs/latency_cs_mms.json",
+ "elements": [
+  {
+   "name": "Lpath_a_actuating_sink",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lpath_a_actuating_sink_max",
+   "band": false,
+   "value": 7.0
+  },
+  {
+   "name": "Lpath_p_processing_path0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lpath_p_processing_path0_max",
+   "band": false,
+   "value": 4.0
+  },
+  {
+   "name": "Lpath_s1_sensor_source",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lpath_s1_sensor_source_max",
+   "band": false,
+   "value": 3.0
+  },
+  {
+   "name": "L_etef0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_etef0_max",
+   "band": false,
+   "value": 30.0
+  },
+  {
+   "name": "Lpath_p_processing_path1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lpath_p_processing_path1_max",
+   "band": false,
+   "value": 4.0
+  },
+  {
+   "name": "Lpath_s2_sensor_source",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lpath_s2_sensor_source_max",
+   "band": false,
+   "value": 3.0
+  },
+  {
+   "name": "L_etef1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_etef1_max",
+   "band": false,
+   "value": 30.0
+  },
+  {
+   "name": "Ls_a_tc_datain",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_a_tc_collect_path",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_a_td_display_sink",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Ls_p_tf_datain1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_p_tf_filter_path0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_s1_ts_sensing_source",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Ls_p_tf_datain2",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_p_tf_filter_path1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_s2_ts_sensing_source",
+   "band": true,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "B_path_a_actuating_sink",
+   "kind": "rule_edge",
+   "bounded": "Lpath_a_actuating_sink",
+   "bound": "Lpath_a_actuating_sink_max",
+   "operator": "<="
+  },
+  {
+   "id": "B_path_p_processing_path0",
+   "kind": "rule_edge",
+   "bounded": "Lpath_p_processing_path0",
+   "bound": "Lpath_p_processing_path0_max",
+   "operator": "<="
+  },
+  {
+   "id": "B_path_s1_sensor_source",
+   "kind": "rule_edge",
+   "bounded": "Lpath_s1_sensor_source",
+   "bound": "Lpath_s1_sensor_source_max",
+   "operator": "<="
+  },
+  {
+   "id": "B_etef0",
+   "kind": "rule_edge",
+   "bounded": "L_etef0",
+   "bound": "L_etef0_max",
+   "operator": "<="
+  },
+  {
+   "id": "B_path_p_processing_path1",
+   "kind": "rule_edge",
+   "bounded": "Lpath_p_processing_path1",
+   "bound": "Lpath_p_processing_path1_max",
+   "operator": "<="
+  },
+  {
+   "id": "B_path_s2_sensor_source",
+   "kind": "rule_edge",
+   "bounded": "Lpath_s2_sensor_source",
+   "bound": "Lpath_s2_sensor_source_max",
+   "operator": "<="
+  },
+  {
+   "id": "B_etef1",
+   "kind": "rule_edge",
+   "bounded": "L_etef1",
+   "bound": "L_etef1_max",
+   "operator": "<="
+  },
+  {
+   "id": "R_path_a_actuating_sink_1+R_path_a_actuating_sink_2+R_path_a_actuating_sink_3",
+   "kind": "physical",
+   "target": "Lpath_a_actuating_sink",
+   "inputs": [
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Ls_a_tc_datain"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_path_p_processing_path0_1+R_path_p_processing_path0_2",
+   "kind": "physical",
+   "target": "Lpath_p_processing_path0",
+   "inputs": [
+    "Lp_p_tf_filter_path0",
+    "Ls_p_tf_datain1"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_path_s1_sensor_source_1",
+   "kind": "physical",
+   "target": "Lpath_s1_sensor_source",
+   "inputs": [
+    "Lp_s1_ts_sensing_source"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_etef0_1+R_etef0_2+R_etef0_3",
+   "kind": "physical",
+   "target": "L_etef0",
+   "inputs": [
+    "Lpath_a_actuating_sink",
+    "Lpath_p_processing_path0",
+    "Lpath_s1_sensor_source"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_path_p_processing_path1_1+R_path_p_processing_path1_2",
+   "kind": "physical",
+   "target": "Lpath_p_processing_path1",
+   "inputs": [
+    "Lp_p_tf_filter_path1",
+    "Ls_p_tf_datain2"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_path_s2_sensor_source_1",
+   "kind": "physical",
+   "target": "Lpath_s2_sensor_source",
+   "inputs": [
+    "Lp_s2_ts_sensing_source"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_etef1_1+R_etef1_2+R_etef1_3",
+   "kind": "physical",
+   "target": "L_etef1",
+   "inputs": [
+    "Lpath_a_actuating_sink",
+    "Lpath_p_processing_path1",
+    "Lpath_s2_sensor_source"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  }
+ ],
+ "rules": [
+  {
+   "id": "aadl_latency_cs_integration_software_generic/a.actuating_sink/mag",
+   "element": "Lpath_a_actuating_sink",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 1.0
+   }
+  },
+  {
+   "id": "aadl_latency_cs_integration_software_generic/p.processing_path0/mag",
+   "element": "Lpath_p_processing_path0",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.5
+   }
+  },
+  {
+   "id": "aadl_latency_cs_integration_software_generic/s1.sensor_source/mag",
+   "element": "Lpath_s1_sensor_source",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 1.0
+   }
+  },
+  {
+   "id": "aadl_latency_cs_integration_software_generic/etef0/mag",
+   "element": "L_etef0",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 5.0
+   }
+  },
+  {
+   "id": "aadl_latency_cs_integration_software_generic/p.processing_path1/mag",
+   "element": "Lpath_p_processing_path1",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.5
+   }
+  },
+  {
+   "id": "aadl_latency_cs_integration_software_generic/s2.sensor_source/mag",
+   "element": "Lpath_s2_sensor_source",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 1.0
+   }
+  },
+  {
+   "id": "aadl_latency_cs_integration_software_generic/etef1/mag",
+   "element": "L_etef1",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 5.0
+   }
+  },
+  {
+   "id": "MUT-M7",
+   "element": "Lpath_s1_sensor_source",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 1.0
+   }
+  }
+ ],
+ "mutation": {
+  "op": "M7",
+  "class": "equivalence",
+  "reading": "arr",
+  "domain": "aadl_latency_cs_integration_software_generic",
+  "site_element": "Lpath_s1_sensor_source",
+  "base": "Lp_s1_ts_sensing_source",
+  "target_rule": "aadl_latency_cs_integration_software_generic/s1.sensor_source/mag",
+  "injected": [
+   "MUT-M7"
+  ],
+  "control": false,
+  "steps_closure": 1,
+  "steps_full": 22,
+  "subject": "latency_cs",
+  "variant": "A"
+ },
+ "expected": {
+  "rules": {
+   "aadl_latency_cs_integration_software_generic/a.actuating_sink/mag": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "aadl_latency_cs_integration_software_generic/p.processing_path0/mag": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "aadl_latency_cs_integration_software_generic/s1.sensor_source/mag": {
+    "status": "defined",
+    "decision": "redundant"
+   },
+   "aadl_latency_cs_integration_software_generic/etef0/mag": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "aadl_latency_cs_integration_software_generic/p.processing_path1/mag": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "aadl_latency_cs_integration_software_generic/s2.sensor_source/mag": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "aadl_latency_cs_integration_software_generic/etef1/mag": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "MUT-M7": {
+    "status": "defined",
+    "decision": "redundant"
+   }
+  },
+  "mutant_group": {
+   "base": "Lp_s1_ts_sensing_source",
+   "mus": [],
+   "equivalence_classes_with_injected": [
+    [
+     "MUT-M7",
+     "aadl_latency_cs_integration_software_generic/s1.sensor_source/mag"
+    ]
+   ]
+  },
+  "other_groups": "no MUS and no equivalence class (as at baseline)"
+ }
+}

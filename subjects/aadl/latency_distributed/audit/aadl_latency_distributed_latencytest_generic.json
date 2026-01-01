@@ -1,0 +1,68 @@
+{
+ "id": "aadl_latency_distributed_latencytest_generic",
+ "source_file": "subjects/aadl/latency_distributed/latency_distributed_mms.json",
+ "elements": [
+  {
+   "name": "L_etef0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_etef0_max",
+   "band": false,
+   "value": 10.0
+  },
+  {
+   "name": "Lp_s_task1_fsource",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Ls_r_task1_inp",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_r_task1_fsink",
+   "band": true,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "B_etef0",
+   "kind": "rule_edge",
+   "bounded": "L_etef0",
+   "bound": "L_etef0_max",
+   "operator": "<="
+  },
+  {
+   "id": "R_etef0_1+R_etef0_2+R_etef0_3",
+   "kind": "physical",
+   "target": "L_etef0",
+   "inputs": [
+    "Lp_r_task1_fsink",
+    "Lp_s_task1_fsource",
+    "Ls_r_task1_inp"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  }
+ ],
+ "rules": [
+  {
+   "id": "aadl_latency_distributed_latencytest_generic/etef0/mag",
+   "element": "L_etef0",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 2.5
+   }
+  }
+ ]
+}

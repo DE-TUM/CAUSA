@@ -1,0 +1,600 @@
+[
+ {
+  "id": "utree/cps4/UT-OV-1",
+  "file": "data/external/uncertaintree/utree_cps4DiscreteAndContinousUncertaintyTest_mms.json",
+  "sid": "utree_cps4DiscreteAndContinousUncertaintyTest",
+  "element": "overlap",
+  "kind": "mag",
+  "bound": 2.0,
+  "names": [
+   "caliper_x",
+   "d_disc"
+  ],
+  "hw": [
+   5.0,
+   6.0
+  ],
+  "causa": 1.333333333334,
+  "causa_from": "Eq. 8 (certified)",
+  "tighten_all": 1.5,
+  "tighten_meets": true,
+  "units": "mm",
+  "mixed_units": false
+ },
+ {
+  "id": "utree/cps4/UT-OV-2",
+  "file": "data/external/uncertaintree/utree_cps4DiscreteAndContinousUncertaintyTest_mms.json",
+  "sid": "utree_cps4DiscreteAndContinousUncertaintyTest",
+  "element": "overlap",
+  "kind": "mag",
+  "bound": 4.0,
+  "names": [
+   "caliper_x",
+   "d_disc"
+  ],
+  "hw": [
+   5.0,
+   6.0
+  ],
+  "causa": 0.8000000000008,
+  "causa_from": "Eq. 8 (certified)",
+  "tighten_all": 1.0,
+  "tighten_meets": true,
+  "units": "mm",
+  "mixed_units": false
+ },
+ {
+  "id": "v2/automotive/R-AUTO-1",
+  "file": "data/CPS-MMS-dataset/ev_powertrain_mms.json",
+  "sid": "auto_mms_01_electric_racing_vehicle",
+  "element": "T_motor",
+  "kind": "mag",
+  "bound": 20.0,
+  "names": [
+   "P_motor",
+   "R_rad",
+   "R_th_motor",
+   "T_amb",
+   "eta_nom"
+  ],
+  "hw": [
+   5.0,
+   0.25,
+   0.5,
+   3.0,
+   0.010000000000000009
+  ],
+  "causa": 0.42052129209639044,
+  "causa_from": "Eq. 8 (certified)",
+  "tighten_all": 1.1474153005656262,
+  "tighten_meets": true,
+  "units": "-;C;C/kW;kW",
+  "mixed_units": true
+ },
+ {
+  "id": "v2/building_hvac/R-HVAC-1",
+  "file": "data/CPS-MMS-dataset/office_thermal_balance_mms.json",
+  "sid": "bldg_mms_01_smart_office_building",
+  "element": "T_room",
+  "kind": "mag",
+  "bound": 2.0,
+  "names": [
+   "A_facade",
+   "A_window",
+   "I_solar",
+   "K_zone",
+   "N_occ",
+   "R_struct",
+   "R_surf",
+   "SHGC",
+   "T_supply",
+   "dT_coil",
+   "d_ins",
+   "deltaT_env",
+   "lambda_ins",
+   "mdot_air",
+   "q_person"
+  ],
+  "hw": [
+   20.0,
+   5.0,
+   200.0,
+   100.0,
+   10.0,
+   0.09999999999999999,
+   0.015,
+   0.04999999999999999,
+   2.0,
+   2.0,
+   0.04000000000000001,
+   2.9999999999999996,
+   0.008,
+   0.25,
+   20.0
+  ],
+  "causa": 8.703454920146223,
+  "causa_from": "Eq. 8 (certified)",
+  "tighten_all": 13.042947013263984,
+  "tighten_meets": true,
+  "units": "-;K;W;W/K;W/m2;W/mK;degC;kg/s;m;m2;m2K/W;persons",
+  "mixed_units": true
+ },
+ {
+  "id": "v2/building_hvac/R-HVAC-2",
+  "file": "data/CPS-MMS-dataset/office_thermal_balance_mms.json",
+  "sid": "bldg_mms_01_smart_office_building",
+  "element": "U_facade",
+  "kind": "mag",
+  "bound": 0.05,
+  "names": [
+   "R_struct",
+   "R_surf",
+   "d_ins",
+   "lambda_ins"
+  ],
+  "hw": [
+   0.09999999999999999,
+   0.015,
+   0.04000000000000001,
+   0.008
+  ],
+  "causa": 1.4137550998954014,
+  "causa_from": "Eq. 8 (certified)",
+  "tighten_all": 2.98917040244487,
+  "tighten_meets": true,
+  "units": "W/mK;m;m2K/W",
+  "mixed_units": true
+ },
+ {
+  "id": "v2/medical/R-MED-1",
+  "file": "data/CPS-MMS-dataset/icu_hemodynamics_mms.json",
+  "sid": "med_mms_01_icu_patient_monitoring",
+  "element": "P_sys",
+  "kind": "mag",
+  "bound": 15.0,
+  "names": [
+   "CVP",
+   "C_art",
+   "EDV",
+   "ESV",
+   "HR",
+   "SVR"
+  ],
+  "hw": [
+   4.0,
+   0.44999999999999996,
+   17.5,
+   12.0,
+   12.0,
+   250.0
+  ],
+  "causa": 3.7306821358098228,
+  "causa_from": "Eq. 8 (certified)",
+  "tighten_all": 5.01889750452392,
+  "tighten_meets": true,
+  "units": "bpm;dyn.s/cm5;mL;mL/mmHg;mmHg",
+  "mixed_units": true
+ },
+ {
+  "id": "v2/medical/R-MED-2",
+  "file": "data/CPS-MMS-dataset/icu_hemodynamics_mms.json",
+  "sid": "med_mms_01_icu_patient_monitoring",
+  "element": "CO",
+  "kind": "mag",
+  "bound": 1.0,
+  "names": [
+   "EDV",
+   "ESV",
+   "HR"
+  ],
+  "hw": [
+   17.5,
+   12.0,
+   12.0
+  ],
+  "causa": 1.778222222187516,
+  "causa_from": "Eq. 8 (certified)",
+  "tighten_all": 2.0042815892229555,
+  "tighten_meets": true,
+  "units": "bpm;mL",
+  "mixed_units": true
+ },
+ {
+  "id": "v2/railway/R-RAIL-1",
+  "file": "data/CPS-MMS-dataset/railway_etcs_braking_mms.json",
+  "sid": "rail_mms_01_etcs_signalling_traction",
+  "element": "d_safe",
+  "kind": "mag",
+  "bound": 200.0,
+  "names": [
+   "C_aero",
+   "P_panto",
+   "a_roll",
+   "err_fixed",
+   "eta_drive",
+   "f_contam",
+   "i_grad",
+   "k_adh",
+   "m_car",
+   "m_loco",
+   "mu_dry",
+   "n_cars",
+   "odo_pct",
+   "t_bw",
+   "t_react"
+  ],
+  "hw": [
+   0.2999999999999998,
+   60.0,
+   2.0,
+   8.0,
+   0.030000000000000027,
+   0.08999999999999997,
+   0.005,
+   0.08999999999999997,
+   3.0,
+   5.0,
+   0.02999999999999997,
+   1.0,
+   0.010000000000000002,
+   0.6000000000000001,
+   0.5
+  ],
+  "causa": 8.373462099978907,
+  "causa_from": "Eq. 8 (certified)",
+  "tighten_all": 12.968057549514924,
+  "tighten_meets": true,
+  "units": "-;N.s2/m2;N/t;kW;m;s;t",
+  "mixed_units": true
+ },
+ {
+  "id": "v2/railway/R-RAIL-2",
+  "file": "data/CPS-MMS-dataset/railway_etcs_braking_mms.json",
+  "sid": "rail_mms_01_etcs_signalling_traction",
+  "element": "delta_cant",
+  "kind": "mag",
+  "bound": 20.0,
+  "names": [
+   "C_aero",
+   "E_applied",
+   "P_panto",
+   "R_curve",
+   "a_roll",
+   "eta_drive",
+   "m_car",
+   "m_loco",
+   "n_cars"
+  ],
+  "hw": [
+   0.2999999999999998,
+   12.0,
+   60.0,
+   150.0,
+   2.0,
+   0.030000000000000027,
+   3.0,
+   5.0,
+   1.0
+  ],
+  "causa": 6.706810742358675,
+  "causa_from": "Eq. 8 (certified)",
+  "tighten_all": 8.126089991353183,
+  "tighten_meets": true,
+  "units": "-;N.s2/m2;N/t;kW;m;mm;t",
+  "mixed_units": true
+ },
+ {
+  "id": "v2/satellite/R-SAT-2",
+  "file": "data/CPS-MMS-dataset/cubesat_power_budget_mms.json",
+  "sid": "sat_mms_01_cubesat_power_adcs",
+  "element": "mem_used",
+  "kind": "mag",
+  "bound": 64.0,
+  "names": [
+   "EbN0_req",
+   "G_rx",
+   "G_tx",
+   "L_misc",
+   "N_orbit",
+   "P_tx",
+   "R_payload",
+   "T_contact",
+   "T_orbit",
+   "T_sys",
+   "d_slant",
+   "f_dl"
+  ],
+  "hw": [
+   1.0,
+   2.0,
+   1.5,
+   4.0,
+   0.6999999999999997,
+   0.5,
+   50000.0,
+   150.0,
+   120.0,
+   75.0,
+   1000000.0,
+   2000000.0
+  ],
+  "causa": 1.5689381069498056,
+  "causa_from": "Eq. 8 (certified)",
+  "tighten_all": 8.91651491553057,
+  "tighten_meets": true,
+  "units": "-;Hz;K;W;bps;dB;dBi;m;s",
+  "mixed_units": true
+ },
+ {
+  "id": "v2/smart_grid/R-GRID-1",
+  "file": "data/CPS-MMS-dataset/grid_frequency_response_mms.json",
+  "sid": "grid_mms_01_grid_stability_storage",
+  "element": "f_nadir",
+  "kind": "mag",
+  "bound": 0.2,
+  "names": [
+   "E_cap",
+   "H_conv",
+   "P_imb",
+   "SOC",
+   "S_base_load",
+   "c_arr",
+   "dr_fraction",
+   "eta_cell",
+   "eta_conv",
+   "f_sync",
+   "t_disch"
+  ],
+  "hw": [
+   2.0,
+   1.0,
+   4.0,
+   15.0,
+   7.0,
+   0.3999999999999999,
+   0.03,
+   0.015000000000000013,
+   0.020000000000000018,
+   0.09999999999999998,
+   0.14999999999999997
+  ],
+  "causa": 1.0375045446335092,
+  "causa_from": "Eq. 8 (certified)",
+  "tighten_all": 5.523614544601514,
+  "tighten_meets": true,
+  "units": "%;-;MW;MWh;h;s",
+  "mixed_units": true
+ },
+ {
+  "id": "v21/brake_caliper/R-BRAKE-1",
+  "file": "data/CPS-MMS-dataset/brake_caliper_clearance_mms.json",
+  "sid": "brake_mms_01_karacing_caliper_clearance",
+  "element": "g_bridge",
+  "kind": "mag",
+  "bound": 2.0,
+  "names": [
+   "E_brake",
+   "d_back",
+   "d_disc_cold",
+   "d_pad_new",
+   "d_wear"
+  ],
+  "hw": [
+   0.29999999999999993,
+   0.5,
+   1.1999999999999993,
+   1.0,
+   0.30000000000000004
+  ],
+  "causa": 0.8451115884698239,
+  "causa_from": "Eq. 8 (certified)",
+  "tighten_all": 1.685670656779621,
+  "tighten_meets": true,
+  "units": "MJ;mm",
+  "mixed_units": true
+ },
+ {
+  "id": "v21/robot_welding/R-ROB-1",
+  "file": "data/CPS-MMS-dataset/robot_welding_cell_mms.json",
+  "sid": "robot_mms_01_robotic_welding_cell",
+  "element": "r_tcp",
+  "kind": "mag",
+  "bound": 0.5,
+  "names": [
+   "L_reach",
+   "epsilon_vis",
+   "theta_1",
+   "theta_kin_x",
+   "theta_kin_y"
+  ],
+  "hw": [
+   0.050000000000000044,
+   0.05000000000000001,
+   0.02,
+   0.0006,
+   0.0005
+  ],
+  "causa": 1.5473455285948516,
+  "causa_from": "Eq. 8 (certified)",
+  "tighten_all": 4.896095602712194,
+  "tighten_meets": true,
+  "units": "m;mm;rad",
+  "mixed_units": true
+ },
+ {
+  "id": "v21/robot_welding/R-ROB-2",
+  "file": "data/CPS-MMS-dataset/robot_welding_cell_mms.json",
+  "sid": "robot_mms_01_robotic_welding_cell",
+  "element": "m_eff",
+  "kind": "mag",
+  "bound": 0.3,
+  "names": [
+   "b_grip",
+   "m_tool_base",
+   "m_tool_extra"
+  ],
+  "hw": [
+   5.0,
+   0.25,
+   0.30000000000000004
+  ],
+  "causa": 1.0000012000098017,
+  "causa_from": "Eq. 8 (certified)",
+  "tighten_all": 1.5000000000518412,
+  "tighten_meets": true,
+  "units": "-;kg",
+  "mixed_units": true
+ },
+ {
+  "id": "v21/water_process/R-WATER-1",
+  "file": "data/CPS-MMS-dataset/water_dosing_thermal_mms.json",
+  "sid": "proc_mms_01_swat_tep_coupled_process",
+  "element": "AIT202",
+  "kind": "mag",
+  "bound": 0.3,
+  "names": [
+   "FIT101",
+   "R_dose",
+   "pH_raw"
+  ],
+  "hw": [
+   0.2999999999999998,
+   0.7999999999999998,
+   0.5
+  ],
+  "causa": 0.5120000000894115,
+  "causa_from": "Eq. 8 (certified)",
+  "tighten_all": 1.381294964204244,
+  "tighten_meets": true,
+  "units": "m3/h;mL/h;pH",
+  "mixed_units": true
+ },
+ {
+  "id": "v21/water_process/R-WATER-2",
+  "file": "data/CPS-MMS-dataset/water_dosing_thermal_mms.json",
+  "sid": "proc_mms_01_swat_tep_coupled_process",
+  "element": "Cl_res",
+  "kind": "mag",
+  "bound": 0.5,
+  "names": [
+   "Cl_demand",
+   "FIT101",
+   "R_dose"
+  ],
+  "hw": [
+   0.4,
+   0.2999999999999998,
+   0.7999999999999998
+  ],
+  "causa": 1.1874999998728488,
+  "causa_from": "Eq. 8 (certified)",
+  "tighten_all": 1.437500000014552,
+  "tighten_meets": true,
+  "units": "m3/h;mL/h;mg/L",
+  "mixed_units": true
+ },
+ {
+  "id": "v21/wind_turbine/R-WIND-1",
+  "file": "data/CPS-MMS-dataset/wind_turbine_fatigue_mms.json",
+  "sid": "wind_mms_01_full_turbine_system",
+  "element": "P_elec",
+  "kind": "mag",
+  "bound": 2000.0,
+  "names": [
+   "Cp_op",
+   "eta_dt",
+   "rho_air",
+   "v_hub"
+  ],
+  "hw": [
+   0.08999999999999997,
+   0.015000000000000013,
+   0.020000000000000018,
+   1.8000000000000007
+  ],
+  "causa": 1.7665434158070639,
+  "causa_from": "ordered revision (confirmed)",
+  "tighten_all": 3.5829067730046518,
+  "tighten_meets": true,
+  "units": "-;kg/m3;m/s",
+  "mixed_units": true
+ },
+ {
+  "id": "v21/wind_turbine/R-WIND-2",
+  "file": "data/CPS-MMS-dataset/wind_turbine_fatigue_mms.json",
+  "sid": "wind_mms_01_full_turbine_system",
+  "element": "u_tower",
+  "kind": "mag",
+  "bound": 0.25,
+  "names": [
+   "Ct_op",
+   "k_tower",
+   "rho_air",
+   "v_hub"
+  ],
+  "hw": [
+   0.12,
+   500000.0,
+   0.020000000000000018,
+   1.8000000000000007
+  ],
+  "causa": 0.9416794748418382,
+  "causa_from": "Eq. 8 (certified)",
+  "tighten_all": 2.0240633858447836,
+  "tighten_meets": true,
+  "units": "-;N/m;kg/m3;m/s",
+  "mixed_units": true
+ },
+ {
+  "id": "cocome/RT",
+  "file": "data/CoCoME-data/cocome_mms.json",
+  "sid": "cocome_qos_01_trading_system_sale",
+  "element": "RT",
+  "kind": "limit_hi",
+  "bound": 13.2,
+  "names": [
+   "D_db",
+   "D_logic",
+   "D_sess",
+   "lambda"
+  ],
+  "hw": [
+   0.45662126670223824,
+   0.8452139381621091,
+   0.06750732218756203,
+   0.00872428715779831
+  ],
+  "causa": 1.884790387598514,
+  "causa_from": "ordered revision (confirmed)",
+  "tighten_all": 2.730550478430814,
+  "tighten_meets": true,
+  "units": "1/ms;ms",
+  "mixed_units": true
+ },
+ {
+  "id": "cocome/RT-arr174",
+  "file": "data/CoCoME-data/cocome_mms.json",
+  "sid": "cocome_qos_01_trading_system_sale",
+  "element": "RT",
+  "kind": "mag",
+  "bound": 1.74,
+  "names": [
+   "D_db",
+   "D_logic",
+   "D_sess",
+   "lambda"
+  ],
+  "hw": [
+   0.45662126670223824,
+   0.8452139381621091,
+   0.06750732218756203,
+   0.00872428715779831
+  ],
+  "causa": 1.8148006261162664,
+  "causa_from": "ordered revision (confirmed)",
+  "tighten_all": 2.69829130666767,
+  "tighten_meets": true,
+  "units": "1/ms;ms",
+  "mixed_units": true
+ }
+]

@@ -1,0 +1,270 @@
+[
+  {
+    "scenario_id": "afdemo_04_structural_lever_load_path",
+    "name": "Structural Lever Load Path (affine demonstrator)",
+    "description": "Applied load transmitted through a linkage of three levers with fixed geometry. Each lever scales force by a constant mechanical-advantage ratio, an exact affine map.",
+    "nl_description": "Applied load transmitted through a linkage of three levers with fixed geometry. Each lever scales force by a constant mechanical-advantage ratio, an exact affine map.",
+    "models": [
+      {
+        "id": "M1",
+        "name": "Applied Load",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e1",
+            "name": "F_in",
+            "symbol": "F_in",
+            "unit": "N",
+            "uncertainty": {
+              "min": 92.0,
+              "max": 108.0,
+              "source": "Actuator input force 100N; +/-8N command variation",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 100.0,
+                "G": [
+                  8.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M2",
+        "name": "Lever 1 Output",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e2",
+            "name": "F_1",
+            "symbol": "F_1",
+            "unit": "N",
+            "uncertainty": {
+              "min": 220.0,
+              "max": 280.0,
+              "source": "Lever 1 mechanical advantage a/b=2.5 (fixed geometry); native +/-30N",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 250.0,
+                "G": [
+                  30.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M3",
+        "name": "Lever 2 Output",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e3",
+            "name": "F_2",
+            "symbol": "F_2",
+            "unit": "N",
+            "uncertainty": {
+              "min": 170.0,
+              "max": 230.0,
+              "source": "Lever 2 ratio 0.8 (fixed geometry); native +/-30N",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 200.0,
+                "G": [
+                  30.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M4",
+        "name": "Bolt Reaction",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e4",
+            "name": "F_bolt",
+            "symbol": "F_bolt",
+            "unit": "N",
+            "uncertainty": {
+              "min": 260.0,
+              "max": 340.0,
+              "source": "Reaction lever ratio 1.5 (fixed geometry); native +/-40N",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 300.0,
+                "G": [
+                  40.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M5",
+        "name": "Structural Requirements",
+        "type": "RequirementModel",
+        "elements": [
+          {
+            "id": "f5",
+            "name": "Max Bolt Load",
+            "symbol": "F_max",
+            "unit": "N",
+            "fixed_value": 350.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement"
+            }
+          }
+        ]
+      }
+    ],
+    "consistency_relations": [
+      {
+        "id": "CR1",
+        "from_element_id": "e1",
+        "to_element_id": "e2",
+        "operator": "parametric",
+        "expression": "F_1 = 2.5 * F_in",
+        "description": "Lever 1 mechanical advantage 2.5.",
+        "upr_type": "affine",
+        "upr_sigma": "sigma(F_in) = 2.5*F_in + 0.0 (exact constant-coefficient linear map)",
+        "upr_description": "",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine UPR - exact constant-coefficient linear map",
+          "witness": 0,
+          "margin": 0,
+          "note": ""
+        },
+        "affine_coeff": 2.5,
+        "affine_offset": 0.0
+      },
+      {
+        "id": "CR2",
+        "from_element_id": "e2",
+        "to_element_id": "e3",
+        "operator": "parametric",
+        "expression": "F_2 = 0.8 * F_1",
+        "description": "Lever 2 ratio 0.8.",
+        "upr_type": "affine",
+        "upr_sigma": "sigma(F_1) = 0.8*F_1 + 0.0 (exact constant-coefficient linear map)",
+        "upr_description": "",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine UPR - exact constant-coefficient linear map",
+          "witness": 0,
+          "margin": 0,
+          "note": ""
+        },
+        "affine_coeff": 0.8,
+        "affine_offset": 0.0
+      },
+      {
+        "id": "CR3",
+        "from_element_id": "e3",
+        "to_element_id": "e4",
+        "operator": "parametric",
+        "expression": "F_bolt = 1.5 * F_2",
+        "description": "Reaction lever ratio 1.5.",
+        "upr_type": "affine",
+        "upr_sigma": "sigma(F_2) = 1.5*F_2 + 0.0 (exact constant-coefficient linear map)",
+        "upr_description": "",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine UPR - exact constant-coefficient linear map",
+          "witness": 0,
+          "margin": 0,
+          "note": ""
+        },
+        "affine_coeff": 1.5,
+        "affine_offset": 0.0
+      },
+      {
+        "id": "CR4",
+        "from_element_id": "e4",
+        "to_element_id": "f5",
+        "operator": "<=",
+        "expression": "F_bolt <= F_max",
+        "description": "",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: F_bolt <= F_max",
+        "upr_description": "",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "parametric_propagation",
+          "witness": 0,
+          "margin": 0,
+          "note": "threshold=350"
+        },
+        "affine_coeff": null,
+        "affine_offset": null
+      }
+    ],
+    "provenance": {
+      "created_by": "SEAMS evaluation scenario generator",
+      "date": "2026-07-09",
+      "references": [
+        "Statically-determinate lever/linkage force transmission; fixed-geometry mechanical advantage."
+      ],
+      "purpose": "Realistic MMS scenario with non-identity propagation and domain-grounded parameters."
+    }
+  }
+]

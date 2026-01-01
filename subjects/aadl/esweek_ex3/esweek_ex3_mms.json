@@ -1,0 +1,4919 @@
+[
+ {
+  "scenario_id": "aadl_esweek_ex3_integration_functional",
+  "name": "esweek2016-tutorial/solutions/exercice3: integration.functional",
+  "variant": "A",
+  "description": "Extracted by tools/aadl/extract.py from osate/examples@8db5647 under the OSATE flow latency semantics of osate2@d1aa7f7 (AS-MF-DL-EQ). Mapping: subjects/aadl/MAPPING.md.",
+  "nl_description": "End-to-end latency of each flow = sum of OSATE latency contributors; requirements from the flows' Latency properties (valhi(hi), mag_arr((hi-lo)/2)); functional flow budgets as rules on the realised flow-spec latency.",
+  "models": [
+   {
+    "id": "integration",
+    "name": "Integration/deployment view (bindings, end-to-end flows, requirements)",
+    "type": "AADL integration view",
+    "elements": [
+     {
+      "id": "e_Lp_sensor0_f0",
+      "name": "processing latency of sensor0 (f0): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_sensor0_f0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 500.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ esweek2016-tutorial/solutions/exercice3/integration.aadl:26",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 250.0,
+        "G": [
+         250.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "sensor0",
+       "key": "proc:sensor0:f0",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 26,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         500.0,
+         500.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Ls_filtering_thr_raw_value0",
+      "name": "sampling delay at filtering.thr.raw_value0 (period 500 ms), asynchronous",
+      "symbol": "Ls_filtering_thr_raw_value0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 500.0,
+       "source": "semantics-derived (OSATE SAMPLED): Period @ esweek2016-tutorial/solutions/exercice3/integration.aadl:26",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 250.0,
+        "G": [
+         250.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SAMPLED",
+       "instance": "filtering.thr.raw_value0",
+       "key": "sampling:filtering.thr.raw_value0",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "sampling delay band [0, 500.0] ms of the periodic receiver, scaled about its centre 250.0 ms. k=0: fix the dispatch offset (time-triggered phasing): the receiver reads at a fixed, known phase after the sender. OSATE has no setting that gives this: under its synchronous-system setting the maximum becomes roundUpDiff(cumulative latency, P), in [0, P], only after an earlier sampling point; otherwise it stays P (LatencyReportEntry.getActualLatency). 0<k<1: phase jitter k*P. A shorter receiver period P'=k*P gives [0, k*P] instead (same width, centre moved): CAUSA's revision is the fixed-offset reading, not a period change."
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 26,
+        "property": "Period",
+        "note": "",
+        "value": [
+         500.0,
+         500.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_cooler_f0",
+      "name": "processing latency of cooler (f0): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_cooler_f0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 60000.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ esweek2016-tutorial/solutions/exercice3/integration.aadl:31",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 30000.0,
+        "G": [
+         30000.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "cooler",
+       "key": "proc:cooler:f0",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 31,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         60000.0,
+         60000.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef0",
+      "name": "end-to-end latency of etef0",
+      "symbol": "L_etef0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 91000.0,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 45500.0,
+        "G": [
+         45500.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:etef0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 21,
+        "property": "end to end flow",
+        "note": "sensor0.f0 -> sensor0_to_filter -> filtering.f0 -> filtering_to_ac -> ac.f0 -> ac_to_cooler -> cooler.f0"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef0_max",
+      "name": "required maximum latency of etef0",
+      "symbol": "L_etef0_max",
+      "unit": "ms",
+      "fixed_value": 10000.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:etef0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 32,
+        "property": "Latency (end to end flow)",
+        "note": "5000.0 .. 10000.0 ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_heater_f0",
+      "name": "processing latency of heater (f0): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_heater_f0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 60000.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ esweek2016-tutorial/solutions/exercice3/integration.aadl:30",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 30000.0,
+        "G": [
+         30000.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "heater",
+       "key": "proc:heater:f0",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 30,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         60000.0,
+         60000.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef1",
+      "name": "end-to-end latency of etef1",
+      "symbol": "L_etef1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 91000.0,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 45500.0,
+        "G": [
+         45500.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:etef1",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 22,
+        "property": "end to end flow",
+        "note": "sensor0.f0 -> sensor0_to_filter -> filtering.f0 -> filtering_to_ac -> ac.f1 -> ac_to_heater -> heater.f0"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef1_max",
+      "name": "required maximum latency of etef1",
+      "symbol": "L_etef1_max",
+      "unit": "ms",
+      "fixed_value": 10000.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:etef1",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 33,
+        "property": "Latency (end to end flow)",
+        "note": "5000.0 .. 10000.0 ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_sensor1_f0",
+      "name": "processing latency of sensor1 (f0): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_sensor1_f0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 500.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ esweek2016-tutorial/solutions/exercice3/integration.aadl:27",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 250.0,
+        "G": [
+         250.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "sensor1",
+       "key": "proc:sensor1:f0",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 27,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         500.0,
+         500.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Ls_filtering_thr_raw_value1",
+      "name": "sampling delay at filtering.thr.raw_value1 (period 500 ms), asynchronous",
+      "symbol": "Ls_filtering_thr_raw_value1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 500.0,
+       "source": "semantics-derived (OSATE SAMPLED): Period @ esweek2016-tutorial/solutions/exercice3/integration.aadl:27",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 250.0,
+        "G": [
+         250.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SAMPLED",
+       "instance": "filtering.thr.raw_value1",
+       "key": "sampling:filtering.thr.raw_value1",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "sampling delay band [0, 500.0] ms of the periodic receiver, scaled about its centre 250.0 ms. k=0: fix the dispatch offset (time-triggered phasing): the receiver reads at a fixed, known phase after the sender. OSATE has no setting that gives this: under its synchronous-system setting the maximum becomes roundUpDiff(cumulative latency, P), in [0, P], only after an earlier sampling point; otherwise it stays P (LatencyReportEntry.getActualLatency). 0<k<1: phase jitter k*P. A shorter receiver period P'=k*P gives [0, k*P] instead (same width, centre moved): CAUSA's revision is the fixed-offset reading, not a period change."
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 27,
+        "property": "Period",
+        "note": "",
+        "value": [
+         500.0,
+         500.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef2",
+      "name": "end-to-end latency of etef2",
+      "symbol": "L_etef2",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 91000.0,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 45500.0,
+        "G": [
+         45500.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:etef2",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 23,
+        "property": "end to end flow",
+        "note": "sensor1.f0 -> sensor1_to_filter -> filtering.f1 -> filtering_to_ac -> ac.f0 -> ac_to_cooler -> cooler.f0"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef2_max",
+      "name": "required maximum latency of etef2",
+      "symbol": "L_etef2_max",
+      "unit": "ms",
+      "fixed_value": 10000.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:etef2",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 34,
+        "property": "Latency (end to end flow)",
+        "note": "5000.0 .. 10000.0 ms"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef3",
+      "name": "end-to-end latency of etef3",
+      "symbol": "L_etef3",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 91000.0,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 45500.0,
+        "G": [
+         45500.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:etef3",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 24,
+        "property": "end to end flow",
+        "note": "sensor1.f0 -> sensor1_to_filter -> filtering.f1 -> filtering_to_ac -> ac.f1 -> ac_to_heater -> heater.f0"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef3_max",
+      "name": "required maximum latency of etef3",
+      "symbol": "L_etef3_max",
+      "unit": "ms",
+      "fixed_value": 10000.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:etef3",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 35,
+        "property": "Latency (end to end flow)",
+        "note": "5000.0 .. 10000.0 ms"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "software",
+    "name": "Software view (processes, threads, timing)",
+    "type": "AADL software view",
+    "elements": [
+     {
+      "id": "e_Lp_filtering_thr_f0",
+      "name": "processing latency of filtering.thr (f0): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_filtering_thr_f0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 10000.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ esweek2016-tutorial/solutions/exercise2/software.aadl:18",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 5000.0,
+        "G": [
+         5000.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "filtering.thr",
+       "key": "proc:filtering.thr:f0",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise2/software.aadl",
+        "line": 18,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         10000.0,
+         10000.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Ls_ac_thr_corrected_value",
+      "name": "sampling delay at ac.thr.corrected_value (period 10000 ms), asynchronous",
+      "symbol": "Ls_ac_thr_corrected_value",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 10000.0,
+       "source": "semantics-derived (OSATE SAMPLED): Period @ esweek2016-tutorial/solutions/exercise2/software.aadl:18",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 5000.0,
+        "G": [
+         5000.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SAMPLED",
+       "instance": "ac.thr.corrected_value",
+       "key": "sampling:ac.thr.corrected_value",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "sampling delay band [0, 10000.0] ms of the periodic receiver, scaled about its centre 5000.0 ms. k=0: fix the dispatch offset (time-triggered phasing): the receiver reads at a fixed, known phase after the sender. OSATE has no setting that gives this: under its synchronous-system setting the maximum becomes roundUpDiff(cumulative latency, P), in [0, P], only after an earlier sampling point; otherwise it stays P (LatencyReportEntry.getActualLatency). 0<k<1: phase jitter k*P. A shorter receiver period P'=k*P gives [0, k*P] instead (same width, centre moved): CAUSA's revision is the fixed-offset reading, not a period change."
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise2/software.aadl",
+        "line": 18,
+        "property": "Period",
+        "note": "",
+        "value": [
+         10000.0,
+         10000.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_ac_thr_f0",
+      "name": "processing latency of ac.thr (f0): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_ac_thr_f0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 10000.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ esweek2016-tutorial/solutions/exercise2/software.aadl:47",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 5000.0,
+        "G": [
+         5000.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "ac.thr",
+       "key": "proc:ac.thr:f0",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise2/software.aadl",
+        "line": 47,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         10000.0,
+         10000.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_ac_thr_f1",
+      "name": "processing latency of ac.thr (f1): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_ac_thr_f1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 10000.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ esweek2016-tutorial/solutions/exercise2/software.aadl:47",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 5000.0,
+        "G": [
+         5000.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "ac.thr",
+       "key": "proc:ac.thr:f1",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise2/software.aadl",
+        "line": 47,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         10000.0,
+         10000.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_filtering_thr_f1",
+      "name": "processing latency of filtering.thr (f1): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_filtering_thr_f1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 10000.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ esweek2016-tutorial/solutions/exercise2/software.aadl:18",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 5000.0,
+        "G": [
+         5000.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "filtering.thr",
+       "key": "proc:filtering.thr:f1",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise2/software.aadl",
+        "line": 18,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         10000.0,
+         10000.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "R_etef0_1",
+    "from_element_id": "e_Lp_ac_thr_f0",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_2",
+    "from_element_id": "e_Lp_cooler_f0",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_3",
+    "from_element_id": "e_Lp_filtering_thr_f0",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_4",
+    "from_element_id": "e_Lp_sensor0_f0",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_5",
+    "from_element_id": "e_Ls_ac_thr_corrected_value",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_6",
+    "from_element_id": "e_Ls_filtering_thr_raw_value0",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_etef0",
+    "from_element_id": "e_L_etef0",
+    "to_element_id": "e_L_etef0_max",
+    "operator": "<=",
+    "expression": "L_etef0 <= L_etef0_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_etef0 <= L_etef0_max",
+    "description": "valhi(10000.0 ms) from Latency => 5000.0 .. 10000.0 ms",
+    "provenance": "esweek2016-tutorial/solutions/exercice3/integration.aadl:32"
+   },
+   {
+    "id": "R_etef1_1",
+    "from_element_id": "e_Lp_ac_thr_f1",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_2",
+    "from_element_id": "e_Lp_filtering_thr_f0",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_3",
+    "from_element_id": "e_Lp_heater_f0",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_4",
+    "from_element_id": "e_Lp_sensor0_f0",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_5",
+    "from_element_id": "e_Ls_ac_thr_corrected_value",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_6",
+    "from_element_id": "e_Ls_filtering_thr_raw_value0",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_etef1",
+    "from_element_id": "e_L_etef1",
+    "to_element_id": "e_L_etef1_max",
+    "operator": "<=",
+    "expression": "L_etef1 <= L_etef1_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_etef1 <= L_etef1_max",
+    "description": "valhi(10000.0 ms) from Latency => 5000.0 .. 10000.0 ms",
+    "provenance": "esweek2016-tutorial/solutions/exercice3/integration.aadl:33"
+   },
+   {
+    "id": "R_etef2_1",
+    "from_element_id": "e_Lp_ac_thr_f0",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef2_2",
+    "from_element_id": "e_Lp_cooler_f0",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef2_3",
+    "from_element_id": "e_Lp_filtering_thr_f1",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef2_4",
+    "from_element_id": "e_Lp_sensor1_f0",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef2_5",
+    "from_element_id": "e_Ls_ac_thr_corrected_value",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef2_6",
+    "from_element_id": "e_Ls_filtering_thr_raw_value1",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_etef2",
+    "from_element_id": "e_L_etef2",
+    "to_element_id": "e_L_etef2_max",
+    "operator": "<=",
+    "expression": "L_etef2 <= L_etef2_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_etef2 <= L_etef2_max",
+    "description": "valhi(10000.0 ms) from Latency => 5000.0 .. 10000.0 ms",
+    "provenance": "esweek2016-tutorial/solutions/exercice3/integration.aadl:34"
+   },
+   {
+    "id": "R_etef3_1",
+    "from_element_id": "e_Lp_ac_thr_f1",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_2",
+    "from_element_id": "e_Lp_filtering_thr_f1",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_3",
+    "from_element_id": "e_Lp_heater_f0",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_4",
+    "from_element_id": "e_Lp_sensor1_f0",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_5",
+    "from_element_id": "e_Ls_ac_thr_corrected_value",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_6",
+    "from_element_id": "e_Ls_filtering_thr_raw_value1",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_etef3",
+    "from_element_id": "e_L_etef3",
+    "to_element_id": "e_L_etef3_max",
+    "operator": "<=",
+    "expression": "L_etef3 <= L_etef3_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_etef3 <= L_etef3_max",
+    "description": "valhi(10000.0 ms) from Latency => 5000.0 .. 10000.0 ms",
+    "provenance": "esweek2016-tutorial/solutions/exercice3/integration.aadl:35"
+   }
+  ],
+  "provenance": {
+   "author": "osate/examples (SEI), extracted by tools/aadl",
+   "source": "osate/examples@8db5647c7d9d",
+   "semantics": "osate/osate2@d1aa7f7fbca3",
+   "root": "integration.functional",
+   "scoped_parts": [
+    "L_etef0",
+    "L_etef0_max",
+    "L_etef1",
+    "L_etef1_max",
+    "L_etef2",
+    "L_etef2_max",
+    "L_etef3",
+    "L_etef3_max"
+   ],
+   "variant": "A"
+  }
+ },
+ {
+  "scenario_id": "aadl_esweek_ex3_integration_local",
+  "name": "esweek2016-tutorial/solutions/exercice3: integration.local",
+  "variant": "A",
+  "description": "Extracted by tools/aadl/extract.py from osate/examples@8db5647 under the OSATE flow latency semantics of osate2@d1aa7f7 (AS-MF-DL-EQ). Mapping: subjects/aadl/MAPPING.md.",
+  "nl_description": "End-to-end latency of each flow = sum of OSATE latency contributors; requirements from the flows' Latency properties (valhi(hi), mag_arr((hi-lo)/2)); functional flow budgets as rules on the realised flow-spec latency.",
+  "models": [
+   {
+    "id": "integration",
+    "name": "Integration/deployment view (bindings, end-to-end flows, requirements)",
+    "type": "AADL integration view",
+    "elements": [
+     {
+      "id": "e_Lp_sensor0_f0",
+      "name": "processing latency of sensor0 (f0): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_sensor0_f0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 500.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ esweek2016-tutorial/solutions/exercice3/integration.aadl:26",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 250.0,
+        "G": [
+         250.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "sensor0",
+       "key": "proc:sensor0:f0",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 26,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         500.0,
+         500.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Ls_filtering_thr_raw_value0",
+      "name": "sampling delay at filtering.thr.raw_value0 (period 500 ms), asynchronous",
+      "symbol": "Ls_filtering_thr_raw_value0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 500.0,
+       "source": "semantics-derived (OSATE SAMPLED): Period @ esweek2016-tutorial/solutions/exercice3/integration.aadl:26",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 250.0,
+        "G": [
+         250.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SAMPLED",
+       "instance": "filtering.thr.raw_value0",
+       "key": "sampling:filtering.thr.raw_value0",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "sampling delay band [0, 500.0] ms of the periodic receiver, scaled about its centre 250.0 ms. k=0: fix the dispatch offset (time-triggered phasing): the receiver reads at a fixed, known phase after the sender. OSATE has no setting that gives this: under its synchronous-system setting the maximum becomes roundUpDiff(cumulative latency, P), in [0, P], only after an earlier sampling point; otherwise it stays P (LatencyReportEntry.getActualLatency). 0<k<1: phase jitter k*P. A shorter receiver period P'=k*P gives [0, k*P] instead (same width, centre moved): CAUSA's revision is the fixed-offset reading, not a period change."
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 26,
+        "property": "Period",
+        "note": "",
+        "value": [
+         500.0,
+         500.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_cooler_f0",
+      "name": "processing latency of cooler (f0): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_cooler_f0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 60000.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ esweek2016-tutorial/solutions/exercice3/integration.aadl:31",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 30000.0,
+        "G": [
+         30000.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "cooler",
+       "key": "proc:cooler:f0",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 31,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         60000.0,
+         60000.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef0",
+      "name": "end-to-end latency of etef0",
+      "symbol": "L_etef0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 200.4,
+       "max": 91604.0,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 45902.2,
+        "G": [
+         45701.8
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:etef0",
+       "flags": {
+        "enclosure": true
+       }
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 21,
+        "property": "end to end flow",
+        "note": "sensor0.f0 -> sensor0_to_filter -> filtering.f0 -> filtering_to_ac -> ac.f0 -> ac_to_cooler -> cooler.f0"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef0_max",
+      "name": "required maximum latency of etef0",
+      "symbol": "L_etef0_max",
+      "unit": "ms",
+      "fixed_value": 10000.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:etef0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 32,
+        "property": "Latency (end to end flow)",
+        "note": "5000.0 .. 10000.0 ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb",
+      "name": "queuing on discrete_sensor0 for sensor0.temp->filtering.thr.raw_value0[sensor0_to_filter/filtering.c1] (others: none)",
+      "symbol": "Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb",
+      "unit": "ms",
+      "fixed_value": 0.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "QUEUED",
+       "instance": "sensor0.temp->filtering.thr.raw_value0[sensor0_to_filter/filtering.c1]",
+       "key": "busqueue:discrete_sensor0:sensor0.temp->filtering.thr.raw_value0[sensor0_to_filter/filtering.c1]",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "waiting for the other connections bound to the same asynchronous bus; k=0: no contention (a dedicated bus or a time-triggered bus schedule), intermediate k: fewer or shorter competing transmissions"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 48,
+        "property": "Actual_Connection_Binding",
+        "note": ""
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_heater_f0",
+      "name": "processing latency of heater (f0): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_heater_f0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 60000.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ esweek2016-tutorial/solutions/exercice3/integration.aadl:30",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 30000.0,
+        "G": [
+         30000.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "heater",
+       "key": "proc:heater:f0",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 30,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         60000.0,
+         60000.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef1",
+      "name": "end-to-end latency of etef1",
+      "symbol": "L_etef1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 200.4,
+       "max": 91604.0,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 45902.2,
+        "G": [
+         45701.8
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:etef1",
+       "flags": {
+        "enclosure": true
+       }
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 22,
+        "property": "end to end flow",
+        "note": "sensor0.f0 -> sensor0_to_filter -> filtering.f0 -> filtering_to_ac -> ac.f1 -> ac_to_heater -> heater.f0"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef1_max",
+      "name": "required maximum latency of etef1",
+      "symbol": "L_etef1_max",
+      "unit": "ms",
+      "fixed_value": 10000.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:etef1",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 33,
+        "property": "Latency (end to end flow)",
+        "note": "5000.0 .. 10000.0 ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_sensor1_f0",
+      "name": "processing latency of sensor1 (f0): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_sensor1_f0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 500.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ esweek2016-tutorial/solutions/exercice3/integration.aadl:27",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 250.0,
+        "G": [
+         250.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "sensor1",
+       "key": "proc:sensor1:f0",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 27,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         500.0,
+         500.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Ls_filtering_thr_raw_value1",
+      "name": "sampling delay at filtering.thr.raw_value1 (period 500 ms), asynchronous",
+      "symbol": "Ls_filtering_thr_raw_value1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 500.0,
+       "source": "semantics-derived (OSATE SAMPLED): Period @ esweek2016-tutorial/solutions/exercice3/integration.aadl:27",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 250.0,
+        "G": [
+         250.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SAMPLED",
+       "instance": "filtering.thr.raw_value1",
+       "key": "sampling:filtering.thr.raw_value1",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "sampling delay band [0, 500.0] ms of the periodic receiver, scaled about its centre 250.0 ms. k=0: fix the dispatch offset (time-triggered phasing): the receiver reads at a fixed, known phase after the sender. OSATE has no setting that gives this: under its synchronous-system setting the maximum becomes roundUpDiff(cumulative latency, P), in [0, P], only after an earlier sampling point; otherwise it stays P (LatencyReportEntry.getActualLatency). 0<k<1: phase jitter k*P. A shorter receiver period P'=k*P gives [0, k*P] instead (same width, centre moved): CAUSA's revision is the fixed-offset reading, not a period change."
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 27,
+        "property": "Period",
+        "note": "",
+        "value": [
+         500.0,
+         500.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75",
+      "name": "queuing on discrete_cooler for ac.thr.activate_cooler->cooler.operate[ac.c1/ac_to_cooler] (others: none)",
+      "symbol": "Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75",
+      "unit": "ms",
+      "fixed_value": 0.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "QUEUED",
+       "instance": "ac.thr.activate_cooler->cooler.operate[ac.c1/ac_to_cooler]",
+       "key": "busqueue:discrete_cooler:ac.thr.activate_cooler->cooler.operate[ac.c1/ac_to_cooler]",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "waiting for the other connections bound to the same asynchronous bus; k=0: no contention (a dedicated bus or a time-triggered bus schedule), intermediate k: fewer or shorter competing transmissions"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 51,
+        "property": "Actual_Connection_Binding",
+        "note": ""
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef2",
+      "name": "end-to-end latency of etef2",
+      "symbol": "L_etef2",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 200.4,
+       "max": 91604.0,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 45902.2,
+        "G": [
+         45701.8
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:etef2",
+       "flags": {
+        "enclosure": true
+       }
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 23,
+        "property": "end to end flow",
+        "note": "sensor1.f0 -> sensor1_to_filter -> filtering.f1 -> filtering_to_ac -> ac.f0 -> ac_to_cooler -> cooler.f0"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef2_max",
+      "name": "required maximum latency of etef2",
+      "symbol": "L_etef2_max",
+      "unit": "ms",
+      "fixed_value": 10000.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:etef2",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 34,
+        "property": "Latency (end to end flow)",
+        "note": "5000.0 .. 10000.0 ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b",
+      "name": "queuing on discrete_sensor1 for sensor1.temp->filtering.thr.raw_value1[sensor1_to_filter/filtering.c2] (others: none)",
+      "symbol": "Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b",
+      "unit": "ms",
+      "fixed_value": 0.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "QUEUED",
+       "instance": "sensor1.temp->filtering.thr.raw_value1[sensor1_to_filter/filtering.c2]",
+       "key": "busqueue:discrete_sensor1:sensor1.temp->filtering.thr.raw_value1[sensor1_to_filter/filtering.c2]",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "waiting for the other connections bound to the same asynchronous bus; k=0: no contention (a dedicated bus or a time-triggered bus schedule), intermediate k: fewer or shorter competing transmissions"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 49,
+        "property": "Actual_Connection_Binding",
+        "note": ""
+       }
+      ]
+     },
+     {
+      "id": "e_Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45",
+      "name": "queuing on discrete_heater for ac.thr.activate_heater->heater.operate[ac.c2/ac_to_heater] (others: none)",
+      "symbol": "Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45",
+      "unit": "ms",
+      "fixed_value": 0.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "QUEUED",
+       "instance": "ac.thr.activate_heater->heater.operate[ac.c2/ac_to_heater]",
+       "key": "busqueue:discrete_heater:ac.thr.activate_heater->heater.operate[ac.c2/ac_to_heater]",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "waiting for the other connections bound to the same asynchronous bus; k=0: no contention (a dedicated bus or a time-triggered bus schedule), intermediate k: fewer or shorter competing transmissions"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 50,
+        "property": "Actual_Connection_Binding",
+        "note": ""
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef3",
+      "name": "end-to-end latency of etef3",
+      "symbol": "L_etef3",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 200.4,
+       "max": 91604.0,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 45902.2,
+        "G": [
+         45701.8
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:etef3",
+       "flags": {
+        "enclosure": true
+       }
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 24,
+        "property": "end to end flow",
+        "note": "sensor1.f0 -> sensor1_to_filter -> filtering.f1 -> filtering_to_ac -> ac.f1 -> ac_to_heater -> heater.f0"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef3_max",
+      "name": "required maximum latency of etef3",
+      "symbol": "L_etef3_max",
+      "unit": "ms",
+      "fixed_value": 10000.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:etef3",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 35,
+        "property": "Latency (end to end flow)",
+        "note": "5000.0 .. 10000.0 ms"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Execution-platform view (processors, buses, devices, protocols)",
+    "type": "AADL platform view",
+    "elements": [
+     {
+      "id": "e_TTf_discrete_sensor0",
+      "name": "transmission time, fixed part, of discrete_sensor0",
+      "symbol": "TTf_discrete_sensor0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 100.0,
+       "max": 300.0,
+       "source": "authored range: Transmission_Time.Fixed @ esweek2016-tutorial/solutions/exercise1/platform.aadl:12",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 200.0,
+        "G": [
+         100.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "TRANSMISSION_TIME",
+       "instance": "discrete_sensor0",
+       "key": "ttfixed:discrete_sensor0",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Transmission_Time.Fixed"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise1/platform.aadl",
+        "line": 12,
+        "property": "Transmission_Time.Fixed",
+        "note": "",
+        "value": [
+         100.0,
+         300.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_TTb_discrete_sensor0",
+      "name": "transmission time per byte of discrete_sensor0 (ms/Byte)",
+      "symbol": "TTb_discrete_sensor0",
+      "unit": "ms/Byte",
+      "uncertainty": {
+       "min": 0.1,
+       "max": 1.0,
+       "source": "authored range: Transmission_Time.PerByte @ esweek2016-tutorial/solutions/exercise1/platform.aadl:12; Data_Size @ esweek2016-tutorial/solutions/exercise1/datamodel.aadl:9",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.55,
+        "G": [
+         0.45
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "TRANSMISSION_TIME",
+       "instance": "discrete_sensor0",
+       "key": "ttperbyte:discrete_sensor0",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Data_Size, Transmission_Time.PerByte"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise1/platform.aadl",
+        "line": 12,
+        "property": "Transmission_Time.PerByte",
+        "note": "",
+        "value": [
+         0.1,
+         1.0
+        ],
+        "unit": "ms/Byte"
+       },
+       {
+        "file": "esweek2016-tutorial/solutions/exercise1/datamodel.aadl",
+        "line": 9,
+        "property": "Data_Size",
+        "note": "",
+        "value": [
+         4.0,
+         4.0
+        ],
+        "unit": "Bytes"
+       }
+      ]
+     },
+     {
+      "id": "e_TTf_discrete_cooler",
+      "name": "transmission time, fixed part, of discrete_cooler",
+      "symbol": "TTf_discrete_cooler",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 100.0,
+       "max": 300.0,
+       "source": "authored range: Transmission_Time.Fixed @ esweek2016-tutorial/solutions/exercise1/platform.aadl:12",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 200.0,
+        "G": [
+         100.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "TRANSMISSION_TIME",
+       "instance": "discrete_cooler",
+       "key": "ttfixed:discrete_cooler",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Transmission_Time.Fixed"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise1/platform.aadl",
+        "line": 12,
+        "property": "Transmission_Time.Fixed",
+        "note": "",
+        "value": [
+         100.0,
+         300.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_TTf_discrete_heater",
+      "name": "transmission time, fixed part, of discrete_heater",
+      "symbol": "TTf_discrete_heater",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 100.0,
+       "max": 300.0,
+       "source": "authored range: Transmission_Time.Fixed @ esweek2016-tutorial/solutions/exercise1/platform.aadl:12",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 200.0,
+        "G": [
+         100.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "TRANSMISSION_TIME",
+       "instance": "discrete_heater",
+       "key": "ttfixed:discrete_heater",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Transmission_Time.Fixed"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise1/platform.aadl",
+        "line": 12,
+        "property": "Transmission_Time.Fixed",
+        "note": "",
+        "value": [
+         100.0,
+         300.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_TTf_discrete_sensor1",
+      "name": "transmission time, fixed part, of discrete_sensor1",
+      "symbol": "TTf_discrete_sensor1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 100.0,
+       "max": 300.0,
+       "source": "authored range: Transmission_Time.Fixed @ esweek2016-tutorial/solutions/exercise1/platform.aadl:12",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 200.0,
+        "G": [
+         100.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "TRANSMISSION_TIME",
+       "instance": "discrete_sensor1",
+       "key": "ttfixed:discrete_sensor1",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Transmission_Time.Fixed"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise1/platform.aadl",
+        "line": 12,
+        "property": "Transmission_Time.Fixed",
+        "note": "",
+        "value": [
+         100.0,
+         300.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_TTb_discrete_sensor1",
+      "name": "transmission time per byte of discrete_sensor1 (ms/Byte)",
+      "symbol": "TTb_discrete_sensor1",
+      "unit": "ms/Byte",
+      "uncertainty": {
+       "min": 0.1,
+       "max": 1.0,
+       "source": "authored range: Transmission_Time.PerByte @ esweek2016-tutorial/solutions/exercise1/platform.aadl:12; Data_Size @ esweek2016-tutorial/solutions/exercise1/datamodel.aadl:9",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.55,
+        "G": [
+         0.45
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "TRANSMISSION_TIME",
+       "instance": "discrete_sensor1",
+       "key": "ttperbyte:discrete_sensor1",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Data_Size, Transmission_Time.PerByte"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise1/platform.aadl",
+        "line": 12,
+        "property": "Transmission_Time.PerByte",
+        "note": "",
+        "value": [
+         0.1,
+         1.0
+        ],
+        "unit": "ms/Byte"
+       },
+       {
+        "file": "esweek2016-tutorial/solutions/exercise1/datamodel.aadl",
+        "line": 9,
+        "property": "Data_Size",
+        "note": "",
+        "value": [
+         4.0,
+         4.0
+        ],
+        "unit": "Bytes"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "software",
+    "name": "Software view (processes, threads, timing)",
+    "type": "AADL software view",
+    "elements": [
+     {
+      "id": "e_Lp_filtering_thr_f0",
+      "name": "processing latency of filtering.thr (f0): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_filtering_thr_f0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 10000.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ esweek2016-tutorial/solutions/exercise2/software.aadl:18",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 5000.0,
+        "G": [
+         5000.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "filtering.thr",
+       "key": "proc:filtering.thr:f0",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise2/software.aadl",
+        "line": 18,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         10000.0,
+         10000.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Ls_ac_thr_corrected_value",
+      "name": "sampling delay at ac.thr.corrected_value, synchronous round-up (enclosure [0, P])",
+      "symbol": "Ls_ac_thr_corrected_value",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 10000.0,
+       "source": "semantics-derived (OSATE SAMPLED_SYNC_ROUNDUP): Period @ esweek2016-tutorial/solutions/exercise2/software.aadl:18",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 5000.0,
+        "G": [
+         5000.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SAMPLED_SYNC_ROUNDUP",
+       "instance": "ac.thr.corrected_value",
+       "key": "sampling:ac.thr.corrected_value",
+       "flags": {
+        "semantics_derived": true,
+        "enclosure": true
+       },
+       "revision_meaning": "enclosure [0, 10000.0] of OSATE's synchronous round-up; k=0: receiver dispatch aligned with the end of the preceding processing (offset scheduling on the shared processor)"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise2/software.aadl",
+        "line": 18,
+        "property": "Period",
+        "note": "",
+        "value": [
+         10000.0,
+         10000.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_ac_thr_f0",
+      "name": "processing latency of ac.thr (f0): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_ac_thr_f0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 10000.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ esweek2016-tutorial/solutions/exercise2/software.aadl:47",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 5000.0,
+        "G": [
+         5000.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "ac.thr",
+       "key": "proc:ac.thr:f0",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise2/software.aadl",
+        "line": 47,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         10000.0,
+         10000.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_ac_thr_f1",
+      "name": "processing latency of ac.thr (f1): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_ac_thr_f1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 10000.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ esweek2016-tutorial/solutions/exercise2/software.aadl:47",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 5000.0,
+        "G": [
+         5000.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "ac.thr",
+       "key": "proc:ac.thr:f1",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise2/software.aadl",
+        "line": 47,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         10000.0,
+         10000.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_filtering_thr_f1",
+      "name": "processing latency of filtering.thr (f1): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_filtering_thr_f1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 10000.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ esweek2016-tutorial/solutions/exercise2/software.aadl:18",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 5000.0,
+        "G": [
+         5000.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "filtering.thr",
+       "key": "proc:filtering.thr:f1",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise2/software.aadl",
+        "line": 18,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         10000.0,
+         10000.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "R_etef0_1",
+    "from_element_id": "e_Lp_ac_thr_f0",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor0 + 4.0*TTb_discrete_sensor0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_2",
+    "from_element_id": "e_Lp_cooler_f0",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor0 + 4.0*TTb_discrete_sensor0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_3",
+    "from_element_id": "e_Lp_filtering_thr_f0",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor0 + 4.0*TTb_discrete_sensor0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_4",
+    "from_element_id": "e_Lp_sensor0_f0",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor0 + 4.0*TTb_discrete_sensor0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_5",
+    "from_element_id": "e_Ls_ac_thr_corrected_value",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor0 + 4.0*TTb_discrete_sensor0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_6",
+    "from_element_id": "e_Ls_filtering_thr_raw_value0",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor0 + 4.0*TTb_discrete_sensor0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_7",
+    "from_element_id": "e_TTf_discrete_cooler",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor0 + 4.0*TTb_discrete_sensor0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_8",
+    "from_element_id": "e_TTf_discrete_sensor0",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor0 + 4.0*TTb_discrete_sensor0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_9",
+    "from_element_id": "e_TTb_discrete_sensor0",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor0 + 4.0*TTb_discrete_sensor0",
+    "upr_type": "parametric",
+    "affine_coeff": 4.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_etef0",
+    "from_element_id": "e_L_etef0",
+    "to_element_id": "e_L_etef0_max",
+    "operator": "<=",
+    "expression": "L_etef0 <= L_etef0_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_etef0 <= L_etef0_max",
+    "description": "valhi(10000.0 ms) from Latency => 5000.0 .. 10000.0 ms",
+    "provenance": "esweek2016-tutorial/solutions/exercice3/integration.aadl:32"
+   },
+   {
+    "id": "R_etef1_1",
+    "from_element_id": "e_Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor0 + 4.0*TTb_discrete_sensor0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_2",
+    "from_element_id": "e_Lp_ac_thr_f1",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor0 + 4.0*TTb_discrete_sensor0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_3",
+    "from_element_id": "e_Lp_filtering_thr_f0",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor0 + 4.0*TTb_discrete_sensor0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_4",
+    "from_element_id": "e_Lp_heater_f0",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor0 + 4.0*TTb_discrete_sensor0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_5",
+    "from_element_id": "e_Lp_sensor0_f0",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor0 + 4.0*TTb_discrete_sensor0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_6",
+    "from_element_id": "e_Ls_ac_thr_corrected_value",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor0 + 4.0*TTb_discrete_sensor0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_7",
+    "from_element_id": "e_Ls_filtering_thr_raw_value0",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor0 + 4.0*TTb_discrete_sensor0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_8",
+    "from_element_id": "e_TTf_discrete_heater",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor0 + 4.0*TTb_discrete_sensor0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_9",
+    "from_element_id": "e_TTf_discrete_sensor0",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor0 + 4.0*TTb_discrete_sensor0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_10",
+    "from_element_id": "e_TTb_discrete_sensor0",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor0 + 4.0*TTb_discrete_sensor0",
+    "upr_type": "parametric",
+    "affine_coeff": 4.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_etef1",
+    "from_element_id": "e_L_etef1",
+    "to_element_id": "e_L_etef1_max",
+    "operator": "<=",
+    "expression": "L_etef1 <= L_etef1_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_etef1 <= L_etef1_max",
+    "description": "valhi(10000.0 ms) from Latency => 5000.0 .. 10000.0 ms",
+    "provenance": "esweek2016-tutorial/solutions/exercice3/integration.aadl:33"
+   },
+   {
+    "id": "R_etef2_1",
+    "from_element_id": "e_Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75 + 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor1 + 4.0*TTb_discrete_sensor1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef2_2",
+    "from_element_id": "e_Lp_ac_thr_f0",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75 + 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor1 + 4.0*TTb_discrete_sensor1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef2_3",
+    "from_element_id": "e_Lp_cooler_f0",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75 + 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor1 + 4.0*TTb_discrete_sensor1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef2_4",
+    "from_element_id": "e_Lp_filtering_thr_f1",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75 + 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor1 + 4.0*TTb_discrete_sensor1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef2_5",
+    "from_element_id": "e_Lp_sensor1_f0",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75 + 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor1 + 4.0*TTb_discrete_sensor1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef2_6",
+    "from_element_id": "e_Ls_ac_thr_corrected_value",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75 + 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor1 + 4.0*TTb_discrete_sensor1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef2_7",
+    "from_element_id": "e_Ls_filtering_thr_raw_value1",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75 + 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor1 + 4.0*TTb_discrete_sensor1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef2_8",
+    "from_element_id": "e_TTf_discrete_cooler",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75 + 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor1 + 4.0*TTb_discrete_sensor1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef2_9",
+    "from_element_id": "e_TTf_discrete_sensor1",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75 + 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor1 + 4.0*TTb_discrete_sensor1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef2_10",
+    "from_element_id": "e_TTb_discrete_sensor1",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75 + 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor1 + 4.0*TTb_discrete_sensor1",
+    "upr_type": "parametric",
+    "affine_coeff": 4.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_etef2",
+    "from_element_id": "e_L_etef2",
+    "to_element_id": "e_L_etef2_max",
+    "operator": "<=",
+    "expression": "L_etef2 <= L_etef2_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_etef2 <= L_etef2_max",
+    "description": "valhi(10000.0 ms) from Latency => 5000.0 .. 10000.0 ms",
+    "provenance": "esweek2016-tutorial/solutions/exercice3/integration.aadl:34"
+   },
+   {
+    "id": "R_etef3_1",
+    "from_element_id": "e_Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45 + 1.0*Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor1 + 4.0*TTb_discrete_sensor1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_2",
+    "from_element_id": "e_Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45 + 1.0*Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor1 + 4.0*TTb_discrete_sensor1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_3",
+    "from_element_id": "e_Lp_ac_thr_f1",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45 + 1.0*Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor1 + 4.0*TTb_discrete_sensor1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_4",
+    "from_element_id": "e_Lp_filtering_thr_f1",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45 + 1.0*Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor1 + 4.0*TTb_discrete_sensor1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_5",
+    "from_element_id": "e_Lp_heater_f0",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45 + 1.0*Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor1 + 4.0*TTb_discrete_sensor1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_6",
+    "from_element_id": "e_Lp_sensor1_f0",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45 + 1.0*Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor1 + 4.0*TTb_discrete_sensor1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_7",
+    "from_element_id": "e_Ls_ac_thr_corrected_value",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45 + 1.0*Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor1 + 4.0*TTb_discrete_sensor1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_8",
+    "from_element_id": "e_Ls_filtering_thr_raw_value1",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45 + 1.0*Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor1 + 4.0*TTb_discrete_sensor1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_9",
+    "from_element_id": "e_TTf_discrete_heater",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45 + 1.0*Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor1 + 4.0*TTb_discrete_sensor1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_10",
+    "from_element_id": "e_TTf_discrete_sensor1",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45 + 1.0*Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor1 + 4.0*TTb_discrete_sensor1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_11",
+    "from_element_id": "e_TTb_discrete_sensor1",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45 + 1.0*Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor1 + 4.0*TTb_discrete_sensor1",
+    "upr_type": "parametric",
+    "affine_coeff": 4.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_etef3",
+    "from_element_id": "e_L_etef3",
+    "to_element_id": "e_L_etef3_max",
+    "operator": "<=",
+    "expression": "L_etef3 <= L_etef3_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_etef3 <= L_etef3_max",
+    "description": "valhi(10000.0 ms) from Latency => 5000.0 .. 10000.0 ms",
+    "provenance": "esweek2016-tutorial/solutions/exercice3/integration.aadl:35"
+   }
+  ],
+  "provenance": {
+   "author": "osate/examples (SEI), extracted by tools/aadl",
+   "source": "osate/examples@8db5647c7d9d",
+   "semantics": "osate/osate2@d1aa7f7fbca3",
+   "root": "integration.local",
+   "scoped_parts": [
+    "L_etef0",
+    "L_etef0_max",
+    "L_etef1",
+    "L_etef1_max",
+    "L_etef2",
+    "L_etef2_max",
+    "L_etef3",
+    "L_etef3_max"
+   ],
+   "variant": "A"
+  }
+ },
+ {
+  "scenario_id": "aadl_esweek_ex3_integration_distributed",
+  "name": "esweek2016-tutorial/solutions/exercice3: integration.distributed",
+  "variant": "A",
+  "description": "Extracted by tools/aadl/extract.py from osate/examples@8db5647 under the OSATE flow latency semantics of osate2@d1aa7f7 (AS-MF-DL-EQ). Mapping: subjects/aadl/MAPPING.md.",
+  "nl_description": "End-to-end latency of each flow = sum of OSATE latency contributors; requirements from the flows' Latency properties (valhi(hi), mag_arr((hi-lo)/2)); functional flow budgets as rules on the realised flow-spec latency.",
+  "models": [
+   {
+    "id": "integration",
+    "name": "Integration/deployment view (bindings, end-to-end flows, requirements)",
+    "type": "AADL integration view",
+    "elements": [
+     {
+      "id": "e_Lp_sensor0_f0",
+      "name": "processing latency of sensor0 (f0): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_sensor0_f0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 500.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ esweek2016-tutorial/solutions/exercice3/integration.aadl:26",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 250.0,
+        "G": [
+         250.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "sensor0",
+       "key": "proc:sensor0:f0",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 26,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         500.0,
+         500.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Ls_filtering_thr_raw_value0",
+      "name": "sampling delay at filtering.thr.raw_value0 (period 500 ms), asynchronous",
+      "symbol": "Ls_filtering_thr_raw_value0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 500.0,
+       "source": "semantics-derived (OSATE SAMPLED): Period @ esweek2016-tutorial/solutions/exercice3/integration.aadl:26",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 250.0,
+        "G": [
+         250.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SAMPLED",
+       "instance": "filtering.thr.raw_value0",
+       "key": "sampling:filtering.thr.raw_value0",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "sampling delay band [0, 500.0] ms of the periodic receiver, scaled about its centre 250.0 ms. k=0: fix the dispatch offset (time-triggered phasing): the receiver reads at a fixed, known phase after the sender. OSATE has no setting that gives this: under its synchronous-system setting the maximum becomes roundUpDiff(cumulative latency, P), in [0, P], only after an earlier sampling point; otherwise it stays P (LatencyReportEntry.getActualLatency). 0<k<1: phase jitter k*P. A shorter receiver period P'=k*P gives [0, k*P] instead (same width, centre moved): CAUSA's revision is the fixed-offset reading, not a period change."
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 26,
+        "property": "Period",
+        "note": "",
+        "value": [
+         500.0,
+         500.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_cooler_f0",
+      "name": "processing latency of cooler (f0): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_cooler_f0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 60000.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ esweek2016-tutorial/solutions/exercice3/integration.aadl:31",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 30000.0,
+        "G": [
+         30000.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "cooler",
+       "key": "proc:cooler:f0",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 31,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         60000.0,
+         60000.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef0",
+      "name": "end-to-end latency of etef0",
+      "symbol": "L_etef0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 201.404,
+       "max": 91606.04,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 45903.722,
+        "G": [
+         45702.318
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:etef0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 21,
+        "property": "end to end flow",
+        "note": "sensor0.f0 -> sensor0_to_filter -> filtering.f0 -> filtering_to_ac -> ac.f0 -> ac_to_cooler -> cooler.f0"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef0_max",
+      "name": "required maximum latency of etef0",
+      "symbol": "L_etef0_max",
+      "unit": "ms",
+      "fixed_value": 10000.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:etef0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 32,
+        "property": "Latency (end to end flow)",
+        "note": "5000.0 .. 10000.0 ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb",
+      "name": "queuing on discrete_sensor0 for sensor0.temp->filtering.thr.raw_value0[sensor0_to_filter/filtering.c1] (others: none)",
+      "symbol": "Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb",
+      "unit": "ms",
+      "fixed_value": 0.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "QUEUED",
+       "instance": "sensor0.temp->filtering.thr.raw_value0[sensor0_to_filter/filtering.c1]",
+       "key": "busqueue:discrete_sensor0:sensor0.temp->filtering.thr.raw_value0[sensor0_to_filter/filtering.c1]",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "waiting for the other connections bound to the same asynchronous bus; k=0: no contention (a dedicated bus or a time-triggered bus schedule), intermediate k: fewer or shorter competing transmissions"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 70,
+        "property": "Actual_Connection_Binding",
+        "note": ""
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_heater_f0",
+      "name": "processing latency of heater (f0): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_heater_f0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 60000.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ esweek2016-tutorial/solutions/exercice3/integration.aadl:30",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 30000.0,
+        "G": [
+         30000.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "heater",
+       "key": "proc:heater:f0",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 30,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         60000.0,
+         60000.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef1",
+      "name": "end-to-end latency of etef1",
+      "symbol": "L_etef1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 201.404,
+       "max": 91606.04,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 45903.722,
+        "G": [
+         45702.318
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:etef1",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 22,
+        "property": "end to end flow",
+        "note": "sensor0.f0 -> sensor0_to_filter -> filtering.f0 -> filtering_to_ac -> ac.f1 -> ac_to_heater -> heater.f0"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef1_max",
+      "name": "required maximum latency of etef1",
+      "symbol": "L_etef1_max",
+      "unit": "ms",
+      "fixed_value": 10000.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:etef1",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 33,
+        "property": "Latency (end to end flow)",
+        "note": "5000.0 .. 10000.0 ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_sensor1_f0",
+      "name": "processing latency of sensor1 (f0): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_sensor1_f0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 500.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ esweek2016-tutorial/solutions/exercice3/integration.aadl:27",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 250.0,
+        "G": [
+         250.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "sensor1",
+       "key": "proc:sensor1:f0",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 27,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         500.0,
+         500.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Ls_filtering_thr_raw_value1",
+      "name": "sampling delay at filtering.thr.raw_value1 (period 500 ms), asynchronous",
+      "symbol": "Ls_filtering_thr_raw_value1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 500.0,
+       "source": "semantics-derived (OSATE SAMPLED): Period @ esweek2016-tutorial/solutions/exercice3/integration.aadl:27",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 250.0,
+        "G": [
+         250.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SAMPLED",
+       "instance": "filtering.thr.raw_value1",
+       "key": "sampling:filtering.thr.raw_value1",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "sampling delay band [0, 500.0] ms of the periodic receiver, scaled about its centre 250.0 ms. k=0: fix the dispatch offset (time-triggered phasing): the receiver reads at a fixed, known phase after the sender. OSATE has no setting that gives this: under its synchronous-system setting the maximum becomes roundUpDiff(cumulative latency, P), in [0, P], only after an earlier sampling point; otherwise it stays P (LatencyReportEntry.getActualLatency). 0<k<1: phase jitter k*P. A shorter receiver period P'=k*P gives [0, k*P] instead (same width, centre moved): CAUSA's revision is the fixed-offset reading, not a period change."
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 27,
+        "property": "Period",
+        "note": "",
+        "value": [
+         500.0,
+         500.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75",
+      "name": "queuing on discrete_cooler for ac.thr.activate_cooler->cooler.operate[ac.c1/ac_to_cooler] (others: none)",
+      "symbol": "Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75",
+      "unit": "ms",
+      "fixed_value": 0.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "QUEUED",
+       "instance": "ac.thr.activate_cooler->cooler.operate[ac.c1/ac_to_cooler]",
+       "key": "busqueue:discrete_cooler:ac.thr.activate_cooler->cooler.operate[ac.c1/ac_to_cooler]",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "waiting for the other connections bound to the same asynchronous bus; k=0: no contention (a dedicated bus or a time-triggered bus schedule), intermediate k: fewer or shorter competing transmissions"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 73,
+        "property": "Actual_Connection_Binding",
+        "note": ""
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef2",
+      "name": "end-to-end latency of etef2",
+      "symbol": "L_etef2",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 201.404,
+       "max": 91606.04,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 45903.722,
+        "G": [
+         45702.318
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:etef2",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 23,
+        "property": "end to end flow",
+        "note": "sensor1.f0 -> sensor1_to_filter -> filtering.f1 -> filtering_to_ac -> ac.f0 -> ac_to_cooler -> cooler.f0"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef2_max",
+      "name": "required maximum latency of etef2",
+      "symbol": "L_etef2_max",
+      "unit": "ms",
+      "fixed_value": 10000.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:etef2",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 34,
+        "property": "Latency (end to end flow)",
+        "note": "5000.0 .. 10000.0 ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b",
+      "name": "queuing on discrete_sensor1 for sensor1.temp->filtering.thr.raw_value1[sensor1_to_filter/filtering.c2] (others: none)",
+      "symbol": "Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b",
+      "unit": "ms",
+      "fixed_value": 0.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "QUEUED",
+       "instance": "sensor1.temp->filtering.thr.raw_value1[sensor1_to_filter/filtering.c2]",
+       "key": "busqueue:discrete_sensor1:sensor1.temp->filtering.thr.raw_value1[sensor1_to_filter/filtering.c2]",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "waiting for the other connections bound to the same asynchronous bus; k=0: no contention (a dedicated bus or a time-triggered bus schedule), intermediate k: fewer or shorter competing transmissions"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 71,
+        "property": "Actual_Connection_Binding",
+        "note": ""
+       }
+      ]
+     },
+     {
+      "id": "e_Lbq_eth0_filtering_thr_corrected_value_ac_thr_co_97396d",
+      "name": "queuing on eth0 for filtering.thr.corrected_value->ac.thr.corrected_value[filtering.c0/filtering_to_ac/ac.c0] (others: none)",
+      "symbol": "Lbq_eth0_filtering_thr_corrected_value_ac_thr_co_97396d",
+      "unit": "ms",
+      "fixed_value": 0.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "QUEUED",
+       "instance": "filtering.thr.corrected_value->ac.thr.corrected_value[filtering.c0/filtering_to_ac/ac.c0]",
+       "key": "busqueue:eth0:filtering.thr.corrected_value->ac.thr.corrected_value[filtering.c0/filtering_to_ac/ac.c0]",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "waiting for the other connections bound to the same asynchronous bus; k=0: no contention (a dedicated bus or a time-triggered bus schedule), intermediate k: fewer or shorter competing transmissions"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 69,
+        "property": "Actual_Connection_Binding",
+        "note": ""
+       }
+      ]
+     },
+     {
+      "id": "e_Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45",
+      "name": "queuing on discrete_heater for ac.thr.activate_heater->heater.operate[ac.c2/ac_to_heater] (others: none)",
+      "symbol": "Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45",
+      "unit": "ms",
+      "fixed_value": 0.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "QUEUED",
+       "instance": "ac.thr.activate_heater->heater.operate[ac.c2/ac_to_heater]",
+       "key": "busqueue:discrete_heater:ac.thr.activate_heater->heater.operate[ac.c2/ac_to_heater]",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "waiting for the other connections bound to the same asynchronous bus; k=0: no contention (a dedicated bus or a time-triggered bus schedule), intermediate k: fewer or shorter competing transmissions"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 72,
+        "property": "Actual_Connection_Binding",
+        "note": ""
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef3",
+      "name": "end-to-end latency of etef3",
+      "symbol": "L_etef3",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 201.404,
+       "max": 91606.04,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 45903.722,
+        "G": [
+         45702.318
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:etef3",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 24,
+        "property": "end to end flow",
+        "note": "sensor1.f0 -> sensor1_to_filter -> filtering.f1 -> filtering_to_ac -> ac.f1 -> ac_to_heater -> heater.f0"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef3_max",
+      "name": "required maximum latency of etef3",
+      "symbol": "L_etef3_max",
+      "unit": "ms",
+      "fixed_value": 10000.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:etef3",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercice3/integration.aadl",
+        "line": 35,
+        "property": "Latency (end to end flow)",
+        "note": "5000.0 .. 10000.0 ms"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Execution-platform view (processors, buses, devices, protocols)",
+    "type": "AADL platform view",
+    "elements": [
+     {
+      "id": "e_TTf_discrete_sensor0",
+      "name": "transmission time, fixed part, of discrete_sensor0",
+      "symbol": "TTf_discrete_sensor0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 100.0,
+       "max": 300.0,
+       "source": "authored range: Transmission_Time.Fixed @ esweek2016-tutorial/solutions/exercise1/platform.aadl:12",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 200.0,
+        "G": [
+         100.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "TRANSMISSION_TIME",
+       "instance": "discrete_sensor0",
+       "key": "ttfixed:discrete_sensor0",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Transmission_Time.Fixed"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise1/platform.aadl",
+        "line": 12,
+        "property": "Transmission_Time.Fixed",
+        "note": "",
+        "value": [
+         100.0,
+         300.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_TTb_discrete_sensor0",
+      "name": "transmission time per byte of discrete_sensor0 (ms/Byte)",
+      "symbol": "TTb_discrete_sensor0",
+      "unit": "ms/Byte",
+      "uncertainty": {
+       "min": 0.1,
+       "max": 1.0,
+       "source": "authored range: Transmission_Time.PerByte @ esweek2016-tutorial/solutions/exercise1/platform.aadl:12; Data_Size @ esweek2016-tutorial/solutions/exercise1/datamodel.aadl:9",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.55,
+        "G": [
+         0.45
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "TRANSMISSION_TIME",
+       "instance": "discrete_sensor0",
+       "key": "ttperbyte:discrete_sensor0",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Data_Size, Transmission_Time.PerByte"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise1/platform.aadl",
+        "line": 12,
+        "property": "Transmission_Time.PerByte",
+        "note": "",
+        "value": [
+         0.1,
+         1.0
+        ],
+        "unit": "ms/Byte"
+       },
+       {
+        "file": "esweek2016-tutorial/solutions/exercise1/datamodel.aadl",
+        "line": 9,
+        "property": "Data_Size",
+        "note": "",
+        "value": [
+         4.0,
+         4.0
+        ],
+        "unit": "Bytes"
+       }
+      ]
+     },
+     {
+      "id": "e_TTf_eth0",
+      "name": "transmission time, fixed part, of eth0",
+      "symbol": "TTf_eth0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 1.0,
+       "max": 2.0,
+       "source": "authored range: Transmission_Time.Fixed @ esweek2016-tutorial/solutions/exercise1/platform.aadl:6",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1.5,
+        "G": [
+         0.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "TRANSMISSION_TIME",
+       "instance": "eth0",
+       "key": "ttfixed:eth0",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Transmission_Time.Fixed"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise1/platform.aadl",
+        "line": 6,
+        "property": "Transmission_Time.Fixed",
+        "note": "",
+        "value": [
+         1.0,
+         2.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_TTb_eth0",
+      "name": "transmission time per byte of eth0 (ms/Byte)",
+      "symbol": "TTb_eth0",
+      "unit": "ms/Byte",
+      "uncertainty": {
+       "min": 0.001,
+       "max": 0.01,
+       "source": "authored range: Transmission_Time.PerByte @ esweek2016-tutorial/solutions/exercise1/platform.aadl:6; Data_Size @ esweek2016-tutorial/solutions/exercise1/datamodel.aadl:9",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0055,
+        "G": [
+         0.0045
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "TRANSMISSION_TIME",
+       "instance": "eth0",
+       "key": "ttperbyte:eth0",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Data_Size, Transmission_Time.PerByte"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise1/platform.aadl",
+        "line": 6,
+        "property": "Transmission_Time.PerByte",
+        "note": "",
+        "value": [
+         0.001,
+         0.01
+        ],
+        "unit": "ms/Byte"
+       },
+       {
+        "file": "esweek2016-tutorial/solutions/exercise1/datamodel.aadl",
+        "line": 9,
+        "property": "Data_Size",
+        "note": "",
+        "value": [
+         4.0,
+         4.0
+        ],
+        "unit": "Bytes"
+       }
+      ]
+     },
+     {
+      "id": "e_TTf_discrete_cooler",
+      "name": "transmission time, fixed part, of discrete_cooler",
+      "symbol": "TTf_discrete_cooler",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 100.0,
+       "max": 300.0,
+       "source": "authored range: Transmission_Time.Fixed @ esweek2016-tutorial/solutions/exercise1/platform.aadl:12",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 200.0,
+        "G": [
+         100.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "TRANSMISSION_TIME",
+       "instance": "discrete_cooler",
+       "key": "ttfixed:discrete_cooler",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Transmission_Time.Fixed"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise1/platform.aadl",
+        "line": 12,
+        "property": "Transmission_Time.Fixed",
+        "note": "",
+        "value": [
+         100.0,
+         300.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_TTf_discrete_heater",
+      "name": "transmission time, fixed part, of discrete_heater",
+      "symbol": "TTf_discrete_heater",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 100.0,
+       "max": 300.0,
+       "source": "authored range: Transmission_Time.Fixed @ esweek2016-tutorial/solutions/exercise1/platform.aadl:12",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 200.0,
+        "G": [
+         100.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "TRANSMISSION_TIME",
+       "instance": "discrete_heater",
+       "key": "ttfixed:discrete_heater",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Transmission_Time.Fixed"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise1/platform.aadl",
+        "line": 12,
+        "property": "Transmission_Time.Fixed",
+        "note": "",
+        "value": [
+         100.0,
+         300.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_TTf_discrete_sensor1",
+      "name": "transmission time, fixed part, of discrete_sensor1",
+      "symbol": "TTf_discrete_sensor1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 100.0,
+       "max": 300.0,
+       "source": "authored range: Transmission_Time.Fixed @ esweek2016-tutorial/solutions/exercise1/platform.aadl:12",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 200.0,
+        "G": [
+         100.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "TRANSMISSION_TIME",
+       "instance": "discrete_sensor1",
+       "key": "ttfixed:discrete_sensor1",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Transmission_Time.Fixed"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise1/platform.aadl",
+        "line": 12,
+        "property": "Transmission_Time.Fixed",
+        "note": "",
+        "value": [
+         100.0,
+         300.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_TTb_discrete_sensor1",
+      "name": "transmission time per byte of discrete_sensor1 (ms/Byte)",
+      "symbol": "TTb_discrete_sensor1",
+      "unit": "ms/Byte",
+      "uncertainty": {
+       "min": 0.1,
+       "max": 1.0,
+       "source": "authored range: Transmission_Time.PerByte @ esweek2016-tutorial/solutions/exercise1/platform.aadl:12; Data_Size @ esweek2016-tutorial/solutions/exercise1/datamodel.aadl:9",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.55,
+        "G": [
+         0.45
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "TRANSMISSION_TIME",
+       "instance": "discrete_sensor1",
+       "key": "ttperbyte:discrete_sensor1",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Data_Size, Transmission_Time.PerByte"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise1/platform.aadl",
+        "line": 12,
+        "property": "Transmission_Time.PerByte",
+        "note": "",
+        "value": [
+         0.1,
+         1.0
+        ],
+        "unit": "ms/Byte"
+       },
+       {
+        "file": "esweek2016-tutorial/solutions/exercise1/datamodel.aadl",
+        "line": 9,
+        "property": "Data_Size",
+        "note": "",
+        "value": [
+         4.0,
+         4.0
+        ],
+        "unit": "Bytes"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "software",
+    "name": "Software view (processes, threads, timing)",
+    "type": "AADL software view",
+    "elements": [
+     {
+      "id": "e_Lp_filtering_thr_f0",
+      "name": "processing latency of filtering.thr (f0): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_filtering_thr_f0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 10000.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ esweek2016-tutorial/solutions/exercise2/software.aadl:18",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 5000.0,
+        "G": [
+         5000.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "filtering.thr",
+       "key": "proc:filtering.thr:f0",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise2/software.aadl",
+        "line": 18,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         10000.0,
+         10000.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Ls_ac_thr_corrected_value",
+      "name": "sampling delay at ac.thr.corrected_value (period 10000 ms), asynchronous",
+      "symbol": "Ls_ac_thr_corrected_value",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 10000.0,
+       "source": "semantics-derived (OSATE SAMPLED): Period @ esweek2016-tutorial/solutions/exercise2/software.aadl:18",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 5000.0,
+        "G": [
+         5000.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SAMPLED",
+       "instance": "ac.thr.corrected_value",
+       "key": "sampling:ac.thr.corrected_value",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "sampling delay band [0, 10000.0] ms of the periodic receiver, scaled about its centre 5000.0 ms. k=0: fix the dispatch offset (time-triggered phasing): the receiver reads at a fixed, known phase after the sender. OSATE has no setting that gives this: under its synchronous-system setting the maximum becomes roundUpDiff(cumulative latency, P), in [0, P], only after an earlier sampling point; otherwise it stays P (LatencyReportEntry.getActualLatency). 0<k<1: phase jitter k*P. A shorter receiver period P'=k*P gives [0, k*P] instead (same width, centre moved): CAUSA's revision is the fixed-offset reading, not a period change."
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise2/software.aadl",
+        "line": 18,
+        "property": "Period",
+        "note": "",
+        "value": [
+         10000.0,
+         10000.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_ac_thr_f0",
+      "name": "processing latency of ac.thr (f0): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_ac_thr_f0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 10000.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ esweek2016-tutorial/solutions/exercise2/software.aadl:47",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 5000.0,
+        "G": [
+         5000.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "ac.thr",
+       "key": "proc:ac.thr:f0",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise2/software.aadl",
+        "line": 47,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         10000.0,
+         10000.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_ac_thr_f1",
+      "name": "processing latency of ac.thr (f1): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_ac_thr_f1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 10000.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ esweek2016-tutorial/solutions/exercise2/software.aadl:47",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 5000.0,
+        "G": [
+         5000.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "ac.thr",
+       "key": "proc:ac.thr:f1",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise2/software.aadl",
+        "line": 47,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         10000.0,
+         10000.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_filtering_thr_f1",
+      "name": "processing latency of filtering.thr (f1): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_filtering_thr_f1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 10000.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ esweek2016-tutorial/solutions/exercise2/software.aadl:18",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 5000.0,
+        "G": [
+         5000.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "filtering.thr",
+       "key": "proc:filtering.thr:f1",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "esweek2016-tutorial/solutions/exercise2/software.aadl",
+        "line": 18,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         10000.0,
+         10000.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "R_etef0_1",
+    "from_element_id": "e_Lp_ac_thr_f0",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor0 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor0 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_2",
+    "from_element_id": "e_Lp_cooler_f0",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor0 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor0 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_3",
+    "from_element_id": "e_Lp_filtering_thr_f0",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor0 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor0 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_4",
+    "from_element_id": "e_Lp_sensor0_f0",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor0 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor0 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_5",
+    "from_element_id": "e_Ls_ac_thr_corrected_value",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor0 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor0 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_6",
+    "from_element_id": "e_Ls_filtering_thr_raw_value0",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor0 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor0 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_7",
+    "from_element_id": "e_TTf_discrete_cooler",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor0 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor0 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_8",
+    "from_element_id": "e_TTf_discrete_sensor0",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor0 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor0 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_9",
+    "from_element_id": "e_TTf_eth0",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor0 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor0 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_10",
+    "from_element_id": "e_TTb_discrete_sensor0",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor0 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor0 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 4.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_11",
+    "from_element_id": "e_TTb_eth0",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor0 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor0 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 4.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_etef0",
+    "from_element_id": "e_L_etef0",
+    "to_element_id": "e_L_etef0_max",
+    "operator": "<=",
+    "expression": "L_etef0 <= L_etef0_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_etef0 <= L_etef0_max",
+    "description": "valhi(10000.0 ms) from Latency => 5000.0 .. 10000.0 ms",
+    "provenance": "esweek2016-tutorial/solutions/exercice3/integration.aadl:32"
+   },
+   {
+    "id": "R_etef1_1",
+    "from_element_id": "e_Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor0 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor0 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_2",
+    "from_element_id": "e_Lp_ac_thr_f1",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor0 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor0 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_3",
+    "from_element_id": "e_Lp_filtering_thr_f0",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor0 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor0 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_4",
+    "from_element_id": "e_Lp_heater_f0",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor0 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor0 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_5",
+    "from_element_id": "e_Lp_sensor0_f0",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor0 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor0 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_6",
+    "from_element_id": "e_Ls_ac_thr_corrected_value",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor0 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor0 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_7",
+    "from_element_id": "e_Ls_filtering_thr_raw_value0",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor0 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor0 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_8",
+    "from_element_id": "e_TTf_discrete_heater",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor0 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor0 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_9",
+    "from_element_id": "e_TTf_discrete_sensor0",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor0 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor0 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_10",
+    "from_element_id": "e_TTf_eth0",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor0 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor0 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_11",
+    "from_element_id": "e_TTb_discrete_sensor0",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor0 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor0 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 4.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_12",
+    "from_element_id": "e_TTb_eth0",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lbq_discrete_sensor0_sensor0_temp_filtering_thr__dc7bdb + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f0 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor0_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value0 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor0 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor0 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 4.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_etef1",
+    "from_element_id": "e_L_etef1",
+    "to_element_id": "e_L_etef1_max",
+    "operator": "<=",
+    "expression": "L_etef1 <= L_etef1_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_etef1 <= L_etef1_max",
+    "description": "valhi(10000.0 ms) from Latency => 5000.0 .. 10000.0 ms",
+    "provenance": "esweek2016-tutorial/solutions/exercice3/integration.aadl:33"
+   },
+   {
+    "id": "R_etef2_1",
+    "from_element_id": "e_Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75 + 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor1 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor1 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef2_2",
+    "from_element_id": "e_Lp_ac_thr_f0",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75 + 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor1 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor1 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef2_3",
+    "from_element_id": "e_Lp_cooler_f0",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75 + 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor1 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor1 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef2_4",
+    "from_element_id": "e_Lp_filtering_thr_f1",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75 + 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor1 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor1 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef2_5",
+    "from_element_id": "e_Lp_sensor1_f0",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75 + 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor1 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor1 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef2_6",
+    "from_element_id": "e_Ls_ac_thr_corrected_value",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75 + 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor1 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor1 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef2_7",
+    "from_element_id": "e_Ls_filtering_thr_raw_value1",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75 + 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor1 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor1 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef2_8",
+    "from_element_id": "e_TTf_discrete_cooler",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75 + 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor1 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor1 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef2_9",
+    "from_element_id": "e_TTf_discrete_sensor1",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75 + 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor1 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor1 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef2_10",
+    "from_element_id": "e_TTf_eth0",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75 + 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor1 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor1 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef2_11",
+    "from_element_id": "e_TTb_discrete_sensor1",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75 + 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor1 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor1 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 4.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef2_12",
+    "from_element_id": "e_TTb_eth0",
+    "to_element_id": "e_L_etef2",
+    "operator": "affine",
+    "expression": "L_etef2 = 1.0*Lbq_discrete_cooler_ac_thr_activate_cooler_coole_c62b75 + 1.0*Lp_ac_thr_f0 + 1.0*Lp_cooler_f0 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_cooler + 1.0*TTf_discrete_sensor1 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor1 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 4.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_etef2",
+    "from_element_id": "e_L_etef2",
+    "to_element_id": "e_L_etef2_max",
+    "operator": "<=",
+    "expression": "L_etef2 <= L_etef2_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_etef2 <= L_etef2_max",
+    "description": "valhi(10000.0 ms) from Latency => 5000.0 .. 10000.0 ms",
+    "provenance": "esweek2016-tutorial/solutions/exercice3/integration.aadl:34"
+   },
+   {
+    "id": "R_etef3_1",
+    "from_element_id": "e_Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45 + 1.0*Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b + 1.0*Lbq_eth0_filtering_thr_corrected_value_ac_thr_co_97396d + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor1 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor1 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_2",
+    "from_element_id": "e_Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45 + 1.0*Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b + 1.0*Lbq_eth0_filtering_thr_corrected_value_ac_thr_co_97396d + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor1 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor1 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_3",
+    "from_element_id": "e_Lbq_eth0_filtering_thr_corrected_value_ac_thr_co_97396d",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45 + 1.0*Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b + 1.0*Lbq_eth0_filtering_thr_corrected_value_ac_thr_co_97396d + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor1 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor1 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_4",
+    "from_element_id": "e_Lp_ac_thr_f1",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45 + 1.0*Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b + 1.0*Lbq_eth0_filtering_thr_corrected_value_ac_thr_co_97396d + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor1 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor1 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_5",
+    "from_element_id": "e_Lp_filtering_thr_f1",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45 + 1.0*Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b + 1.0*Lbq_eth0_filtering_thr_corrected_value_ac_thr_co_97396d + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor1 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor1 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_6",
+    "from_element_id": "e_Lp_heater_f0",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45 + 1.0*Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b + 1.0*Lbq_eth0_filtering_thr_corrected_value_ac_thr_co_97396d + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor1 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor1 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_7",
+    "from_element_id": "e_Lp_sensor1_f0",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45 + 1.0*Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b + 1.0*Lbq_eth0_filtering_thr_corrected_value_ac_thr_co_97396d + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor1 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor1 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_8",
+    "from_element_id": "e_Ls_ac_thr_corrected_value",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45 + 1.0*Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b + 1.0*Lbq_eth0_filtering_thr_corrected_value_ac_thr_co_97396d + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor1 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor1 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_9",
+    "from_element_id": "e_Ls_filtering_thr_raw_value1",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45 + 1.0*Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b + 1.0*Lbq_eth0_filtering_thr_corrected_value_ac_thr_co_97396d + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor1 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor1 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_10",
+    "from_element_id": "e_TTf_discrete_heater",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45 + 1.0*Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b + 1.0*Lbq_eth0_filtering_thr_corrected_value_ac_thr_co_97396d + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor1 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor1 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_11",
+    "from_element_id": "e_TTf_discrete_sensor1",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45 + 1.0*Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b + 1.0*Lbq_eth0_filtering_thr_corrected_value_ac_thr_co_97396d + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor1 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor1 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_12",
+    "from_element_id": "e_TTf_eth0",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45 + 1.0*Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b + 1.0*Lbq_eth0_filtering_thr_corrected_value_ac_thr_co_97396d + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor1 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor1 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_13",
+    "from_element_id": "e_TTb_discrete_sensor1",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45 + 1.0*Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b + 1.0*Lbq_eth0_filtering_thr_corrected_value_ac_thr_co_97396d + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor1 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor1 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 4.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef3_14",
+    "from_element_id": "e_TTb_eth0",
+    "to_element_id": "e_L_etef3",
+    "operator": "affine",
+    "expression": "L_etef3 = 1.0*Lbq_discrete_heater_ac_thr_activate_heater_heate_9f4f45 + 1.0*Lbq_discrete_sensor1_sensor1_temp_filtering_thr__a94e1b + 1.0*Lbq_eth0_filtering_thr_corrected_value_ac_thr_co_97396d + 1.0*Lp_ac_thr_f1 + 1.0*Lp_filtering_thr_f1 + 1.0*Lp_heater_f0 + 1.0*Lp_sensor1_f0 + 1.0*Ls_ac_thr_corrected_value + 1.0*Ls_filtering_thr_raw_value1 + 1.0*TTf_discrete_heater + 1.0*TTf_discrete_sensor1 + 1.0*TTf_eth0 + 4.0*TTb_discrete_sensor1 + 4.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 4.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef3: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_etef3",
+    "from_element_id": "e_L_etef3",
+    "to_element_id": "e_L_etef3_max",
+    "operator": "<=",
+    "expression": "L_etef3 <= L_etef3_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_etef3 <= L_etef3_max",
+    "description": "valhi(10000.0 ms) from Latency => 5000.0 .. 10000.0 ms",
+    "provenance": "esweek2016-tutorial/solutions/exercice3/integration.aadl:35"
+   }
+  ],
+  "provenance": {
+   "author": "osate/examples (SEI), extracted by tools/aadl",
+   "source": "osate/examples@8db5647c7d9d",
+   "semantics": "osate/osate2@d1aa7f7fbca3",
+   "root": "integration.distributed",
+   "scoped_parts": [
+    "L_etef0",
+    "L_etef0_max",
+    "L_etef1",
+    "L_etef1_max",
+    "L_etef2",
+    "L_etef2_max",
+    "L_etef3",
+    "L_etef3_max"
+   ],
+   "variant": "A"
+  }
+ }
+]

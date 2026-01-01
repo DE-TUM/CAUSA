@@ -1,0 +1,1464 @@
+[
+ {
+  "id": "v21/wind_turbine/R-WIND-1",
+  "file": "data/CPS-MMS-dataset/wind_turbine_fatigue_mms.json",
+  "sid": "wind_mms_01_full_turbine_system",
+  "element": "P_elec",
+  "kind": "mag",
+  "eps": 2000,
+  "rule_element": "P_elec_min",
+  "nondeg_part_not_addressed": false,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "v21/wind_turbine/R-WIND-1",
+  "file": "data/CPS-MMS-dataset/wind_turbine_fatigue_mms.json",
+  "sid": "wind_mms_01_full_turbine_system",
+  "element": "P_elec",
+  "kind": "mag",
+  "eps": 2000,
+  "rule_element": "P_elec_min",
+  "nondeg_part_not_addressed": false,
+  "seed": "greedy",
+  "start_k": {
+   "Cp_op": 0.23345658419293613,
+   "eta_dt": 1.0,
+   "rho_air": 1.0,
+   "v_hub": 0.0
+  }
+ },
+ {
+  "id": "cocome/RT",
+  "file": "data/CoCoME-data/cocome_mms.json",
+  "sid": "cocome_qos_01_trading_system_sale",
+  "element": "RT",
+  "kind": "limit_hi",
+  "limit": 13.2,
+  "tape": "results/a9/stage1/1_tape.json",
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "cocome/RT",
+  "file": "data/CoCoME-data/cocome_mms.json",
+  "sid": "cocome_qos_01_trading_system_sale",
+  "element": "RT",
+  "kind": "limit_hi",
+  "limit": 13.2,
+  "tape": "results/a9/stage1/1_tape.json",
+  "seed": "greedy",
+  "start_k": {
+   "D_db": 0.11520961240148608,
+   "D_logic": 0.0,
+   "D_sess": 1.0,
+   "lambda": 1.0
+  }
+ },
+ {
+  "id": "R-MSL-DCPM_CurrentControlled-Ta-eps1",
+  "file": "subjects/msl/scenarios/DCPM_CurrentControlled_mms.json",
+  "sid": "msl_Modelica.Electrical.Machines.Examples.DCMachines.DCPM_CurrentControlled",
+  "element": "Ta",
+  "kind": "mag",
+  "eps": 0.0003,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-DCPM_CurrentControlled-Ta-eps1",
+  "file": "subjects/msl/scenarios/DCPM_CurrentControlled_mms.json",
+  "sid": "msl_Modelica.Electrical.Machines.Examples.DCMachines.DCPM_CurrentControlled",
+  "element": "Ta",
+  "kind": "mag",
+  "eps": 0.0003,
+  "seed": "greedy",
+  "start_k": {
+   "dcpmData__La": 0.09999999998944986,
+   "dcpmData__Ra": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-DCPM_CurrentControlled-Ta-eps2",
+  "file": "subjects/msl/scenarios/DCPM_CurrentControlled_mms.json",
+  "sid": "msl_Modelica.Electrical.Machines.Examples.DCMachines.DCPM_CurrentControlled",
+  "element": "Ta",
+  "kind": "mag",
+  "eps": 0.0006,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-DCPM_CurrentControlled-Ta-eps2",
+  "file": "subjects/msl/scenarios/DCPM_CurrentControlled_mms.json",
+  "sid": "msl_Modelica.Electrical.Machines.Examples.DCMachines.DCPM_CurrentControlled",
+  "element": "Ta",
+  "kind": "mag",
+  "eps": 0.0006,
+  "seed": "greedy",
+  "start_k": {
+   "dcpmData__La": 0.19999999998890416,
+   "dcpmData__Ra": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-DCPM_CurrentControlled-Ta-eps5",
+  "file": "subjects/msl/scenarios/DCPM_CurrentControlled_mms.json",
+  "sid": "msl_Modelica.Electrical.Machines.Examples.DCMachines.DCPM_CurrentControlled",
+  "element": "Ta",
+  "kind": "mag",
+  "eps": 0.0015,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-DCPM_CurrentControlled-Ta-eps5",
+  "file": "subjects/msl/scenarios/DCPM_CurrentControlled_mms.json",
+  "sid": "msl_Modelica.Electrical.Machines.Examples.DCMachines.DCPM_CurrentControlled",
+  "element": "Ta",
+  "kind": "mag",
+  "eps": 0.0015,
+  "seed": "greedy",
+  "start_k": {
+   "dcpmData__La": 0.49999999998908606,
+   "dcpmData__Ra": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-DCPM_CurrentControlled-Ta-eps10",
+  "file": "subjects/msl/scenarios/DCPM_CurrentControlled_mms.json",
+  "sid": "msl_Modelica.Electrical.Machines.Examples.DCMachines.DCPM_CurrentControlled",
+  "element": "Ta",
+  "kind": "mag",
+  "eps": 0.003,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-DCPM_CurrentControlled-Ta-eps10",
+  "file": "subjects/msl/scenarios/DCPM_CurrentControlled_mms.json",
+  "sid": "msl_Modelica.Electrical.Machines.Examples.DCMachines.DCPM_CurrentControlled",
+  "element": "Ta",
+  "kind": "mag",
+  "eps": 0.003,
+  "seed": "greedy",
+  "start_k": {
+   "dcpmData__La": 0.9999999999881766,
+   "dcpmData__Ra": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-DCPM_CurrentControlled-k-eps1",
+  "file": "subjects/msl/scenarios/DCPM_CurrentControlled_mms.json",
+  "sid": "msl_Modelica.Electrical.Machines.Examples.DCMachines.DCPM_CurrentControlled",
+  "element": "k",
+  "kind": "mag",
+  "eps": 0.0075,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-DCPM_CurrentControlled-k-eps1",
+  "file": "subjects/msl/scenarios/DCPM_CurrentControlled_mms.json",
+  "sid": "msl_Modelica.Electrical.Machines.Examples.DCMachines.DCPM_CurrentControlled",
+  "element": "k",
+  "kind": "mag",
+  "eps": 0.0075,
+  "seed": "greedy",
+  "start_k": {
+   "Ts": 0.0,
+   "dcpmData__La": 0.0,
+   "dcpmData__Ra": 0.7602361267663582
+  }
+ },
+ {
+  "id": "R-MSL-DCPM_CurrentControlled-k-eps2",
+  "file": "subjects/msl/scenarios/DCPM_CurrentControlled_mms.json",
+  "sid": "msl_Modelica.Electrical.Machines.Examples.DCMachines.DCPM_CurrentControlled",
+  "element": "k",
+  "kind": "mag",
+  "eps": 0.015,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-DCPM_CurrentControlled-k-eps2",
+  "file": "subjects/msl/scenarios/DCPM_CurrentControlled_mms.json",
+  "sid": "msl_Modelica.Electrical.Machines.Examples.DCMachines.DCPM_CurrentControlled",
+  "element": "k",
+  "kind": "mag",
+  "eps": 0.015,
+  "seed": "greedy",
+  "start_k": {
+   "Ts": 0.0,
+   "dcpmData__La": 0.014525554821375408,
+   "dcpmData__Ra": 1.0
+  }
+ },
+ {
+  "id": "R-MSL-DCPM_CurrentControlled-k-eps5",
+  "file": "subjects/msl/scenarios/DCPM_CurrentControlled_mms.json",
+  "sid": "msl_Modelica.Electrical.Machines.Examples.DCMachines.DCPM_CurrentControlled",
+  "element": "k",
+  "kind": "mag",
+  "eps": 0.037500000000000006,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-DCPM_CurrentControlled-k-eps5",
+  "file": "subjects/msl/scenarios/DCPM_CurrentControlled_mms.json",
+  "sid": "msl_Modelica.Electrical.Machines.Examples.DCMachines.DCPM_CurrentControlled",
+  "element": "k",
+  "kind": "mag",
+  "eps": 0.037500000000000006,
+  "seed": "greedy",
+  "start_k": {
+   "Ts": 0.0,
+   "dcpmData__La": 0.26078437994056003,
+   "dcpmData__Ra": 1.0
+  }
+ },
+ {
+  "id": "R-MSL-DCPM_CurrentControlled-k-eps10",
+  "file": "subjects/msl/scenarios/DCPM_CurrentControlled_mms.json",
+  "sid": "msl_Modelica.Electrical.Machines.Examples.DCMachines.DCPM_CurrentControlled",
+  "element": "k",
+  "kind": "mag",
+  "eps": 0.07500000000000001,
+  "tape": "results/a9/stage1/5_tape.json",
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-DCPM_CurrentControlled-k-eps10",
+  "file": "subjects/msl/scenarios/DCPM_CurrentControlled_mms.json",
+  "sid": "msl_Modelica.Electrical.Machines.Examples.DCMachines.DCPM_CurrentControlled",
+  "element": "k",
+  "kind": "mag",
+  "eps": 0.07500000000000001,
+  "tape": "results/a9/stage1/5_tape.json",
+  "seed": "greedy",
+  "start_k": {
+   "Ts": 0.0,
+   "dcpmData__La": 0.6712157551382916,
+   "dcpmData__Ra": 1.0
+  }
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-IRMS-eps1",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "IRMS",
+  "kind": "mag",
+  "eps": 1,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-IRMS-eps1",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "IRMS",
+  "kind": "mag",
+  "eps": 1,
+  "seed": "greedy",
+  "start_k": {
+   "R": 0.19749209757264907,
+   "VRMS": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-IRMS-eps2",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "IRMS",
+  "kind": "mag",
+  "eps": 2,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-IRMS-eps2",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "IRMS",
+  "kind": "mag",
+  "eps": 2,
+  "seed": "greedy",
+  "start_k": {
+   "R": 0.3899340741781998,
+   "VRMS": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-IRMS-eps5",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "IRMS",
+  "kind": "mag",
+  "eps": 5,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-IRMS-eps5",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "IRMS",
+  "kind": "mag",
+  "eps": 5,
+  "seed": "greedy",
+  "start_k": {
+   "R": 0.9363908393142992,
+   "VRMS": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-IRMS-eps10",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "IRMS",
+  "kind": "mag",
+  "eps": 10,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-IRMS-eps10",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "IRMS",
+  "kind": "mag",
+  "eps": 10,
+  "seed": "greedy",
+  "start_k": {
+   "R": 1.0,
+   "VRMS": 0.439922695801215
+  }
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-P-eps1",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "P",
+  "kind": "mag",
+  "eps": 212.13203435596424,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-P-eps1",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "P",
+  "kind": "mag",
+  "eps": 212.13203435596424,
+  "seed": "greedy",
+  "start_k": {
+   "R": 0.7216042418431243,
+   "VRMS": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-P-eps2",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "P",
+  "kind": "mag",
+  "eps": 424.2640687119285,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-P-eps2",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "P",
+  "kind": "mag",
+  "eps": 424.2640687119285,
+  "seed": "greedy",
+  "start_k": {
+   "R": 1.0,
+   "VRMS": 3.910994200850837e-05
+  }
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-P-eps5",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "P",
+  "kind": "mag",
+  "eps": 1060.6601717798212,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-P-eps5",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "P",
+  "kind": "mag",
+  "eps": 1060.6601717798212,
+  "seed": "greedy",
+  "start_k": {
+   "R": 1.0,
+   "VRMS": 0.1255880694661755
+  }
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-P-eps10",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "P",
+  "kind": "mag",
+  "eps": 2121.3203435596424,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-P-eps10",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "P",
+  "kind": "mag",
+  "eps": 2121.3203435596424,
+  "seed": "greedy",
+  "start_k": {
+   "R": 1.0,
+   "VRMS": 0.3330617598085155
+  }
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-Q-eps1",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "Q",
+  "kind": "mag",
+  "eps": 212.1320343559643,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-Q-eps1",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "Q",
+  "kind": "mag",
+  "eps": 212.1320343559643,
+  "seed": "greedy",
+  "start_k": {
+   "R": 0.09925026671953674,
+   "VRMS": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-Q-eps2",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "Q",
+  "kind": "mag",
+  "eps": 424.2640687119286,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-Q-eps2",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "Q",
+  "kind": "mag",
+  "eps": 424.2640687119286,
+  "seed": "greedy",
+  "start_k": {
+   "R": 0.19700179571736953,
+   "VRMS": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-Q-eps5",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "Q",
+  "kind": "mag",
+  "eps": 1060.6601717798214,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-Q-eps5",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "Q",
+  "kind": "mag",
+  "eps": 1060.6601717798214,
+  "seed": "greedy",
+  "start_k": {
+   "R": 0.48126471614614275,
+   "VRMS": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-Q-eps10",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "Q",
+  "kind": "mag",
+  "eps": 2121.320343559643,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-Q-eps10",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "Q",
+  "kind": "mag",
+  "eps": 2121.320343559643,
+  "seed": "greedy",
+  "start_k": {
+   "R": 0.9250040419346988,
+   "VRMS": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-S-eps1",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "S",
+  "kind": "mag",
+  "eps": 300,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-S-eps1",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "S",
+  "kind": "mag",
+  "eps": 300,
+  "seed": "greedy",
+  "start_k": {
+   "R": 0.19195903034869843,
+   "VRMS": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-S-eps2",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "S",
+  "kind": "mag",
+  "eps": 600,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-S-eps2",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "S",
+  "kind": "mag",
+  "eps": 600,
+  "seed": "greedy",
+  "start_k": {
+   "R": 0.3694421204891114,
+   "VRMS": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-S-eps5",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "S",
+  "kind": "mag",
+  "eps": 1500,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-S-eps5",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "S",
+  "kind": "mag",
+  "eps": 1500,
+  "seed": "greedy",
+  "start_k": {
+   "R": 0.8329601036029999,
+   "VRMS": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-S-eps10",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "S",
+  "kind": "mag",
+  "eps": 3000,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-Polyphase_TestSensors-S-eps10",
+  "file": "subjects/msl/scenarios/Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.Polyphase.Examples.TestSensors",
+  "element": "S",
+  "kind": "mag",
+  "eps": 3000,
+  "seed": "greedy",
+  "start_k": {
+   "R": 1.0,
+   "VRMS": 0.16434793382723
+  }
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-IRMS-eps1",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "IRMS",
+  "kind": "mag",
+  "eps": 1,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-IRMS-eps1",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "IRMS",
+  "kind": "mag",
+  "eps": 1,
+  "seed": "greedy",
+  "start_k": {
+   "R": 0.19749209757264907,
+   "VRMS": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-IRMS-eps2",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "IRMS",
+  "kind": "mag",
+  "eps": 2,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-IRMS-eps2",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "IRMS",
+  "kind": "mag",
+  "eps": 2,
+  "seed": "greedy",
+  "start_k": {
+   "R": 0.3899340741781998,
+   "VRMS": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-IRMS-eps5",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "IRMS",
+  "kind": "mag",
+  "eps": 5,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-IRMS-eps5",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "IRMS",
+  "kind": "mag",
+  "eps": 5,
+  "seed": "greedy",
+  "start_k": {
+   "R": 0.9363908393142992,
+   "VRMS": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-IRMS-eps10",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "IRMS",
+  "kind": "mag",
+  "eps": 10,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-IRMS-eps10",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "IRMS",
+  "kind": "mag",
+  "eps": 10,
+  "seed": "greedy",
+  "start_k": {
+   "R": 1.0,
+   "VRMS": 0.439922695801215
+  }
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-P-eps1",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "P",
+  "kind": "mag",
+  "eps": 212.13203435596424,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-P-eps1",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "P",
+  "kind": "mag",
+  "eps": 212.13203435596424,
+  "seed": "greedy",
+  "start_k": {
+   "R": 0.7216042418431243,
+   "VRMS": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-P-eps2",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "P",
+  "kind": "mag",
+  "eps": 424.2640687119285,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-P-eps2",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "P",
+  "kind": "mag",
+  "eps": 424.2640687119285,
+  "seed": "greedy",
+  "start_k": {
+   "R": 1.0,
+   "VRMS": 3.910994200850837e-05
+  }
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-P-eps5",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "P",
+  "kind": "mag",
+  "eps": 1060.6601717798212,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-P-eps5",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "P",
+  "kind": "mag",
+  "eps": 1060.6601717798212,
+  "seed": "greedy",
+  "start_k": {
+   "R": 1.0,
+   "VRMS": 0.1255880694661755
+  }
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-P-eps10",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "P",
+  "kind": "mag",
+  "eps": 2121.3203435596424,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-P-eps10",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "P",
+  "kind": "mag",
+  "eps": 2121.3203435596424,
+  "seed": "greedy",
+  "start_k": {
+   "R": 1.0,
+   "VRMS": 0.3330617598085155
+  }
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-Q-eps1",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "Q",
+  "kind": "mag",
+  "eps": 212.1320343559643,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-Q-eps1",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "Q",
+  "kind": "mag",
+  "eps": 212.1320343559643,
+  "seed": "greedy",
+  "start_k": {
+   "R": 0.09925026671953674,
+   "VRMS": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-Q-eps2",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "Q",
+  "kind": "mag",
+  "eps": 424.2640687119286,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-Q-eps2",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "Q",
+  "kind": "mag",
+  "eps": 424.2640687119286,
+  "seed": "greedy",
+  "start_k": {
+   "R": 0.19700179571736953,
+   "VRMS": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-Q-eps5",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "Q",
+  "kind": "mag",
+  "eps": 1060.6601717798214,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-Q-eps5",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "Q",
+  "kind": "mag",
+  "eps": 1060.6601717798214,
+  "seed": "greedy",
+  "start_k": {
+   "R": 0.48126471614614275,
+   "VRMS": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-Q-eps10",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "Q",
+  "kind": "mag",
+  "eps": 2121.320343559643,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-Q-eps10",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "Q",
+  "kind": "mag",
+  "eps": 2121.320343559643,
+  "seed": "greedy",
+  "start_k": {
+   "R": 0.9250040419346988,
+   "VRMS": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-S-eps1",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "S",
+  "kind": "mag",
+  "eps": 300,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-S-eps1",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "S",
+  "kind": "mag",
+  "eps": 300,
+  "seed": "greedy",
+  "start_k": {
+   "R": 0.19195903034869843,
+   "VRMS": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-S-eps2",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "S",
+  "kind": "mag",
+  "eps": 600,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-S-eps2",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "S",
+  "kind": "mag",
+  "eps": 600,
+  "seed": "greedy",
+  "start_k": {
+   "R": 0.3694421204891114,
+   "VRMS": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-S-eps5",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "S",
+  "kind": "mag",
+  "eps": 1500,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-S-eps5",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "S",
+  "kind": "mag",
+  "eps": 1500,
+  "seed": "greedy",
+  "start_k": {
+   "R": 0.8329601036029999,
+   "VRMS": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-S-eps10",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "S",
+  "kind": "mag",
+  "eps": 3000,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-S-eps10",
+  "file": "subjects/msl/scenarios/QuasiStatic_Polyphase_TestSensors_mms.json",
+  "sid": "msl_Modelica.Electrical.QuasiStatic.Polyphase.Examples.TestSensors",
+  "element": "S",
+  "kind": "mag",
+  "eps": 3000,
+  "seed": "greedy",
+  "start_k": {
+   "R": 1.0,
+   "VRMS": 0.16434793382723
+  }
+ },
+ {
+  "id": "R-MSL-SignalGenerator-C-eps1",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "C",
+  "kind": "mag",
+  "eps": 3.7499999999999996e-07,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-SignalGenerator-C-eps1",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "C",
+  "kind": "mag",
+  "eps": 3.7499999999999996e-07,
+  "seed": "greedy",
+  "start_k": {
+   "R": 0.0,
+   "VAmp": 0.0,
+   "Vps": 0.09999999998944986
+  }
+ },
+ {
+  "id": "R-MSL-SignalGenerator-C-eps2",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "C",
+  "kind": "mag",
+  "eps": 7.499999999999999e-07,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-SignalGenerator-C-eps2",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "C",
+  "kind": "mag",
+  "eps": 7.499999999999999e-07,
+  "seed": "greedy",
+  "start_k": {
+   "R": 0.0,
+   "VAmp": 0.0,
+   "Vps": 0.19999999998890416
+  }
+ },
+ {
+  "id": "R-MSL-SignalGenerator-C-eps5",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "C",
+  "kind": "mag",
+  "eps": 1.8749999999999998e-06,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-SignalGenerator-C-eps5",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "C",
+  "kind": "mag",
+  "eps": 1.8749999999999998e-06,
+  "seed": "greedy",
+  "start_k": {
+   "R": 0.0,
+   "VAmp": 0.0,
+   "Vps": 0.49999999998908606
+  }
+ },
+ {
+  "id": "R-MSL-SignalGenerator-C-eps10",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "C",
+  "kind": "mag",
+  "eps": 3.7499999999999997e-06,
+  "tape": "results/a9/stage1/4_tape.json",
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-SignalGenerator-C-eps10",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "C",
+  "kind": "mag",
+  "eps": 3.7499999999999997e-06,
+  "tape": "results/a9/stage1/4_tape.json",
+  "seed": "greedy",
+  "start_k": {
+   "R": 0.0,
+   "VAmp": 0.0,
+   "Vps": 0.9999999999881766
+  }
+ },
+ {
+  "id": "R-MSL-SignalGenerator-C-std",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "C",
+  "kind": "mag",
+  "eps": 1.8749999999999998e-06,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-SignalGenerator-C-std",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "C",
+  "kind": "mag",
+  "eps": 1.8749999999999998e-06,
+  "seed": "greedy",
+  "start_k": {
+   "R": 0.0,
+   "VAmp": 0.0,
+   "Vps": 0.49999999998908606
+  }
+ },
+ {
+  "id": "R-MSL-SignalGenerator-R2-eps1",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "R2",
+  "kind": "mag",
+  "eps": 15,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-SignalGenerator-R2-eps1",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "R2",
+  "kind": "mag",
+  "eps": 15,
+  "seed": "greedy",
+  "start_k": {
+   "R1": 0.19999999997889972,
+   "VAmp": 0.0,
+   "Vps": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-SignalGenerator-R2-eps2",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "R2",
+  "kind": "mag",
+  "eps": 30,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-SignalGenerator-R2-eps2",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "R2",
+  "kind": "mag",
+  "eps": 30,
+  "seed": "greedy",
+  "start_k": {
+   "R1": 0.3999999999787178,
+   "VAmp": 0.0,
+   "Vps": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-SignalGenerator-R2-eps5",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "R2",
+  "kind": "mag",
+  "eps": 75,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-SignalGenerator-R2-eps5",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "R2",
+  "kind": "mag",
+  "eps": 75,
+  "seed": "greedy",
+  "start_k": {
+   "R1": 0.9999999999781721,
+   "VAmp": 0.0,
+   "Vps": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-SignalGenerator-R2-eps10",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "R2",
+  "kind": "mag",
+  "eps": 150,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-SignalGenerator-R2-eps10",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "R2",
+  "kind": "mag",
+  "eps": 150,
+  "seed": "greedy",
+  "start_k": {
+   "R1": 1.0,
+   "VAmp": 0.0,
+   "Vps": 0.47619047617990873
+  }
+ },
+ {
+  "id": "R-MSL-SignalGenerator-R2-std",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "R2",
+  "kind": "mag",
+  "eps": 30,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-SignalGenerator-R2-std",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "R2",
+  "kind": "mag",
+  "eps": 30,
+  "seed": "greedy",
+  "start_k": {
+   "R1": 0.3999999999787178,
+   "VAmp": 0.0,
+   "Vps": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-SignalGenerator-r2__i__start-eps1",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "r2__i__start",
+  "kind": "mag",
+  "eps": 0.0001,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-SignalGenerator-r2__i__start-eps1",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "r2__i__start",
+  "kind": "mag",
+  "eps": 0.0001,
+  "seed": "greedy",
+  "start_k": {
+   "R1": 0.0,
+   "VAmp": 0.0,
+   "Vps": 0.7703856309390176
+  }
+ },
+ {
+  "id": "R-MSL-SignalGenerator-r2__i__start-eps2",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "r2__i__start",
+  "kind": "mag",
+  "eps": 0.0002,
+  "tape": "results/a9/stage1/6_tape.json",
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-SignalGenerator-r2__i__start-eps2",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "r2__i__start",
+  "kind": "mag",
+  "eps": 0.0002,
+  "tape": "results/a9/stage1/6_tape.json",
+  "seed": "greedy",
+  "start_k": {
+   "R1": 0.03491694144304347,
+   "VAmp": 0.0,
+   "Vps": 1.0
+  }
+ },
+ {
+  "id": "R-MSL-SignalGenerator-r2__i__start-eps5",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "r2__i__start",
+  "kind": "mag",
+  "eps": 0.0005,
+  "tape": "results/a9/stage1/3_tape.json",
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-SignalGenerator-r2__i__start-eps5",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "r2__i__start",
+  "kind": "mag",
+  "eps": 0.0005,
+  "tape": "results/a9/stage1/3_tape.json",
+  "seed": "greedy",
+  "start_k": {
+   "R1": 0.45012428641621227,
+   "VAmp": 0.0,
+   "Vps": 1.0
+  }
+ },
+ {
+  "id": "R-MSL-SignalGenerator-r2__i__start-eps10",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "r2__i__start",
+  "kind": "mag",
+  "eps": 0.001,
+  "tape": "results/a9/stage1/2_tape.json",
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-SignalGenerator-r2__i__start-eps10",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "r2__i__start",
+  "kind": "mag",
+  "eps": 0.001,
+  "tape": "results/a9/stage1/2_tape.json",
+  "seed": "greedy",
+  "start_k": {
+   "R1": 1.0,
+   "VAmp": 0.04462605931348662,
+   "Vps": 1.0
+  }
+ },
+ {
+  "id": "R-MSL-Vehicle-fDrag-eps1",
+  "file": "subjects/msl/scenarios/Vehicle_mms.json",
+  "sid": "msl_Modelica.Mechanics.Translational.Examples.Vehicle",
+  "element": "fDrag",
+  "kind": "mag",
+  "eps": 0.15051020408163265,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-Vehicle-fDrag-eps1",
+  "file": "subjects/msl/scenarios/Vehicle_mms.json",
+  "sid": "msl_Modelica.Mechanics.Translational.Examples.Vehicle",
+  "element": "fDrag",
+  "kind": "mag",
+  "eps": 0.15051020408163265,
+  "seed": "greedy",
+  "start_k": {
+   "A": 0.0,
+   "rho": 0.09999999998944986,
+   "vNom": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-Vehicle-fDrag-eps2",
+  "file": "subjects/msl/scenarios/Vehicle_mms.json",
+  "sid": "msl_Modelica.Mechanics.Translational.Examples.Vehicle",
+  "element": "fDrag",
+  "kind": "mag",
+  "eps": 0.3010204081632653,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-Vehicle-fDrag-eps2",
+  "file": "subjects/msl/scenarios/Vehicle_mms.json",
+  "sid": "msl_Modelica.Mechanics.Translational.Examples.Vehicle",
+  "element": "fDrag",
+  "kind": "mag",
+  "eps": 0.3010204081632653,
+  "seed": "greedy",
+  "start_k": {
+   "A": 0.0,
+   "rho": 0.19999999998890416,
+   "vNom": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-Vehicle-fDrag-eps5",
+  "file": "subjects/msl/scenarios/Vehicle_mms.json",
+  "sid": "msl_Modelica.Mechanics.Translational.Examples.Vehicle",
+  "element": "fDrag",
+  "kind": "mag",
+  "eps": 0.7525510204081634,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-Vehicle-fDrag-eps5",
+  "file": "subjects/msl/scenarios/Vehicle_mms.json",
+  "sid": "msl_Modelica.Mechanics.Translational.Examples.Vehicle",
+  "element": "fDrag",
+  "kind": "mag",
+  "eps": 0.7525510204081634,
+  "seed": "greedy",
+  "start_k": {
+   "A": 0.0,
+   "rho": 0.49999999998908606,
+   "vNom": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-Vehicle-fDrag-eps10",
+  "file": "subjects/msl/scenarios/Vehicle_mms.json",
+  "sid": "msl_Modelica.Mechanics.Translational.Examples.Vehicle",
+  "element": "fDrag",
+  "kind": "mag",
+  "eps": 1.5051020408163267,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-Vehicle-fDrag-eps10",
+  "file": "subjects/msl/scenarios/Vehicle_mms.json",
+  "sid": "msl_Modelica.Mechanics.Translational.Examples.Vehicle",
+  "element": "fDrag",
+  "kind": "mag",
+  "eps": 1.5051020408163267,
+  "seed": "greedy",
+  "start_k": {
+   "A": 0.0,
+   "rho": 0.9999999999881766,
+   "vNom": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-Vehicle-gain__k-eps1",
+  "file": "subjects/msl/scenarios/Vehicle_mms.json",
+  "sid": "msl_Modelica.Mechanics.Translational.Examples.Vehicle",
+  "element": "gain__k",
+  "kind": "mag",
+  "eps": 0.062144176020408164,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-Vehicle-gain__k-eps1",
+  "file": "subjects/msl/scenarios/Vehicle_mms.json",
+  "sid": "msl_Modelica.Mechanics.Translational.Examples.Vehicle",
+  "element": "gain__k",
+  "kind": "mag",
+  "eps": 0.062144176020408164,
+  "seed": "greedy",
+  "start_k": {
+   "A": 0.0,
+   "R": 0.0,
+   "m": 0.25347769527888886,
+   "rho": 0.0,
+   "vNom": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-Vehicle-gain__k-eps2",
+  "file": "subjects/msl/scenarios/Vehicle_mms.json",
+  "sid": "msl_Modelica.Mechanics.Translational.Examples.Vehicle",
+  "element": "gain__k",
+  "kind": "mag",
+  "eps": 0.12428835204081633,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-Vehicle-gain__k-eps2",
+  "file": "subjects/msl/scenarios/Vehicle_mms.json",
+  "sid": "msl_Modelica.Mechanics.Translational.Examples.Vehicle",
+  "element": "gain__k",
+  "kind": "mag",
+  "eps": 0.12428835204081633,
+  "seed": "greedy",
+  "start_k": {
+   "A": 0.0,
+   "R": 0.0,
+   "m": 0.5069553905996145,
+   "rho": 0.0,
+   "vNom": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-Vehicle-gain__k-eps5",
+  "file": "subjects/msl/scenarios/Vehicle_mms.json",
+  "sid": "msl_Modelica.Mechanics.Translational.Examples.Vehicle",
+  "element": "gain__k",
+  "kind": "mag",
+  "eps": 0.31072088010204085,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-Vehicle-gain__k-eps5",
+  "file": "subjects/msl/scenarios/Vehicle_mms.json",
+  "sid": "msl_Modelica.Mechanics.Translational.Examples.Vehicle",
+  "element": "gain__k",
+  "kind": "mag",
+  "eps": 0.31072088010204085,
+  "seed": "greedy",
+  "start_k": {
+   "A": 0.0,
+   "R": 0.0,
+   "m": 1.0,
+   "rho": 0.17421976268360595,
+   "vNom": 0.0
+  }
+ },
+ {
+  "id": "R-MSL-Vehicle-gain__k-eps10",
+  "file": "subjects/msl/scenarios/Vehicle_mms.json",
+  "sid": "msl_Modelica.Mechanics.Translational.Examples.Vehicle",
+  "element": "gain__k",
+  "kind": "mag",
+  "eps": 0.6214417602040817,
+  "seed": "A8 shaped"
+ },
+ {
+  "id": "R-MSL-Vehicle-gain__k-eps10",
+  "file": "subjects/msl/scenarios/Vehicle_mms.json",
+  "sid": "msl_Modelica.Mechanics.Translational.Examples.Vehicle",
+  "element": "gain__k",
+  "kind": "mag",
+  "eps": 0.6214417602040817,
+  "seed": "greedy",
+  "start_k": {
+   "A": 0.0,
+   "R": 0.0,
+   "m": 1.0,
+   "rho": 0.9999999999699867,
+   "vNom": 0.0
+  }
+ }
+]

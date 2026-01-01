@@ -1,0 +1,552 @@
+{
+ "v21/wind_turbine/R-WIND-1": {
+  "Cp_op": 0.23345658419293613,
+  "eta_dt": 1.0,
+  "rho_air": 1.0,
+  "v_hub": 0.0,
+  "_objective": 1.7665434158070639,
+  "_cut_recorded": 1.7665434158070639,
+  "_value_recorded": 1999.9999999986221,
+  "_from": "tag A5 v21_runs.jsonl"
+ },
+ "cocome/RT": {
+  "D_db": 0.11520961240148608,
+  "D_logic": 0.0,
+  "D_sess": 1.0,
+  "lambda": 1.0,
+  "_objective": 1.884790387598514,
+  "_cut_recorded": 1.884790387598514,
+  "_value_recorded": 13.199999999999081,
+  "_from": "tag A5 cocome_RT_runs.jsonl"
+ },
+ "R-MSL-DCPM_CurrentControlled-Ta-eps1": {
+  "dcpmData__La": 0.09999999998944986,
+  "dcpmData__Ra": 0.0,
+  "_objective": 1.9000000000105501,
+  "_cut_recorded": 1.9000000000105501,
+  "_value_recorded": 0.00029999999999864857,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-DCPM_CurrentControlled-Ta-eps2": {
+  "dcpmData__La": 0.19999999998890416,
+  "dcpmData__Ra": 0.0,
+  "_objective": 1.8000000000110958,
+  "_cut_recorded": 1.8000000000110958,
+  "_value_recorded": 0.000599999999997311,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-DCPM_CurrentControlled-Ta-eps5": {
+  "dcpmData__La": 0.49999999998908606,
+  "dcpmData__Ra": 0.0,
+  "_objective": 1.500000000010914,
+  "_cut_recorded": 1.500000000010914,
+  "_value_recorded": 0.0014999999999987593,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-DCPM_CurrentControlled-Ta-eps10": {
+  "dcpmData__La": 0.9999999999881766,
+  "dcpmData__Ra": 0.0,
+  "_objective": 1.0000000000118234,
+  "_cut_recorded": 1.0000000000118234,
+  "_value_recorded": 0.0029999999999975307,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-DCPM_CurrentControlled-k-eps1": {
+  "Ts": 0.0,
+  "dcpmData__La": 0.0,
+  "dcpmData__Ra": 0.7602361267663582,
+  "_objective": 2.239763873233642,
+  "_cut_recorded": 2.239763873233642,
+  "_value_recorded": 0.007499999999983631,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-DCPM_CurrentControlled-k-eps2": {
+  "Ts": 0.0,
+  "dcpmData__La": 0.014525554821375408,
+  "dcpmData__Ra": 1.0,
+  "_objective": 1.9854744451786246,
+  "_cut_recorded": 1.9854744451786246,
+  "_value_recorded": 0.014999999999918079,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-DCPM_CurrentControlled-k-eps5": {
+  "Ts": 0.0,
+  "dcpmData__La": 0.26078437994056003,
+  "dcpmData__Ra": 1.0,
+  "_objective": 1.73921562005944,
+  "_cut_recorded": 1.73921562005944,
+  "_value_recorded": 0.03749999999997322,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-DCPM_CurrentControlled-k-eps10": {
+  "Ts": 0.0,
+  "dcpmData__La": 0.6712157551382916,
+  "dcpmData__Ra": 1.0,
+  "_objective": 1.3287842448617084,
+  "_cut_recorded": 1.3287842448617084,
+  "_value_recorded": 0.07499999999998219,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-Polyphase_TestSensors-IRMS-eps1": {
+  "R": 0.19749209757264907,
+  "VRMS": 0.0,
+  "_objective": 1.802507902427351,
+  "_cut_recorded": 1.802507902427351,
+  "_value_recorded": 0.9999999999975557,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-Polyphase_TestSensors-IRMS-eps2": {
+  "R": 0.3899340741781998,
+  "VRMS": 0.0,
+  "_objective": 1.6100659258218002,
+  "_cut_recorded": 1.6100659258218002,
+  "_value_recorded": 1.9999999999990479,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-Polyphase_TestSensors-IRMS-eps5": {
+  "R": 0.9363908393142992,
+  "VRMS": 0.0,
+  "_objective": 1.0636091606857008,
+  "_cut_recorded": 1.0636091606857008,
+  "_value_recorded": 4.999999999995296,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-Polyphase_TestSensors-IRMS-eps10": {
+  "R": 1.0,
+  "VRMS": 0.439922695801215,
+  "_objective": 0.560077304198785,
+  "_cut_recorded": 0.560077304198785,
+  "_value_recorded": 9.999999999994074,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-Polyphase_TestSensors-P-eps1": {
+  "R": 0.7216042418431243,
+  "VRMS": 0.0,
+  "_objective": 1.2783957581568757,
+  "_cut_recorded": 1.2783957581568757,
+  "_value_recorded": 212.13203435547257,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-Polyphase_TestSensors-P-eps2": {
+  "R": 1.0,
+  "VRMS": 3.910994200850837e-05,
+  "_objective": 0.9999608900579915,
+  "_cut_recorded": 0.9999608900579915,
+  "_value_recorded": 424.2640687112362,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-Polyphase_TestSensors-P-eps5": {
+  "R": 1.0,
+  "VRMS": 0.1255880694661755,
+  "_objective": 0.8744119305338245,
+  "_cut_recorded": 0.8744119305338245,
+  "_value_recorded": 1060.6601717768644,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-Polyphase_TestSensors-P-eps10": {
+  "R": 1.0,
+  "VRMS": 0.3330617598085155,
+  "_objective": 0.6669382401914845,
+  "_cut_recorded": 0.6669382401914845,
+  "_value_recorded": 2121.3203435569376,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-Polyphase_TestSensors-Q-eps1": {
+  "R": 0.09925026671953674,
+  "VRMS": 0.0,
+  "_objective": 1.9007497332804633,
+  "_cut_recorded": 1.9007497332804633,
+  "_value_recorded": 212.13203435538162,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-Polyphase_TestSensors-Q-eps2": {
+  "R": 0.19700179571736953,
+  "VRMS": 0.0,
+  "_objective": 1.8029982042826305,
+  "_cut_recorded": 1.8029982042826305,
+  "_value_recorded": 424.26406871021027,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-Polyphase_TestSensors-Q-eps5": {
+  "R": 0.48126471614614275,
+  "VRMS": 0.0,
+  "_objective": 1.5187352838538573,
+  "_cut_recorded": 1.5187352838538573,
+  "_value_recorded": 1060.6601717793164,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-Polyphase_TestSensors-Q-eps10": {
+  "R": 0.9250040419346988,
+  "VRMS": 0.0,
+  "_objective": 1.0749959580653012,
+  "_cut_recorded": 1.0749959580653012,
+  "_value_recorded": 2121.320343559255,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-Polyphase_TestSensors-S-eps1": {
+  "R": 0.19195903034869843,
+  "VRMS": 0.0,
+  "_objective": 1.8080409696513016,
+  "_cut_recorded": 1.8080409696513016,
+  "_value_recorded": 299.99999999873035,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-Polyphase_TestSensors-S-eps2": {
+  "R": 0.3694421204891114,
+  "VRMS": 0.0,
+  "_objective": 1.6305578795108886,
+  "_cut_recorded": 1.6305578795108886,
+  "_value_recorded": 599.999999999025,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-Polyphase_TestSensors-S-eps5": {
+  "R": 0.8329601036029999,
+  "VRMS": 0.0,
+  "_objective": 1.1670398963970001,
+  "_cut_recorded": 1.1670398963970001,
+  "_value_recorded": 1499.9999999992397,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-Polyphase_TestSensors-S-eps10": {
+  "R": 1.0,
+  "VRMS": 0.16434793382723,
+  "_objective": 0.83565206617277,
+  "_cut_recorded": 0.83565206617277,
+  "_value_recorded": 2999.9999999964093,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-QuasiStatic_Polyphase_TestSensors-IRMS-eps1": {
+  "R": 0.19749209757264907,
+  "VRMS": 0.0,
+  "_objective": 1.802507902427351,
+  "_cut_recorded": 1.802507902427351,
+  "_value_recorded": 0.9999999999975557,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-QuasiStatic_Polyphase_TestSensors-IRMS-eps2": {
+  "R": 0.3899340741781998,
+  "VRMS": 0.0,
+  "_objective": 1.6100659258218002,
+  "_cut_recorded": 1.6100659258218002,
+  "_value_recorded": 1.9999999999990479,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-QuasiStatic_Polyphase_TestSensors-IRMS-eps5": {
+  "R": 0.9363908393142992,
+  "VRMS": 0.0,
+  "_objective": 1.0636091606857008,
+  "_cut_recorded": 1.0636091606857008,
+  "_value_recorded": 4.999999999995296,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-QuasiStatic_Polyphase_TestSensors-IRMS-eps10": {
+  "R": 1.0,
+  "VRMS": 0.439922695801215,
+  "_objective": 0.560077304198785,
+  "_cut_recorded": 0.560077304198785,
+  "_value_recorded": 9.999999999994074,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-QuasiStatic_Polyphase_TestSensors-P-eps1": {
+  "R": 0.7216042418431243,
+  "VRMS": 0.0,
+  "_objective": 1.2783957581568757,
+  "_cut_recorded": 1.2783957581568757,
+  "_value_recorded": 212.13203435547257,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-QuasiStatic_Polyphase_TestSensors-P-eps2": {
+  "R": 1.0,
+  "VRMS": 3.910994200850837e-05,
+  "_objective": 0.9999608900579915,
+  "_cut_recorded": 0.9999608900579915,
+  "_value_recorded": 424.2640687112362,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-QuasiStatic_Polyphase_TestSensors-P-eps5": {
+  "R": 1.0,
+  "VRMS": 0.1255880694661755,
+  "_objective": 0.8744119305338245,
+  "_cut_recorded": 0.8744119305338245,
+  "_value_recorded": 1060.6601717768644,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-QuasiStatic_Polyphase_TestSensors-P-eps10": {
+  "R": 1.0,
+  "VRMS": 0.3330617598085155,
+  "_objective": 0.6669382401914845,
+  "_cut_recorded": 0.6669382401914845,
+  "_value_recorded": 2121.3203435569376,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-QuasiStatic_Polyphase_TestSensors-Q-eps1": {
+  "R": 0.09925026671953674,
+  "VRMS": 0.0,
+  "_objective": 1.9007497332804633,
+  "_cut_recorded": 1.9007497332804633,
+  "_value_recorded": 212.13203435538162,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-QuasiStatic_Polyphase_TestSensors-Q-eps2": {
+  "R": 0.19700179571736953,
+  "VRMS": 0.0,
+  "_objective": 1.8029982042826305,
+  "_cut_recorded": 1.8029982042826305,
+  "_value_recorded": 424.26406871021027,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-QuasiStatic_Polyphase_TestSensors-Q-eps5": {
+  "R": 0.48126471614614275,
+  "VRMS": 0.0,
+  "_objective": 1.5187352838538573,
+  "_cut_recorded": 1.5187352838538573,
+  "_value_recorded": 1060.6601717793164,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-QuasiStatic_Polyphase_TestSensors-Q-eps10": {
+  "R": 0.9250040419346988,
+  "VRMS": 0.0,
+  "_objective": 1.0749959580653012,
+  "_cut_recorded": 1.0749959580653012,
+  "_value_recorded": 2121.320343559255,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-QuasiStatic_Polyphase_TestSensors-S-eps1": {
+  "R": 0.19195903034869843,
+  "VRMS": 0.0,
+  "_objective": 1.8080409696513016,
+  "_cut_recorded": 1.8080409696513016,
+  "_value_recorded": 299.99999999873035,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-QuasiStatic_Polyphase_TestSensors-S-eps2": {
+  "R": 0.3694421204891114,
+  "VRMS": 0.0,
+  "_objective": 1.6305578795108886,
+  "_cut_recorded": 1.6305578795108886,
+  "_value_recorded": 599.999999999025,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-QuasiStatic_Polyphase_TestSensors-S-eps5": {
+  "R": 0.8329601036029999,
+  "VRMS": 0.0,
+  "_objective": 1.1670398963970001,
+  "_cut_recorded": 1.1670398963970001,
+  "_value_recorded": 1499.9999999992397,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-QuasiStatic_Polyphase_TestSensors-S-eps10": {
+  "R": 1.0,
+  "VRMS": 0.16434793382723,
+  "_objective": 0.83565206617277,
+  "_cut_recorded": 0.83565206617277,
+  "_value_recorded": 2999.9999999964093,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-SignalGenerator-C-eps1": {
+  "R": 0.0,
+  "VAmp": 0.0,
+  "Vps": 0.09999999998944986,
+  "_objective": 2.90000000001055,
+  "_cut_recorded": 2.90000000001055,
+  "_value_recorded": 3.7499999999831505e-07,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-SignalGenerator-C-eps2": {
+  "R": 0.0,
+  "VAmp": 0.0,
+  "Vps": 0.19999999998890416,
+  "_objective": 2.800000000011096,
+  "_cut_recorded": 2.800000000011096,
+  "_value_recorded": 7.499999999966437e-07,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-SignalGenerator-C-eps5": {
+  "R": 0.0,
+  "VAmp": 0.0,
+  "Vps": 0.49999999998908606,
+  "_objective": 2.500000000010914,
+  "_cut_recorded": 2.500000000010914,
+  "_value_recorded": 1.8749999999984464e-06,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-SignalGenerator-C-eps10": {
+  "R": 0.0,
+  "VAmp": 0.0,
+  "Vps": 0.9999999999881766,
+  "_objective": 2.0000000000118234,
+  "_cut_recorded": 2.0000000000118234,
+  "_value_recorded": 3.749999999996913e-06,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-SignalGenerator-C-std": {
+  "R": 0.0,
+  "VAmp": 0.0,
+  "Vps": 0.49999999998908606,
+  "_objective": 2.500000000010914,
+  "_cut_recorded": 2.500000000010914,
+  "_value_recorded": 1.8749999999984464e-06,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-SignalGenerator-R2-eps1": {
+  "R1": 0.19999999997889972,
+  "VAmp": 0.0,
+  "Vps": 0.0,
+  "_objective": 2.8000000000211003,
+  "_cut_recorded": 2.8000000000211003,
+  "_value_recorded": 14.99999999993247,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-SignalGenerator-R2-eps2": {
+  "R1": 0.3999999999787178,
+  "VAmp": 0.0,
+  "Vps": 0.0,
+  "_objective": 2.600000000021282,
+  "_cut_recorded": 2.600000000021282,
+  "_value_recorded": 29.999999999933834,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-SignalGenerator-R2-eps5": {
+  "R1": 0.9999999999781721,
+  "VAmp": 0.0,
+  "Vps": 0.0,
+  "_objective": 2.000000000021828,
+  "_cut_recorded": 2.000000000021828,
+  "_value_recorded": 74.99999999993793,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-SignalGenerator-R2-eps10": {
+  "R1": 1.0,
+  "VAmp": 0.0,
+  "Vps": 0.47619047617990873,
+  "_objective": 1.5238095238200913,
+  "_cut_recorded": 1.5238095238200913,
+  "_value_recorded": 149.99999999998568,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-SignalGenerator-R2-std": {
+  "R1": 0.3999999999787178,
+  "VAmp": 0.0,
+  "Vps": 0.0,
+  "_objective": 2.600000000021282,
+  "_cut_recorded": 2.600000000021282,
+  "_value_recorded": 29.999999999933834,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-SignalGenerator-r2__i__start-eps1": {
+  "R1": 0.0,
+  "VAmp": 0.0,
+  "Vps": 0.7703856309390176,
+  "_objective": 2.2296143690609824,
+  "_cut_recorded": 2.2296143690609824,
+  "_value_recorded": 9.999999999981378e-05,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-SignalGenerator-r2__i__start-eps2": {
+  "R1": 0.03491694144304347,
+  "VAmp": 0.0,
+  "Vps": 1.0,
+  "_objective": 1.9650830585569565,
+  "_cut_recorded": 1.9650830585569565,
+  "_value_recorded": 0.00019999999999947317,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-SignalGenerator-r2__i__start-eps5": {
+  "R1": 0.45012428641621227,
+  "VAmp": 0.0,
+  "Vps": 1.0,
+  "_objective": 1.5498757135837877,
+  "_cut_recorded": 1.5498757135837877,
+  "_value_recorded": 0.0004999999999993829,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-SignalGenerator-r2__i__start-eps10": {
+  "R1": 1.0,
+  "VAmp": 0.04462605931348662,
+  "Vps": 1.0,
+  "_objective": 0.9553739406865134,
+  "_cut_recorded": 0.9553739406865134,
+  "_value_recorded": 0.000999999999999385,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-Vehicle-fDrag-eps1": {
+  "A": 0.0,
+  "rho": 0.09999999998944986,
+  "vNom": 0.0,
+  "_objective": 2.90000000001055,
+  "_cut_recorded": 2.90000000001055,
+  "_value_recorded": 0.1505102040809554,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-Vehicle-fDrag-eps2": {
+  "A": 0.0,
+  "rho": 0.19999999998890416,
+  "vNom": 0.0,
+  "_objective": 2.800000000011096,
+  "_cut_recorded": 2.800000000011096,
+  "_value_recorded": 0.3010204081619179,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-Vehicle-fDrag-eps5": {
+  "A": 0.0,
+  "rho": 0.49999999998908606,
+  "vNom": 0.0,
+  "_objective": 2.500000000010914,
+  "_cut_recorded": 2.500000000010914,
+  "_value_recorded": 0.752551020407541,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-Vehicle-fDrag-eps10": {
+  "A": 0.0,
+  "rho": 0.9999999999881766,
+  "vNom": 0.0,
+  "_objective": 2.0000000000118234,
+  "_cut_recorded": 2.0000000000118234,
+  "_value_recorded": 1.5051020408150881,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-Vehicle-gain__k-eps1": {
+  "A": 0.0,
+  "R": 0.0,
+  "m": 0.25347769527888886,
+  "rho": 0.0,
+  "vNom": 0.0,
+  "_objective": 4.746522304721111,
+  "_cut_recorded": 4.746522304721111,
+  "_value_recorded": 0.062144176020207276,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-Vehicle-gain__k-eps2": {
+  "A": 0.0,
+  "R": 0.0,
+  "m": 0.5069553905996145,
+  "rho": 0.0,
+  "vNom": 0.0,
+  "_objective": 4.4930446094003855,
+  "_cut_recorded": 4.4930446094003855,
+  "_value_recorded": 0.12428835204069433,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-Vehicle-gain__k-eps5": {
+  "A": 0.0,
+  "R": 0.0,
+  "m": 1.0,
+  "rho": 0.17421976268360595,
+  "vNom": 0.0,
+  "_objective": 3.825780237316394,
+  "_cut_recorded": 3.825780237316394,
+  "_value_recorded": 0.31072088010176113,
+  "_from": "MSL run 4dfceb1"
+ },
+ "R-MSL-Vehicle-gain__k-eps10": {
+  "A": 0.0,
+  "R": 0.0,
+  "m": 1.0,
+  "rho": 0.9999999999699867,
+  "vNom": 0.0,
+  "_objective": 3.0000000000300133,
+  "_cut_recorded": 3.0000000000300133,
+  "_value_recorded": 0.621441760203763,
+  "_from": "MSL run 4dfceb1"
+ }
+}

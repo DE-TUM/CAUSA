@@ -1,0 +1,272 @@
+{
+ "id": "MSL/Modelica.Electrical.Polyphase.Examples.PolyphaseRectifier",
+ "elements": [
+  {
+   "name": "data_f",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "data_LDC",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "data_RGnd",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "data_RDC",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q__analysatorAC_f",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__analysatorDC_f",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__analysatorDCload_f",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__inductorDC1_L",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__inductorDC2_L",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__multiStar_R",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__resistor2ground_R",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__resistorDC1_R",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__resistorDC2_R",
+   "band": false,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "kind": "physical",
+   "target": "q__analysatorAC_f",
+   "inputs": [
+    "data_f"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R2",
+   "kind": "physical",
+   "target": "q__analysatorDC_f",
+   "inputs": [
+    "data_f"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R3",
+   "kind": "physical",
+   "target": "q__analysatorDCload_f",
+   "inputs": [
+    "data_f"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R4",
+   "kind": "physical",
+   "target": "q__inductorDC1_L",
+   "inputs": [
+    "data_LDC"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.5
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R5",
+   "kind": "physical",
+   "target": "q__inductorDC2_L",
+   "inputs": [
+    "data_LDC"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.5
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R6",
+   "kind": "physical",
+   "target": "q__multiStar_R",
+   "inputs": [
+    "data_RGnd"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R7",
+   "kind": "physical",
+   "target": "q__resistor2ground_R",
+   "inputs": [
+    "data_RGnd"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R8",
+   "kind": "physical",
+   "target": "q__resistorDC1_R",
+   "inputs": [
+    "data_RDC"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.5
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R9",
+   "kind": "physical",
+   "target": "q__resistorDC2_R",
+   "inputs": [
+    "data_RDC"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.5
+   ],
+   "offset": 0.0
+  }
+ ],
+ "rules": [
+  {
+   "id": "B7__analysatorAC_f",
+   "element": "q__analysatorAC_f",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.5
+   }
+  },
+  {
+   "id": "B7__analysatorDC_f",
+   "element": "q__analysatorDC_f",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.5
+   }
+  },
+  {
+   "id": "B7__analysatorDCload_f",
+   "element": "q__analysatorDCload_f",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.5
+   }
+  },
+  {
+   "id": "B3__inductorDC1_L",
+   "element": "q__inductorDC1_L",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.00030000000000000003
+   }
+  },
+  {
+   "id": "B3__inductorDC2_L",
+   "element": "q__inductorDC2_L",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.00030000000000000003
+   }
+  },
+  {
+   "id": "B1__multiStar_R",
+   "element": "q__multiStar_R",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 5000.0
+   }
+  },
+  {
+   "id": "B1__resistor2ground_R",
+   "element": "q__resistor2ground_R",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 5000.0
+   }
+  },
+  {
+   "id": "B1__resistorDC1_R",
+   "element": "q__resistorDC1_R",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 2.5e-05
+   }
+  },
+  {
+   "id": "B1__resistorDC2_R",
+   "element": "q__resistorDC2_R",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 2.5e-05
+   }
+  }
+ ]
+}

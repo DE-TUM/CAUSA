@@ -1,0 +1,29 @@
+{
+  "id": "F15_unknown_gain_lambda",
+  "covers": ["a(lambda) is not fixed to 0 at or downstream of an unknown-gain relation: decisions that would follow from a(lambda)=0 must not appear"],
+  "elements": [
+    {"name": "k",  "band": false, "value": 4.0},
+    {"name": "k2", "band": false, "value": 1.0},
+    {"name": "v",  "band": true,  "value": null},
+    {"name": "w",  "band": true,  "value": null}
+  ],
+  "relations": [
+    {"id": "R1", "kind": "physical", "target": "v", "inputs": ["k"], "form": "unknown_gain", "expr": "v = 0.2 * 15 + 1", "issue": "affected by known corpus issue (tracker step 11, DeltaIoT A7)"},
+    {"id": "R2", "kind": "physical", "target": "w", "inputs": ["v", "k2"], "form": "affine", "coeffs": [1, 1], "offset": 0}
+  ],
+  "rules": [
+    {"id": "q1", "element": "v", "phi": {"op": "mag", "k": "arr", "eps": 0}},
+    {"id": "q2", "element": "w", "phi": {"op": "nondeg", "k": "arr"}}
+  ],
+  "expected": {
+    "rules": {
+      "q1": {"status": "defined", "group": ["v"], "redundancy": "irredundant", "corpus_issue": true},
+      "q2": {"status": "defined", "group": ["w"], "redundancy": "irredundant", "corpus_issue": true}
+    },
+    "groups": [
+      {"base_elements": ["v"], "rules": ["q1"], "contradiction": false, "mus": [], "equivalence_classes": []},
+      {"base_elements": ["w"], "rules": ["q2"], "contradiction": false, "mus": [], "equivalence_classes": []}
+    ]
+  },
+  "derivation": "The only sources are none: k and k2 are fixed-value roots, not sources [C1]. So no source reaches v or w, and every a(s) is 0 by F2. R1 has an unknown gain: v is not mapped, and R1 is not known linear, so a_v(lambda) is only >= 0 (decision of 2026-09-30). w is downstream of R1, so a_w(lambda) is only >= 0 as well, although R2 itself is affine. Group v: facts are r_v <= a_v(lambda). q1 (r_v <= 0) holds at r=0, so it is sat. It is NOT vacuous: facts AND r_v>0 is sat at r_v = a_v(lambda) = 1. It would be vacuous if a_v(lambda) were fixed to 0. It is irredundant (it is the only rule). Group w: facts are r_w <= a_w(lambda). q2 (r_w > 0) is sat at r_w = a_w(lambda) = 1, and irredundant (facts AND r_w <= 0 is sat at 0). If a_w(lambda) were fixed to 0, q2 would be a contradiction. Both rules depend on R1, so both carry the corpus-issue note."
+}

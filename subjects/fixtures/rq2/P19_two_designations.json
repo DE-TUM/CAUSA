@@ -1,0 +1,132 @@
+[
+ {
+  "scenario_id": "P19_two_designations",
+  "name": "P19_two_designations",
+  "description": "both equations of v are marked defining: the scenario is refused.",
+  "models": [
+   {
+    "id": "M",
+    "name": "M",
+    "elements": [
+     {
+      "id": "e_s1",
+      "name": "s1",
+      "symbol": "s1",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0,
+        "G": [
+         1
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_s2",
+      "name": "s2",
+      "symbol": "s2",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0,
+        "G": [
+         1
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_v",
+      "name": "v",
+      "symbol": "v",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0,
+        "G": [
+         5
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "D11",
+    "from_element_id": "e_s1",
+    "to_element_id": "e_v",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "v = s1",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-2 fixture",
+    "defining": true
+   },
+   {
+    "id": "D21",
+    "from_element_id": "e_s2",
+    "to_element_id": "e_v",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "v = s2",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-2 fixture",
+    "defining": true
+   }
+  ]
+ }
+]

@@ -1,0 +1,43 @@
+scenario,symbol,domain,xmi_nominal,xmi_lo,xmi_hi,mmscore_lo,mmscore_hi,n_xmi,n_mmscore,verdict
+brakeDiscDiameterSingleUncertaintyTest,(source count),,,,,,,1,1,OK
+brakeDiscDiameterSingleUncertaintyTest,d_disc,ParameterizedDiscreteRange,330.0,328.0,335.0,328.0,335.0,,,OK
+brakeDiscDiameterSingleUncertaintyVsumStateExplorationTest,(source count),,,,,,,1,1,OK
+brakeDiscDiameterSingleUncertaintyVsumStateExplorationTest,d_disc,ParameterizedDiscreteRange,330.0,328.0,335.0,328.0,335.0,,,OK
+brakeDiscDiameterTwoUncertaintiesVsumStateExplorationTest,(source count),,,,,,,2,2,OK
+brakeDiscDiameterTwoUncertaintiesVsumStateExplorationTest,d_centering,ParameterizedDiscreteRange,166.0,164.0,169.0,164.0,169.0,,,OK
+brakeDiscDiameterTwoUncertaintiesVsumStateExplorationTest,d_disc,ParameterizedDiscreteRange,330.0,328.0,335.0,328.0,335.0,,,OK
+brakeDiscTwoUncertaintiesTest,(source count),,,,,,,2,2,OK
+brakeDiscTwoUncertaintiesTest,d_centering,ParameterizedDiscreteRange,166.0,164.0,169.0,164.0,169.0,,,OK
+brakeDiscTwoUncertaintiesTest,d_disc,ParameterizedDiscreteRange,330.0,328.0,335.0,328.0,335.0,,,OK
+caliperBridgeBlockContCoordinateUncertaintyWithDiameterUIAndBooleanTest,(source count),,,,,,,3,3,OK
+caliperBridgeBlockContCoordinateUncertaintyWithDiameterUIAndBooleanTest,bridge_dx,ParameterizedContinuousRange,0.0,-5.0,5.0,-5.0,5.0,,,OK
+caliperBridgeBlockContCoordinateUncertaintyWithDiameterUIAndBooleanTest,d_centering,ParameterizedDiscreteRange,166.0,164.0,169.0,164.0,169.0,,,OK
+caliperBridgeBlockContCoordinateUncertaintyWithDiameterUIAndBooleanTest,d_disc,ParameterizedDiscreteRange,330.0,328.0,335.0,328.0,335.0,,,OK
+caliperBridgeBlockCoordinateUncertaintyWithDiameterUIVsumStExpTest,(source count),,,,,,,3,3,OK
+caliperBridgeBlockCoordinateUncertaintyWithDiameterUIVsumStExpTest,bridge_dx,ParameterizedDiscreteRange,0.0,-5.0,5.0,-5.0,5.0,,,OK
+caliperBridgeBlockCoordinateUncertaintyWithDiameterUIVsumStExpTest,d_centering,ParameterizedDiscreteRange,166.0,164.0,169.0,164.0,169.0,,,OK
+caliperBridgeBlockCoordinateUncertaintyWithDiameterUIVsumStExpTest,d_disc,ParameterizedDiscreteRange,330.0,328.0,335.0,328.0,335.0,,,OK
+caliperBridgeBlockGroupedCoordinateUncertaintyVsumStateExplorationTest,(source count),,,,,,,1,1,OK
+caliperBridgeBlockGroupedCoordinateUncertaintyVsumStateExplorationTest,bridge_dx,ParameterizedDiscreteRange,0.0,-5.0,5.0,-5.0,5.0,,,OK
+cps1DiameterUncertaintyTest,(source count),,,,,,,1,1,OK
+cps1DiameterUncertaintyTest,d_disc,ParameterizedDiscreteRange,330.0,325.0,337.0,325.0,337.0,,,OK
+cps2DiscreteUncertaintiesNoInteractionTest,(source count),,,,,,,2,2,OK (1 zero-width)
+cps2DiscreteUncertaintiesNoInteractionTest,d_centering,FixedDiscreteRange,166.0,3.0,3.0,3.0,3.0,,,OK
+cps2DiscreteUncertaintiesNoInteractionTest,d_disc,ParameterizedDiscreteRange,330.0,325.0,337.0,325.0,337.0,,,OK
+cps3ContUncertaintyInteractingWithSeveralObjectsUncertaintyTest,(source count),,,,,,,3,3,OK
+cps3ContUncertaintyInteractingWithSeveralObjectsUncertaintyTest,bridge_dx,ParameterizedContinuousRange,0.0,-5.0,5.0,-5.0,5.0,,,OK
+cps3ContUncertaintyInteractingWithSeveralObjectsUncertaintyTest,d_centering,ParameterizedDiscreteRange,166.0,164.0,169.0,164.0,169.0,,,OK
+cps3ContUncertaintyInteractingWithSeveralObjectsUncertaintyTest,d_disc,ParameterizedDiscreteRange,330.0,328.0,335.0,328.0,335.0,,,OK
+cps4DiscreteAndContinousUncertaintyTest,(source count),,,,,,,2,2,OK
+cps4DiscreteAndContinousUncertaintyTest,caliper_x,ParameterizedContinuousRange,165.0,160.0,170.0,160.0,170.0,,,OK
+cps4DiscreteAndContinousUncertaintyTest,d_disc,ParameterizedDiscreteRange,330.0,325.0,337.0,325.0,337.0,,,OK
+cps5ExistenceUncertaintyTest,(source count),,,,,,,1,1,OK
+cps5ExistenceUncertaintyTest,d_disc,ParameterizedDiscreteRange,330.0,325.0,337.0,325.0,337.0,,,OK
+cps6ContinuousUncertaintyTest,(source count),,,,,,,1,1,OK
+cps6ContinuousUncertaintyTest,d_disc,ParameterizedDiscreteRange,330.0,325.0,337.0,325.0,337.0,,,OK
+cps7StringUncertaintyTest,(source count),,,,,,,1,1,OK
+cps7StringUncertaintyTest,d_disc,ParameterizedDiscreteRange,330.0,325.0,332.0,325.0,332.0,,,OK
+cps8CombinedUncertaintyExplorationTest,(source count),,,,,,,3,3,OK (1 zero-width)
+cps8CombinedUncertaintyExplorationTest,caliper_x,ParameterizedContinuousRange,165.0,163.5,165.5,163.5,165.5,,,OK
+cps8CombinedUncertaintyExplorationTest,d_centering,FixedDiscreteRange,166.0,1.0,1.0,1.0,1.0,,,OK
+cps8CombinedUncertaintyExplorationTest,d_disc,ParameterizedDiscreteRange,330.0,329.0,332.0,329.0,332.0,,,OK

@@ -1,0 +1,3369 @@
+[
+ {
+  "scenario_id": "aadl_latency_cs_integration_i",
+  "name": "OSATE latency case study (latency-case-study): integration.i",
+  "variant": "A",
+  "description": "Extracted by tools/aadl/extract.py from osate/examples@8db5647 under the OSATE flow latency semantics of osate2@d1aa7f7 (AS-MF-DL-EQ). Mapping: subjects/aadl/MAPPING.md.",
+  "nl_description": "End-to-end latency of each flow = sum of OSATE latency contributors; requirements from the flows' Latency properties (valhi(hi), mag_arr((hi-lo)/2)); functional flow budgets as rules on the realised flow-spec latency.",
+  "models": [
+   {
+    "id": "functional",
+    "name": "Functional view (abstract functions, flow budgets)",
+    "type": "AADL functional view",
+    "elements": [
+     {
+      "id": "e_Lp_s1_sensor_source",
+      "name": "processing latency of s1 (sensor_source): min SPECIFIED, max SPECIFIED",
+      "symbol": "Lp_s1_sensor_source",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 1.0,
+       "max": 3.0,
+       "source": "authored range: Latency (flow spec) @ latency-case-study/functional.aadl:11",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 2.0,
+        "G": [
+         1.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SPECIFIED/SPECIFIED",
+       "instance": "s1",
+       "key": "proc:s1:sensor_source",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Latency (flow spec)"
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 11,
+        "property": "Latency (flow spec)",
+        "note": "min and max",
+        "value": [
+         1.0,
+         3.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_p_processing_path0",
+      "name": "processing latency of p (processing_path0): min SPECIFIED, max SPECIFIED",
+      "symbol": "Lp_p_processing_path0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 3.0,
+       "max": 4.0,
+       "source": "authored range: Latency (flow spec) @ latency-case-study/functional.aadl:23",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 3.5,
+        "G": [
+         0.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SPECIFIED/SPECIFIED",
+       "instance": "p",
+       "key": "proc:p:processing_path0",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Latency (flow spec)"
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 23,
+        "property": "Latency (flow spec)",
+        "note": "min and max",
+        "value": [
+         3.0,
+         4.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_a_actuating_sink",
+      "name": "processing latency of a (actuating_sink): min SPECIFIED, max SPECIFIED",
+      "symbol": "Lp_a_actuating_sink",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 5.0,
+       "max": 7.0,
+       "source": "authored range: Latency (flow spec) @ latency-case-study/functional.aadl:32",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 6.0,
+        "G": [
+         1.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SPECIFIED/SPECIFIED",
+       "instance": "a",
+       "key": "proc:a:actuating_sink",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Latency (flow spec)"
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 32,
+        "property": "Latency (flow spec)",
+        "note": "min and max",
+        "value": [
+         5.0,
+         7.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef0",
+      "name": "end-to-end latency of etef0",
+      "symbol": "L_etef0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 9.0,
+       "max": 14.0,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 11.5,
+        "G": [
+         2.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:etef0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 49,
+        "property": "end to end flow",
+        "note": "s1.sensor_source -> c0 -> p.processing_path0 -> c2 -> a.actuating_sink"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef0_max",
+      "name": "required maximum latency of etef0",
+      "symbol": "L_etef0_max",
+      "unit": "ms",
+      "fixed_value": 30.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:etef0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 56,
+        "property": "Latency (end to end flow)",
+        "note": "20.0 .. 30.0 ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_s2_sensor_source",
+      "name": "processing latency of s2 (sensor_source): min SPECIFIED, max SPECIFIED",
+      "symbol": "Lp_s2_sensor_source",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 1.0,
+       "max": 3.0,
+       "source": "authored range: Latency (flow spec) @ latency-case-study/functional.aadl:11",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 2.0,
+        "G": [
+         1.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SPECIFIED/SPECIFIED",
+       "instance": "s2",
+       "key": "proc:s2:sensor_source",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Latency (flow spec)"
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 11,
+        "property": "Latency (flow spec)",
+        "note": "min and max",
+        "value": [
+         1.0,
+         3.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_p_processing_path1",
+      "name": "processing latency of p (processing_path1): min SPECIFIED, max SPECIFIED",
+      "symbol": "Lp_p_processing_path1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 3.0,
+       "max": 4.0,
+       "source": "authored range: Latency (flow spec) @ latency-case-study/functional.aadl:23",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 3.5,
+        "G": [
+         0.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SPECIFIED/SPECIFIED",
+       "instance": "p",
+       "key": "proc:p:processing_path1",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Latency (flow spec)"
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 23,
+        "property": "Latency (flow spec)",
+        "note": "min and max",
+        "value": [
+         3.0,
+         4.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef1",
+      "name": "end-to-end latency of etef1",
+      "symbol": "L_etef1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 9.0,
+       "max": 14.0,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 11.5,
+        "G": [
+         2.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:etef1",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 52,
+        "property": "end to end flow",
+        "note": "s2.sensor_source -> c1 -> p.processing_path1 -> c2 -> a.actuating_sink"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef1_max",
+      "name": "required maximum latency of etef1",
+      "symbol": "L_etef1_max",
+      "unit": "ms",
+      "fixed_value": 30.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:etef1",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 56,
+        "property": "Latency (end to end flow)",
+        "note": "20.0 .. 30.0 ms"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "R_etef0_1",
+    "from_element_id": "e_Lp_a_actuating_sink",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_a_actuating_sink + 1.0*Lp_p_processing_path0 + 1.0*Lp_s1_sensor_source",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_2",
+    "from_element_id": "e_Lp_p_processing_path0",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_a_actuating_sink + 1.0*Lp_p_processing_path0 + 1.0*Lp_s1_sensor_source",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_3",
+    "from_element_id": "e_Lp_s1_sensor_source",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_a_actuating_sink + 1.0*Lp_p_processing_path0 + 1.0*Lp_s1_sensor_source",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_etef0",
+    "from_element_id": "e_L_etef0",
+    "to_element_id": "e_L_etef0_max",
+    "operator": "<=",
+    "expression": "L_etef0 <= L_etef0_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_etef0 <= L_etef0_max",
+    "description": "valhi(30.0 ms) from Latency => 20.0 .. 30.0 ms",
+    "provenance": "latency-case-study/functional.aadl:56"
+   },
+   {
+    "id": "R_etef1_1",
+    "from_element_id": "e_Lp_a_actuating_sink",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lp_a_actuating_sink + 1.0*Lp_p_processing_path1 + 1.0*Lp_s2_sensor_source",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_2",
+    "from_element_id": "e_Lp_p_processing_path1",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lp_a_actuating_sink + 1.0*Lp_p_processing_path1 + 1.0*Lp_s2_sensor_source",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_3",
+    "from_element_id": "e_Lp_s2_sensor_source",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lp_a_actuating_sink + 1.0*Lp_p_processing_path1 + 1.0*Lp_s2_sensor_source",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_etef1",
+    "from_element_id": "e_L_etef1",
+    "to_element_id": "e_L_etef1_max",
+    "operator": "<=",
+    "expression": "L_etef1 <= L_etef1_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_etef1 <= L_etef1_max",
+    "description": "valhi(30.0 ms) from Latency => 20.0 .. 30.0 ms",
+    "provenance": "latency-case-study/functional.aadl:56"
+   }
+  ],
+  "provenance": {
+   "author": "osate/examples (SEI), extracted by tools/aadl",
+   "source": "osate/examples@8db5647c7d9d",
+   "semantics": "osate/osate2@d1aa7f7fbca3",
+   "root": "integration.i",
+   "scoped_parts": [
+    "L_etef0",
+    "L_etef0_max",
+    "L_etef1",
+    "L_etef1_max"
+   ],
+   "variant": "A"
+  }
+ },
+ {
+  "scenario_id": "aadl_latency_cs_integration_software_generic",
+  "name": "OSATE latency case study (latency-case-study): integration.software_generic",
+  "variant": "A",
+  "description": "Extracted by tools/aadl/extract.py from osate/examples@8db5647 under the OSATE flow latency semantics of osate2@d1aa7f7 (AS-MF-DL-EQ). Mapping: subjects/aadl/MAPPING.md.",
+  "nl_description": "End-to-end latency of each flow = sum of OSATE latency contributors; requirements from the flows' Latency properties (valhi(hi), mag_arr((hi-lo)/2)); functional flow budgets as rules on the realised flow-spec latency.",
+  "models": [
+   {
+    "id": "functional",
+    "name": "Functional view (abstract functions, flow budgets)",
+    "type": "AADL functional view",
+    "elements": [
+     {
+      "id": "e_Lpath_a_actuating_sink",
+      "name": "latency of a along actuating_sink (realised by its flow implementation)",
+      "symbol": "Lpath_a_actuating_sink",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 2.0,
+       "max": 25.0,
+       "source": "derived: interval image of the realisation (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 13.5,
+        "G": [
+         11.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "REALISED_FLOW_SPEC",
+       "instance": "a",
+       "key": "path:a:actuating_sink",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 32,
+        "property": "flow spec with a flow implementation",
+        "note": "budget Latency => 5 .. 7 ms is a rule on this element"
+       }
+      ]
+     },
+     {
+      "id": "e_Lpath_a_actuating_sink_max",
+      "name": "required maximum latency of a.actuating_sink (functional budget)",
+      "symbol": "Lpath_a_actuating_sink_max",
+      "unit": "ms",
+      "fixed_value": 7.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "a",
+       "key": "req:path_a_actuating_sink",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 32,
+        "property": "Latency (flow spec, functional budget)",
+        "note": "5.0 .. 7.0 ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lpath_p_processing_path0",
+      "name": "latency of p along processing_path0 (realised by its flow implementation)",
+      "symbol": "Lpath_p_processing_path0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 2.0,
+       "max": 23.0,
+       "source": "derived: interval image of the realisation (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 12.5,
+        "G": [
+         10.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "REALISED_FLOW_SPEC",
+       "instance": "p",
+       "key": "path:p:processing_path0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 23,
+        "property": "flow spec with a flow implementation",
+        "note": "budget Latency => 3 .. 4 ms is a rule on this element"
+       }
+      ]
+     },
+     {
+      "id": "e_Lpath_p_processing_path0_max",
+      "name": "required maximum latency of p.processing_path0 (functional budget)",
+      "symbol": "Lpath_p_processing_path0_max",
+      "unit": "ms",
+      "fixed_value": 4.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "p",
+       "key": "req:path_p_processing_path0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 23,
+        "property": "Latency (flow spec, functional budget)",
+        "note": "3.0 .. 4.0 ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lpath_s1_sensor_source",
+      "name": "latency of s1 along sensor_source (realised by its flow implementation)",
+      "symbol": "Lpath_s1_sensor_source",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 1.0,
+       "max": 2.0,
+       "source": "derived: interval image of the realisation (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1.5,
+        "G": [
+         0.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "REALISED_FLOW_SPEC",
+       "instance": "s1",
+       "key": "path:s1:sensor_source",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 11,
+        "property": "flow spec with a flow implementation",
+        "note": "budget Latency => 1 .. 3 ms is a rule on this element"
+       }
+      ]
+     },
+     {
+      "id": "e_Lpath_s1_sensor_source_max",
+      "name": "required maximum latency of s1.sensor_source (functional budget)",
+      "symbol": "Lpath_s1_sensor_source_max",
+      "unit": "ms",
+      "fixed_value": 3.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "s1",
+       "key": "req:path_s1_sensor_source",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 11,
+        "property": "Latency (flow spec, functional budget)",
+        "note": "1.0 .. 3.0 ms"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef0",
+      "name": "end-to-end latency of etef0",
+      "symbol": "L_etef0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 5.0,
+       "max": 50.0,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 27.5,
+        "G": [
+         22.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:etef0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 49,
+        "property": "end to end flow",
+        "note": "s1.sensor_source -> c0 -> p.processing_path0 -> c2 -> a.actuating_sink"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef0_max",
+      "name": "required maximum latency of etef0",
+      "symbol": "L_etef0_max",
+      "unit": "ms",
+      "fixed_value": 30.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:etef0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 56,
+        "property": "Latency (end to end flow)",
+        "note": "20.0 .. 30.0 ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lpath_p_processing_path1",
+      "name": "latency of p along processing_path1 (realised by its flow implementation)",
+      "symbol": "Lpath_p_processing_path1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 2.0,
+       "max": 23.0,
+       "source": "derived: interval image of the realisation (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 12.5,
+        "G": [
+         10.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "REALISED_FLOW_SPEC",
+       "instance": "p",
+       "key": "path:p:processing_path1",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 23,
+        "property": "flow spec with a flow implementation",
+        "note": "budget Latency => 3 .. 4 ms is a rule on this element"
+       }
+      ]
+     },
+     {
+      "id": "e_Lpath_p_processing_path1_max",
+      "name": "required maximum latency of p.processing_path1 (functional budget)",
+      "symbol": "Lpath_p_processing_path1_max",
+      "unit": "ms",
+      "fixed_value": 4.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "p",
+       "key": "req:path_p_processing_path1",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 23,
+        "property": "Latency (flow spec, functional budget)",
+        "note": "3.0 .. 4.0 ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lpath_s2_sensor_source",
+      "name": "latency of s2 along sensor_source (realised by its flow implementation)",
+      "symbol": "Lpath_s2_sensor_source",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 1.0,
+       "max": 2.0,
+       "source": "derived: interval image of the realisation (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1.5,
+        "G": [
+         0.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "REALISED_FLOW_SPEC",
+       "instance": "s2",
+       "key": "path:s2:sensor_source",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 11,
+        "property": "flow spec with a flow implementation",
+        "note": "budget Latency => 1 .. 3 ms is a rule on this element"
+       }
+      ]
+     },
+     {
+      "id": "e_Lpath_s2_sensor_source_max",
+      "name": "required maximum latency of s2.sensor_source (functional budget)",
+      "symbol": "Lpath_s2_sensor_source_max",
+      "unit": "ms",
+      "fixed_value": 3.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "s2",
+       "key": "req:path_s2_sensor_source",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 11,
+        "property": "Latency (flow spec, functional budget)",
+        "note": "1.0 .. 3.0 ms"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef1",
+      "name": "end-to-end latency of etef1",
+      "symbol": "L_etef1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 5.0,
+       "max": 50.0,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 27.5,
+        "G": [
+         22.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:etef1",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 52,
+        "property": "end to end flow",
+        "note": "s2.sensor_source -> c1 -> p.processing_path1 -> c2 -> a.actuating_sink"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef1_max",
+      "name": "required maximum latency of etef1",
+      "symbol": "L_etef1_max",
+      "unit": "ms",
+      "fixed_value": 30.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:etef1",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 56,
+        "property": "Latency (end to end flow)",
+        "note": "20.0 .. 30.0 ms"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "software",
+    "name": "Software view (processes, threads, timing)",
+    "type": "AADL software view",
+    "elements": [
+     {
+      "id": "e_Ls_a_tc_datain",
+      "name": "sampling delay at a.tc.datain (period 20 ms), asynchronous",
+      "symbol": "Ls_a_tc_datain",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 20.0,
+       "source": "semantics-derived (OSATE SAMPLED): Period @ latency-case-study/impl.aadl:111",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.0,
+        "G": [
+         10.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SAMPLED",
+       "instance": "a.tc.datain",
+       "key": "sampling:a.tc.datain",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "sampling delay band [0, 20.0] ms of the periodic receiver, scaled about its centre 10.0 ms. k=0: fix the dispatch offset (time-triggered phasing): the receiver reads at a fixed, known phase after the sender. OSATE has no setting that gives this: under its synchronous-system setting the maximum becomes roundUpDiff(cumulative latency, P), in [0, P], only after an earlier sampling point; otherwise it stays P (LatencyReportEntry.getActualLatency). 0<k<1: phase jitter k*P. A shorter receiver period P'=k*P gives [0, k*P] instead (same width, centre moved): CAUSA's revision is the fixed-offset reading, not a period change."
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/impl.aadl",
+        "line": 111,
+        "property": "Period",
+        "note": "",
+        "value": [
+         20.0,
+         20.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_a_tc_collect_path",
+      "name": "processing latency of a.tc (collect_path): min PROCESSING_TIME, max PROCESSING_TIME",
+      "symbol": "Lp_a_tc_collect_path",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 1.0,
+       "max": 3.0,
+       "source": "authored range: Compute_Execution_Time @ latency-case-study/impl.aadl:133",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 2.0,
+        "G": [
+         1.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "PROCESSING_TIME/PROCESSING_TIME",
+       "instance": "a.tc",
+       "key": "proc:a.tc:collect_path",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Compute_Execution_Time"
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/impl.aadl",
+        "line": 133,
+        "property": "Compute_Execution_Time",
+        "note": "min and max",
+        "value": [
+         1.0,
+         3.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_a_td_display_sink",
+      "name": "processing latency of a.td (display_sink): min PROCESSING_TIME, max PROCESSING_TIME",
+      "symbol": "Lp_a_td_display_sink",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 1.0,
+       "max": 2.0,
+       "source": "authored range: Compute_Execution_Time @ latency-case-study/impl.aadl:144",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1.5,
+        "G": [
+         0.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "PROCESSING_TIME/PROCESSING_TIME",
+       "instance": "a.td",
+       "key": "proc:a.td:display_sink",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Compute_Execution_Time"
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/impl.aadl",
+        "line": 144,
+        "property": "Compute_Execution_Time",
+        "note": "min and max",
+        "value": [
+         1.0,
+         2.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Ls_p_tf_datain1",
+      "name": "sampling delay at p.tf.datain1 (period 20 ms), asynchronous",
+      "symbol": "Ls_p_tf_datain1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 20.0,
+       "source": "semantics-derived (OSATE SAMPLED): Period @ latency-case-study/impl.aadl:52",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.0,
+        "G": [
+         10.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SAMPLED",
+       "instance": "p.tf.datain1",
+       "key": "sampling:p.tf.datain1",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "sampling delay band [0, 20.0] ms of the periodic receiver, scaled about its centre 10.0 ms. k=0: fix the dispatch offset (time-triggered phasing): the receiver reads at a fixed, known phase after the sender. OSATE has no setting that gives this: under its synchronous-system setting the maximum becomes roundUpDiff(cumulative latency, P), in [0, P], only after an earlier sampling point; otherwise it stays P (LatencyReportEntry.getActualLatency). 0<k<1: phase jitter k*P. A shorter receiver period P'=k*P gives [0, k*P] instead (same width, centre moved): CAUSA's revision is the fixed-offset reading, not a period change."
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/impl.aadl",
+        "line": 52,
+        "property": "Period",
+        "note": "",
+        "value": [
+         20.0,
+         20.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_p_tf_filter_path0",
+      "name": "processing latency of p.tf (filter_path0): min PROCESSING_TIME, max PROCESSING_TIME",
+      "symbol": "Lp_p_tf_filter_path0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 2.0,
+       "max": 3.0,
+       "source": "authored range: Compute_Execution_Time @ latency-case-study/impl.aadl:112",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 2.5,
+        "G": [
+         0.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "PROCESSING_TIME/PROCESSING_TIME",
+       "instance": "p.tf",
+       "key": "proc:p.tf:filter_path0",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Compute_Execution_Time"
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/impl.aadl",
+        "line": 112,
+        "property": "Compute_Execution_Time",
+        "note": "min and max",
+        "value": [
+         2.0,
+         3.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_s1_ts_sensing_source",
+      "name": "processing latency of s1.ts (sensing_source): min PROCESSING_TIME, max PROCESSING_TIME",
+      "symbol": "Lp_s1_ts_sensing_source",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 1.0,
+       "max": 2.0,
+       "source": "authored range: Compute_Execution_Time @ latency-case-study/impl.aadl:53",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1.5,
+        "G": [
+         0.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "PROCESSING_TIME/PROCESSING_TIME",
+       "instance": "s1.ts",
+       "key": "proc:s1.ts:sensing_source",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Compute_Execution_Time"
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/impl.aadl",
+        "line": 53,
+        "property": "Compute_Execution_Time",
+        "note": "min and max",
+        "value": [
+         1.0,
+         2.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Ls_p_tf_datain2",
+      "name": "sampling delay at p.tf.datain2 (period 20 ms), asynchronous",
+      "symbol": "Ls_p_tf_datain2",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 20.0,
+       "source": "semantics-derived (OSATE SAMPLED): Period @ latency-case-study/impl.aadl:52",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.0,
+        "G": [
+         10.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SAMPLED",
+       "instance": "p.tf.datain2",
+       "key": "sampling:p.tf.datain2",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "sampling delay band [0, 20.0] ms of the periodic receiver, scaled about its centre 10.0 ms. k=0: fix the dispatch offset (time-triggered phasing): the receiver reads at a fixed, known phase after the sender. OSATE has no setting that gives this: under its synchronous-system setting the maximum becomes roundUpDiff(cumulative latency, P), in [0, P], only after an earlier sampling point; otherwise it stays P (LatencyReportEntry.getActualLatency). 0<k<1: phase jitter k*P. A shorter receiver period P'=k*P gives [0, k*P] instead (same width, centre moved): CAUSA's revision is the fixed-offset reading, not a period change."
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/impl.aadl",
+        "line": 52,
+        "property": "Period",
+        "note": "",
+        "value": [
+         20.0,
+         20.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_p_tf_filter_path1",
+      "name": "processing latency of p.tf (filter_path1): min PROCESSING_TIME, max PROCESSING_TIME",
+      "symbol": "Lp_p_tf_filter_path1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 2.0,
+       "max": 3.0,
+       "source": "authored range: Compute_Execution_Time @ latency-case-study/impl.aadl:112",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 2.5,
+        "G": [
+         0.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "PROCESSING_TIME/PROCESSING_TIME",
+       "instance": "p.tf",
+       "key": "proc:p.tf:filter_path1",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Compute_Execution_Time"
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/impl.aadl",
+        "line": 112,
+        "property": "Compute_Execution_Time",
+        "note": "min and max",
+        "value": [
+         2.0,
+         3.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_s2_ts_sensing_source",
+      "name": "processing latency of s2.ts (sensing_source): min PROCESSING_TIME, max PROCESSING_TIME",
+      "symbol": "Lp_s2_ts_sensing_source",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 1.0,
+       "max": 2.0,
+       "source": "authored range: Compute_Execution_Time @ latency-case-study/impl.aadl:53",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1.5,
+        "G": [
+         0.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "PROCESSING_TIME/PROCESSING_TIME",
+       "instance": "s2.ts",
+       "key": "proc:s2.ts:sensing_source",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Compute_Execution_Time"
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/impl.aadl",
+        "line": 53,
+        "property": "Compute_Execution_Time",
+        "note": "min and max",
+        "value": [
+         1.0,
+         2.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "R_path_a_actuating_sink_1",
+    "from_element_id": "e_Lp_a_tc_collect_path",
+    "to_element_id": "e_Lpath_a_actuating_sink",
+    "operator": "affine",
+    "expression": "Lpath_a_actuating_sink = 1.0*Lp_a_tc_collect_path + 1.0*Lp_a_td_display_sink + 1.0*Ls_a_tc_datain",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "realisation of a.actuating_sink: sum of its OSATE contributors",
+    "provenance": "MAPPING.md section 9 (functional budgets as rules); contributors as for the end-to-end flow"
+   },
+   {
+    "id": "R_path_a_actuating_sink_2",
+    "from_element_id": "e_Lp_a_td_display_sink",
+    "to_element_id": "e_Lpath_a_actuating_sink",
+    "operator": "affine",
+    "expression": "Lpath_a_actuating_sink = 1.0*Lp_a_tc_collect_path + 1.0*Lp_a_td_display_sink + 1.0*Ls_a_tc_datain",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "realisation of a.actuating_sink: sum of its OSATE contributors",
+    "provenance": "MAPPING.md section 9 (functional budgets as rules); contributors as for the end-to-end flow"
+   },
+   {
+    "id": "R_path_a_actuating_sink_3",
+    "from_element_id": "e_Ls_a_tc_datain",
+    "to_element_id": "e_Lpath_a_actuating_sink",
+    "operator": "affine",
+    "expression": "Lpath_a_actuating_sink = 1.0*Lp_a_tc_collect_path + 1.0*Lp_a_td_display_sink + 1.0*Ls_a_tc_datain",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "realisation of a.actuating_sink: sum of its OSATE contributors",
+    "provenance": "MAPPING.md section 9 (functional budgets as rules); contributors as for the end-to-end flow"
+   },
+   {
+    "id": "B_path_a_actuating_sink",
+    "from_element_id": "e_Lpath_a_actuating_sink",
+    "to_element_id": "e_Lpath_a_actuating_sink_max",
+    "operator": "<=",
+    "expression": "Lpath_a_actuating_sink <= Lpath_a_actuating_sink_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: Lpath_a_actuating_sink <= Lpath_a_actuating_sink_max",
+    "description": "valhi(7.0 ms) from Latency => 5.0 .. 7.0 ms",
+    "provenance": "latency-case-study/functional.aadl:32"
+   },
+   {
+    "id": "R_path_p_processing_path0_1",
+    "from_element_id": "e_Lp_p_tf_filter_path0",
+    "to_element_id": "e_Lpath_p_processing_path0",
+    "operator": "affine",
+    "expression": "Lpath_p_processing_path0 = 1.0*Lp_p_tf_filter_path0 + 1.0*Ls_p_tf_datain1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "realisation of p.processing_path0: sum of its OSATE contributors",
+    "provenance": "MAPPING.md section 9 (functional budgets as rules); contributors as for the end-to-end flow"
+   },
+   {
+    "id": "R_path_p_processing_path0_2",
+    "from_element_id": "e_Ls_p_tf_datain1",
+    "to_element_id": "e_Lpath_p_processing_path0",
+    "operator": "affine",
+    "expression": "Lpath_p_processing_path0 = 1.0*Lp_p_tf_filter_path0 + 1.0*Ls_p_tf_datain1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "realisation of p.processing_path0: sum of its OSATE contributors",
+    "provenance": "MAPPING.md section 9 (functional budgets as rules); contributors as for the end-to-end flow"
+   },
+   {
+    "id": "B_path_p_processing_path0",
+    "from_element_id": "e_Lpath_p_processing_path0",
+    "to_element_id": "e_Lpath_p_processing_path0_max",
+    "operator": "<=",
+    "expression": "Lpath_p_processing_path0 <= Lpath_p_processing_path0_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: Lpath_p_processing_path0 <= Lpath_p_processing_path0_max",
+    "description": "valhi(4.0 ms) from Latency => 3.0 .. 4.0 ms",
+    "provenance": "latency-case-study/functional.aadl:23"
+   },
+   {
+    "id": "R_path_s1_sensor_source_1",
+    "from_element_id": "e_Lp_s1_ts_sensing_source",
+    "to_element_id": "e_Lpath_s1_sensor_source",
+    "operator": "affine",
+    "expression": "Lpath_s1_sensor_source = 1.0*Lp_s1_ts_sensing_source",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "realisation of s1.sensor_source: sum of its OSATE contributors",
+    "provenance": "MAPPING.md section 9 (functional budgets as rules); contributors as for the end-to-end flow"
+   },
+   {
+    "id": "B_path_s1_sensor_source",
+    "from_element_id": "e_Lpath_s1_sensor_source",
+    "to_element_id": "e_Lpath_s1_sensor_source_max",
+    "operator": "<=",
+    "expression": "Lpath_s1_sensor_source <= Lpath_s1_sensor_source_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: Lpath_s1_sensor_source <= Lpath_s1_sensor_source_max",
+    "description": "valhi(3.0 ms) from Latency => 1.0 .. 3.0 ms",
+    "provenance": "latency-case-study/functional.aadl:11"
+   },
+   {
+    "id": "R_etef0_1",
+    "from_element_id": "e_Lpath_a_actuating_sink",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lpath_a_actuating_sink + 1.0*Lpath_p_processing_path0 + 1.0*Lpath_s1_sensor_source",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_2",
+    "from_element_id": "e_Lpath_p_processing_path0",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lpath_a_actuating_sink + 1.0*Lpath_p_processing_path0 + 1.0*Lpath_s1_sensor_source",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_3",
+    "from_element_id": "e_Lpath_s1_sensor_source",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lpath_a_actuating_sink + 1.0*Lpath_p_processing_path0 + 1.0*Lpath_s1_sensor_source",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_etef0",
+    "from_element_id": "e_L_etef0",
+    "to_element_id": "e_L_etef0_max",
+    "operator": "<=",
+    "expression": "L_etef0 <= L_etef0_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_etef0 <= L_etef0_max",
+    "description": "valhi(30.0 ms) from Latency => 20.0 .. 30.0 ms",
+    "provenance": "latency-case-study/functional.aadl:56"
+   },
+   {
+    "id": "R_path_p_processing_path1_1",
+    "from_element_id": "e_Lp_p_tf_filter_path1",
+    "to_element_id": "e_Lpath_p_processing_path1",
+    "operator": "affine",
+    "expression": "Lpath_p_processing_path1 = 1.0*Lp_p_tf_filter_path1 + 1.0*Ls_p_tf_datain2",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "realisation of p.processing_path1: sum of its OSATE contributors",
+    "provenance": "MAPPING.md section 9 (functional budgets as rules); contributors as for the end-to-end flow"
+   },
+   {
+    "id": "R_path_p_processing_path1_2",
+    "from_element_id": "e_Ls_p_tf_datain2",
+    "to_element_id": "e_Lpath_p_processing_path1",
+    "operator": "affine",
+    "expression": "Lpath_p_processing_path1 = 1.0*Lp_p_tf_filter_path1 + 1.0*Ls_p_tf_datain2",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "realisation of p.processing_path1: sum of its OSATE contributors",
+    "provenance": "MAPPING.md section 9 (functional budgets as rules); contributors as for the end-to-end flow"
+   },
+   {
+    "id": "B_path_p_processing_path1",
+    "from_element_id": "e_Lpath_p_processing_path1",
+    "to_element_id": "e_Lpath_p_processing_path1_max",
+    "operator": "<=",
+    "expression": "Lpath_p_processing_path1 <= Lpath_p_processing_path1_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: Lpath_p_processing_path1 <= Lpath_p_processing_path1_max",
+    "description": "valhi(4.0 ms) from Latency => 3.0 .. 4.0 ms",
+    "provenance": "latency-case-study/functional.aadl:23"
+   },
+   {
+    "id": "R_path_s2_sensor_source_1",
+    "from_element_id": "e_Lp_s2_ts_sensing_source",
+    "to_element_id": "e_Lpath_s2_sensor_source",
+    "operator": "affine",
+    "expression": "Lpath_s2_sensor_source = 1.0*Lp_s2_ts_sensing_source",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "realisation of s2.sensor_source: sum of its OSATE contributors",
+    "provenance": "MAPPING.md section 9 (functional budgets as rules); contributors as for the end-to-end flow"
+   },
+   {
+    "id": "B_path_s2_sensor_source",
+    "from_element_id": "e_Lpath_s2_sensor_source",
+    "to_element_id": "e_Lpath_s2_sensor_source_max",
+    "operator": "<=",
+    "expression": "Lpath_s2_sensor_source <= Lpath_s2_sensor_source_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: Lpath_s2_sensor_source <= Lpath_s2_sensor_source_max",
+    "description": "valhi(3.0 ms) from Latency => 1.0 .. 3.0 ms",
+    "provenance": "latency-case-study/functional.aadl:11"
+   },
+   {
+    "id": "R_etef1_1",
+    "from_element_id": "e_Lpath_a_actuating_sink",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lpath_a_actuating_sink + 1.0*Lpath_p_processing_path1 + 1.0*Lpath_s2_sensor_source",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_2",
+    "from_element_id": "e_Lpath_p_processing_path1",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lpath_a_actuating_sink + 1.0*Lpath_p_processing_path1 + 1.0*Lpath_s2_sensor_source",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_3",
+    "from_element_id": "e_Lpath_s2_sensor_source",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 1.0*Lpath_a_actuating_sink + 1.0*Lpath_p_processing_path1 + 1.0*Lpath_s2_sensor_source",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_etef1",
+    "from_element_id": "e_L_etef1",
+    "to_element_id": "e_L_etef1_max",
+    "operator": "<=",
+    "expression": "L_etef1 <= L_etef1_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_etef1 <= L_etef1_max",
+    "description": "valhi(30.0 ms) from Latency => 20.0 .. 30.0 ms",
+    "provenance": "latency-case-study/functional.aadl:56"
+   }
+  ],
+  "provenance": {
+   "author": "osate/examples (SEI), extracted by tools/aadl",
+   "source": "osate/examples@8db5647c7d9d",
+   "semantics": "osate/osate2@d1aa7f7fbca3",
+   "root": "integration.software_generic",
+   "scoped_parts": [
+    "Lpath_a_actuating_sink",
+    "Lpath_a_actuating_sink_max",
+    "Lpath_p_processing_path0",
+    "Lpath_p_processing_path0_max",
+    "Lpath_s1_sensor_source",
+    "Lpath_s1_sensor_source_max",
+    "L_etef0",
+    "L_etef0_max",
+    "Lpath_p_processing_path1",
+    "Lpath_p_processing_path1_max",
+    "Lpath_s2_sensor_source",
+    "Lpath_s2_sensor_source_max",
+    "L_etef1",
+    "L_etef1_max"
+   ],
+   "variant": "A"
+  }
+ },
+ {
+  "scenario_id": "aadl_latency_cs_integration_software_distributed",
+  "name": "OSATE latency case study (latency-case-study): integration.software_distributed",
+  "variant": "A",
+  "description": "Extracted by tools/aadl/extract.py from osate/examples@8db5647 under the OSATE flow latency semantics of osate2@d1aa7f7 (AS-MF-DL-EQ). Mapping: subjects/aadl/MAPPING.md.",
+  "nl_description": "End-to-end latency of each flow = sum of OSATE latency contributors; requirements from the flows' Latency properties (valhi(hi), mag_arr((hi-lo)/2)); functional flow budgets as rules on the realised flow-spec latency.",
+  "models": [
+   {
+    "id": "functional",
+    "name": "Functional view (abstract functions, flow budgets)",
+    "type": "AADL functional view",
+    "elements": [
+     {
+      "id": "e_Lpath_a_actuating_sink",
+      "name": "latency of a along actuating_sink (realised by its flow implementation)",
+      "symbol": "Lpath_a_actuating_sink",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 2.0,
+       "max": 25.0,
+       "source": "derived: interval image of the realisation (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 13.5,
+        "G": [
+         11.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "REALISED_FLOW_SPEC",
+       "instance": "a",
+       "key": "path:a:actuating_sink",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 32,
+        "property": "flow spec with a flow implementation",
+        "note": "budget Latency => 5 .. 7 ms is a rule on this element"
+       }
+      ]
+     },
+     {
+      "id": "e_Lpath_a_actuating_sink_max",
+      "name": "required maximum latency of a.actuating_sink (functional budget)",
+      "symbol": "Lpath_a_actuating_sink_max",
+      "unit": "ms",
+      "fixed_value": 7.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "a",
+       "key": "req:path_a_actuating_sink",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 32,
+        "property": "Latency (flow spec, functional budget)",
+        "note": "5.0 .. 7.0 ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lpath_p_processing_path0",
+      "name": "latency of p along processing_path0 (realised by its flow implementation)",
+      "symbol": "Lpath_p_processing_path0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 2.0,
+       "max": 23.0,
+       "source": "derived: interval image of the realisation (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 12.5,
+        "G": [
+         10.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "REALISED_FLOW_SPEC",
+       "instance": "p",
+       "key": "path:p:processing_path0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 23,
+        "property": "flow spec with a flow implementation",
+        "note": "budget Latency => 3 .. 4 ms is a rule on this element"
+       }
+      ]
+     },
+     {
+      "id": "e_Lpath_p_processing_path0_max",
+      "name": "required maximum latency of p.processing_path0 (functional budget)",
+      "symbol": "Lpath_p_processing_path0_max",
+      "unit": "ms",
+      "fixed_value": 4.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "p",
+       "key": "req:path_p_processing_path0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 23,
+        "property": "Latency (flow spec, functional budget)",
+        "note": "3.0 .. 4.0 ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lpath_s1_sensor_source",
+      "name": "latency of s1 along sensor_source (realised by its flow implementation)",
+      "symbol": "Lpath_s1_sensor_source",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 1.0,
+       "max": 2.0,
+       "source": "derived: interval image of the realisation (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1.5,
+        "G": [
+         0.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "REALISED_FLOW_SPEC",
+       "instance": "s1",
+       "key": "path:s1:sensor_source",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 11,
+        "property": "flow spec with a flow implementation",
+        "note": "budget Latency => 1 .. 3 ms is a rule on this element"
+       }
+      ]
+     },
+     {
+      "id": "e_Lpath_s1_sensor_source_max",
+      "name": "required maximum latency of s1.sensor_source (functional budget)",
+      "symbol": "Lpath_s1_sensor_source_max",
+      "unit": "ms",
+      "fixed_value": 3.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "s1",
+       "key": "req:path_s1_sensor_source",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 11,
+        "property": "Latency (flow spec, functional budget)",
+        "note": "1.0 .. 3.0 ms"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef0",
+      "name": "end-to-end latency of etef0",
+      "symbol": "L_etef0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 9.032,
+       "max": 60.48,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 34.756,
+        "G": [
+         25.724
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:etef0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 49,
+        "property": "end to end flow",
+        "note": "s1.sensor_source -> c0 -> p.processing_path0 -> c2 -> a.actuating_sink"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef0_max",
+      "name": "required maximum latency of etef0",
+      "symbol": "L_etef0_max",
+      "unit": "ms",
+      "fixed_value": 30.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:etef0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 56,
+        "property": "Latency (end to end flow)",
+        "note": "20.0 .. 30.0 ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lpath_p_processing_path1",
+      "name": "latency of p along processing_path1 (realised by its flow implementation)",
+      "symbol": "Lpath_p_processing_path1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 2.0,
+       "max": 23.0,
+       "source": "derived: interval image of the realisation (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 12.5,
+        "G": [
+         10.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "REALISED_FLOW_SPEC",
+       "instance": "p",
+       "key": "path:p:processing_path1",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 23,
+        "property": "flow spec with a flow implementation",
+        "note": "budget Latency => 3 .. 4 ms is a rule on this element"
+       }
+      ]
+     },
+     {
+      "id": "e_Lpath_p_processing_path1_max",
+      "name": "required maximum latency of p.processing_path1 (functional budget)",
+      "symbol": "Lpath_p_processing_path1_max",
+      "unit": "ms",
+      "fixed_value": 4.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "p",
+       "key": "req:path_p_processing_path1",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 23,
+        "property": "Latency (flow spec, functional budget)",
+        "note": "3.0 .. 4.0 ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lpath_s2_sensor_source",
+      "name": "latency of s2 along sensor_source (realised by its flow implementation)",
+      "symbol": "Lpath_s2_sensor_source",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 1.0,
+       "max": 2.0,
+       "source": "derived: interval image of the realisation (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1.5,
+        "G": [
+         0.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "REALISED_FLOW_SPEC",
+       "instance": "s2",
+       "key": "path:s2:sensor_source",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 11,
+        "property": "flow spec with a flow implementation",
+        "note": "budget Latency => 1 .. 3 ms is a rule on this element"
+       }
+      ]
+     },
+     {
+      "id": "e_Lpath_s2_sensor_source_max",
+      "name": "required maximum latency of s2.sensor_source (functional budget)",
+      "symbol": "Lpath_s2_sensor_source_max",
+      "unit": "ms",
+      "fixed_value": 3.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "s2",
+       "key": "req:path_s2_sensor_source",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 11,
+        "property": "Latency (flow spec, functional budget)",
+        "note": "1.0 .. 3.0 ms"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef1",
+      "name": "end-to-end latency of etef1",
+      "symbol": "L_etef1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 9.032,
+       "max": 60.48,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 34.756,
+        "G": [
+         25.724
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:etef1",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 52,
+        "property": "end to end flow",
+        "note": "s2.sensor_source -> c1 -> p.processing_path1 -> c2 -> a.actuating_sink"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef1_max",
+      "name": "required maximum latency of etef1",
+      "symbol": "L_etef1_max",
+      "unit": "ms",
+      "fixed_value": 30.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:etef1",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/functional.aadl",
+        "line": 56,
+        "property": "Latency (end to end flow)",
+        "note": "20.0 .. 30.0 ms"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "integration",
+    "name": "Integration/deployment view (bindings, end-to-end flows, requirements)",
+    "type": "AADL integration view",
+    "elements": [
+     {
+      "id": "e_Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0",
+      "name": "queuing on s_p_bus for s1.ts.dataout->p.tf.datain1[s1.c0/c0/p.c0] (others: s2.ts.dataout->p.tf.datain2[s2.c0/c1/p.c1])",
+      "symbol": "Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 2.16,
+       "source": "semantics-derived (OSATE QUEUED): Actual_Connection_Binding @ latency-case-study/integration.aadl:43",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1.08,
+        "G": [
+         1.08
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "QUEUED",
+       "instance": "s1.ts.dataout->p.tf.datain1[s1.c0/c0/p.c0]",
+       "key": "busqueue:s_p_bus:s1.ts.dataout->p.tf.datain1[s1.c0/c0/p.c0]",
+       "flags": {
+        "semantics_derived": true,
+        "endpoint_coupled": true,
+        "coupled_to": [
+         "ttfixed:s_p_bus",
+         "ttperbyte:s_p_bus"
+        ]
+       },
+       "revision_meaning": "waiting for the other connections bound to the same asynchronous bus; k=0: no contention (a dedicated bus or a time-triggered bus schedule), intermediate k: fewer or shorter competing transmissions"
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/integration.aadl",
+        "line": 43,
+        "property": "Actual_Connection_Binding",
+        "note": ""
+       }
+      ]
+     },
+     {
+      "id": "e_Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1",
+      "name": "queuing on s_p_bus for s2.ts.dataout->p.tf.datain2[s2.c0/c1/p.c1] (others: s1.ts.dataout->p.tf.datain1[s1.c0/c0/p.c0])",
+      "symbol": "Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 2.16,
+       "source": "semantics-derived (OSATE QUEUED): Actual_Connection_Binding @ latency-case-study/integration.aadl:44",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1.08,
+        "G": [
+         1.08
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "QUEUED",
+       "instance": "s2.ts.dataout->p.tf.datain2[s2.c0/c1/p.c1]",
+       "key": "busqueue:s_p_bus:s2.ts.dataout->p.tf.datain2[s2.c0/c1/p.c1]",
+       "flags": {
+        "semantics_derived": true,
+        "endpoint_coupled": true,
+        "coupled_to": [
+         "ttfixed:s_p_bus",
+         "ttperbyte:s_p_bus"
+        ]
+       },
+       "revision_meaning": "waiting for the other connections bound to the same asynchronous bus; k=0: no contention (a dedicated bus or a time-triggered bus schedule), intermediate k: fewer or shorter competing transmissions"
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/integration.aadl",
+        "line": 44,
+        "property": "Actual_Connection_Binding",
+        "note": ""
+       }
+      ]
+     },
+     {
+      "id": "e_Lbq_p_a_bus_p_tf_dataout_a_tc_datain_p_c4_c2_a_c0",
+      "name": "queuing on p_a_bus for p.tf.dataout->a.tc.datain[p.c4/c2/a.c0] (others: none)",
+      "symbol": "Lbq_p_a_bus_p_tf_dataout_a_tc_datain_p_c4_c2_a_c0",
+      "unit": "ms",
+      "fixed_value": 0.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "QUEUED",
+       "instance": "p.tf.dataout->a.tc.datain[p.c4/c2/a.c0]",
+       "key": "busqueue:p_a_bus:p.tf.dataout->a.tc.datain[p.c4/c2/a.c0]",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "waiting for the other connections bound to the same asynchronous bus; k=0: no contention (a dedicated bus or a time-triggered bus schedule), intermediate k: fewer or shorter competing transmissions"
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/integration.aadl",
+        "line": 45,
+        "property": "Actual_Connection_Binding",
+        "note": ""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Execution-platform view (processors, buses, devices, protocols)",
+    "type": "AADL platform view",
+    "elements": [
+     {
+      "id": "e_Lb_generic_protocol",
+      "name": "latency of generic_protocol",
+      "symbol": "Lb_generic_protocol",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 1.0,
+       "max": 2.0,
+       "source": "authored range: Latency (bus/protocol) @ latency-case-study/platform.aadl:40",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1.5,
+        "G": [
+         0.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SPECIFIED",
+       "instance": "generic_protocol",
+       "key": "buslat:generic_protocol",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Latency (bus/protocol)"
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/platform.aadl",
+        "line": 40,
+        "property": "Latency (bus/protocol)",
+        "note": "",
+        "value": [
+         1.0,
+         2.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_TTf_s_p_bus",
+      "name": "transmission time, fixed part, of s_p_bus",
+      "symbol": "TTf_s_p_bus",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 1.0,
+       "max": 2.0,
+       "source": "authored range: Transmission_Time.Fixed @ latency-case-study/platform.aadl:34",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1.5,
+        "G": [
+         0.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "TRANSMISSION_TIME",
+       "instance": "s_p_bus",
+       "key": "ttfixed:s_p_bus",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Transmission_Time.Fixed"
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/platform.aadl",
+        "line": 34,
+        "property": "Transmission_Time.Fixed",
+        "note": "",
+        "value": [
+         1.0,
+         2.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_TTb_s_p_bus",
+      "name": "transmission time per byte of s_p_bus (ms/Byte)",
+      "symbol": "TTb_s_p_bus",
+      "unit": "ms/Byte",
+      "uncertainty": {
+       "min": 0.001,
+       "max": 0.01,
+       "source": "authored range: Transmission_Time.PerByte @ latency-case-study/platform.aadl:34; Data_Size @ osate2:core/org.osate.contribution.sei/resources/packages/Base_Types.aadl:65; Data_Size @ osate2:core/org.osate.contribution.sei/resources/packages/Base_Types.aadl:65",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0055,
+        "G": [
+         0.0045
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "TRANSMISSION_TIME",
+       "instance": "s_p_bus",
+       "key": "ttperbyte:s_p_bus",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Data_Size, Transmission_Time.PerByte"
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/platform.aadl",
+        "line": 34,
+        "property": "Transmission_Time.PerByte",
+        "note": "",
+        "value": [
+         0.001,
+         0.01
+        ],
+        "unit": "ms/Byte"
+       },
+       {
+        "file": "osate2:core/org.osate.contribution.sei/resources/packages/Base_Types.aadl",
+        "line": 65,
+        "property": "Data_Size",
+        "note": "",
+        "value": [
+         8.0,
+         8.0
+        ],
+        "unit": "Bytes"
+       },
+       {
+        "file": "osate2:core/org.osate.contribution.sei/resources/packages/Base_Types.aadl",
+        "line": 65,
+        "property": "Data_Size",
+        "note": "",
+        "value": [
+         8.0,
+         8.0
+        ],
+        "unit": "Bytes"
+       }
+      ]
+     },
+     {
+      "id": "e_TTf_p_a_bus",
+      "name": "transmission time, fixed part, of p_a_bus",
+      "symbol": "TTf_p_a_bus",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 1.0,
+       "max": 2.0,
+       "source": "authored range: Transmission_Time.Fixed @ latency-case-study/platform.aadl:34",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1.5,
+        "G": [
+         0.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "TRANSMISSION_TIME",
+       "instance": "p_a_bus",
+       "key": "ttfixed:p_a_bus",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Transmission_Time.Fixed"
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/platform.aadl",
+        "line": 34,
+        "property": "Transmission_Time.Fixed",
+        "note": "",
+        "value": [
+         1.0,
+         2.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_TTb_p_a_bus",
+      "name": "transmission time per byte of p_a_bus (ms/Byte)",
+      "symbol": "TTb_p_a_bus",
+      "unit": "ms/Byte",
+      "uncertainty": {
+       "min": 0.001,
+       "max": 0.01,
+       "source": "authored range: Transmission_Time.PerByte @ latency-case-study/platform.aadl:34; Data_Size @ osate2:core/org.osate.contribution.sei/resources/packages/Base_Types.aadl:65; Data_Size @ osate2:core/org.osate.contribution.sei/resources/packages/Base_Types.aadl:65",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0055,
+        "G": [
+         0.0045
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "TRANSMISSION_TIME",
+       "instance": "p_a_bus",
+       "key": "ttperbyte:p_a_bus",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Data_Size, Transmission_Time.PerByte"
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/platform.aadl",
+        "line": 34,
+        "property": "Transmission_Time.PerByte",
+        "note": "",
+        "value": [
+         0.001,
+         0.01
+        ],
+        "unit": "ms/Byte"
+       },
+       {
+        "file": "osate2:core/org.osate.contribution.sei/resources/packages/Base_Types.aadl",
+        "line": 65,
+        "property": "Data_Size",
+        "note": "",
+        "value": [
+         8.0,
+         8.0
+        ],
+        "unit": "Bytes"
+       },
+       {
+        "file": "osate2:core/org.osate.contribution.sei/resources/packages/Base_Types.aadl",
+        "line": 65,
+        "property": "Data_Size",
+        "note": "",
+        "value": [
+         8.0,
+         8.0
+        ],
+        "unit": "Bytes"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "software",
+    "name": "Software view (processes, threads, timing)",
+    "type": "AADL software view",
+    "elements": [
+     {
+      "id": "e_Ls_a_tc_datain",
+      "name": "sampling delay at a.tc.datain (period 20 ms), asynchronous",
+      "symbol": "Ls_a_tc_datain",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 20.0,
+       "source": "semantics-derived (OSATE SAMPLED): Period @ latency-case-study/impl.aadl:111",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.0,
+        "G": [
+         10.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SAMPLED",
+       "instance": "a.tc.datain",
+       "key": "sampling:a.tc.datain",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "sampling delay band [0, 20.0] ms of the periodic receiver, scaled about its centre 10.0 ms. k=0: fix the dispatch offset (time-triggered phasing): the receiver reads at a fixed, known phase after the sender. OSATE has no setting that gives this: under its synchronous-system setting the maximum becomes roundUpDiff(cumulative latency, P), in [0, P], only after an earlier sampling point; otherwise it stays P (LatencyReportEntry.getActualLatency). 0<k<1: phase jitter k*P. A shorter receiver period P'=k*P gives [0, k*P] instead (same width, centre moved): CAUSA's revision is the fixed-offset reading, not a period change."
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/impl.aadl",
+        "line": 111,
+        "property": "Period",
+        "note": "",
+        "value": [
+         20.0,
+         20.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_a_tc_collect_path",
+      "name": "processing latency of a.tc (collect_path): min PROCESSING_TIME, max PROCESSING_TIME",
+      "symbol": "Lp_a_tc_collect_path",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 1.0,
+       "max": 3.0,
+       "source": "authored range: Compute_Execution_Time @ latency-case-study/impl.aadl:133",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 2.0,
+        "G": [
+         1.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "PROCESSING_TIME/PROCESSING_TIME",
+       "instance": "a.tc",
+       "key": "proc:a.tc:collect_path",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Compute_Execution_Time"
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/impl.aadl",
+        "line": 133,
+        "property": "Compute_Execution_Time",
+        "note": "min and max",
+        "value": [
+         1.0,
+         3.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_a_td_display_sink",
+      "name": "processing latency of a.td (display_sink): min PROCESSING_TIME, max PROCESSING_TIME",
+      "symbol": "Lp_a_td_display_sink",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 1.0,
+       "max": 2.0,
+       "source": "authored range: Compute_Execution_Time @ latency-case-study/impl.aadl:144",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1.5,
+        "G": [
+         0.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "PROCESSING_TIME/PROCESSING_TIME",
+       "instance": "a.td",
+       "key": "proc:a.td:display_sink",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Compute_Execution_Time"
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/impl.aadl",
+        "line": 144,
+        "property": "Compute_Execution_Time",
+        "note": "min and max",
+        "value": [
+         1.0,
+         2.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Ls_p_tf_datain1",
+      "name": "sampling delay at p.tf.datain1 (period 20 ms), asynchronous",
+      "symbol": "Ls_p_tf_datain1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 20.0,
+       "source": "semantics-derived (OSATE SAMPLED): Period @ latency-case-study/impl.aadl:52",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.0,
+        "G": [
+         10.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SAMPLED",
+       "instance": "p.tf.datain1",
+       "key": "sampling:p.tf.datain1",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "sampling delay band [0, 20.0] ms of the periodic receiver, scaled about its centre 10.0 ms. k=0: fix the dispatch offset (time-triggered phasing): the receiver reads at a fixed, known phase after the sender. OSATE has no setting that gives this: under its synchronous-system setting the maximum becomes roundUpDiff(cumulative latency, P), in [0, P], only after an earlier sampling point; otherwise it stays P (LatencyReportEntry.getActualLatency). 0<k<1: phase jitter k*P. A shorter receiver period P'=k*P gives [0, k*P] instead (same width, centre moved): CAUSA's revision is the fixed-offset reading, not a period change."
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/impl.aadl",
+        "line": 52,
+        "property": "Period",
+        "note": "",
+        "value": [
+         20.0,
+         20.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_p_tf_filter_path0",
+      "name": "processing latency of p.tf (filter_path0): min PROCESSING_TIME, max PROCESSING_TIME",
+      "symbol": "Lp_p_tf_filter_path0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 2.0,
+       "max": 3.0,
+       "source": "authored range: Compute_Execution_Time @ latency-case-study/impl.aadl:112",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 2.5,
+        "G": [
+         0.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "PROCESSING_TIME/PROCESSING_TIME",
+       "instance": "p.tf",
+       "key": "proc:p.tf:filter_path0",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Compute_Execution_Time"
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/impl.aadl",
+        "line": 112,
+        "property": "Compute_Execution_Time",
+        "note": "min and max",
+        "value": [
+         2.0,
+         3.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_s1_ts_sensing_source",
+      "name": "processing latency of s1.ts (sensing_source): min PROCESSING_TIME, max PROCESSING_TIME",
+      "symbol": "Lp_s1_ts_sensing_source",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 1.0,
+       "max": 2.0,
+       "source": "authored range: Compute_Execution_Time @ latency-case-study/impl.aadl:53",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1.5,
+        "G": [
+         0.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "PROCESSING_TIME/PROCESSING_TIME",
+       "instance": "s1.ts",
+       "key": "proc:s1.ts:sensing_source",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Compute_Execution_Time"
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/impl.aadl",
+        "line": 53,
+        "property": "Compute_Execution_Time",
+        "note": "min and max",
+        "value": [
+         1.0,
+         2.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Ls_p_tf_datain2",
+      "name": "sampling delay at p.tf.datain2 (period 20 ms), asynchronous",
+      "symbol": "Ls_p_tf_datain2",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 20.0,
+       "source": "semantics-derived (OSATE SAMPLED): Period @ latency-case-study/impl.aadl:52",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.0,
+        "G": [
+         10.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SAMPLED",
+       "instance": "p.tf.datain2",
+       "key": "sampling:p.tf.datain2",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "sampling delay band [0, 20.0] ms of the periodic receiver, scaled about its centre 10.0 ms. k=0: fix the dispatch offset (time-triggered phasing): the receiver reads at a fixed, known phase after the sender. OSATE has no setting that gives this: under its synchronous-system setting the maximum becomes roundUpDiff(cumulative latency, P), in [0, P], only after an earlier sampling point; otherwise it stays P (LatencyReportEntry.getActualLatency). 0<k<1: phase jitter k*P. A shorter receiver period P'=k*P gives [0, k*P] instead (same width, centre moved): CAUSA's revision is the fixed-offset reading, not a period change."
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/impl.aadl",
+        "line": 52,
+        "property": "Period",
+        "note": "",
+        "value": [
+         20.0,
+         20.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_p_tf_filter_path1",
+      "name": "processing latency of p.tf (filter_path1): min PROCESSING_TIME, max PROCESSING_TIME",
+      "symbol": "Lp_p_tf_filter_path1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 2.0,
+       "max": 3.0,
+       "source": "authored range: Compute_Execution_Time @ latency-case-study/impl.aadl:112",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 2.5,
+        "G": [
+         0.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "PROCESSING_TIME/PROCESSING_TIME",
+       "instance": "p.tf",
+       "key": "proc:p.tf:filter_path1",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Compute_Execution_Time"
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/impl.aadl",
+        "line": 112,
+        "property": "Compute_Execution_Time",
+        "note": "min and max",
+        "value": [
+         2.0,
+         3.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_s2_ts_sensing_source",
+      "name": "processing latency of s2.ts (sensing_source): min PROCESSING_TIME, max PROCESSING_TIME",
+      "symbol": "Lp_s2_ts_sensing_source",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 1.0,
+       "max": 2.0,
+       "source": "authored range: Compute_Execution_Time @ latency-case-study/impl.aadl:53",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1.5,
+        "G": [
+         0.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "PROCESSING_TIME/PROCESSING_TIME",
+       "instance": "s2.ts",
+       "key": "proc:s2.ts:sensing_source",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Compute_Execution_Time"
+      },
+      "provenance": [
+       {
+        "file": "latency-case-study/impl.aadl",
+        "line": 53,
+        "property": "Compute_Execution_Time",
+        "note": "min and max",
+        "value": [
+         1.0,
+         2.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "R_path_a_actuating_sink_1",
+    "from_element_id": "e_Lp_a_tc_collect_path",
+    "to_element_id": "e_Lpath_a_actuating_sink",
+    "operator": "affine",
+    "expression": "Lpath_a_actuating_sink = 1.0*Lp_a_tc_collect_path + 1.0*Lp_a_td_display_sink + 1.0*Ls_a_tc_datain",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "realisation of a.actuating_sink: sum of its OSATE contributors",
+    "provenance": "MAPPING.md section 9 (functional budgets as rules); contributors as for the end-to-end flow"
+   },
+   {
+    "id": "R_path_a_actuating_sink_2",
+    "from_element_id": "e_Lp_a_td_display_sink",
+    "to_element_id": "e_Lpath_a_actuating_sink",
+    "operator": "affine",
+    "expression": "Lpath_a_actuating_sink = 1.0*Lp_a_tc_collect_path + 1.0*Lp_a_td_display_sink + 1.0*Ls_a_tc_datain",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "realisation of a.actuating_sink: sum of its OSATE contributors",
+    "provenance": "MAPPING.md section 9 (functional budgets as rules); contributors as for the end-to-end flow"
+   },
+   {
+    "id": "R_path_a_actuating_sink_3",
+    "from_element_id": "e_Ls_a_tc_datain",
+    "to_element_id": "e_Lpath_a_actuating_sink",
+    "operator": "affine",
+    "expression": "Lpath_a_actuating_sink = 1.0*Lp_a_tc_collect_path + 1.0*Lp_a_td_display_sink + 1.0*Ls_a_tc_datain",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "realisation of a.actuating_sink: sum of its OSATE contributors",
+    "provenance": "MAPPING.md section 9 (functional budgets as rules); contributors as for the end-to-end flow"
+   },
+   {
+    "id": "B_path_a_actuating_sink",
+    "from_element_id": "e_Lpath_a_actuating_sink",
+    "to_element_id": "e_Lpath_a_actuating_sink_max",
+    "operator": "<=",
+    "expression": "Lpath_a_actuating_sink <= Lpath_a_actuating_sink_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: Lpath_a_actuating_sink <= Lpath_a_actuating_sink_max",
+    "description": "valhi(7.0 ms) from Latency => 5.0 .. 7.0 ms",
+    "provenance": "latency-case-study/functional.aadl:32"
+   },
+   {
+    "id": "R_path_p_processing_path0_1",
+    "from_element_id": "e_Lp_p_tf_filter_path0",
+    "to_element_id": "e_Lpath_p_processing_path0",
+    "operator": "affine",
+    "expression": "Lpath_p_processing_path0 = 1.0*Lp_p_tf_filter_path0 + 1.0*Ls_p_tf_datain1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "realisation of p.processing_path0: sum of its OSATE contributors",
+    "provenance": "MAPPING.md section 9 (functional budgets as rules); contributors as for the end-to-end flow"
+   },
+   {
+    "id": "R_path_p_processing_path0_2",
+    "from_element_id": "e_Ls_p_tf_datain1",
+    "to_element_id": "e_Lpath_p_processing_path0",
+    "operator": "affine",
+    "expression": "Lpath_p_processing_path0 = 1.0*Lp_p_tf_filter_path0 + 1.0*Ls_p_tf_datain1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "realisation of p.processing_path0: sum of its OSATE contributors",
+    "provenance": "MAPPING.md section 9 (functional budgets as rules); contributors as for the end-to-end flow"
+   },
+   {
+    "id": "B_path_p_processing_path0",
+    "from_element_id": "e_Lpath_p_processing_path0",
+    "to_element_id": "e_Lpath_p_processing_path0_max",
+    "operator": "<=",
+    "expression": "Lpath_p_processing_path0 <= Lpath_p_processing_path0_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: Lpath_p_processing_path0 <= Lpath_p_processing_path0_max",
+    "description": "valhi(4.0 ms) from Latency => 3.0 .. 4.0 ms",
+    "provenance": "latency-case-study/functional.aadl:23"
+   },
+   {
+    "id": "R_path_s1_sensor_source_1",
+    "from_element_id": "e_Lp_s1_ts_sensing_source",
+    "to_element_id": "e_Lpath_s1_sensor_source",
+    "operator": "affine",
+    "expression": "Lpath_s1_sensor_source = 1.0*Lp_s1_ts_sensing_source",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "realisation of s1.sensor_source: sum of its OSATE contributors",
+    "provenance": "MAPPING.md section 9 (functional budgets as rules); contributors as for the end-to-end flow"
+   },
+   {
+    "id": "B_path_s1_sensor_source",
+    "from_element_id": "e_Lpath_s1_sensor_source",
+    "to_element_id": "e_Lpath_s1_sensor_source_max",
+    "operator": "<=",
+    "expression": "Lpath_s1_sensor_source <= Lpath_s1_sensor_source_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: Lpath_s1_sensor_source <= Lpath_s1_sensor_source_max",
+    "description": "valhi(3.0 ms) from Latency => 1.0 .. 3.0 ms",
+    "provenance": "latency-case-study/functional.aadl:11"
+   },
+   {
+    "id": "R_etef0_1",
+    "from_element_id": "e_Lb_generic_protocol",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 2.0*Lb_generic_protocol + 1.0*Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0 + 1.0*Lpath_a_actuating_sink + 1.0*Lpath_p_processing_path0 + 1.0*Lpath_s1_sensor_source + 1.0*TTf_p_a_bus + 1.0*TTf_s_p_bus + 16.0*TTb_p_a_bus + 16.0*TTb_s_p_bus",
+    "upr_type": "parametric",
+    "affine_coeff": 2.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_2",
+    "from_element_id": "e_Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 2.0*Lb_generic_protocol + 1.0*Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0 + 1.0*Lpath_a_actuating_sink + 1.0*Lpath_p_processing_path0 + 1.0*Lpath_s1_sensor_source + 1.0*TTf_p_a_bus + 1.0*TTf_s_p_bus + 16.0*TTb_p_a_bus + 16.0*TTb_s_p_bus",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_3",
+    "from_element_id": "e_Lpath_a_actuating_sink",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 2.0*Lb_generic_protocol + 1.0*Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0 + 1.0*Lpath_a_actuating_sink + 1.0*Lpath_p_processing_path0 + 1.0*Lpath_s1_sensor_source + 1.0*TTf_p_a_bus + 1.0*TTf_s_p_bus + 16.0*TTb_p_a_bus + 16.0*TTb_s_p_bus",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_4",
+    "from_element_id": "e_Lpath_p_processing_path0",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 2.0*Lb_generic_protocol + 1.0*Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0 + 1.0*Lpath_a_actuating_sink + 1.0*Lpath_p_processing_path0 + 1.0*Lpath_s1_sensor_source + 1.0*TTf_p_a_bus + 1.0*TTf_s_p_bus + 16.0*TTb_p_a_bus + 16.0*TTb_s_p_bus",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_5",
+    "from_element_id": "e_Lpath_s1_sensor_source",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 2.0*Lb_generic_protocol + 1.0*Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0 + 1.0*Lpath_a_actuating_sink + 1.0*Lpath_p_processing_path0 + 1.0*Lpath_s1_sensor_source + 1.0*TTf_p_a_bus + 1.0*TTf_s_p_bus + 16.0*TTb_p_a_bus + 16.0*TTb_s_p_bus",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_6",
+    "from_element_id": "e_TTf_p_a_bus",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 2.0*Lb_generic_protocol + 1.0*Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0 + 1.0*Lpath_a_actuating_sink + 1.0*Lpath_p_processing_path0 + 1.0*Lpath_s1_sensor_source + 1.0*TTf_p_a_bus + 1.0*TTf_s_p_bus + 16.0*TTb_p_a_bus + 16.0*TTb_s_p_bus",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_7",
+    "from_element_id": "e_TTf_s_p_bus",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 2.0*Lb_generic_protocol + 1.0*Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0 + 1.0*Lpath_a_actuating_sink + 1.0*Lpath_p_processing_path0 + 1.0*Lpath_s1_sensor_source + 1.0*TTf_p_a_bus + 1.0*TTf_s_p_bus + 16.0*TTb_p_a_bus + 16.0*TTb_s_p_bus",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_8",
+    "from_element_id": "e_TTb_p_a_bus",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 2.0*Lb_generic_protocol + 1.0*Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0 + 1.0*Lpath_a_actuating_sink + 1.0*Lpath_p_processing_path0 + 1.0*Lpath_s1_sensor_source + 1.0*TTf_p_a_bus + 1.0*TTf_s_p_bus + 16.0*TTb_p_a_bus + 16.0*TTb_s_p_bus",
+    "upr_type": "parametric",
+    "affine_coeff": 16.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_9",
+    "from_element_id": "e_TTb_s_p_bus",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 2.0*Lb_generic_protocol + 1.0*Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0 + 1.0*Lpath_a_actuating_sink + 1.0*Lpath_p_processing_path0 + 1.0*Lpath_s1_sensor_source + 1.0*TTf_p_a_bus + 1.0*TTf_s_p_bus + 16.0*TTb_p_a_bus + 16.0*TTb_s_p_bus",
+    "upr_type": "parametric",
+    "affine_coeff": 16.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_etef0",
+    "from_element_id": "e_L_etef0",
+    "to_element_id": "e_L_etef0_max",
+    "operator": "<=",
+    "expression": "L_etef0 <= L_etef0_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_etef0 <= L_etef0_max",
+    "description": "valhi(30.0 ms) from Latency => 20.0 .. 30.0 ms",
+    "provenance": "latency-case-study/functional.aadl:56"
+   },
+   {
+    "id": "R_path_p_processing_path1_1",
+    "from_element_id": "e_Lp_p_tf_filter_path1",
+    "to_element_id": "e_Lpath_p_processing_path1",
+    "operator": "affine",
+    "expression": "Lpath_p_processing_path1 = 1.0*Lp_p_tf_filter_path1 + 1.0*Ls_p_tf_datain2",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "realisation of p.processing_path1: sum of its OSATE contributors",
+    "provenance": "MAPPING.md section 9 (functional budgets as rules); contributors as for the end-to-end flow"
+   },
+   {
+    "id": "R_path_p_processing_path1_2",
+    "from_element_id": "e_Ls_p_tf_datain2",
+    "to_element_id": "e_Lpath_p_processing_path1",
+    "operator": "affine",
+    "expression": "Lpath_p_processing_path1 = 1.0*Lp_p_tf_filter_path1 + 1.0*Ls_p_tf_datain2",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "realisation of p.processing_path1: sum of its OSATE contributors",
+    "provenance": "MAPPING.md section 9 (functional budgets as rules); contributors as for the end-to-end flow"
+   },
+   {
+    "id": "B_path_p_processing_path1",
+    "from_element_id": "e_Lpath_p_processing_path1",
+    "to_element_id": "e_Lpath_p_processing_path1_max",
+    "operator": "<=",
+    "expression": "Lpath_p_processing_path1 <= Lpath_p_processing_path1_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: Lpath_p_processing_path1 <= Lpath_p_processing_path1_max",
+    "description": "valhi(4.0 ms) from Latency => 3.0 .. 4.0 ms",
+    "provenance": "latency-case-study/functional.aadl:23"
+   },
+   {
+    "id": "R_path_s2_sensor_source_1",
+    "from_element_id": "e_Lp_s2_ts_sensing_source",
+    "to_element_id": "e_Lpath_s2_sensor_source",
+    "operator": "affine",
+    "expression": "Lpath_s2_sensor_source = 1.0*Lp_s2_ts_sensing_source",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "realisation of s2.sensor_source: sum of its OSATE contributors",
+    "provenance": "MAPPING.md section 9 (functional budgets as rules); contributors as for the end-to-end flow"
+   },
+   {
+    "id": "B_path_s2_sensor_source",
+    "from_element_id": "e_Lpath_s2_sensor_source",
+    "to_element_id": "e_Lpath_s2_sensor_source_max",
+    "operator": "<=",
+    "expression": "Lpath_s2_sensor_source <= Lpath_s2_sensor_source_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: Lpath_s2_sensor_source <= Lpath_s2_sensor_source_max",
+    "description": "valhi(3.0 ms) from Latency => 1.0 .. 3.0 ms",
+    "provenance": "latency-case-study/functional.aadl:11"
+   },
+   {
+    "id": "R_etef1_1",
+    "from_element_id": "e_Lb_generic_protocol",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 2.0*Lb_generic_protocol + 1.0*Lbq_p_a_bus_p_tf_dataout_a_tc_datain_p_c4_c2_a_c0 + 1.0*Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1 + 1.0*Lpath_a_actuating_sink + 1.0*Lpath_p_processing_path1 + 1.0*Lpath_s2_sensor_source + 1.0*TTf_p_a_bus + 1.0*TTf_s_p_bus + 16.0*TTb_p_a_bus + 16.0*TTb_s_p_bus",
+    "upr_type": "parametric",
+    "affine_coeff": 2.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_2",
+    "from_element_id": "e_Lbq_p_a_bus_p_tf_dataout_a_tc_datain_p_c4_c2_a_c0",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 2.0*Lb_generic_protocol + 1.0*Lbq_p_a_bus_p_tf_dataout_a_tc_datain_p_c4_c2_a_c0 + 1.0*Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1 + 1.0*Lpath_a_actuating_sink + 1.0*Lpath_p_processing_path1 + 1.0*Lpath_s2_sensor_source + 1.0*TTf_p_a_bus + 1.0*TTf_s_p_bus + 16.0*TTb_p_a_bus + 16.0*TTb_s_p_bus",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_3",
+    "from_element_id": "e_Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 2.0*Lb_generic_protocol + 1.0*Lbq_p_a_bus_p_tf_dataout_a_tc_datain_p_c4_c2_a_c0 + 1.0*Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1 + 1.0*Lpath_a_actuating_sink + 1.0*Lpath_p_processing_path1 + 1.0*Lpath_s2_sensor_source + 1.0*TTf_p_a_bus + 1.0*TTf_s_p_bus + 16.0*TTb_p_a_bus + 16.0*TTb_s_p_bus",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_4",
+    "from_element_id": "e_Lpath_a_actuating_sink",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 2.0*Lb_generic_protocol + 1.0*Lbq_p_a_bus_p_tf_dataout_a_tc_datain_p_c4_c2_a_c0 + 1.0*Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1 + 1.0*Lpath_a_actuating_sink + 1.0*Lpath_p_processing_path1 + 1.0*Lpath_s2_sensor_source + 1.0*TTf_p_a_bus + 1.0*TTf_s_p_bus + 16.0*TTb_p_a_bus + 16.0*TTb_s_p_bus",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_5",
+    "from_element_id": "e_Lpath_p_processing_path1",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 2.0*Lb_generic_protocol + 1.0*Lbq_p_a_bus_p_tf_dataout_a_tc_datain_p_c4_c2_a_c0 + 1.0*Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1 + 1.0*Lpath_a_actuating_sink + 1.0*Lpath_p_processing_path1 + 1.0*Lpath_s2_sensor_source + 1.0*TTf_p_a_bus + 1.0*TTf_s_p_bus + 16.0*TTb_p_a_bus + 16.0*TTb_s_p_bus",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_6",
+    "from_element_id": "e_Lpath_s2_sensor_source",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 2.0*Lb_generic_protocol + 1.0*Lbq_p_a_bus_p_tf_dataout_a_tc_datain_p_c4_c2_a_c0 + 1.0*Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1 + 1.0*Lpath_a_actuating_sink + 1.0*Lpath_p_processing_path1 + 1.0*Lpath_s2_sensor_source + 1.0*TTf_p_a_bus + 1.0*TTf_s_p_bus + 16.0*TTb_p_a_bus + 16.0*TTb_s_p_bus",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_7",
+    "from_element_id": "e_TTf_p_a_bus",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 2.0*Lb_generic_protocol + 1.0*Lbq_p_a_bus_p_tf_dataout_a_tc_datain_p_c4_c2_a_c0 + 1.0*Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1 + 1.0*Lpath_a_actuating_sink + 1.0*Lpath_p_processing_path1 + 1.0*Lpath_s2_sensor_source + 1.0*TTf_p_a_bus + 1.0*TTf_s_p_bus + 16.0*TTb_p_a_bus + 16.0*TTb_s_p_bus",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_8",
+    "from_element_id": "e_TTf_s_p_bus",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 2.0*Lb_generic_protocol + 1.0*Lbq_p_a_bus_p_tf_dataout_a_tc_datain_p_c4_c2_a_c0 + 1.0*Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1 + 1.0*Lpath_a_actuating_sink + 1.0*Lpath_p_processing_path1 + 1.0*Lpath_s2_sensor_source + 1.0*TTf_p_a_bus + 1.0*TTf_s_p_bus + 16.0*TTb_p_a_bus + 16.0*TTb_s_p_bus",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_9",
+    "from_element_id": "e_TTb_p_a_bus",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 2.0*Lb_generic_protocol + 1.0*Lbq_p_a_bus_p_tf_dataout_a_tc_datain_p_c4_c2_a_c0 + 1.0*Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1 + 1.0*Lpath_a_actuating_sink + 1.0*Lpath_p_processing_path1 + 1.0*Lpath_s2_sensor_source + 1.0*TTf_p_a_bus + 1.0*TTf_s_p_bus + 16.0*TTb_p_a_bus + 16.0*TTb_s_p_bus",
+    "upr_type": "parametric",
+    "affine_coeff": 16.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef1_10",
+    "from_element_id": "e_TTb_s_p_bus",
+    "to_element_id": "e_L_etef1",
+    "operator": "affine",
+    "expression": "L_etef1 = 2.0*Lb_generic_protocol + 1.0*Lbq_p_a_bus_p_tf_dataout_a_tc_datain_p_c4_c2_a_c0 + 1.0*Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1 + 1.0*Lpath_a_actuating_sink + 1.0*Lpath_p_processing_path1 + 1.0*Lpath_s2_sensor_source + 1.0*TTf_p_a_bus + 1.0*TTf_s_p_bus + 16.0*TTb_p_a_bus + 16.0*TTb_s_p_bus",
+    "upr_type": "parametric",
+    "affine_coeff": 16.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_etef1",
+    "from_element_id": "e_L_etef1",
+    "to_element_id": "e_L_etef1_max",
+    "operator": "<=",
+    "expression": "L_etef1 <= L_etef1_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_etef1 <= L_etef1_max",
+    "description": "valhi(30.0 ms) from Latency => 20.0 .. 30.0 ms",
+    "provenance": "latency-case-study/functional.aadl:56"
+   }
+  ],
+  "provenance": {
+   "author": "osate/examples (SEI), extracted by tools/aadl",
+   "source": "osate/examples@8db5647c7d9d",
+   "semantics": "osate/osate2@d1aa7f7fbca3",
+   "root": "integration.software_distributed",
+   "scoped_parts": [
+    "Lpath_a_actuating_sink",
+    "Lpath_a_actuating_sink_max",
+    "Lpath_p_processing_path0",
+    "Lpath_p_processing_path0_max",
+    "Lpath_s1_sensor_source",
+    "Lpath_s1_sensor_source_max",
+    "L_etef0",
+    "L_etef0_max",
+    "Lpath_p_processing_path1",
+    "Lpath_p_processing_path1_max",
+    "Lpath_s2_sensor_source",
+    "Lpath_s2_sensor_source_max",
+    "L_etef1",
+    "L_etef1_max"
+   ],
+   "variant": "A"
+  }
+ }
+]

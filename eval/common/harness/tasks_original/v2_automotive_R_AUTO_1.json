@@ -1,0 +1,11 @@
+[
+ {
+  "id": "v2/automotive/R-AUTO-1",
+  "file": "data/CPS-MMS-dataset/ev_powertrain_mms.json",
+  "sid": "auto_mms_01_electric_racing_vehicle",
+  "element": "T_motor",
+  "kind": "mag",
+  "eps": 20,
+  "rule_element": "T_motor_max"
+ }
+]

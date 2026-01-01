@@ -1,0 +1,834 @@
+{
+ "per_subject": {
+  "corpus_v2.1/CPS-MMS-dataset": {
+   "files": 16,
+   "zonotope_elements": 383,
+   "sources": 382,
+   "constrained": 382,
+   "constrained_A_nontrivial": 9,
+   "constrained_b_nonzero": 0,
+   "passed": 382,
+   "failed": 0,
+   "undecided": 0,
+   "pass_revised_any": 89,
+   "pass_revised_literal_k": 40,
+   "pass_revised_nontrivialA": 3,
+   "sources_revised_any": 89
+  },
+  "corpus_v2.1/DeltaIOT-data": {
+   "files": 1,
+   "zonotope_elements": 19,
+   "sources": 19,
+   "constrained": 19,
+   "constrained_A_nontrivial": 0,
+   "constrained_b_nonzero": 0,
+   "passed": 19,
+   "failed": 0,
+   "undecided": 0,
+   "pass_revised_any": 1,
+   "pass_revised_literal_k": 1,
+   "pass_revised_nontrivialA": 0,
+   "sources_revised_any": 1
+  },
+  "cocome": {
+   "files": 2,
+   "zonotope_elements": 16,
+   "sources": 14,
+   "constrained": 0,
+   "constrained_A_nontrivial": 0,
+   "constrained_b_nonzero": 0,
+   "passed": 0,
+   "failed": 0,
+   "undecided": 0,
+   "pass_revised_any": 0,
+   "pass_revised_literal_k": 0,
+   "pass_revised_nontrivialA": 0,
+   "sources_revised_any": 4
+  },
+  "uncertaintree": {
+   "files": 15,
+   "zonotope_elements": 124,
+   "sources": 76,
+   "constrained": 76,
+   "constrained_A_nontrivial": 0,
+   "constrained_b_nonzero": 0,
+   "passed": 76,
+   "failed": 0,
+   "undecided": 0,
+   "pass_revised_any": 2,
+   "pass_revised_literal_k": 2,
+   "pass_revised_nontrivialA": 0,
+   "sources_revised_any": 2
+  },
+  "aadl_A": {
+   "files": 8,
+   "zonotope_elements": 395,
+   "sources": 395,
+   "constrained": 0,
+   "constrained_A_nontrivial": 0,
+   "constrained_b_nonzero": 0,
+   "passed": 0,
+   "failed": 0,
+   "undecided": 0,
+   "pass_revised_any": 0,
+   "pass_revised_literal_k": 0,
+   "pass_revised_nontrivialA": 0,
+   "sources_revised_any": 114
+  },
+  "aadl_B": {
+   "files": 8,
+   "zonotope_elements": 182,
+   "sources": 166,
+   "constrained": 0,
+   "constrained_A_nontrivial": 0,
+   "constrained_b_nonzero": 0,
+   "passed": 0,
+   "failed": 0,
+   "undecided": 0,
+   "pass_revised_any": 0,
+   "pass_revised_literal_k": 0,
+   "pass_revised_nontrivialA": 0,
+   "sources_revised_any": 13
+  },
+  "fixtures": {
+   "files": 88,
+   "zonotope_elements": 227,
+   "sources": 227,
+   "constrained": 221,
+   "constrained_A_nontrivial": 4,
+   "constrained_b_nonzero": 0,
+   "passed": 221,
+   "failed": 0,
+   "undecided": 0,
+   "pass_revised_any": 37,
+   "pass_revised_literal_k": 21,
+   "pass_revised_nontrivialA": 0,
+   "sources_revised_any": 37
+  }
+ },
+ "library_v018": {
+  "json_files": 866,
+  "constraint_key_hits": [
+   [
+    "results/library/v018/run_full_AF.json",
+    "/A"
+   ]
+  ],
+  "tasks_json_keys": [
+   "any_std",
+   "hi",
+   "hi_std",
+   "id",
+   "in_safe",
+   "lo",
+   "lo_std",
+   "rhs",
+   "rule",
+   "sources",
+   "tier"
+  ],
+  "n_tasks": 927,
+  "csv_header_hits": {},
+  "sources_intervals_rows": 259,
+  "sources_nondegenerate": 259
+ },
+ "library_revision_entries": 313,
+ "revision_entries_literal": 3219,
+ "revision_entries_implied": 6378,
+ "unmapped_tasks_literal": {
+  "R-MSL-DCPM_CurrentControlled-Ta-eps1": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-DCPM_CurrentControlled-Ta-eps2": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-DCPM_CurrentControlled-Ta-eps5": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-DCPM_CurrentControlled-Ta-eps10": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-DCPM_CurrentControlled-k-eps1": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-DCPM_CurrentControlled-k-eps2": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-DCPM_CurrentControlled-k-eps5": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-DCPM_CurrentControlled-k-eps10": [
+   "results/rq4_adjust/data/global_search/exact_stage3c/5_exact.json",
+   "results/rq4_adjust/data/global_search/exact_stage3c/exact_summary.csv",
+   "results/rq4_adjust/data/global_search/exact_stage3c/incumbents.json",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-Polyphase_TestSensors-IRMS-eps1": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-Polyphase_TestSensors-IRMS-eps2": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-Polyphase_TestSensors-IRMS-eps5": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-Polyphase_TestSensors-IRMS-eps10": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-Polyphase_TestSensors-P-eps1": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-Polyphase_TestSensors-P-eps2": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-Polyphase_TestSensors-P-eps5": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-Polyphase_TestSensors-P-eps10": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-Polyphase_TestSensors-Q-eps1": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-Polyphase_TestSensors-Q-eps2": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-Polyphase_TestSensors-Q-eps5": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-Polyphase_TestSensors-Q-eps10": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-Polyphase_TestSensors-S-eps1": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-Polyphase_TestSensors-S-eps2": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-Polyphase_TestSensors-S-eps5": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-Polyphase_TestSensors-S-eps10": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-QuasiStatic_Polyphase_TestSensors-IRMS-eps1": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-QuasiStatic_Polyphase_TestSensors-IRMS-eps2": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-QuasiStatic_Polyphase_TestSensors-IRMS-eps5": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-QuasiStatic_Polyphase_TestSensors-IRMS-eps10": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-QuasiStatic_Polyphase_TestSensors-P-eps1": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-QuasiStatic_Polyphase_TestSensors-P-eps2": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-QuasiStatic_Polyphase_TestSensors-P-eps5": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-QuasiStatic_Polyphase_TestSensors-P-eps10": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-QuasiStatic_Polyphase_TestSensors-Q-eps1": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-QuasiStatic_Polyphase_TestSensors-Q-eps2": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-QuasiStatic_Polyphase_TestSensors-Q-eps5": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-QuasiStatic_Polyphase_TestSensors-Q-eps10": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-QuasiStatic_Polyphase_TestSensors-S-eps1": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-QuasiStatic_Polyphase_TestSensors-S-eps2": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-QuasiStatic_Polyphase_TestSensors-S-eps5": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-QuasiStatic_Polyphase_TestSensors-S-eps10": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-SignalGenerator-C-eps1": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-SignalGenerator-C-eps2": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-SignalGenerator-C-eps5": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-SignalGenerator-C-eps10": [
+   "results/rq4_adjust/data/global_search/exact_stage3c/4_exact.json",
+   "results/rq4_adjust/data/global_search/exact_stage3c/exact_summary.csv",
+   "results/rq4_adjust/data/global_search/exact_stage3c/incumbents.json",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-SignalGenerator-C-std": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-SignalGenerator-R2-eps1": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-SignalGenerator-R2-eps2": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-SignalGenerator-R2-eps5": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-SignalGenerator-R2-eps10": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-SignalGenerator-R2-std": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-SignalGenerator-r2__i__start-eps1": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-SignalGenerator-r2__i__start-eps2": [
+   "results/rq4_adjust/data/global_search/exact_stage3c/6_exact.json",
+   "results/rq4_adjust/data/global_search/exact_stage3c/exact_summary.csv",
+   "results/rq4_adjust/data/global_search/exact_stage3c/incumbents.json",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-SignalGenerator-r2__i__start-eps5": [
+   "results/rq4_adjust/data/global_search/exact_stage3c/3_exact.json",
+   "results/rq4_adjust/data/global_search/exact_stage3c/exact_summary.csv",
+   "results/rq4_adjust/data/global_search/exact_stage3c/incumbents.json",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-SignalGenerator-r2__i__start-eps10": [
+   "results/rq4_adjust/data/global_search/exact_stage3c/2_exact.json",
+   "results/rq4_adjust/data/global_search/exact_stage3c/exact_summary.csv",
+   "results/rq4_adjust/data/global_search/exact_stage3c/incumbents.json",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-Vehicle-fDrag-eps1": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-Vehicle-fDrag-eps2": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-Vehicle-fDrag-eps5": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-Vehicle-fDrag-eps10": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-Vehicle-gain__k-eps1": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-Vehicle-gain__k-eps2": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-Vehicle-gain__k-eps5": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "R-MSL-Vehicle-gain__k-eps10": [
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl",
+   "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl",
+   "results/rq4_adjust/data/global_search/stage5c_runs.csv"
+  ],
+  "library:AixLib.Airflow.WindowVentilation.Examples.OpeningArea": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSashOpening": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSimpleOpening": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Buildings.Electrical.AC.ThreePhasesUnbalanced.Lines.Examples.ACLine_RLC": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Buildings.Electrical.AC.ThreePhasesUnbalanced.Lines.Examples.ACLine_RLC_N": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Buildings.Fluid.FixedResistances.BuriedPipes.Examples.DiscretizedBuriedPipe": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Buildings.Fluid.FixedResistances.BuriedPipes.Examples.TwoPipesConduit": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:IDEAS.Examples.PPD12.Structure": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Blocks.Examples.Noise.Utilities.Parts.MotorWithCurrentControl": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Electrical.Analog.Examples.CauerLowPassAnalog": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Electrical.Analog.Examples.CauerLowPassOPV": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Electrical.Analog.Examples.CauerLowPassSC": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Electrical.Analog.Examples.OpAmps.LCOscillator": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Electrical.Machines.Examples.DCMachines.DCPM_Drive": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Electrical.Machines.Examples.DCMachines.DCPM_QuasiStatic": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Electrical.Machines.Examples.InductionMachines.IMS_Start": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_Braking": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_CurrentSource": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_Inverter": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_ResistiveBraking": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_VoltageSource": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Electrical.Machines.Examples.SynchronousMachines.SMR_DOL": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Electrical.Machines.Examples.SynchronousMachines.SMR_Inverter": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Electrical.Polyphase.Examples.PolyphaseRectifier": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Electrical.PowerConverters.Examples.ACDC.RectifierBridge2Pulse.ThyristorBridge2Pulse_DC_Drive": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMC_DOL_CommonLeakage": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMS_Start_Polyphase": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMPM_Inverter_Polyphase": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMR_Inverter_Polyphase": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Braking": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_CurrentSource": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Inverter": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_VoltageSource": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_Inverter": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Conveyor": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Initialize": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Characteristics": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_CurrentSource": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_MTPA": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Mains": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_OpenCircuit": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_CurrentSource": [
+   "results/library/v018/run_full_revisions.csv"
+  ],
+  "library:Modelica.Mechanics.Translational.Examples.Vehicle": [
+   "results/library/v018/run_full_revisions.csv"
+  ]
+ },
+ "unmapped_tasks_implied": {},
+ "skipped_global_search_files": [
+  "results/rq4_adjust/data/global_search/stage5c_summary.csv (no task/k columns)",
+  "results/rq4_adjust/data/global_search/exact_stage3c/incumbents.json.provenance.txt (not json/csv)",
+  "results/rq4_adjust/data/global_search/exact_stage3c/verify.csv (no task/k columns)",
+  "results/rq4_adjust/data/global_search/exact_stage3c/verify.log (not json/csv)",
+  "results/rq4_adjust/data/global_search/tapes_stage1/1_draws.json (random draws / propagation tape, not a reported revision)",
+  "results/rq4_adjust/data/global_search/tapes_stage1/1_draws.json.provenance.txt (not json/csv)",
+  "results/rq4_adjust/data/global_search/tapes_stage1/1_tape.json (random draws / propagation tape, not a reported revision)",
+  "results/rq4_adjust/data/global_search/tapes_stage1/2_draws.json (random draws / propagation tape, not a reported revision)",
+  "results/rq4_adjust/data/global_search/tapes_stage1/2_draws.json.provenance.txt (not json/csv)",
+  "results/rq4_adjust/data/global_search/tapes_stage1/2_tape.json (random draws / propagation tape, not a reported revision)",
+  "results/rq4_adjust/data/global_search/tapes_stage1/3_draws.json (random draws / propagation tape, not a reported revision)",
+  "results/rq4_adjust/data/global_search/tapes_stage1/3_draws.json.provenance.txt (not json/csv)",
+  "results/rq4_adjust/data/global_search/tapes_stage1/3_tape.json (random draws / propagation tape, not a reported revision)",
+  "results/rq4_adjust/data/global_search/tapes_stage1/4_draws.json (random draws / propagation tape, not a reported revision)",
+  "results/rq4_adjust/data/global_search/tapes_stage1/4_draws.json.provenance.txt (not json/csv)",
+  "results/rq4_adjust/data/global_search/tapes_stage1/4_tape.json (random draws / propagation tape, not a reported revision)",
+  "results/rq4_adjust/data/global_search/tapes_stage1/5_draws.json (random draws / propagation tape, not a reported revision)",
+  "results/rq4_adjust/data/global_search/tapes_stage1/5_draws.json.provenance.txt (not json/csv)",
+  "results/rq4_adjust/data/global_search/tapes_stage1/5_tape.json (random draws / propagation tape, not a reported revision)",
+  "results/rq4_adjust/data/global_search/tapes_stage1/6_draws.json (random draws / propagation tape, not a reported revision)",
+  "results/rq4_adjust/data/global_search/tapes_stage1/6_draws.json.provenance.txt (not json/csv)",
+  "results/rq4_adjust/data/global_search/tapes_stage1/6_tape.json (random draws / propagation tape, not a reported revision)",
+  "results/rq4_adjust/data/global_search/tapes_stage1/7_draws.json (random draws / propagation tape, not a reported revision)",
+  "results/rq4_adjust/data/global_search/tapes_stage1/7_draws.json.provenance.txt (not json/csv)",
+  "results/rq4_adjust/data/global_search/tapes_stage1/7_tape.json (random draws / propagation tape, not a reported revision)",
+  "results/rq4_adjust/data/global_search/tapes_stage1/8_draws.json (random draws / propagation tape, not a reported revision)",
+  "results/rq4_adjust/data/global_search/tapes_stage1/8_draws.json.provenance.txt (not json/csv)",
+  "results/rq4_adjust/data/global_search/tapes_stage1/8_tape.json (random draws / propagation tape, not a reported revision)",
+  "results/rq4_adjust/data/global_search/tapes_stage1/index.json.provenance.txt (not json/csv)",
+  "results/rq4_adjust/data/global_search/tapes_stage1/session.log (not json/csv)",
+  "results/rq4_adjust/data/global_search/tapes_stage1/STAMP.txt (not json/csv)"
+ ],
+ "revised_names_not_matching_any_element_symbol": [],
+ "witness_kinds": {
+  "witness xi=0": 698
+ },
+ "failures": [],
+ "nontrivially_constrained": [
+  [
+   "corpus_v2.1/CPS-MMS-dataset",
+   "subjects/corpus/data/CPS-MMS-dataset/brake_caliper_clearance_mms.json",
+   "brake_mms_01_karacing_caliper_clearance",
+   "d_disc_cold",
+   true,
+   true,
+   0.0,
+   [
+    "results/rq4_adjust/data/a5/v21/v21_plan.json/causa_joint/k",
+    "results/rq4_adjust/data/a5/v21/v21_plan.json/causa_secondary/[]/k",
+    "results/rq4_adjust/data/a5/v21/v21_plan.json/coef_joint/k",
+    "results/rq4_adjust/data/a5/v21/v21_runs.jsonl/causa_joint/k",
+    "results/rq4_adjust/data/a5/v21/v21_runs.jsonl/causa_secondary/[]/k",
+    "results/rq4_adjust/data/a5/v21/v21_runs.jsonl/coef_joint/k",
+    "results/rq4_adjust/data/a5/v21/v21_runs.jsonl/exhaustive/subsets[implied]",
+    "results/rq4_adjust/data/a5/v21/v21_runs.jsonl/greedy_contrib/last(bisect.f_lo)[implied]",
+    "results/rq4_adjust/data/a5/v21/v21_runs.jsonl/removal(resolved)[implied]",
+    "results/rq4_adjust/data/a5/v21/v21_runs.jsonl/tighten_all(f_lo)[implied]"
+   ]
+  ],
+  [
+   "corpus_v2.1/CPS-MMS-dataset",
+   "subjects/corpus/data/CPS-MMS-dataset/cubesat_power_budget_mms.json",
+   "sat_mms_01_cubesat_power_adcs",
+   "S_flux",
+   false,
+   false,
+   null,
+   []
+  ],
+  [
+   "corpus_v2.1/CPS-MMS-dataset",
+   "subjects/corpus/data/CPS-MMS-dataset/ev_powertrain_mms.json",
+   "auto_mms_01_electric_racing_vehicle",
+   "alpha_wing",
+   false,
+   false,
+   null,
+   []
+  ],
+  [
+   "corpus_v2.1/CPS-MMS-dataset",
+   "subjects/corpus/data/CPS-MMS-dataset/grid_frequency_response_mms.json",
+   "grid_mms_01_grid_stability_storage",
+   "f_div",
+   false,
+   false,
+   null,
+   []
+  ],
+  [
+   "corpus_v2.1/CPS-MMS-dataset",
+   "subjects/corpus/data/CPS-MMS-dataset/icu_hemodynamics_mms.json",
+   "med_mms_01_icu_patient_monitoring",
+   "dP_set",
+   false,
+   false,
+   null,
+   []
+  ],
+  [
+   "corpus_v2.1/CPS-MMS-dataset",
+   "subjects/corpus/data/CPS-MMS-dataset/railway_etcs_braking_mms.json",
+   "rail_mms_01_etcs_signalling_traction",
+   "f_contam",
+   true,
+   true,
+   0.0,
+   [
+    "results/rq4_adjust/data/a5/subjects/v2_railway_R_RAIL_1_plan.json/causa_joint/k",
+    "results/rq4_adjust/data/a5/subjects/v2_railway_R_RAIL_1_plan.json/coef_joint/k",
+    "results/rq4_adjust/data/a5/subjects/v2_railway_R_RAIL_1_runs.jsonl/causa_joint/k",
+    "results/rq4_adjust/data/a5/subjects/v2_railway_R_RAIL_1_runs.jsonl/coef_joint/k",
+    "results/rq4_adjust/data/a5/subjects/v2_railway_R_RAIL_1_runs.jsonl/exhaustive/subsets[implied]",
+    "results/rq4_adjust/data/a5/subjects/v2_railway_R_RAIL_1_runs.jsonl/greedy_contrib/removed[implied]",
+    "results/rq4_adjust/data/a5/subjects/v2_railway_R_RAIL_1_runs.jsonl/tighten_all(f_lo)[implied]"
+   ]
+  ],
+  [
+   "corpus_v2.1/CPS-MMS-dataset",
+   "subjects/corpus/data/CPS-MMS-dataset/robot_welding_cell_mms.json",
+   "robot_mms_01_robotic_welding_cell",
+   "I_weld",
+   false,
+   false,
+   null,
+   []
+  ],
+  [
+   "corpus_v2.1/CPS-MMS-dataset",
+   "subjects/corpus/data/CPS-MMS-dataset/water_dosing_thermal_mms.json",
+   "proc_mms_01_swat_tep_coupled_process",
+   "T_feed",
+   false,
+   false,
+   null,
+   []
+  ],
+  [
+   "corpus_v2.1/CPS-MMS-dataset",
+   "subjects/corpus/data/CPS-MMS-dataset/wind_turbine_fatigue_mms.json",
+   "wind_mms_01_full_turbine_system",
+   "v_hub",
+   true,
+   true,
+   0.0,
+   [
+    "results/rq4_adjust/data/a5/v21/v21_plan.json/causa_joint/k",
+    "results/rq4_adjust/data/a5/v21/v21_plan.json/causa_secondary/[]/k",
+    "results/rq4_adjust/data/a5/v21/v21_plan.json/coef_joint/k",
+    "results/rq4_adjust/data/a5/v21/v21_runs.jsonl/causa_joint/k",
+    "results/rq4_adjust/data/a5/v21/v21_runs.jsonl/causa_secondary/[]/k",
+    "results/rq4_adjust/data/a5/v21/v21_runs.jsonl/coef_joint/k",
+    "results/rq4_adjust/data/global_search/refined_stage2c/refined.jsonl/k",
+    "results/rq4_adjust/data/global_search/refined_stage2c/refined_rounds.jsonl/k",
+    "results/rq4_adjust/data/global_search/stage5c_runs.csv/csv k (mode=refined)",
+    "results/rq4_adjust/data/global_search/stage5c_runs.csv/csv k (mode=shaped)",
+    "results/rq4_adjust/data/a5/v21/v21_runs.jsonl/exhaustive/subsets[implied]",
+    "results/rq4_adjust/data/a5/v21/v21_runs.jsonl/greedy/last(bisect.f_lo)[implied]",
+    "results/rq4_adjust/data/a5/v21/v21_runs.jsonl/greedy_contrib/last(bisect.f_lo)[implied]",
+    "results/rq4_adjust/data/a5/v21/v21_runs.jsonl/greedy_contrib/removed[implied]",
+    "results/rq4_adjust/data/a5/v21/v21_runs.jsonl/removal(resolved)[implied]",
+    "results/rq4_adjust/data/a5/v21/v21_runs.jsonl/tighten_all(f_lo)[implied]"
+   ]
+  ],
+  [
+   "fixtures",
+   "subjects/fixtures/data/lp_tiny_contribution.json",
+   "fixture_lp_tiny_contribution",
+   "y",
+   false,
+   false,
+   null,
+   []
+  ],
+  [
+   "fixtures",
+   "subjects/fixtures/data/od1_source_Ab_through_relation.json",
+   "fixture_od1_source_Ab_through_relation",
+   "r",
+   false,
+   false,
+   null,
+   []
+  ],
+  [
+   "fixtures",
+   "subjects/fixtures/rq2/P02_source_Ab_rows.json",
+   "P02_source_Ab_rows",
+   "s",
+   false,
+   false,
+   null,
+   []
+  ],
+  [
+   "fixtures",
+   "subjects/fixtures/rq2/P02_source_Ab_rows.json",
+   "P02_source_Ab_rows",
+   "e",
+   false,
+   false,
+   null,
+   []
+  ]
+ ],
+ "lp_status_counts": {
+  "feasible": 698
+ }
+}

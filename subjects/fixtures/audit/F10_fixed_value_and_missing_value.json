@@ -1,0 +1,151 @@
+{
+  "id": "F10_fixed_value_and_missing_value",
+  "covers": [
+    "arriving reading of an element with no relation: fixed value = valid 0, no value = undefined",
+    "eps = 0 on a valid zero"
+  ],
+  "elements": [
+    {
+      "name": "s1",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "k",
+      "band": false,
+      "value": 3.0
+    },
+    {
+      "name": "k2",
+      "band": false,
+      "value": 7.0
+    },
+    {
+      "name": "n",
+      "band": false,
+      "value": null
+    },
+    {
+      "name": "x",
+      "band": true,
+      "value": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "R1",
+      "kind": "physical",
+      "target": "x",
+      "inputs": [
+        "s1",
+        "k"
+      ],
+      "form": "affine",
+      "coeffs": [
+        1,
+        1
+      ],
+      "offset": 0
+    }
+  ],
+  "rules": [
+    {
+      "id": "q1",
+      "element": "k",
+      "phi": {
+        "op": "nondeg",
+        "k": "arr"
+      }
+    },
+    {
+      "id": "q2",
+      "element": "n",
+      "phi": {
+        "op": "mag",
+        "k": "arr",
+        "eps": 1
+      }
+    },
+    {
+      "id": "q3",
+      "element": "k2",
+      "phi": {
+        "op": "mag",
+        "k": "arr",
+        "eps": 0
+      }
+    },
+    {
+      "id": "q4",
+      "element": "k2",
+      "phi": {
+        "op": "mag",
+        "k": "ret",
+        "eps": 0
+      }
+    }
+  ],
+  "expected": {
+    "rules": {
+      "q1": {
+        "status": "defined",
+        "group": [
+          "k"
+        ],
+        "redundancy": "not_assessed"
+      },
+      "q2": {
+        "status": "undefined",
+        "reasons": [
+          "arr_undefined_no_value"
+        ],
+        "group": null,
+        "redundancy": null
+      },
+      "q3": {
+        "status": "defined",
+        "group": [
+          "k2"
+        ],
+        "redundancy": "vacuous"
+      },
+      "q4": {
+        "status": "undefined",
+        "reasons": [
+          "ret_no_specification"
+        ],
+        "group": null,
+        "redundancy": null
+      }
+    },
+    "groups": [
+      {
+        "base_elements": [
+          "k"
+        ],
+        "rules": [
+          "q1"
+        ],
+        "contradiction": true,
+        "mus": [
+          [
+            "q1"
+          ]
+        ],
+        "equivalence_classes": []
+      },
+      {
+        "base_elements": [
+          "k2"
+        ],
+        "rules": [
+          "q3"
+        ],
+        "contradiction": false,
+        "mus": [],
+        "equivalence_classes": []
+      }
+    ]
+  },
+  "derivation": "k has no relation, no band and a fixed value, so r_k = 0, a valid zero. q1: r>0 is unsat, a single-rule MUS {q1}. k is only an input of x; the edge k->x does not make x a rule edge, and no mapping maps k. q2: n has no relation, no band and no value, so its arrival is undefined and the rule is undefined. q3: r_k2 = 0 by the facts, so r<=0 holds by the facts alone: vacuous. q4: k2 has neither a defining relation nor a band, so rho is undefined, with both reasons. [OQ-12 amendment: q4 reasons are ret_no_defining_relation and ret_no_specification.] [OQ-12 root decision: a defining relation is not required, so q4 on k2 is undefined only because k2 has no value limit: reasons [ret_no_specification].]"
+}

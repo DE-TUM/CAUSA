@@ -1,0 +1,407 @@
+{
+ "id": "MSL/Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Inverter",
+ "elements": [
+  {
+   "name": "J_Load",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "smpmData_Jr",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "smpmData_Rrd",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "smpmData_Rs",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q__loadInertiaE_J",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__loadInertiaM_J",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__smpmData_Js",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__smpmData_Rrq",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__smpmE_Jr",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__smpmE_Js",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__smpmE_Rrd",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__smpmE_Rrq",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__smpmE_Rs",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__smpmM_Jr",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__smpmM_Js",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__smpmM_Rrd",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__smpmM_Rrq",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__smpmM_Rs",
+   "band": false,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "kind": "physical",
+   "target": "q__loadInertiaE_J",
+   "inputs": [
+    "J_Load"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R2",
+   "kind": "physical",
+   "target": "q__loadInertiaM_J",
+   "inputs": [
+    "J_Load"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R3",
+   "kind": "physical",
+   "target": "q__smpmData_Js",
+   "inputs": [
+    "smpmData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R4",
+   "kind": "physical",
+   "target": "q__smpmData_Rrq",
+   "inputs": [
+    "smpmData_Rrd"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R5",
+   "kind": "physical",
+   "target": "q__smpmE_Jr",
+   "inputs": [
+    "smpmData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R6",
+   "kind": "physical",
+   "target": "q__smpmE_Js",
+   "inputs": [
+    "smpmData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R7",
+   "kind": "physical",
+   "target": "q__smpmE_Rrd",
+   "inputs": [
+    "smpmData_Rrd"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R8",
+   "kind": "physical",
+   "target": "q__smpmE_Rrq",
+   "inputs": [
+    "smpmData_Rrd"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R9",
+   "kind": "physical",
+   "target": "q__smpmE_Rs",
+   "inputs": [
+    "smpmData_Rs"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R10",
+   "kind": "physical",
+   "target": "q__smpmM_Jr",
+   "inputs": [
+    "smpmData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R11",
+   "kind": "physical",
+   "target": "q__smpmM_Js",
+   "inputs": [
+    "smpmData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R12",
+   "kind": "physical",
+   "target": "q__smpmM_Rrd",
+   "inputs": [
+    "smpmData_Rrd"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R13",
+   "kind": "physical",
+   "target": "q__smpmM_Rrq",
+   "inputs": [
+    "smpmData_Rrd"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R14",
+   "kind": "physical",
+   "target": "q__smpmM_Rs",
+   "inputs": [
+    "smpmData_Rs"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  }
+ ],
+ "rules": [
+  {
+   "id": "B4__loadInertiaE_J",
+   "element": "q__loadInertiaE_J",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B4__loadInertiaM_J",
+   "element": "q__loadInertiaM_J",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B4__smpmData_Js",
+   "element": "q__smpmData_Js",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B1__smpmData_Rrq",
+   "element": "q__smpmData_Rrq",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B4__smpmE_Jr",
+   "element": "q__smpmE_Jr",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B4__smpmE_Js",
+   "element": "q__smpmE_Js",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B1__smpmE_Rrd",
+   "element": "q__smpmE_Rrd",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B1__smpmE_Rrq",
+   "element": "q__smpmE_Rrq",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B1__smpmE_Rs",
+   "element": "q__smpmE_Rs",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0015
+   }
+  },
+  {
+   "id": "B4__smpmM_Jr",
+   "element": "q__smpmM_Jr",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B4__smpmM_Js",
+   "element": "q__smpmM_Js",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B1__smpmM_Rrd",
+   "element": "q__smpmM_Rrd",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B1__smpmM_Rrq",
+   "element": "q__smpmM_Rrq",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B1__smpmM_Rs",
+   "element": "q__smpmM_Rs",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0015
+   }
+  }
+ ]
+}

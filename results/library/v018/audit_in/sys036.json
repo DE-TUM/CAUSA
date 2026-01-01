@@ -1,0 +1,121 @@
+{
+ "id": "MSL/Modelica.Electrical.QuasiStatic.SinglePhase.Examples.MultipleResonance",
+ "elements": [
+  {
+   "name": "L1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L2",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q__M",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__transformer_L1",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__transformer_L2",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__transformer_M",
+   "band": false,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "kind": "physical",
+   "target": "q__M",
+   "inputs": [
+    "L1",
+    "L2"
+   ],
+   "form": "nonlinear"
+  },
+  {
+   "id": "R2",
+   "kind": "physical",
+   "target": "q__transformer_L1",
+   "inputs": [
+    "L1"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R3",
+   "kind": "physical",
+   "target": "q__transformer_L2",
+   "inputs": [
+    "L2"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R4",
+   "kind": "physical",
+   "target": "q__transformer_M",
+   "inputs": [
+    "L1",
+    "L2"
+   ],
+   "form": "nonlinear"
+  }
+ ],
+ "rules": [
+  {
+   "id": "B3__M",
+   "element": "q__M",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 1.0406728592598157e-06
+   }
+  },
+  {
+   "id": "B3__transformer_L1",
+   "element": "q__transformer_L1",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 6e-06
+   }
+  },
+  {
+   "id": "B3__transformer_L2",
+   "element": "q__transformer_L2",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 2e-07
+   }
+  },
+  {
+   "id": "B3__transformer_M",
+   "element": "q__transformer_M",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 1.0406728592598157e-06
+   }
+  }
+ ]
+}

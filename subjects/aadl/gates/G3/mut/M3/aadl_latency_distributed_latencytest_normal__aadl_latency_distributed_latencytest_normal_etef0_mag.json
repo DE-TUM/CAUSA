@@ -1,0 +1,133 @@
+{
+ "id": "mut_v2_arr_M3_aadl_latency_distributed_latencytest_normal__aadl_latency_distributed_latencytest_normal/etef0/mag",
+ "source_file": "subjects/aadl/latency_distributed/latency_distributed_mms.json",
+ "elements": [
+  {
+   "name": "Lbq_b_s_task1_outp_r_task1_inp_s_c1_c0_r_c1",
+   "band": false,
+   "value": 0.0
+  },
+  {
+   "name": "L_etef0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_etef0_max",
+   "band": false,
+   "value": 10.0
+  },
+  {
+   "name": "TTf_b",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "TTb_b",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_s_task1_fsource",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Ls_r_task1_inp",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_r_task1_fsink",
+   "band": true,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "B_etef0",
+   "kind": "rule_edge",
+   "bounded": "L_etef0",
+   "bound": "L_etef0_max",
+   "operator": "<="
+  },
+  {
+   "id": "R_etef0_1+R_etef0_2+R_etef0_3+R_etef0_4+R_etef0_5+R_etef0_6",
+   "kind": "physical",
+   "target": "L_etef0",
+   "inputs": [
+    "Lbq_b_s_task1_outp_r_task1_inp_s_c1_c0_r_c1",
+    "Lp_r_task1_fsink",
+    "Lp_s_task1_fsource",
+    "Ls_r_task1_inp",
+    "TTf_b",
+    "TTb_b"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  }
+ ],
+ "rules": [
+  {
+   "id": "aadl_latency_distributed_latencytest_normal/etef0/mag",
+   "element": "L_etef0",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 2.5
+   }
+  },
+  {
+   "id": "MUT-M3",
+   "element": "L_etef0",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 5.0
+   }
+  }
+ ],
+ "mutation": {
+  "op": "M3",
+  "class": "redundancy",
+  "reading": "arr",
+  "domain": "aadl_latency_distributed_latencytest_normal",
+  "site_element": "L_etef0",
+  "base": "L_etef0",
+  "target_rule": "aadl_latency_distributed_latencytest_normal/etef0/mag",
+  "injected": [
+   "MUT-M3"
+  ],
+  "control": false,
+  "steps_closure": 6,
+  "steps_full": 7,
+  "subject": "latency_distributed",
+  "variant": "A"
+ },
+ "expected": {
+  "rules": {
+   "aadl_latency_distributed_latencytest_normal/etef0/mag": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "MUT-M3": {
+    "status": "defined",
+    "decision": "redundant"
+   }
+  },
+  "mutant_group": {
+   "base": "L_etef0",
+   "mus": [],
+   "equivalence_classes_with_injected": []
+  },
+  "other_groups": "no MUS and no equivalence class (as at baseline)"
+ }
+}

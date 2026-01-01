@@ -1,0 +1,112 @@
+{
+ "id": "mut_v2_arr_M3_aadl_latency_distributed_latencytest_distributed_b__aadl_latency_distributed_latencytest_distributed_b/etef0/mag_b",
+ "source_file": "subjects/aadl/latency_distributed/latency_distributed_mms_B.json",
+ "elements": [
+  {
+   "name": "L_etef0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_etef0_max",
+   "band": false,
+   "value": 10.0
+  },
+  {
+   "name": "Lp_s_task1_fsource",
+   "band": false,
+   "value": 6.5
+  },
+  {
+   "name": "Ls_r_task1_inp",
+   "band": false,
+   "value": 25.0
+  },
+  {
+   "name": "Lp_r_task1_fsink",
+   "band": false,
+   "value": 6.5
+  }
+ ],
+ "relations": [
+  {
+   "id": "B_etef0",
+   "kind": "rule_edge",
+   "bounded": "L_etef0",
+   "bound": "L_etef0_max",
+   "operator": "<="
+  },
+  {
+   "id": "R_etef0_1+R_etef0_2+R_etef0_3",
+   "kind": "physical",
+   "target": "L_etef0",
+   "inputs": [
+    "Lp_r_task1_fsink",
+    "Lp_s_task1_fsource",
+    "Ls_r_task1_inp"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  }
+ ],
+ "rules": [
+  {
+   "id": "aadl_latency_distributed_latencytest_distributed_b/etef0/mag_b",
+   "element": "L_etef0",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 2.5
+   }
+  },
+  {
+   "id": "MUT-M3",
+   "element": "L_etef0",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 5.0
+   }
+  }
+ ],
+ "mutation": {
+  "op": "M3",
+  "class": "redundancy",
+  "reading": "arr",
+  "domain": "aadl_latency_distributed_latencytest_distributed_b",
+  "site_element": "L_etef0",
+  "base": "L_etef0",
+  "target_rule": "aadl_latency_distributed_latencytest_distributed_b/etef0/mag_b",
+  "injected": [
+   "MUT-M3"
+  ],
+  "control": false,
+  "steps_closure": 3,
+  "steps_full": 4,
+  "subject": "latency_distributed",
+  "variant": "B"
+ },
+ "expected": {
+  "rules": {
+   "aadl_latency_distributed_latencytest_distributed_b/etef0/mag_b": {
+    "status": "defined",
+    "decision": "vacuous"
+   },
+   "MUT-M3": {
+    "status": "defined",
+    "decision": "redundant"
+   }
+  },
+  "mutant_group": {
+   "base": "L_etef0",
+   "mus": [],
+   "equivalence_classes_with_injected": []
+  },
+  "other_groups": "no MUS and no equivalence class (as at baseline)"
+ }
+}

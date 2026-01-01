@@ -1,0 +1,583 @@
+{
+ "provenance": "# provenance analysis=bfa3f8078e35 core=n/a declared=n/a python=3.14.3 at=2026-10-03T15:02:15 generator=audit/tools/mutate_v2.py from=audit/out_v21run/v2_arr.csv;audit/out_v21run/v2_ret.csv;audit/inputs/v2_arr/*.json;audit/inputs/v2_ret/*.json",
+ "id": "mut_v2_arr_M3_railway__R-RAIL-1",
+ "source_file": "data/CPS-MMS-dataset/railway_etcs_braking_mms.json",
+ "elements": [
+  {
+   "name": "f_contam",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "mu_dry",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "k_adh",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "i_grad",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "n_cars",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "m_car",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "m_loco",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "m_train",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "mu_rail",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "a_emerg",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "v_train",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "t_bw",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "err_fixed",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "odo_pct",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "v_entry",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "d_flat",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "d_react",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "d_brake",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "err_pos",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "d_safe",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_panto",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "eta_drive",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "a_roll",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "C_aero",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "t_run",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "eta_regen",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "duty_frac",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "R_curve",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "E_applied",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_wheel",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "R_run",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "E_trac",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_heat",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "E_eq",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "delta_cant",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "t_react",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "d_brake_max",
+   "band": false,
+   "value": 1500.0
+  },
+  {
+   "name": "v_max",
+   "band": false,
+   "value": 200.0
+  },
+  {
+   "name": "cant_max",
+   "band": false,
+   "value": 150.0
+  },
+  {
+   "name": "P_heat_max",
+   "band": false,
+   "value": 80.0
+  }
+ ],
+ "relations": [
+  {
+   "id": "CR1",
+   "kind": "rule_edge",
+   "bounded": "d_safe",
+   "bound": "d_brake_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR2",
+   "kind": "rule_edge",
+   "bounded": "v_train",
+   "bound": "v_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR3",
+   "kind": "rule_edge",
+   "bounded": "delta_cant",
+   "bound": "cant_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR4",
+   "kind": "rule_edge",
+   "bounded": "P_heat",
+   "bound": "P_heat_max",
+   "operator": "<="
+  },
+  {
+   "id": "MTR1+MTR2+MTR3",
+   "kind": "physical",
+   "target": "m_train",
+   "inputs": [
+    "n_cars",
+    "m_car",
+    "m_loco"
+   ],
+   "form": "affine",
+   "coeffs": [
+    44.999999996520046,
+    8.000000000012935,
+    1.000000000001617
+   ],
+   "offset": 0
+  },
+  {
+   "id": "MUR1+MUR2",
+   "kind": "physical",
+   "target": "mu_rail",
+   "inputs": [
+    "mu_dry",
+    "f_contam"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.45453999999916217,
+    -0.3000030000116505
+   ],
+   "offset": 0
+  },
+  {
+   "id": "AEM1+AEM2+AEM3",
+   "kind": "physical",
+   "target": "a_emerg",
+   "inputs": [
+    "mu_rail",
+    "k_adh",
+    "i_grad"
+   ],
+   "form": "affine",
+   "coeffs": [
+    5.003099999884731,
+    1.471482341966098,
+    -9.810000000110009
+   ],
+   "offset": 0
+  },
+  {
+   "id": "PWH1+PWH2",
+   "kind": "physical",
+   "target": "P_wheel",
+   "inputs": [
+    "eta_drive",
+    "P_panto"
+   ],
+   "form": "affine",
+   "coeffs": [
+    676.4999999872731,
+    0.8500000000680348
+   ],
+   "offset": 0
+  },
+  {
+   "id": "RRN1+RRN2+RRN3",
+   "kind": "physical",
+   "target": "R_run",
+   "inputs": [
+    "a_roll",
+    "m_train",
+    "C_aero"
+   ],
+   "form": "affine",
+   "coeffs": [
+    450.0000000084005,
+    17.779999998310814,
+    1975.3086420678303
+   ],
+   "offset": 0
+  },
+  {
+   "id": "VTR1+VTR2",
+   "kind": "physical",
+   "target": "v_train",
+   "inputs": [
+    "P_wheel",
+    "R_run"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.27822277095323467,
+    -0.012364301000692697
+   ],
+   "offset": 0
+  },
+  {
+   "id": "VEN1",
+   "kind": "physical",
+   "target": "v_entry",
+   "inputs": [
+    "v_train"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.000000000011787
+   ],
+   "offset": 0
+  },
+  {
+   "id": "DFL1+DFL2",
+   "kind": "physical",
+   "target": "d_flat",
+   "inputs": [
+    "v_entry",
+    "a_emerg"
+   ],
+   "form": "affine",
+   "coeffs": [
+    14.39300315873271,
+    -1342.3873389678286
+   ],
+   "offset": 0
+  },
+  {
+   "id": "DRC1+DRC2+DRC3",
+   "kind": "physical",
+   "target": "d_react",
+   "inputs": [
+    "v_entry",
+    "t_react",
+    "t_bw"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.3694444444019165,
+    38.88473579536367,
+    38.88473579414727
+   ],
+   "offset": 0
+  },
+  {
+   "id": "DBR1+DBR2",
+   "kind": "physical",
+   "target": "d_brake",
+   "inputs": [
+    "d_flat",
+    "d_react"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9999999999912431,
+    0.9999999998206851
+   ],
+   "offset": 0
+  },
+  {
+   "id": "EPO1+EPO2+EPO3",
+   "kind": "physical",
+   "target": "err_pos",
+   "inputs": [
+    "err_fixed",
+    "odo_pct",
+    "d_flat"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0000000000231484,
+    1007.4026253192869,
+    0.030000000000160485
+   ],
+   "offset": 0
+  },
+  {
+   "id": "DSF1+DSF2",
+   "kind": "physical",
+   "target": "d_safe",
+   "inputs": [
+    "d_brake",
+    "err_pos"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9999999999639758,
+    1.0000000001544405
+   ],
+   "offset": 0
+  },
+  {
+   "id": "ETR1+ETR2",
+   "kind": "physical",
+   "target": "E_trac",
+   "inputs": [
+    "P_wheel",
+    "t_run"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.869599999994712,
+    575.0249999965032
+   ],
+   "offset": 0
+  },
+  {
+   "id": "PHT1+PHT2+PHT3",
+   "kind": "physical",
+   "target": "P_heat",
+   "inputs": [
+    "E_trac",
+    "eta_regen",
+    "duty_frac"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.0999999999993919,
+    -125.010435005161,
+    200.01669598457283
+   ],
+   "offset": 0
+  },
+  {
+   "id": "EEQ1+EEQ2",
+   "kind": "physical",
+   "target": "E_eq",
+   "inputs": [
+    "v_train",
+    "R_curve"
+   ],
+   "form": "affine",
+   "coeffs": [
+    3.0233395062138184,
+    -0.19347564744975898
+   ],
+   "offset": 0
+  },
+  {
+   "id": "DCT1+DCT2",
+   "kind": "physical",
+   "target": "delta_cant",
+   "inputs": [
+    "E_eq",
+    "E_applied"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9999999999430077,
+    -1.000000000037856
+   ],
+   "offset": 0
+  }
+ ],
+ "rules": [
+  {
+   "id": "R-RAIL-1",
+   "element": "d_brake_max",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 200
+   }
+  },
+  {
+   "id": "R-RAIL-2",
+   "element": "cant_max",
+   "phi": {
+    "op": "and",
+    "args": [
+     {
+      "op": "mag",
+      "k": "arr",
+      "eps": 20
+     },
+     {
+      "op": "nondeg",
+      "k": "arr"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R-RAIL-3",
+   "element": "d_brake_max",
+   "phi": {
+    "op": "src",
+    "eps": [
+     {
+      "source": "delta_cant",
+      "eps": 50
+     },
+     {
+      "source": "f_contam",
+      "eps": 150
+     }
+    ]
+   }
+  },
+  {
+   "id": "MUT-M3",
+   "element": "d_brake_max",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 400
+   }
+  }
+ ],
+ "mutation": {
+  "op": "M3",
+  "class": "redundancy",
+  "reading": "arr",
+  "domain": "railway",
+  "site_element": "d_brake_max",
+  "base": "d_safe",
+  "target_rule": "R-RAIL-1",
+  "injected": [
+   "MUT-M3"
+  ],
+  "control": false,
+  "steps_closure": 29,
+  "steps_full": 41
+ },
+ "expected": {
+  "rules": {
+   "R-RAIL-1": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "R-RAIL-2": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "R-RAIL-3": {
+    "status": "undefined",
+    "decision": "undefined"
+   },
+   "MUT-M3": {
+    "status": "defined",
+    "decision": "redundant"
+   }
+  },
+  "mutant_group": {
+   "base": "d_safe",
+   "mus": [],
+   "equivalence_classes_with_injected": []
+  },
+  "other_groups": "no MUS and no equivalence class (as at baseline)"
+ }
+}

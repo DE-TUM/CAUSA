@@ -1,0 +1,17 @@
+# reruns and smoke tests write here; the tagged records live in results/<rq>/data/
+results/*/rerun/
+# machine-local CORA location (or set MMS_CORA_PATH)
+approach/cora_path.local.txt
+# MATLAB temp
+*.asv
+*.autosave
+*.mex*
+slprj/
+# Python caches
+__pycache__/
+*.pyc
+# LaTeX build by-products
+*.aux
+*.log.tex
+# generated figure data (figsrc/build_figures.py)
+results/*/figures/data/

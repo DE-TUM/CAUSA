@@ -1,0 +1,667 @@
+[
+ {
+  "scenario_id": "msl_Modelica.Electrical.Machines.Examples.ControlledDCDrives.Utilities.PartialControlledDCPM",
+  "name": "Modelica.Electrical.Machines.Examples.ControlledDCDrives.Utilities.PartialControlledDCPM",
+  "description": "MSL parameter-binding layer of Modelica.Electrical.Machines.Examples.ControlledDCDrives.Utilities.PartialControlledDCPM (ICSA package v0.1); intervals from the overlay.",
+  "nl_description": "",
+  "models": [
+   {
+    "id": "armatureInverter",
+    "name": "armatureInverter",
+    "type": "Modelica.Electrical.Machines.Examples.ControlledDCDrives.Utilities.DcdcInverter",
+    "elements": [
+     {
+      "id": "armatureInverter__Td",
+      "name": "armatureInverter.Td",
+      "symbol": "armatureInverter__Td",
+      "unit": "s",
+      "uncertainty": {
+       "min": 0.00025,
+       "max": 0.00025,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.00025,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 2.4999999999999998e-05,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "armatureInverter__Tmf",
+      "name": "armatureInverter.Tmf",
+      "symbol": "armatureInverter__Tmf",
+      "unit": "s",
+      "uncertainty": {
+       "min": 0.001,
+       "max": 0.001,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.001,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 9.999999999999999e-05,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "armatureInverter__fS",
+      "name": "armatureInverter.fS",
+      "symbol": "armatureInverter__fS",
+      "unit": "Hz",
+      "uncertainty": {
+       "min": 2000.0,
+       "max": 2000.0,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 2000.0,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 200.0,
+      "value_source": "package:inlined",
+      "inferred": false
+     }
+    ]
+   },
+   {
+    "id": "currentController",
+    "name": "currentController",
+    "type": "Modelica.Electrical.Machines.Examples.ControlledDCDrives.Utilities.LimitedPI",
+    "elements": [
+     {
+      "id": "currentController__k",
+      "name": "currentController.k",
+      "symbol": "currentController__k",
+      "unit": "",
+      "uncertainty": {
+       "min": 0.6,
+       "max": 0.6,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.6,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "value_source": "package:inlined",
+      "inferred": false
+     }
+    ]
+   },
+   {
+    "id": "SYSTEM",
+    "name": "SYSTEM",
+    "type": "SystemParameters",
+    "elements": [
+     {
+      "id": "driveData__Td",
+      "name": "driveData.Td",
+      "symbol": "driveData__Td",
+      "unit": "s",
+      "uncertainty": {
+       "min": 0.00025,
+       "max": 0.00025,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.00025,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 2.4999999999999998e-05,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "driveData__Tfw",
+      "name": "driveData.Tfw",
+      "symbol": "driveData__Tfw",
+      "unit": "s",
+      "uncertainty": {
+       "min": 0.01,
+       "max": 0.01,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.01,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.001,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "driveData__Tiw",
+      "name": "driveData.Tiw",
+      "symbol": "driveData__Tiw",
+      "unit": "s",
+      "uncertainty": {
+       "min": 0.01,
+       "max": 0.01,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.01,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.001,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "driveData__Tmf",
+      "name": "driveData.Tmf",
+      "symbol": "driveData__Tmf",
+      "unit": "s",
+      "uncertainty": {
+       "min": 0.001,
+       "max": 0.001,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.001,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 9.999999999999999e-05,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "driveData__Tsigma",
+      "name": "driveData.Tsigma",
+      "symbol": "driveData__Tsigma",
+      "unit": "s",
+      "uncertainty": {
+       "min": 0.00125,
+       "max": 0.00125,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.00125,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.000125,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "driveData__Tsub",
+      "name": "driveData.Tsub",
+      "symbol": "driveData__Tsub",
+      "unit": "s",
+      "uncertainty": {
+       "min": 0.0025,
+       "max": 0.0025,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0025,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.00025,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "driveData__kpI",
+      "name": "driveData.kpI",
+      "symbol": "driveData__kpI",
+      "unit": "",
+      "uncertainty": {
+       "min": 0.6,
+       "max": 0.6,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.6,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "driveData__kpP",
+      "name": "driveData.kpP",
+      "symbol": "driveData__kpP",
+      "unit": "",
+      "uncertainty": {
+       "min": 25.0,
+       "max": 25.0,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 25.0,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 2.5,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "driveData__kpw",
+      "name": "driveData.kpw",
+      "symbol": "driveData__kpw",
+      "unit": "",
+      "uncertainty": {
+       "min": 60.0,
+       "max": 60.0,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 60.0,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "value_source": "package:inlined",
+      "inferred": false
+     }
+    ]
+   },
+   {
+    "id": "driveData",
+    "name": "driveData",
+    "type": "ParameterRecord",
+    "elements": [
+     {
+      "id": "driveData__fS",
+      "name": "driveData.fS",
+      "symbol": "driveData__fS",
+      "unit": "Hz",
+      "uncertainty": {
+       "min": 1800.0,
+       "max": 2200.0,
+       "type": "interval",
+       "source": "default tier, rule D1: default rule",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 2000.0,
+        "G": [
+         200.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "modelica_msl"
+      },
+      "value_source": "package:compiler",
+      "inferred": false
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "CR1",
+    "from_element_id": "driveData__Td",
+    "to_element_id": "armatureInverter__Td",
+    "operator": "affine",
+    "expression": "armatureInverter__Td = 1.0*driveData__Td + 0.0",
+    "description": "binding armatureInverter.Td = driveData.Td",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "driveData.Td"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(driveData.Td) = 1.0*driveData.Td affine",
+    "inferred": false
+   },
+   {
+    "id": "CR2",
+    "from_element_id": "driveData__Tmf",
+    "to_element_id": "armatureInverter__Tmf",
+    "operator": "affine",
+    "expression": "armatureInverter__Tmf = 1.0*driveData__Tmf + 0.0",
+    "description": "binding armatureInverter.Tmf = driveData.Tmf",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "driveData.Tmf"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(driveData.Tmf) = 1.0*driveData.Tmf affine",
+    "inferred": false
+   },
+   {
+    "id": "CR3",
+    "from_element_id": "driveData__fS",
+    "to_element_id": "armatureInverter__fS",
+    "operator": "affine",
+    "expression": "armatureInverter__fS = 1.0*driveData__fS + 0.0",
+    "description": "binding armatureInverter.fS = driveData.fS",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "driveData.fS"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(driveData.fS) = 1.0*driveData.fS affine",
+    "inferred": false
+   },
+   {
+    "id": "CR4",
+    "from_element_id": "driveData__kpI",
+    "to_element_id": "currentController__k",
+    "operator": "affine",
+    "expression": "currentController__k = 1.0*driveData__kpI + 0.0",
+    "description": "binding currentController.k = driveData.kpI",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "driveData.kpI"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(driveData.kpI) = 1.0*driveData.kpI affine",
+    "inferred": false
+   },
+   {
+    "id": "CR5",
+    "from_element_id": "driveData__fS",
+    "to_element_id": "driveData__Td",
+    "operator": "nonlinear",
+    "expression": "driveData__Td = 1/(2*driveData__fS)",
+    "description": "binding driveData.Td = 0.5/driveData.fS",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "0.5/driveData.fS"
+    },
+    "operator_note": "nonlinear:taylor_enclosure; operators=division by parameter",
+    "upr_sigma": "nonlinear binding; Taylor enclosure required",
+    "inferred": false
+   },
+   {
+    "id": "CR6",
+    "from_element_id": "driveData__Tiw",
+    "to_element_id": "driveData__Tfw",
+    "operator": "affine",
+    "expression": "driveData__Tfw = 1.0*driveData__Tiw + 0.0",
+    "description": "binding driveData.Tfw = driveData.Tiw",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "driveData.Tiw"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(driveData.Tiw) = 1.0*driveData.Tiw affine",
+    "inferred": false
+   },
+   {
+    "id": "CR7",
+    "from_element_id": "driveData__Tsub",
+    "to_element_id": "driveData__Tiw",
+    "operator": "affine",
+    "expression": "driveData__Tiw = 4.0*driveData__Tsub + 0.0",
+    "description": "binding driveData.Tiw = 4*driveData.Tsub",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "4*driveData.Tsub"
+    },
+    "affine_coeff": 4.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(driveData.Tsub) = 4.0*driveData.Tsub affine",
+    "inferred": false
+   },
+   {
+    "id": "CR8",
+    "from_element_id": "driveData__Td",
+    "to_element_id": "driveData__Tmf",
+    "operator": "affine",
+    "expression": "driveData__Tmf = 4.0*driveData__Td + 0.0",
+    "description": "binding driveData.Tmf = 4*driveData.Td",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "4*driveData.Td"
+    },
+    "affine_coeff": 4.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(driveData.Td) = 4.0*driveData.Td affine",
+    "inferred": false
+   },
+   {
+    "id": "CR9",
+    "from_element_id": "driveData__Td",
+    "to_element_id": "driveData__Tsigma",
+    "operator": "affine",
+    "expression": "driveData__Tsigma = 1.0*driveData__Td + 1.0*driveData__Tmf + 0.0",
+    "description": "binding driveData.Tsigma = driveData.Td + driveData.Tmf",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "driveData.Td + driveData.Tmf"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(driveData.Td) = 1.0*driveData.Td affine",
+    "inferred": false
+   },
+   {
+    "id": "CR10",
+    "from_element_id": "driveData__Tmf",
+    "to_element_id": "driveData__Tsigma",
+    "operator": "affine",
+    "expression": "driveData__Tsigma = 1.0*driveData__Td + 1.0*driveData__Tmf + 0.0",
+    "description": "binding driveData.Tsigma = driveData.Td + driveData.Tmf",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "driveData.Td + driveData.Tmf"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(driveData.Tmf) = 1.0*driveData.Tmf affine",
+    "inferred": false
+   },
+   {
+    "id": "CR11",
+    "from_element_id": "driveData__Tsigma",
+    "to_element_id": "driveData__Tsub",
+    "operator": "affine",
+    "expression": "driveData__Tsub = 2.0*driveData__Tsigma + 0.0",
+    "description": "binding driveData.Tsub = 2*driveData.Tsigma",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "2*driveData.Tsigma"
+    },
+    "affine_coeff": 2.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(driveData.Tsigma) = 2.0*driveData.Tsigma affine",
+    "inferred": false
+   },
+   {
+    "id": "CR12",
+    "from_element_id": "driveData__Tsub",
+    "to_element_id": "driveData__kpP",
+    "operator": "nonlinear",
+    "expression": "driveData__kpP = 1/(16*driveData__Tsub)",
+    "description": "binding driveData.kpP = 1/(16*driveData.Tsub)",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "1/(16*driveData.Tsub)"
+    },
+    "operator_note": "nonlinear:taylor_enclosure; operators=division by parameter",
+    "upr_sigma": "nonlinear binding; Taylor enclosure required",
+    "inferred": false
+   }
+  ],
+  "provenance": {
+   "created_by": "msl_to_mmscore.py",
+   "library": "MSL 4.2.0 dev",
+   "library_commit": "4c40388dde27ccb6702cea876adbf54c76d75b97",
+   "core_only": true,
+   "hypothetical_eps": null,
+   "unfilled_fields": [
+    "derived elements: native half-width not set (G empty); propagation must supply the arrival. Predicted linear arrival is stored in expected_linear_arriving_half_width for validation only.",
+    "record-valued bindings (component.material=material, medium=...) omitted: record internals are not exposed by the package.",
+    "connect() relations omitted (acausal; out of scope).",
+    "nonlinear relations carry no affine_coeff/affine_offset; the propagator must Taylor-enclose from the expression.",
+    "fixed (interval-free) parameters are folded to nominal constants inside expressions and are not elements."
+   ],
+   "n_elements": 14,
+   "n_relations": 12,
+   "n_fixed_edges_folded": 11,
+   "source_package": "icsa_reconvergence_scenarios_v0.2.2 (sha256 0b945b0eaf7aae80a137470063c1d23f6378ddf1091f50384953ba892498dcec, commit ec7641b)",
+   "unresolved_nodes": 14,
+   "inferred_vectorgroup": [],
+   "pairs_status": {
+    "UNMODELLED": 3,
+    "modelled": 5
+   },
+   "notes": [
+    "INFERRED: element depends on a VectorGroup string read off the component type name; not a producer-supplied value"
+   ]
+  }
+ }
+]

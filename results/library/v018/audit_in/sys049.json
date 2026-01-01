@@ -1,0 +1,181 @@
+{
+ "id": "MSL/Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Steinmetz",
+ "elements": [
+  {
+   "name": "Cr",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "aimcData_Jr",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q__Cs",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__aimc_Jr",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__aimc_Js",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__aimcData_Js",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__cRun_C",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__cStart_C",
+   "band": false,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "kind": "physical",
+   "target": "q__Cs",
+   "inputs": [
+    "Cr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    5.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R2",
+   "kind": "physical",
+   "target": "q__aimc_Jr",
+   "inputs": [
+    "aimcData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R3",
+   "kind": "physical",
+   "target": "q__aimc_Js",
+   "inputs": [
+    "aimcData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R4",
+   "kind": "physical",
+   "target": "q__aimcData_Js",
+   "inputs": [
+    "aimcData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R5",
+   "kind": "physical",
+   "target": "q__cRun_C",
+   "inputs": [
+    "Cr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R6",
+   "kind": "physical",
+   "target": "q__cStart_C",
+   "inputs": [
+    "Cr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    5.0
+   ],
+   "offset": 0.0
+  }
+ ],
+ "rules": [
+  {
+   "id": "B2__Cs",
+   "element": "q__Cs",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0017500000000000003
+   }
+  },
+  {
+   "id": "B4__aimc_Jr",
+   "element": "q__aimc_Jr",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B4__aimc_Js",
+   "element": "q__aimc_Js",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B4__aimcData_Js",
+   "element": "q__aimcData_Js",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B2__cRun_C",
+   "element": "q__cRun_C",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.00035000000000000005
+   }
+  },
+  {
+   "id": "B2__cStart_C",
+   "element": "q__cStart_C",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0017500000000000003
+   }
+  }
+ ]
+}

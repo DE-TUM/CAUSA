@@ -1,0 +1,181 @@
+{
+  "id": "F09_undefined_retained",
+  "covers": [
+    "undefined retained reading (no value limit; inside OR)",
+    "OQ-12 roots: a source with a value limit has a defined retained reading (no defining relation needed)",
+    "a source element's own facts"
+  ],
+  "elements": [
+    {
+      "name": "s1",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "s2",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "d",
+      "band": false,
+      "value": null
+    },
+    {
+      "name": "s1_lim",
+      "band": false,
+      "value": 100.0
+    }
+  ],
+  "relations": [
+    {
+      "id": "R1",
+      "kind": "physical",
+      "target": "d",
+      "inputs": [
+        "s1",
+        "s2"
+      ],
+      "form": "affine",
+      "coeffs": [
+        1,
+        1
+      ],
+      "offset": 0
+    },
+    {
+      "id": "L_s1",
+      "kind": "rule_edge",
+      "bounded": "s1",
+      "bound": "s1_lim",
+      "operator": "<="
+    }
+  ],
+  "rules": [
+    {
+      "id": "q1",
+      "element": "s1",
+      "phi": {
+        "op": "mag",
+        "k": "ret",
+        "eps": 1
+      }
+    },
+    {
+      "id": "q2",
+      "element": "d",
+      "phi": {
+        "op": "or",
+        "args": [
+          {
+            "op": "mag",
+            "k": "ret",
+            "eps": 1
+          },
+          {
+            "op": "mag",
+            "k": "arr",
+            "eps": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "element": "d",
+      "phi": {
+        "op": "mag",
+        "k": "arr",
+        "eps": 5
+      }
+    },
+    {
+      "id": "q4",
+      "element": "s1",
+      "phi": {
+        "op": "mag",
+        "k": "arr",
+        "eps": 2
+      }
+    },
+    {
+      "id": "q5",
+      "element": "s1",
+      "phi": {
+        "op": "src",
+        "eps": {
+          "s1": 1
+        }
+      }
+    }
+  ],
+  "expected": {
+    "rules": {
+      "q1": {
+        "status": "defined",
+        "group": [
+          "s1"
+        ],
+        "redundancy": "redundant",
+        "conditional": true
+      },
+      "q2": {
+        "status": "undefined",
+        "reasons": [
+          "ret_no_specification"
+        ],
+        "group": null,
+        "redundancy": null
+      },
+      "q3": {
+        "status": "defined",
+        "group": [
+          "d"
+        ],
+        "redundancy": "irredundant"
+      },
+      "q4": {
+        "status": "defined",
+        "group": [
+          "s1"
+        ],
+        "redundancy": "redundant",
+        "conditional": false
+      },
+      "q5": {
+        "status": "defined",
+        "group": [
+          "s1"
+        ],
+        "redundancy": "irredundant"
+      }
+    },
+    "groups": [
+      {
+        "base_elements": [
+          "d"
+        ],
+        "rules": [
+          "q3"
+        ],
+        "contradiction": false,
+        "mus": [],
+        "equivalence_classes": []
+      },
+      {
+        "base_elements": [
+          "s1"
+        ],
+        "rules": [
+          "q1",
+          "q4",
+          "q5"
+        ],
+        "contradiction": false,
+        "mus": [],
+        "equivalence_classes": []
+      }
+    ]
+  },
+  "derivation": "q1: s1 is a source with no defining relation, so rho_s1 is undefined and so is the rule. q2: d has a defining relation but no own band, so rho_d is undefined. The rule is undefined even though its other disjunct (r<=5) is defined (OD2, not Kleene). Neither undefined rule is a premise. q3: group d alone. Sat, and irredundant because facts AND r>5 is sat (r=6, a(s1)=6). Group s1: s1 is a source, so its arrival is defined. The only source reaching s1 is s1 itself, and a(lambda)=0, so r_s1 <= a_s1(s1). q4 redundant: q5 gives a(s1)<=1, so r<=1<2 and r>2 is unsat. Not vacuous: facts allow r=a(s1)=3. q5 irredundant: q4 AND a(s1)>1 is sat at a(s1)=5, r=1. [OQ-12 amendment: s1 has no defining relation and no value limit, so q1 has both reasons; d has no value limit (its band is irrelevant), so q2 is undefined with ret_no_specification.] [OQ-12 root decision 2026-10-01: s1 now has a value limit (s1 <= s1_lim, fixed), so rho_s1 is defined although s1 has no defining relation. Group s1 = {q1, q4, q5}; facts rho <= r <= a(s1) (a(lambda) = 0). q1 (rho <= 1) redundant: q5 gives a(s1) <= 1, so rho <= r <= 1; not vacuous (facts allow rho = r = a = 2). q4 (r <= 2) still redundant via q5. q5 irredundant: q1, q4 AND a(s1) > 1 is sat at a = 5, r = 1, rho = 0.5. No equivalence: q5 implies q1 and q4, but neither implies q5 (a = 3, r = rho = 0.5); q1 and q4 do not imply each other (rho = 0.5, r = 3; and rho = r = a = 1.5). q2 on d stays undefined: d has no value limit (ret_no_specification).] [P-A1 conditional_on_definedness: q1 (mag_ret on s1) is redundant and reads a retained reading; q4 (mag_arr) is not flagged although its premise q5 is unconditional.]"
+}

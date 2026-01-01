@@ -1,0 +1,509 @@
+# provenance analysis=1519bd5290c0 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-03T14:42:40
+od2b:cs_func:relation,,,,,,,CR1 T_motor->T_motor_max
+od2b:C6:splitHalf:whole,,,,,,,u=119.999999999 cert=farkas margin=0.20089499752285697
+od2b:C6:splitHalf:empty,,,,,,,u=-120.000000001 cert=farkas margin=0.20089499768249977
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR2 T_batt->T_batt_max
+od2b:C6:splitHalf:whole,,,,,,,u=59.999999999000003 cert=farkas margin=0.79999813815648613
+od2b:C6:splitHalf:empty,,,,,,,u=-60.000000000999997 cert=farkas margin=0.79999813817248633
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR3 C_D->C_D_max
+od2b:C6:splitHalf:whole,,,,,,,u=1.3999999989999998 cert=farkas margin=0.59999999799999937
+od2b:C6:splitHalf:empty,,,,,,,u=-1.400000001 cert=farkas margin=0.6000000019999997
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR4 C_L->C_L_min
+od2b:C6:splitHalf:whole,,,,,,,u=-2.5000000010000001 cert=farkas margin=0.49999999833333292
+od2b:C6:splitHalf:empty,,,,,,,u=2.4999999989999999 cert=farkas margin=0.50000000166666647
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR5 eta_motor->eta_min
+od2b:C6:splitHalf:whole,,,,,,,u=-0.85000000099999995 cert=farkas margin=0.5714971257669782
+od2b:C6:splitHalf:empty,,,,,,,u=0.84999999900000001 cert=farkas margin=0.57149713800795843
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR6 K_chassis->K_min
+od2b:C6:splitHalf:whole,,,,,,,u=-20.000000001 cert=farkas margin=0.39999999988000001
+od2b:C6:splitHalf:empty,,,,,,,u=19.999999999 cert=farkas margin=0.40000000012000003
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR7 P_useful->P_min
+od2b:C6:splitHalf:whole,,,,,,,u=-65.000000001000004 cert=farkas margin=0.30239826168138528
+od2b:C6:splitHalf:empty,,,,,,,u=64.999999998999996 cert=farkas margin=0.30239826184360197
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR1 d_safe->d_brake_max
+od2b:C6:splitHalf:whole,,,,,,,u=1499.999999999 cert=farkas margin=0.34229813777330509
+od2b:C6:splitHalf:empty,,,,,,,u=-1500.000000001 cert=farkas margin=0.34229813777854834
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR2 v_train->v_max
+od2b:C6:splitHalf:whole,,,,,,,u=199.99999999900001 cert=farkas margin=0.75009340966987659
+od2b:C6:splitHalf:empty,,,,,,,u=-200.00000000099999 cert=farkas margin=0.75009340968236704
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR3 delta_cant->cant_max
+od2b:C6:splitHalf:whole,,,,,,,u=149.99999999900001 cert=farkas margin=0.73470790617932891
+od2b:C6:splitHalf:empty,,,,,,,u=-150.00000000099999 cert=farkas margin=0.73470790619692383
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR4 P_heat->P_heat_max
+od2b:C6:splitHalf:whole,,,,,,,u=79.999999998999996 cert=farkas margin=0.66662028242418192
+od2b:C6:splitHalf:empty,,,,,,,u=-80.000000001000004 cert=farkas margin=0.66662028244641025
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR1 P_sys->P_max
+od2b:C6:splitHalf:whole,,,,,,,u=159.99999999900001 cert=farkas margin=0.6264593526354878
+od2b:C6:splitHalf:empty,,,,,,,u=-160.00000000099999 cert=farkas margin=0.62645935265409192
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR2 P_occ->P_occ_max
+od2b:C6:splitHalf:whole,,,,,,,u=49.999999999000003 cert=farkas margin=0.7499999999875
+od2b:C6:splitHalf:empty,,,,,,,u=-50.000000000999997 cert=farkas margin=0.7500000000125
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR3 C_drug->C_max
+od2b:C6:splitHalf:whole,,,,,,,u=199.99999999900001 cert=farkas margin=0.80005996401958823
+od2b:C6:splitHalf:empty,,,,,,,u=-200.00000000099999 cert=farkas margin=0.80005996402358592
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR4 V_T->V_T_min
+od2b:C6:splitHalf:whole,,,,,,,u=-300.00000000099999 cert=farkas margin=0.74999999999875011
+od2b:C6:splitHalf:empty,,,,,,,u=299.99999999900001 cert=farkas margin=0.75000000000125
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR5 SpO2->SpO2_min
+od2b:C6:splitHalf:whole,,,,,,,u=-90.000000001000004 cert=farkas margin=0.71424192360952476
+od2b:C6:splitHalf:empty,,,,,,,u=89.999999998999996 cert=farkas margin=0.71424192369118267
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR6 CO->CO_min
+od2b:C6:splitHalf:whole,,,,,,,u=-3.5000000010000001 cert=farkas margin=0.46755407618472827
+od2b:C6:splitHalf:empty,,,,,,,u=3.4999999989999999 cert=farkas margin=0.46755407689347495
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR1 theta_err->theta_max
+od2b:C6:splitHalf:whole,,,,,,,u=0.99999999900000003 cert=farkas margin=0.60044313765245239
+od2b:C6:splitHalf:empty,,,,,,,u=-1.0000000010000001 cert=farkas margin=0.60044313924890935
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR2 SOC_post->SOC_min
+od2b:C6:splitHalf:whole,,,,,,,u=-60.000000000999997 cert=farkas margin=0.60045610032212082
+od2b:C6:splitHalf:empty,,,,,,,u=59.999999999000003 cert=farkas margin=0.60045610036202945
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR3 T_panel->T_max
+od2b:C6:splitHalf:whole,,,,,,,u=49.999999999000003 cert=farkas margin=0.58143817345408999
+od2b:C6:splitHalf:empty,,,,,,,u=-50.000000000999997 cert=farkas margin=0.58143817346810545
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR4 P_solar->P_min
+od2b:C6:splitHalf:cut,,,,,,,u=-6.0000000010000001 opposite=feasible
+od2b:C6:splitHalf:cut,,,,,,,u=5.9999999989999999 opposite=feasible
+od2b:cs_func:relation,,,,,,,CR5 R_dl->R_min
+od2b:C6:splitHalf:whole,,,,,,,u=-4800.0000000010004 cert=farkas margin=0.75387729571640993
+od2b:C6:splitHalf:empty,,,,,,,u=4799.9999999989996 cert=farkas margin=0.75387729571651096
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR6 mem_used->mem_max
+od2b:C6:splitHalf:whole,,,,,,,u=899.99999999900001 cert=farkas margin=0.83513426533366142
+od2b:C6:splitHalf:empty,,,,,,,u=-900.00000000099999 cert=farkas margin=0.83513426533451074
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR7 f_struct->f_min
+od2b:C6:splitHalf:whole,,,,,,,u=-30.000000001 cert=farkas margin=0.66569892957099641
+od2b:C6:splitHalf:empty,,,,,,,u=29.999999999 cert=farkas margin=0.66569892961569943
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR1 T_room->T_max
+od2b:C6:splitHalf:whole,,,,,,,u=25.999999999 cert=farkas margin=0.62480984641626547
+od2b:C6:splitHalf:empty,,,,,,,u=-26.000000001 cert=farkas margin=0.62480984660395567
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR2 C_CO2->C_max
+od2b:C6:splitHalf:whole,,,,,,,u=999.99999999900001 cert=farkas margin=0.69991351974557425
+od2b:C6:splitHalf:empty,,,,,,,u=-1000.000000001 cert=farkas margin=0.69991351974707494
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR3 COP_chiller->COP_min
+od2b:C6:splitHalf:whole,,,,,,,u=-2.5000000010000001 cert=farkas margin=0.59999999959999994
+od2b:C6:splitHalf:empty,,,,,,,u=2.4999999989999999 cert=farkas margin=0.60000000040000001
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR4 U_facade->U_max
+od2b:C6:splitHalf:whole,,,,,,,u=0.49999999899999997 cert=farkas margin=0.799976661443485
+od2b:C6:splitHalf:empty,,,,,,,u=-0.50000000099999997 cert=farkas margin=0.79997666411077406
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR5 delta_P->delta_P_max
+od2b:C6:splitHalf:whole,,,,,,,u=59999.999999999003 cert=farkas margin=0.66716591778995959
+od2b:C6:splitHalf:empty,,,,,,,u=-60000.000000000997 cert=farkas margin=0.66716591779000367
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR6 Q_fire->Q_fire_min
+od2b:C6:splitHalf:whole,,,,,,,u=-30.000000001 cert=farkas margin=0.50694839614290388
+od2b:C6:splitHalf:empty,,,,,,,u=29.999999999 cert=farkas margin=0.50694839619152388
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR7 t_bms->t_max
+od2b:C6:splitHalf:whole,,,,,,,u=599.99999999900001 cert=farkas margin=0.89999999999966673
+od2b:C6:splitHalf:empty,,,,,,,u=-600.00000000099999 cert=farkas margin=0.90000000000033331
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR1 r_tcp->tol_r
+od2b:C6:splitHalf:whole,,,,,,,u=0.99999999900000003 cert=farkas margin=0.51998779924290306
+od2b:C6:splitHalf:empty,,,,,,,u=-1.0000000010000001 cert=farkas margin=0.51998780154702018
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR2 tau_1->tau_max
+od2b:C6:splitHalf:cut,,,,,,,u=149.99999999900001 opposite=feasible
+od2b:C6:splitHalf:cut,,,,,,,u=-150.00000000099999 opposite=feasible
+od2b:cs_func:relation,,,,,,,CR3 F_weld->F_max
+od2b:C6:splitHalf:whole,,,,,,,u=79.999999998999996 cert=farkas margin=0.7333333333244445
+od2b:C6:splitHalf:empty,,,,,,,u=-80.000000001000004 cert=farkas margin=0.73333333334222217
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR4 H_weld->H_max
+od2b:C6:splitHalf:whole,,,,,,,u=699.99999999900001 cert=farkas margin=0.75024975024850282
+od2b:C6:splitHalf:empty,,,,,,,u=-700.00000000099999 cert=farkas margin=0.75024975025099772
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR5 m_eff->m_max
+od2b:C6:splitHalf:whole,,,,,,,u=4.9999999989999999 cert=farkas margin=0.91999999996800008
+od2b:C6:splitHalf:empty,,,,,,,u=-5.0000000010000001 cert=farkas margin=0.920000000032
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR6 delta_t->t_cycle_max
+od2b:C6:splitHalf:whole,,,,,,,u=0.99999999900000003 cert=farkas margin=0.79999999960000001
+od2b:C6:splitHalf:empty,,,,,,,u=-1.0000000010000001 cert=farkas margin=0.80000000039999997
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR1 N_fatigue->N_min
+od2b:C6:splitHalf:whole,,,,,,,u=-0.59604644875390622 cert=farkas margin=0.60576464370647798
+od2b:C6:splitHalf:empty,,,,,,,u=0.59604644675390628 cert=farkas margin=0.60576464501024818
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR2 u_tower->u_max
+od2b:C6:splitHalf:whole,,,,,,,u=1.4999999989999999 cert=farkas margin=0.7857190916265121
+od2b:C6:splitHalf:empty,,,,,,,u=-1.5000000010000001 cert=farkas margin=0.7857190922387296
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR3 M_blade->M_blade_max
+od2b:C6:splitHalf:whole,,,,,,,u=34999.999999999003 cert=farkas margin=0.70047156797146892
+od2b:C6:splitHalf:empty,,,,,,,u=-35000.000000000997 cert=farkas margin=0.70047156797152854
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR4 a_nac->a_nac_max
+od2b:C6:splitHalf:whole,,,,,,,u=0.59999999900000001 cert=farkas margin=0.73644765868902551
+od2b:C6:splitHalf:empty,,,,,,,u=-0.60000000099999995 cert=farkas margin=0.73644766042552134
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR5 P_elec->P_elec_min
+od2b:C6:splitHalf:whole,,,,,,,u=-8000.0000000010004 cert=farkas margin=0.87999999999998058
+od2b:C6:splitHalf:empty,,,,,,,u=7999.9999999989996 cert=farkas margin=0.8800000000000191
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR1 f_nadir->f_min
+od2b:C6:splitHalf:whole,,,,,,,u=-49.500000000999997 cert=farkas margin=0.49979384115799147
+od2b:C6:splitHalf:empty,,,,,,,u=49.499999999000003 cert=farkas margin=0.49979384449406256
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR2 V_bus->V_min
+od2b:C6:splitHalf:whole,,,,,,,u=-0.95000000099999993 cert=farkas margin=0.39952311470838503
+od2b:C6:splitHalf:empty,,,,,,,u=0.94999999899999998 cert=farkas margin=0.39952313874654932
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR3 P_bess->P_min
+od2b:C6:splitHalf:cut,,,,,,,u=-8.0000000010000001 opposite=feasible
+od2b:C6:splitHalf:cut,,,,,,,u=7.9999999989999999 opposite=feasible
+od2b:cs_func:relation,,,,,,,CR4 S_load->S_max
+od2b:C6:splitHalf:whole,,,,,,,u=79.999999998999996 cert=farkas margin=0.73315543694907126
+od2b:C6:splitHalf:empty,,,,,,,u=-80.000000001000004 cert=farkas margin=0.7331554369668728
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR1 LIT101->LIT_max
+od2b:C6:splitHalf:whole,,,,,,,u=799.99999999900001 cert=farkas margin=0.89999833330522183
+od2b:C6:splitHalf:empty,,,,,,,u=-800.00000000099999 cert=farkas margin=0.89999833330588841
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR2 AIT202->pH_max
+od2b:C6:splitHalf:whole,,,,,,,u=8.4999999989999999 cert=farkas margin=0.79999999986666659
+od2b:C6:splitHalf:empty,,,,,,,u=-8.5000000010000001 cert=farkas margin=0.80000000013333328
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR3 XMEAS11->T_max
+od2b:C6:splitHalf:whole,,,,,,,u=149.99999999900001 cert=farkas margin=0.96487814102217395
+od2b:C6:splitHalf:empty,,,,,,,u=-150.00000000099999 cert=farkas margin=0.96487814102279079
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR4 Cl_res->Cl_max
+od2b:C6:splitHalf:whole,,,,,,,u=3.9999999989999999 cert=farkas margin=0.87999999995200007
+od2b:C6:splitHalf:empty,,,,,,,u=-4.0000000010000001 cert=farkas margin=0.88000000004800005
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR5 Q_total->Q_max
+od2b:C6:splitHalf:whole,,,,,,,u=4.9999999989999999 cert=farkas margin=0.73333333315555549
+od2b:C6:splitHalf:empty,,,,,,,u=-5.0000000010000001 cert=farkas margin=0.73333333351111107
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR5 g_bridge->c_max
+od2b:C6:splitHalf:whole,,,,,,,u=53.999999999000003 cert=farkas margin=0.64284495491571836
+od2b:C6:splitHalf:empty,,,,,,,u=-54.000000000999997 cert=farkas margin=0.64284495496674199
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR1 T_motor->T_motor_max
+od2b:C6:splitHalf:whole,,,,,,,u=119.999999999 cert=farkas margin=0.20089499752285697
+od2b:C6:splitHalf:empty,,,,,,,u=-120.000000001 cert=farkas margin=0.20089499768249977
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR2 T_batt->T_batt_max
+od2b:C6:splitHalf:whole,,,,,,,u=59.999999999000003 cert=farkas margin=0.79999813815648613
+od2b:C6:splitHalf:empty,,,,,,,u=-60.000000000999997 cert=farkas margin=0.79999813817248633
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR3 C_D->C_D_max
+od2b:C6:splitHalf:whole,,,,,,,u=1.3999999989999998 cert=farkas margin=0.59999999799999937
+od2b:C6:splitHalf:empty,,,,,,,u=-1.400000001 cert=farkas margin=0.6000000019999997
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR4 C_L->C_L_min
+od2b:C6:splitHalf:whole,,,,,,,u=-2.5000000010000001 cert=farkas margin=0.49999999833333292
+od2b:C6:splitHalf:empty,,,,,,,u=2.4999999989999999 cert=farkas margin=0.50000000166666647
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR5 eta_motor->eta_min
+od2b:C6:splitHalf:whole,,,,,,,u=-0.85000000099999995 cert=farkas margin=0.5714971257669782
+od2b:C6:splitHalf:empty,,,,,,,u=0.84999999900000001 cert=farkas margin=0.57149713800795843
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR6 K_chassis->K_min
+od2b:C6:splitHalf:whole,,,,,,,u=-20.000000001 cert=farkas margin=0.39999999988000001
+od2b:C6:splitHalf:empty,,,,,,,u=19.999999999 cert=farkas margin=0.40000000012000003
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR7 P_useful->P_min
+od2b:C6:splitHalf:whole,,,,,,,u=-65.000000001000004 cert=farkas margin=0.30239826168138528
+od2b:C6:splitHalf:empty,,,,,,,u=64.999999998999996 cert=farkas margin=0.30239826184360197
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR1 d_safe->d_brake_max
+od2b:C6:splitHalf:whole,,,,,,,u=1499.999999999 cert=farkas margin=0.34229813777330509
+od2b:C6:splitHalf:empty,,,,,,,u=-1500.000000001 cert=farkas margin=0.34229813777854834
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR2 v_train->v_max
+od2b:C6:splitHalf:whole,,,,,,,u=199.99999999900001 cert=farkas margin=0.75009340966987659
+od2b:C6:splitHalf:empty,,,,,,,u=-200.00000000099999 cert=farkas margin=0.75009340968236704
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR3 delta_cant->cant_max
+od2b:C6:splitHalf:whole,,,,,,,u=149.99999999900001 cert=farkas margin=0.73470790617932891
+od2b:C6:splitHalf:empty,,,,,,,u=-150.00000000099999 cert=farkas margin=0.73470790619692383
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR4 P_heat->P_heat_max
+od2b:C6:splitHalf:whole,,,,,,,u=79.999999998999996 cert=farkas margin=0.66662028242418192
+od2b:C6:splitHalf:empty,,,,,,,u=-80.000000001000004 cert=farkas margin=0.66662028244641025
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR1 P_sys->P_max
+od2b:C6:splitHalf:whole,,,,,,,u=159.99999999900001 cert=farkas margin=0.6264593526354878
+od2b:C6:splitHalf:empty,,,,,,,u=-160.00000000099999 cert=farkas margin=0.62645935265409192
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR2 P_occ->P_occ_max
+od2b:C6:splitHalf:whole,,,,,,,u=49.999999999000003 cert=farkas margin=0.7499999999875
+od2b:C6:splitHalf:empty,,,,,,,u=-50.000000000999997 cert=farkas margin=0.7500000000125
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR3 C_drug->C_max
+od2b:C6:splitHalf:whole,,,,,,,u=199.99999999900001 cert=farkas margin=0.80005996401958823
+od2b:C6:splitHalf:empty,,,,,,,u=-200.00000000099999 cert=farkas margin=0.80005996402358592
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR4 V_T->V_T_min
+od2b:C6:splitHalf:whole,,,,,,,u=-300.00000000099999 cert=farkas margin=0.74999999999875011
+od2b:C6:splitHalf:empty,,,,,,,u=299.99999999900001 cert=farkas margin=0.75000000000125
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR5 SpO2->SpO2_min
+od2b:C6:splitHalf:whole,,,,,,,u=-90.000000001000004 cert=farkas margin=0.71424192360952476
+od2b:C6:splitHalf:empty,,,,,,,u=89.999999998999996 cert=farkas margin=0.71424192369118267
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR6 CO->CO_min
+od2b:C6:splitHalf:whole,,,,,,,u=-3.5000000010000001 cert=farkas margin=0.46755407618472827
+od2b:C6:splitHalf:empty,,,,,,,u=3.4999999989999999 cert=farkas margin=0.46755407689347495
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR1 theta_err->theta_max
+od2b:C6:splitHalf:whole,,,,,,,u=0.99999999900000003 cert=farkas margin=0.60044313765245239
+od2b:C6:splitHalf:empty,,,,,,,u=-1.0000000010000001 cert=farkas margin=0.60044313924890935
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR2 SOC_post->SOC_min
+od2b:C6:splitHalf:whole,,,,,,,u=-60.000000000999997 cert=farkas margin=0.60045610032212082
+od2b:C6:splitHalf:empty,,,,,,,u=59.999999999000003 cert=farkas margin=0.60045610036202945
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR3 T_panel->T_max
+od2b:C6:splitHalf:whole,,,,,,,u=49.999999999000003 cert=farkas margin=0.58143817345408999
+od2b:C6:splitHalf:empty,,,,,,,u=-50.000000000999997 cert=farkas margin=0.58143817346810545
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR4 P_solar->P_min
+od2b:C6:splitHalf:cut,,,,,,,u=-6.0000000010000001 opposite=feasible
+od2b:C6:splitHalf:cut,,,,,,,u=5.9999999989999999 opposite=feasible
+od2b:cs_func:relation,,,,,,,CR5 R_dl->R_min
+od2b:C6:splitHalf:whole,,,,,,,u=-4800.0000000010004 cert=farkas margin=0.75387729571640993
+od2b:C6:splitHalf:empty,,,,,,,u=4799.9999999989996 cert=farkas margin=0.75387729571651096
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR6 mem_used->mem_max
+od2b:C6:splitHalf:whole,,,,,,,u=899.99999999900001 cert=farkas margin=0.83513426533366142
+od2b:C6:splitHalf:empty,,,,,,,u=-900.00000000099999 cert=farkas margin=0.83513426533451074
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR7 f_struct->f_min
+od2b:C6:splitHalf:whole,,,,,,,u=-30.000000001 cert=farkas margin=0.66569892957099641
+od2b:C6:splitHalf:empty,,,,,,,u=29.999999999 cert=farkas margin=0.66569892961569943
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR1 T_room->T_max
+od2b:C6:splitHalf:whole,,,,,,,u=25.999999999 cert=farkas margin=0.62480984641626547
+od2b:C6:splitHalf:empty,,,,,,,u=-26.000000001 cert=farkas margin=0.62480984660395567
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR2 C_CO2->C_max
+od2b:C6:splitHalf:whole,,,,,,,u=999.99999999900001 cert=farkas margin=0.69991351974557425
+od2b:C6:splitHalf:empty,,,,,,,u=-1000.000000001 cert=farkas margin=0.69991351974707494
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR3 COP_chiller->COP_min
+od2b:C6:splitHalf:whole,,,,,,,u=-2.5000000010000001 cert=farkas margin=0.59999999959999994
+od2b:C6:splitHalf:empty,,,,,,,u=2.4999999989999999 cert=farkas margin=0.60000000040000001
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR4 U_facade->U_max
+od2b:C6:splitHalf:whole,,,,,,,u=0.49999999899999997 cert=farkas margin=0.799976661443485
+od2b:C6:splitHalf:empty,,,,,,,u=-0.50000000099999997 cert=farkas margin=0.79997666411077406
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR5 delta_P->delta_P_max
+od2b:C6:splitHalf:whole,,,,,,,u=59999.999999999003 cert=farkas margin=0.66716591778995959
+od2b:C6:splitHalf:empty,,,,,,,u=-60000.000000000997 cert=farkas margin=0.66716591779000367
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR6 Q_fire->Q_fire_min
+od2b:C6:splitHalf:whole,,,,,,,u=-30.000000001 cert=farkas margin=0.50694839614290388
+od2b:C6:splitHalf:empty,,,,,,,u=29.999999999 cert=farkas margin=0.50694839619152388
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR7 t_bms->t_max
+od2b:C6:splitHalf:whole,,,,,,,u=599.99999999900001 cert=farkas margin=0.89999999999966673
+od2b:C6:splitHalf:empty,,,,,,,u=-600.00000000099999 cert=farkas margin=0.90000000000033331
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR1 r_tcp->tol_r
+od2b:C6:splitHalf:whole,,,,,,,u=0.99999999900000003 cert=farkas margin=0.51998779924290306
+od2b:C6:splitHalf:empty,,,,,,,u=-1.0000000010000001 cert=farkas margin=0.51998780154702018
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR2 tau_1->tau_max
+od2b:C6:splitHalf:cut,,,,,,,u=149.99999999900001 opposite=feasible
+od2b:C6:splitHalf:cut,,,,,,,u=-150.00000000099999 opposite=feasible
+od2b:cs_func:relation,,,,,,,CR3 F_weld->F_max
+od2b:C6:splitHalf:whole,,,,,,,u=79.999999998999996 cert=farkas margin=0.7333333333244445
+od2b:C6:splitHalf:empty,,,,,,,u=-80.000000001000004 cert=farkas margin=0.73333333334222217
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR4 H_weld->H_max
+od2b:C6:splitHalf:whole,,,,,,,u=699.99999999900001 cert=farkas margin=0.75024975024850282
+od2b:C6:splitHalf:empty,,,,,,,u=-700.00000000099999 cert=farkas margin=0.75024975025099772
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR5 m_eff->m_max
+od2b:C6:splitHalf:whole,,,,,,,u=4.9999999989999999 cert=farkas margin=0.91999999996800008
+od2b:C6:splitHalf:empty,,,,,,,u=-5.0000000010000001 cert=farkas margin=0.920000000032
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR6 delta_t->t_cycle_max
+od2b:C6:splitHalf:whole,,,,,,,u=0.99999999900000003 cert=farkas margin=0.79999999960000001
+od2b:C6:splitHalf:empty,,,,,,,u=-1.0000000010000001 cert=farkas margin=0.80000000039999997
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR1 N_fatigue->N_min
+od2b:C6:splitHalf:whole,,,,,,,u=-0.59604644875390622 cert=farkas margin=0.60576464370647798
+od2b:C6:splitHalf:empty,,,,,,,u=0.59604644675390628 cert=farkas margin=0.60576464501024818
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR2 u_tower->u_max
+od2b:C6:splitHalf:whole,,,,,,,u=1.4999999989999999 cert=farkas margin=0.7857190916265121
+od2b:C6:splitHalf:empty,,,,,,,u=-1.5000000010000001 cert=farkas margin=0.7857190922387296
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR3 M_blade->M_blade_max
+od2b:C6:splitHalf:whole,,,,,,,u=34999.999999999003 cert=farkas margin=0.70047156797146892
+od2b:C6:splitHalf:empty,,,,,,,u=-35000.000000000997 cert=farkas margin=0.70047156797152854
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR4 a_nac->a_nac_max
+od2b:C6:splitHalf:whole,,,,,,,u=0.59999999900000001 cert=farkas margin=0.73644765868902551
+od2b:C6:splitHalf:empty,,,,,,,u=-0.60000000099999995 cert=farkas margin=0.73644766042552134
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR5 P_elec->P_elec_min
+od2b:C6:splitHalf:whole,,,,,,,u=-8000.0000000010004 cert=farkas margin=0.87999999999998058
+od2b:C6:splitHalf:empty,,,,,,,u=7999.9999999989996 cert=farkas margin=0.8800000000000191
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR1 f_nadir->f_min
+od2b:C6:splitHalf:whole,,,,,,,u=-49.500000000999997 cert=farkas margin=0.49979384115799147
+od2b:C6:splitHalf:empty,,,,,,,u=49.499999999000003 cert=farkas margin=0.49979384449406256
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR2 V_bus->V_min
+od2b:C6:splitHalf:whole,,,,,,,u=-0.95000000099999993 cert=farkas margin=0.39952311470838503
+od2b:C6:splitHalf:empty,,,,,,,u=0.94999999899999998 cert=farkas margin=0.39952313874654932
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR3 P_bess->P_min
+od2b:C6:splitHalf:cut,,,,,,,u=-8.0000000010000001 opposite=feasible
+od2b:C6:splitHalf:cut,,,,,,,u=7.9999999989999999 opposite=feasible
+od2b:cs_func:relation,,,,,,,CR4 S_load->S_max
+od2b:C6:splitHalf:whole,,,,,,,u=79.999999998999996 cert=farkas margin=0.73315543694907126
+od2b:C6:splitHalf:empty,,,,,,,u=-80.000000001000004 cert=farkas margin=0.7331554369668728
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR1 LIT101->LIT_max
+od2b:C6:splitHalf:whole,,,,,,,u=799.99999999900001 cert=farkas margin=0.89999833330522183
+od2b:C6:splitHalf:empty,,,,,,,u=-800.00000000099999 cert=farkas margin=0.89999833330588841
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR2 AIT202->pH_max
+od2b:C6:splitHalf:whole,,,,,,,u=8.4999999989999999 cert=farkas margin=0.79999999986666659
+od2b:C6:splitHalf:empty,,,,,,,u=-8.5000000010000001 cert=farkas margin=0.80000000013333328
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR3 XMEAS11->T_max
+od2b:C6:splitHalf:whole,,,,,,,u=149.99999999900001 cert=farkas margin=0.96487814102217395
+od2b:C6:splitHalf:empty,,,,,,,u=-150.00000000099999 cert=farkas margin=0.96487814102279079
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR4 Cl_res->Cl_max
+od2b:C6:splitHalf:whole,,,,,,,u=3.9999999989999999 cert=farkas margin=0.87999999995200007
+od2b:C6:splitHalf:empty,,,,,,,u=-4.0000000010000001 cert=farkas margin=0.88000000004800005
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR5 Q_total->Q_max
+od2b:C6:splitHalf:whole,,,,,,,u=4.9999999989999999 cert=farkas margin=0.73333333315555549
+od2b:C6:splitHalf:empty,,,,,,,u=-5.0000000010000001 cert=farkas margin=0.73333333351111107
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:cs_func:relation,,,,,,,CR5 g_bridge->c_max
+od2b:C6:splitHalf:whole,,,,,,,u=53.999999999000003 cert=farkas margin=0.64284495491571836
+od2b:C6:splitHalf:empty,,,,,,,u=-54.000000000999997 cert=farkas margin=0.64284495496674199
+od2b:C6a:CS_Types:346,,,,,,,layer=0 cnorm=NaN genmass=NaN
+od2b:C6a:CS_Types:378,,,,,,,layer=0 cnorm=NaN genmass=NaN

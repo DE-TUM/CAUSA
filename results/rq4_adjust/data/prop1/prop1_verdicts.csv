@@ -1,0 +1,1308 @@
+# provenance analysis=bad61fcbfbdd core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-03T01:09:17 generator=eval_fix/phase3_build/prop1_audit.py from=subjects_sys.jsonl;v21_sys.jsonl;fixtures_sys.jsonl
+source,subject,element,verdict,before,mode,prop1_ii,after,failing,has_k0
+cocome_RT_runs.jsonl,cocome,RT,cocome/RT removal:D_db,not_resolved,revision,pass,not_resolved,,1
+cocome_RT_runs.jsonl,cocome,RT,cocome/RT removal:D_logic,not_resolved,revision,pass,not_resolved,,1
+cocome_RT_runs.jsonl,cocome,RT,cocome/RT removal:D_sess,not_resolved,revision,pass,not_resolved,,1
+cocome_RT_runs.jsonl,cocome,RT,cocome/RT removal:lambda,not_resolved,revision,pass,not_resolved,,1
+cocome_RT_runs.jsonl,cocome,RT,cocome/RT tighten_all,ok,revision,pass,ok,,0
+cocome_RT_runs.jsonl,cocome,RT,cocome/RT greedy_largest_band,ok,revision,pass,ok,,1
+cocome_RT_runs.jsonl,cocome,RT,cocome/RT exhaustive:D_db D_logic,ok,revision,pass,ok,,1
+cocome_RT_runs.jsonl,cocome,RT,cocome/RT exhaustive:D_logic lambda,ok,revision,pass,ok,,1
+v2_automotive_R_AUTO_1_runs.jsonl,v2/automotive,T_motor,v2/automotive/R-AUTO-1 removal:P_motor,not_resolved,revision,pass,not_resolved,,1
+v2_automotive_R_AUTO_1_runs.jsonl,v2/automotive,T_motor,v2/automotive/R-AUTO-1 removal:R_rad,not_resolved,revision,pass,not_resolved,,1
+v2_automotive_R_AUTO_1_runs.jsonl,v2/automotive,T_motor,v2/automotive/R-AUTO-1 removal:R_th_motor,not_resolved,revision,pass,not_resolved,,1
+v2_automotive_R_AUTO_1_runs.jsonl,v2/automotive,T_motor,v2/automotive/R-AUTO-1 removal:T_amb,not_resolved,revision,pass,not_resolved,,1
+v2_automotive_R_AUTO_1_runs.jsonl,v2/automotive,T_motor,v2/automotive/R-AUTO-1 removal:eta_nom,resolved,revision,pass,resolved,,1
+v2_automotive_R_AUTO_1_runs.jsonl,v2/automotive,T_motor,v2/automotive/R-AUTO-1 causa_secondary:eta_nom,ok,revision,pass,ok,,0
+v2_automotive_R_AUTO_1_runs.jsonl,v2/automotive,T_motor,v2/automotive/R-AUTO-1 causa_joint,ok,revision,pass,ok,,0
+v2_automotive_R_AUTO_1_runs.jsonl,v2/automotive,T_motor,v2/automotive/R-AUTO-1 coef_joint,ok,revision,pass,ok,,0
+v2_automotive_R_AUTO_1_runs.jsonl,v2/automotive,T_motor,v2/automotive/R-AUTO-1 tighten_all,ok,revision,pass,ok,,0
+v2_automotive_R_AUTO_1_runs.jsonl,v2/automotive,T_motor,v2/automotive/R-AUTO-1 greedy_largest_band,ok,revision,pass,ok,,1
+v2_automotive_R_AUTO_1_runs.jsonl,v2/automotive,T_motor,v2/automotive/R-AUTO-1 exhaustive:eta_nom,ok,revision,pass,ok,,1
+v2_building_hvac_R_HVAC_1_runs.jsonl,v2/building_hvac,T_room,v2/building_hvac/R-HVAC-1 removal:A_facade,not_resolved,revision,pass,not_resolved,,1
+v2_building_hvac_R_HVAC_1_runs.jsonl,v2/building_hvac,T_room,v2/building_hvac/R-HVAC-1 removal:A_window,not_resolved,revision,pass,not_resolved,,1
+v2_building_hvac_R_HVAC_1_runs.jsonl,v2/building_hvac,T_room,v2/building_hvac/R-HVAC-1 removal:I_solar,not_resolved,revision,pass,not_resolved,,1
+v2_building_hvac_R_HVAC_1_runs.jsonl,v2/building_hvac,T_room,v2/building_hvac/R-HVAC-1 removal:K_zone,not_resolved,revision,pass,not_resolved,,1
+v2_building_hvac_R_HVAC_1_runs.jsonl,v2/building_hvac,T_room,v2/building_hvac/R-HVAC-1 removal:N_occ,not_resolved,revision,pass,not_resolved,,1
+v2_building_hvac_R_HVAC_1_runs.jsonl,v2/building_hvac,T_room,v2/building_hvac/R-HVAC-1 removal:R_struct,not_resolved,revision,pass,not_resolved,,1
+v2_building_hvac_R_HVAC_1_runs.jsonl,v2/building_hvac,T_room,v2/building_hvac/R-HVAC-1 removal:R_surf,not_resolved,revision,pass,not_resolved,,1
+v2_building_hvac_R_HVAC_1_runs.jsonl,v2/building_hvac,T_room,v2/building_hvac/R-HVAC-1 removal:SHGC,not_resolved,revision,pass,not_resolved,,1
+v2_building_hvac_R_HVAC_1_runs.jsonl,v2/building_hvac,T_room,v2/building_hvac/R-HVAC-1 removal:T_supply,not_resolved,revision,pass,not_resolved,,1
+v2_building_hvac_R_HVAC_1_runs.jsonl,v2/building_hvac,T_room,v2/building_hvac/R-HVAC-1 removal:dT_coil,not_resolved,revision,pass,not_resolved,,1
+v2_building_hvac_R_HVAC_1_runs.jsonl,v2/building_hvac,T_room,v2/building_hvac/R-HVAC-1 removal:d_ins,not_resolved,revision,pass,not_resolved,,1
+v2_building_hvac_R_HVAC_1_runs.jsonl,v2/building_hvac,T_room,v2/building_hvac/R-HVAC-1 removal:deltaT_env,not_resolved,revision,pass,not_resolved,,1
+v2_building_hvac_R_HVAC_1_runs.jsonl,v2/building_hvac,T_room,v2/building_hvac/R-HVAC-1 removal:lambda_ins,not_resolved,revision,pass,not_resolved,,1
+v2_building_hvac_R_HVAC_1_runs.jsonl,v2/building_hvac,T_room,v2/building_hvac/R-HVAC-1 removal:mdot_air,not_resolved,revision,pass,not_resolved,,1
+v2_building_hvac_R_HVAC_1_runs.jsonl,v2/building_hvac,T_room,v2/building_hvac/R-HVAC-1 removal:q_person,not_resolved,revision,pass,not_resolved,,1
+v2_building_hvac_R_HVAC_1_runs.jsonl,v2/building_hvac,T_room,v2/building_hvac/R-HVAC-1 causa_joint,ok,revision,pass,ok,,1
+v2_building_hvac_R_HVAC_1_runs.jsonl,v2/building_hvac,T_room,v2/building_hvac/R-HVAC-1 coef_joint,ok,revision,pass,ok,,1
+v2_building_hvac_R_HVAC_1_runs.jsonl,v2/building_hvac,T_room,v2/building_hvac/R-HVAC-1 tighten_all,ok,revision,pass,ok,,0
+v2_building_hvac_R_HVAC_1_runs.jsonl,v2/building_hvac,T_room,v2/building_hvac/R-HVAC-1 greedy_largest_band,ok,revision,pass,ok,,1
+v2_building_hvac_R_HVAC_1_runs.jsonl,v2/building_hvac,T_room,v2/building_hvac/R-HVAC-1 exhaustive:A_window I_solar N_occ T_supply dT_coil d_ins deltaT_env mdot_air q_person,ok,revision,pass,ok,,1
+v2_building_hvac_R_HVAC_1_runs.jsonl,v2/building_hvac,T_room,v2/building_hvac/R-HVAC-1 exhaustive:I_solar K_zone N_occ SHGC T_supply dT_coil deltaT_env mdot_air q_person,ok,revision,pass,ok,,1
+v2_building_hvac_R_HVAC_1_runs.jsonl,v2/building_hvac,T_room,v2/building_hvac/R-HVAC-1 exhaustive:I_solar K_zone N_occ T_supply dT_coil d_ins deltaT_env mdot_air q_person,ok,revision,pass,ok,,1
+v2_building_hvac_R_HVAC_1_runs.jsonl,v2/building_hvac,T_room,v2/building_hvac/R-HVAC-1 exhaustive:I_solar N_occ SHGC T_supply dT_coil d_ins deltaT_env mdot_air q_person,ok,revision,pass,ok,,1
+v2_building_hvac_R_HVAC_2_runs.jsonl,v2/building_hvac,U_facade,v2/building_hvac/R-HVAC-2 removal:R_struct,not_resolved,revision,pass,not_resolved,,1
+v2_building_hvac_R_HVAC_2_runs.jsonl,v2/building_hvac,U_facade,v2/building_hvac/R-HVAC-2 removal:R_surf,not_resolved,revision,pass,not_resolved,,1
+v2_building_hvac_R_HVAC_2_runs.jsonl,v2/building_hvac,U_facade,v2/building_hvac/R-HVAC-2 removal:d_ins,not_resolved,revision,pass,not_resolved,,1
+v2_building_hvac_R_HVAC_2_runs.jsonl,v2/building_hvac,U_facade,v2/building_hvac/R-HVAC-2 removal:lambda_ins,not_resolved,revision,pass,not_resolved,,1
+v2_building_hvac_R_HVAC_2_runs.jsonl,v2/building_hvac,U_facade,v2/building_hvac/R-HVAC-2 causa_joint,ok,revision,pass,ok,,1
+v2_building_hvac_R_HVAC_2_runs.jsonl,v2/building_hvac,U_facade,v2/building_hvac/R-HVAC-2 coef_joint,ok,revision,pass,ok,,1
+v2_building_hvac_R_HVAC_2_runs.jsonl,v2/building_hvac,U_facade,v2/building_hvac/R-HVAC-2 tighten_all,ok,revision,pass,ok,,0
+v2_building_hvac_R_HVAC_2_runs.jsonl,v2/building_hvac,U_facade,v2/building_hvac/R-HVAC-2 greedy_largest_band,ok,revision,pass,ok,,1
+v2_building_hvac_R_HVAC_2_runs.jsonl,v2/building_hvac,U_facade,v2/building_hvac/R-HVAC-2 exhaustive:d_ins lambda_ins,ok,revision,pass,ok,,1
+v2_medical_R_MED_1_runs.jsonl,v2/medical,P_sys,v2/medical/R-MED-1 removal:CVP,not_resolved,revision,pass,not_resolved,,1
+v2_medical_R_MED_1_runs.jsonl,v2/medical,P_sys,v2/medical/R-MED-1 removal:C_art,not_resolved,revision,pass,not_resolved,,1
+v2_medical_R_MED_1_runs.jsonl,v2/medical,P_sys,v2/medical/R-MED-1 removal:EDV,not_resolved,revision,pass,not_resolved,,1
+v2_medical_R_MED_1_runs.jsonl,v2/medical,P_sys,v2/medical/R-MED-1 removal:ESV,not_resolved,revision,pass,not_resolved,,1
+v2_medical_R_MED_1_runs.jsonl,v2/medical,P_sys,v2/medical/R-MED-1 removal:HR,not_resolved,revision,pass,not_resolved,,1
+v2_medical_R_MED_1_runs.jsonl,v2/medical,P_sys,v2/medical/R-MED-1 removal:SVR,not_resolved,revision,pass,not_resolved,,1
+v2_medical_R_MED_1_runs.jsonl,v2/medical,P_sys,v2/medical/R-MED-1 causa_joint,ok,revision,pass,ok,,1
+v2_medical_R_MED_1_runs.jsonl,v2/medical,P_sys,v2/medical/R-MED-1 coef_joint,ok,revision,pass,ok,,1
+v2_medical_R_MED_1_runs.jsonl,v2/medical,P_sys,v2/medical/R-MED-1 tighten_all,ok,revision,pass,ok,,0
+v2_medical_R_MED_1_runs.jsonl,v2/medical,P_sys,v2/medical/R-MED-1 greedy_largest_band,ok,revision,pass,ok,,1
+v2_medical_R_MED_1_runs.jsonl,v2/medical,P_sys,v2/medical/R-MED-1 exhaustive:EDV ESV HR SVR,ok,revision,pass,ok,,1
+v2_medical_R_MED_2_runs.jsonl,v2/medical,CO,v2/medical/R-MED-2 removal:EDV,not_resolved,revision,pass,not_resolved,,1
+v2_medical_R_MED_2_runs.jsonl,v2/medical,CO,v2/medical/R-MED-2 removal:ESV,not_resolved,revision,pass,not_resolved,,1
+v2_medical_R_MED_2_runs.jsonl,v2/medical,CO,v2/medical/R-MED-2 removal:HR,not_resolved,revision,pass,not_resolved,,1
+v2_medical_R_MED_2_runs.jsonl,v2/medical,CO,v2/medical/R-MED-2 causa_joint,ok,revision,pass,ok,,1
+v2_medical_R_MED_2_runs.jsonl,v2/medical,CO,v2/medical/R-MED-2 coef_joint,ok,revision,pass,ok,,1
+v2_medical_R_MED_2_runs.jsonl,v2/medical,CO,v2/medical/R-MED-2 tighten_all,ok,revision,pass,ok,,0
+v2_medical_R_MED_2_runs.jsonl,v2/medical,CO,v2/medical/R-MED-2 greedy_largest_band,ok,revision,pass,ok,,1
+v2_medical_R_MED_2_runs.jsonl,v2/medical,CO,v2/medical/R-MED-2 exhaustive:EDV ESV,ok,revision,pass,ok,,1
+v2_medical_R_MED_2_runs.jsonl,v2/medical,CO,v2/medical/R-MED-2 exhaustive:EDV HR,ok,revision,pass,ok,,1
+v2_railway_R_RAIL_1_runs.jsonl,v2/railway,d_safe,v2/railway/R-RAIL-1 removal:C_aero,not_resolved,revision,pass,not_resolved,,1
+v2_railway_R_RAIL_1_runs.jsonl,v2/railway,d_safe,v2/railway/R-RAIL-1 removal:P_panto,not_resolved,revision,pass,not_resolved,,1
+v2_railway_R_RAIL_1_runs.jsonl,v2/railway,d_safe,v2/railway/R-RAIL-1 removal:a_roll,not_resolved,revision,pass,not_resolved,,1
+v2_railway_R_RAIL_1_runs.jsonl,v2/railway,d_safe,v2/railway/R-RAIL-1 removal:err_fixed,not_resolved,revision,pass,not_resolved,,1
+v2_railway_R_RAIL_1_runs.jsonl,v2/railway,d_safe,v2/railway/R-RAIL-1 removal:eta_drive,not_resolved,revision,pass,not_resolved,,1
+v2_railway_R_RAIL_1_runs.jsonl,v2/railway,d_safe,v2/railway/R-RAIL-1 removal:f_contam,not_resolved,revision,pass,not_resolved,,1
+v2_railway_R_RAIL_1_runs.jsonl,v2/railway,d_safe,v2/railway/R-RAIL-1 removal:i_grad,not_resolved,revision,pass,not_resolved,,1
+v2_railway_R_RAIL_1_runs.jsonl,v2/railway,d_safe,v2/railway/R-RAIL-1 removal:k_adh,not_resolved,revision,pass,not_resolved,,1
+v2_railway_R_RAIL_1_runs.jsonl,v2/railway,d_safe,v2/railway/R-RAIL-1 removal:m_car,not_resolved,revision,pass,not_resolved,,1
+v2_railway_R_RAIL_1_runs.jsonl,v2/railway,d_safe,v2/railway/R-RAIL-1 removal:m_loco,not_resolved,revision,pass,not_resolved,,1
+v2_railway_R_RAIL_1_runs.jsonl,v2/railway,d_safe,v2/railway/R-RAIL-1 removal:mu_dry,not_resolved,revision,pass,not_resolved,,1
+v2_railway_R_RAIL_1_runs.jsonl,v2/railway,d_safe,v2/railway/R-RAIL-1 removal:n_cars,not_resolved,revision,pass,not_resolved,,1
+v2_railway_R_RAIL_1_runs.jsonl,v2/railway,d_safe,v2/railway/R-RAIL-1 removal:odo_pct,not_resolved,revision,pass,not_resolved,,1
+v2_railway_R_RAIL_1_runs.jsonl,v2/railway,d_safe,v2/railway/R-RAIL-1 removal:t_bw,not_resolved,revision,pass,not_resolved,,1
+v2_railway_R_RAIL_1_runs.jsonl,v2/railway,d_safe,v2/railway/R-RAIL-1 removal:t_react,not_resolved,revision,pass,not_resolved,,1
+v2_railway_R_RAIL_1_runs.jsonl,v2/railway,d_safe,v2/railway/R-RAIL-1 causa_joint,ok,revision,pass,ok,,1
+v2_railway_R_RAIL_1_runs.jsonl,v2/railway,d_safe,v2/railway/R-RAIL-1 coef_joint,ok,revision,pass,ok,,1
+v2_railway_R_RAIL_1_runs.jsonl,v2/railway,d_safe,v2/railway/R-RAIL-1 tighten_all,ok,revision,pass,ok,,0
+v2_railway_R_RAIL_1_runs.jsonl,v2/railway,d_safe,v2/railway/R-RAIL-1 exhaustive:C_aero P_panto a_roll eta_drive f_contam i_grad k_adh m_car n_cars,ok,revision,pass,ok,,1
+v2_railway_R_RAIL_1_runs.jsonl,v2/railway,d_safe,v2/railway/R-RAIL-1 exhaustive:C_aero P_panto a_roll eta_drive f_contam i_grad k_adh mu_dry n_cars,ok,revision,pass,ok,,1
+v2_railway_R_RAIL_1_runs.jsonl,v2/railway,d_safe,v2/railway/R-RAIL-1 exhaustive:C_aero P_panto a_roll eta_drive f_contam k_adh m_car mu_dry n_cars,ok,revision,pass,ok,,1
+v2_railway_R_RAIL_1_runs.jsonl,v2/railway,d_safe,v2/railway/R-RAIL-1 exhaustive:C_aero P_panto a_roll f_contam i_grad k_adh m_car mu_dry n_cars,ok,revision,pass,ok,,1
+v2_railway_R_RAIL_1_runs.jsonl,v2/railway,d_safe,v2/railway/R-RAIL-1 exhaustive:P_panto a_roll eta_drive f_contam i_grad k_adh m_car mu_dry n_cars,ok,revision,pass,ok,,1
+v2_railway_R_RAIL_2_runs.jsonl,v2/railway,delta_cant,v2/railway/R-RAIL-2 removal:C_aero,not_resolved,revision,pass,not_resolved,,1
+v2_railway_R_RAIL_2_runs.jsonl,v2/railway,delta_cant,v2/railway/R-RAIL-2 removal:E_applied,not_resolved,revision,pass,not_resolved,,1
+v2_railway_R_RAIL_2_runs.jsonl,v2/railway,delta_cant,v2/railway/R-RAIL-2 removal:P_panto,not_resolved,revision,pass,not_resolved,,1
+v2_railway_R_RAIL_2_runs.jsonl,v2/railway,delta_cant,v2/railway/R-RAIL-2 removal:R_curve,not_resolved,revision,pass,not_resolved,,1
+v2_railway_R_RAIL_2_runs.jsonl,v2/railway,delta_cant,v2/railway/R-RAIL-2 removal:a_roll,not_resolved,revision,pass,not_resolved,,1
+v2_railway_R_RAIL_2_runs.jsonl,v2/railway,delta_cant,v2/railway/R-RAIL-2 removal:eta_drive,not_resolved,revision,pass,not_resolved,,1
+v2_railway_R_RAIL_2_runs.jsonl,v2/railway,delta_cant,v2/railway/R-RAIL-2 removal:m_car,not_resolved,revision,pass,not_resolved,,1
+v2_railway_R_RAIL_2_runs.jsonl,v2/railway,delta_cant,v2/railway/R-RAIL-2 removal:m_loco,not_resolved,revision,pass,not_resolved,,1
+v2_railway_R_RAIL_2_runs.jsonl,v2/railway,delta_cant,v2/railway/R-RAIL-2 removal:n_cars,not_resolved,revision,pass,not_resolved,,1
+v2_railway_R_RAIL_2_runs.jsonl,v2/railway,delta_cant,v2/railway/R-RAIL-2 causa_joint,ok,revision,pass,ok,,1
+v2_railway_R_RAIL_2_runs.jsonl,v2/railway,delta_cant,v2/railway/R-RAIL-2 coef_joint,ok,revision,pass,ok,,1
+v2_railway_R_RAIL_2_runs.jsonl,v2/railway,delta_cant,v2/railway/R-RAIL-2 tighten_all,ok,revision,pass,ok,,0
+v2_railway_R_RAIL_2_runs.jsonl,v2/railway,delta_cant,v2/railway/R-RAIL-2 greedy_largest_band,ok,revision,pass,ok,,1
+v2_railway_R_RAIL_2_runs.jsonl,v2/railway,delta_cant,v2/railway/R-RAIL-2 exhaustive:C_aero E_applied P_panto R_curve a_roll eta_drive n_cars,ok,revision,pass,ok,,1
+v2_railway_R_RAIL_2_runs.jsonl,v2/railway,delta_cant,v2/railway/R-RAIL-2 exhaustive:C_aero P_panto R_curve a_roll eta_drive m_car n_cars,ok,revision,pass,ok,,1
+v2_satellite_R_SAT_2_runs.jsonl,v2/satellite,mem_used,v2/satellite/R-SAT-2 removal:EbN0_req,not_resolved,revision,pass,not_resolved,,1
+v2_satellite_R_SAT_2_runs.jsonl,v2/satellite,mem_used,v2/satellite/R-SAT-2 removal:G_rx,not_resolved,revision,pass,not_resolved,,1
+v2_satellite_R_SAT_2_runs.jsonl,v2/satellite,mem_used,v2/satellite/R-SAT-2 removal:G_tx,not_resolved,revision,pass,not_resolved,,1
+v2_satellite_R_SAT_2_runs.jsonl,v2/satellite,mem_used,v2/satellite/R-SAT-2 removal:L_misc,not_resolved,revision,pass,not_resolved,,1
+v2_satellite_R_SAT_2_runs.jsonl,v2/satellite,mem_used,v2/satellite/R-SAT-2 removal:N_orbit,not_resolved,revision,pass,not_resolved,,1
+v2_satellite_R_SAT_2_runs.jsonl,v2/satellite,mem_used,v2/satellite/R-SAT-2 removal:P_tx,not_resolved,revision,pass,not_resolved,,1
+v2_satellite_R_SAT_2_runs.jsonl,v2/satellite,mem_used,v2/satellite/R-SAT-2 removal:R_payload,not_resolved,revision,pass,not_resolved,,1
+v2_satellite_R_SAT_2_runs.jsonl,v2/satellite,mem_used,v2/satellite/R-SAT-2 removal:T_contact,not_resolved,revision,pass,not_resolved,,1
+v2_satellite_R_SAT_2_runs.jsonl,v2/satellite,mem_used,v2/satellite/R-SAT-2 removal:T_orbit,not_resolved,revision,pass,not_resolved,,1
+v2_satellite_R_SAT_2_runs.jsonl,v2/satellite,mem_used,v2/satellite/R-SAT-2 removal:T_sys,not_resolved,revision,pass,not_resolved,,1
+v2_satellite_R_SAT_2_runs.jsonl,v2/satellite,mem_used,v2/satellite/R-SAT-2 removal:d_slant,not_resolved,revision,pass,not_resolved,,1
+v2_satellite_R_SAT_2_runs.jsonl,v2/satellite,mem_used,v2/satellite/R-SAT-2 removal:f_dl,not_resolved,revision,pass,not_resolved,,1
+v2_satellite_R_SAT_2_runs.jsonl,v2/satellite,mem_used,v2/satellite/R-SAT-2 causa_joint,ok,revision,pass,ok,,1
+v2_satellite_R_SAT_2_runs.jsonl,v2/satellite,mem_used,v2/satellite/R-SAT-2 coef_joint,ok,revision,pass,ok,,1
+v2_satellite_R_SAT_2_runs.jsonl,v2/satellite,mem_used,v2/satellite/R-SAT-2 tighten_all,ok,revision,pass,ok,,0
+v2_satellite_R_SAT_2_runs.jsonl,v2/satellite,mem_used,v2/satellite/R-SAT-2 greedy_largest_band,ok,revision,pass,ok,,1
+v2_satellite_R_SAT_2_runs.jsonl,v2/satellite,mem_used,v2/satellite/R-SAT-2 exhaustive:N_orbit R_payload,ok,revision,pass,ok,,1
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid,f_nadir,v2/smart_grid/R-GRID-1 removal:E_cap,not_resolved,revision,pass,not_resolved,,1
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid,f_nadir,v2/smart_grid/R-GRID-1 removal:H_conv,not_resolved,revision,pass,not_resolved,,1
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid,f_nadir,v2/smart_grid/R-GRID-1 removal:P_imb,not_resolved,revision,pass,not_resolved,,1
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid,f_nadir,v2/smart_grid/R-GRID-1 removal:SOC,not_resolved,revision,pass,not_resolved,,1
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid,f_nadir,v2/smart_grid/R-GRID-1 removal:S_base_load,not_resolved,revision,pass,not_resolved,,1
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid,f_nadir,v2/smart_grid/R-GRID-1 removal:c_arr,not_resolved,revision,pass,not_resolved,,1
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid,f_nadir,v2/smart_grid/R-GRID-1 removal:dr_fraction,not_resolved,revision,pass,not_resolved,,1
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid,f_nadir,v2/smart_grid/R-GRID-1 removal:eta_cell,not_resolved,revision,pass,not_resolved,,1
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid,f_nadir,v2/smart_grid/R-GRID-1 removal:eta_conv,not_resolved,revision,pass,not_resolved,,1
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid,f_nadir,v2/smart_grid/R-GRID-1 removal:f_sync,not_resolved,revision,pass,not_resolved,,1
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid,f_nadir,v2/smart_grid/R-GRID-1 removal:t_disch,not_resolved,revision,pass,not_resolved,,1
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid,f_nadir,v2/smart_grid/R-GRID-1 causa_joint,ok,revision,pass,ok,,1
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid,f_nadir,v2/smart_grid/R-GRID-1 coef_joint,ok,revision,pass,ok,,1
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid,f_nadir,v2/smart_grid/R-GRID-1 tighten_all,ok,revision,pass,ok,,0
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid,f_nadir,v2/smart_grid/R-GRID-1 greedy_largest_band,ok,revision,pass,ok,,1
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid,f_nadir,v2/smart_grid/R-GRID-1 exhaustive:E_cap P_imb,ok,revision,pass,ok,,1
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid,f_nadir,v2/smart_grid/R-GRID-1 exhaustive:H_conv P_imb,ok,revision,pass,ok,,1
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid,f_nadir,v2/smart_grid/R-GRID-1 exhaustive:P_imb SOC,ok,revision,pass,ok,,1
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid,f_nadir,v2/smart_grid/R-GRID-1 exhaustive:P_imb S_base_load,ok,revision,pass,ok,,1
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid,f_nadir,v2/smart_grid/R-GRID-1 exhaustive:P_imb c_arr,ok,revision,pass,ok,,1
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid,f_nadir,v2/smart_grid/R-GRID-1 exhaustive:P_imb dr_fraction,ok,revision,pass,ok,,1
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid,f_nadir,v2/smart_grid/R-GRID-1 exhaustive:P_imb eta_cell,ok,revision,pass,ok,,1
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid,f_nadir,v2/smart_grid/R-GRID-1 exhaustive:P_imb eta_conv,ok,revision,pass,ok,,1
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid,f_nadir,v2/smart_grid/R-GRID-1 exhaustive:P_imb f_sync,ok,revision,pass,ok,,1
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid,f_nadir,v2/smart_grid/R-GRID-1 exhaustive:P_imb t_disch,ok,revision,pass,ok,,1
+v21_runs.jsonl,v21/brake_caliper,g_bridge,v21/brake_caliper/R-BRAKE-1 removal:E_brake,not_resolved,revision,pass,not_resolved,,1
+v21_runs.jsonl,v21/brake_caliper,g_bridge,v21/brake_caliper/R-BRAKE-1 removal:d_back,not_resolved,revision,pass,not_resolved,,1
+v21_runs.jsonl,v21/brake_caliper,g_bridge,v21/brake_caliper/R-BRAKE-1 removal:d_disc_cold,resolved,revision,pass,resolved,,1
+v21_runs.jsonl,v21/brake_caliper,g_bridge,v21/brake_caliper/R-BRAKE-1 removal:d_pad_new,not_resolved,revision,pass,not_resolved,,1
+v21_runs.jsonl,v21/brake_caliper,g_bridge,v21/brake_caliper/R-BRAKE-1 removal:d_wear,not_resolved,revision,pass,not_resolved,,1
+v21_runs.jsonl,v21/brake_caliper,g_bridge,v21/brake_caliper/R-BRAKE-1 causa_secondary:d_disc_cold,ok,revision,pass,ok,,0
+v21_runs.jsonl,v21/brake_caliper,g_bridge,v21/brake_caliper/R-BRAKE-1 causa_joint,ok,revision,pass,ok,,0
+v21_runs.jsonl,v21/brake_caliper,g_bridge,v21/brake_caliper/R-BRAKE-1 coef_joint,ok,revision,pass,ok,,0
+v21_runs.jsonl,v21/brake_caliper,g_bridge,v21/brake_caliper/R-BRAKE-1 tighten_all,ok,revision,pass,ok,,0
+v21_runs.jsonl,v21/brake_caliper,g_bridge,v21/brake_caliper/R-BRAKE-1 greedy_largest_band,ok,revision,pass,ok,,1
+v21_runs.jsonl,v21/brake_caliper,g_bridge,v21/brake_caliper/R-BRAKE-1 exhaustive:d_disc_cold,ok,revision,pass,ok,,1
+v21_runs.jsonl,v21/robot_welding,r_tcp,v21/robot_welding/R-ROB-1 removal:L_reach,not_resolved,revision,pass,not_resolved,,1
+v21_runs.jsonl,v21/robot_welding,r_tcp,v21/robot_welding/R-ROB-1 removal:epsilon_vis,not_resolved,revision,pass,not_resolved,,1
+v21_runs.jsonl,v21/robot_welding,r_tcp,v21/robot_welding/R-ROB-1 removal:theta_1,not_resolved,revision,pass,not_resolved,,1
+v21_runs.jsonl,v21/robot_welding,r_tcp,v21/robot_welding/R-ROB-1 removal:theta_kin_x,not_resolved,revision,pass,not_resolved,,1
+v21_runs.jsonl,v21/robot_welding,r_tcp,v21/robot_welding/R-ROB-1 removal:theta_kin_y,not_resolved,revision,pass,not_resolved,,1
+v21_runs.jsonl,v21/robot_welding,r_tcp,v21/robot_welding/R-ROB-1 causa_joint,ok,revision,pass,ok,,1
+v21_runs.jsonl,v21/robot_welding,r_tcp,v21/robot_welding/R-ROB-1 coef_joint,ok,revision,pass,ok,,1
+v21_runs.jsonl,v21/robot_welding,r_tcp,v21/robot_welding/R-ROB-1 tighten_all,ok,revision,pass,ok,,0
+v21_runs.jsonl,v21/robot_welding,r_tcp,v21/robot_welding/R-ROB-1 exhaustive:theta_1 theta_kin_x,ok,revision,pass,ok,,1
+v21_runs.jsonl,v21/robot_welding,m_eff,v21/robot_welding/R-ROB-2 removal:b_grip,not_resolved,revision,pass,not_resolved,,1
+v21_runs.jsonl,v21/robot_welding,m_eff,v21/robot_welding/R-ROB-2 removal:m_tool_base,not_resolved,revision,pass,not_resolved,,1
+v21_runs.jsonl,v21/robot_welding,m_eff,v21/robot_welding/R-ROB-2 removal:m_tool_extra,not_resolved,revision,pass,not_resolved,,1
+v21_runs.jsonl,v21/robot_welding,m_eff,v21/robot_welding/R-ROB-2 coef_joint,ok,revision,pass,ok,,1
+v21_runs.jsonl,v21/robot_welding,m_eff,v21/robot_welding/R-ROB-2 tighten_all,ok,revision,pass,ok,,0
+v21_runs.jsonl,v21/robot_welding,m_eff,v21/robot_welding/R-ROB-2 greedy_largest_band,ok,revision,pass,ok,,1
+v21_runs.jsonl,v21/robot_welding,m_eff,v21/robot_welding/R-ROB-2 exhaustive:b_grip m_tool_extra,ok,revision,pass,ok,,1
+v21_runs.jsonl,v21/robot_welding,m_eff,v21/robot_welding/R-ROB-2 exhaustive:m_tool_base m_tool_extra,ok,revision,pass,ok,,1
+v21_runs.jsonl,v21/water_process,AIT202,v21/water_process/R-WATER-1 removal:FIT101,not_resolved,revision,pass,not_resolved,,1
+v21_runs.jsonl,v21/water_process,AIT202,v21/water_process/R-WATER-1 removal:R_dose,not_resolved,revision,pass,not_resolved,,1
+v21_runs.jsonl,v21/water_process,AIT202,v21/water_process/R-WATER-1 removal:pH_raw,resolved,revision,pass,resolved,,1
+v21_runs.jsonl,v21/water_process,AIT202,v21/water_process/R-WATER-1 causa_secondary:pH_raw,ok,revision,pass,ok,,0
+v21_runs.jsonl,v21/water_process,AIT202,v21/water_process/R-WATER-1 causa_joint,ok,revision,pass,ok,,0
+v21_runs.jsonl,v21/water_process,AIT202,v21/water_process/R-WATER-1 coef_joint,ok,revision,pass,ok,,0
+v21_runs.jsonl,v21/water_process,AIT202,v21/water_process/R-WATER-1 tighten_all,ok,revision,pass,ok,,0
+v21_runs.jsonl,v21/water_process,AIT202,v21/water_process/R-WATER-1 greedy_largest_band,ok,revision,pass,ok,,1
+v21_runs.jsonl,v21/water_process,AIT202,v21/water_process/R-WATER-1 exhaustive:pH_raw,ok,revision,pass,ok,,1
+v21_runs.jsonl,v21/water_process,Cl_res,v21/water_process/R-WATER-2 removal:Cl_demand,not_resolved,revision,pass,not_resolved,,1
+v21_runs.jsonl,v21/water_process,Cl_res,v21/water_process/R-WATER-2 removal:FIT101,not_resolved,revision,pass,not_resolved,,1
+v21_runs.jsonl,v21/water_process,Cl_res,v21/water_process/R-WATER-2 removal:R_dose,not_resolved,revision,pass,not_resolved,,1
+v21_runs.jsonl,v21/water_process,Cl_res,v21/water_process/R-WATER-2 causa_joint,ok,revision,pass,ok,,1
+v21_runs.jsonl,v21/water_process,Cl_res,v21/water_process/R-WATER-2 coef_joint,ok,revision,pass,ok,,1
+v21_runs.jsonl,v21/water_process,Cl_res,v21/water_process/R-WATER-2 tighten_all,ok,revision,pass,ok,,0
+v21_runs.jsonl,v21/water_process,Cl_res,v21/water_process/R-WATER-2 greedy_largest_band,ok,revision,pass,ok,,1
+v21_runs.jsonl,v21/water_process,Cl_res,v21/water_process/R-WATER-2 exhaustive:Cl_demand FIT101,ok,revision,pass,ok,,1
+v21_runs.jsonl,v21/water_process,Cl_res,v21/water_process/R-WATER-2 exhaustive:Cl_demand R_dose,ok,revision,pass,ok,,1
+v21_runs.jsonl,v21/water_process,Cl_res,v21/water_process/R-WATER-2 exhaustive:FIT101 R_dose,ok,revision,pass,ok,,1
+v21_runs.jsonl,v21/wind_turbine,P_elec,v21/wind_turbine/R-WIND-1 removal:Cp_op,not_resolved,revision,pass,not_resolved,,1
+v21_runs.jsonl,v21/wind_turbine,P_elec,v21/wind_turbine/R-WIND-1 removal:eta_dt,not_resolved,revision,pass,not_resolved,,1
+v21_runs.jsonl,v21/wind_turbine,P_elec,v21/wind_turbine/R-WIND-1 removal:rho_air,not_resolved,revision,pass,not_resolved,,1
+v21_runs.jsonl,v21/wind_turbine,P_elec,v21/wind_turbine/R-WIND-1 removal:v_hub,not_resolved,revision,pass,not_resolved,,1
+v21_runs.jsonl,v21/wind_turbine,P_elec,v21/wind_turbine/R-WIND-1 tighten_all,ok,revision,pass,ok,,0
+v21_runs.jsonl,v21/wind_turbine,P_elec,v21/wind_turbine/R-WIND-1 greedy_largest_band,ok,revision,pass,ok,,1
+v21_runs.jsonl,v21/wind_turbine,P_elec,v21/wind_turbine/R-WIND-1 exhaustive:Cp_op v_hub,ok,revision,pass,ok,,1
+v21_runs.jsonl,v21/wind_turbine,u_tower,v21/wind_turbine/R-WIND-2 removal:Ct_op,not_resolved,revision,pass,not_resolved,,1
+v21_runs.jsonl,v21/wind_turbine,u_tower,v21/wind_turbine/R-WIND-2 removal:k_tower,not_resolved,revision,pass,not_resolved,,1
+v21_runs.jsonl,v21/wind_turbine,u_tower,v21/wind_turbine/R-WIND-2 removal:rho_air,not_resolved,revision,pass,not_resolved,,1
+v21_runs.jsonl,v21/wind_turbine,u_tower,v21/wind_turbine/R-WIND-2 removal:v_hub,resolved,revision,pass,resolved,,1
+v21_runs.jsonl,v21/wind_turbine,u_tower,v21/wind_turbine/R-WIND-2 causa_secondary:v_hub,ok,revision,pass,ok,,0
+v21_runs.jsonl,v21/wind_turbine,u_tower,v21/wind_turbine/R-WIND-2 causa_joint,ok,revision,pass,ok,,0
+v21_runs.jsonl,v21/wind_turbine,u_tower,v21/wind_turbine/R-WIND-2 coef_joint,ok,revision,pass,ok,,0
+v21_runs.jsonl,v21/wind_turbine,u_tower,v21/wind_turbine/R-WIND-2 tighten_all,ok,revision,pass,ok,,0
+v21_runs.jsonl,v21/wind_turbine,u_tower,v21/wind_turbine/R-WIND-2 greedy_largest_band,ok,revision,pass,ok,,0
+v21_runs.jsonl,v21/wind_turbine,u_tower,v21/wind_turbine/R-WIND-2 exhaustive:v_hub,ok,revision,pass,ok,,1
+v21_runs.jsonl,v21/deltaiot,SNR_m4_gw,v21/deltaiot/R-IOT-1 removal:h,resolved,revision,pass,resolved,,1
+v21_runs.jsonl,v21/deltaiot,SNR_m4_gw,v21/deltaiot/R-IOT-1 causa_secondary:h,ok,revision,pass,ok,,0
+v21_runs.jsonl,v21/deltaiot,SNR_m4_gw,v21/deltaiot/R-IOT-1 causa_joint,ok,revision,pass,ok,,0
+v21_runs.jsonl,v21/deltaiot,SNR_m4_gw,v21/deltaiot/R-IOT-1 coef_joint,ok,revision,pass,ok,,0
+v21_runs.jsonl,v21/deltaiot,SNR_m4_gw,v21/deltaiot/R-IOT-1 tighten_all,ok,revision,pass,ok,,0
+v21_runs.jsonl,v21/deltaiot,SNR_m4_gw,v21/deltaiot/R-IOT-1 greedy_largest_band,ok,revision,pass,ok,,0
+v21_runs.jsonl,v21/deltaiot,SNR_m4_gw,v21/deltaiot/R-IOT-1 exhaustive:h,ok,revision,pass,ok,,1
+v21_runs.jsonl,v21/deltaiot,SNR_m4_gw,v21/deltaiot/R-IOT-2 removal:h,resolved,revision,pass,resolved,,1
+v21_runs.jsonl,v21/deltaiot,SNR_m4_gw,v21/deltaiot/R-IOT-2 causa_secondary:h,ok,revision,pass,ok,,0
+v21_runs.jsonl,v21/deltaiot,SNR_m4_gw,v21/deltaiot/R-IOT-2 causa_joint,ok,revision,pass,ok,,0
+v21_runs.jsonl,v21/deltaiot,SNR_m4_gw,v21/deltaiot/R-IOT-2 coef_joint,ok,revision,pass,ok,,0
+v21_runs.jsonl,v21/deltaiot,SNR_m4_gw,v21/deltaiot/R-IOT-2 tighten_all,ok,revision,pass,ok,,0
+v21_runs.jsonl,v21/deltaiot,SNR_m4_gw,v21/deltaiot/R-IOT-2 greedy_largest_band,ok,revision,pass,ok,,0
+v21_runs.jsonl,v21/deltaiot,SNR_m4_gw,v21/deltaiot/R-IOT-2 exhaustive:h,ok,revision,pass,ok,,1
+rob2_runs.jsonl,v21/robot_welding,m_eff,v21/robot_welding/R-ROB-2 removal:b_grip,not_resolved,revision,pass,not_resolved,,1
+rob2_runs.jsonl,v21/robot_welding,m_eff,v21/robot_welding/R-ROB-2 removal:m_tool_base,not_resolved,revision,pass,not_resolved,,1
+rob2_runs.jsonl,v21/robot_welding,m_eff,v21/robot_welding/R-ROB-2 removal:m_tool_extra,not_resolved,revision,pass,not_resolved,,1
+rob2_runs.jsonl,v21/robot_welding,m_eff,v21/robot_welding/R-ROB-2 causa_joint,ok,revision,pass,ok,,1
+rob2_runs.jsonl,v21/robot_welding,m_eff,v21/robot_welding/R-ROB-2 coef_joint,ok,revision,pass,ok,,1
+rob2_runs.jsonl,v21/robot_welding,m_eff,v21/robot_welding/R-ROB-2 tighten_all,ok,revision,pass,ok,,0
+rob2_runs.jsonl,v21/robot_welding,m_eff,v21/robot_welding/R-ROB-2 greedy_largest_band,ok,revision,pass,ok,,1
+rob2_runs.jsonl,v21/robot_welding,m_eff,v21/robot_welding/R-ROB-2 exhaustive:b_grip m_tool_extra,ok,revision,pass,ok,,1
+rob2_runs.jsonl,v21/robot_welding,m_eff,v21/robot_welding/R-ROB-2 exhaustive:m_tool_base m_tool_extra,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q01_basic,e,Q01_basic removal:a,resolved,revision,pass,resolved,,1
+fixtures_runs.jsonl,Q01_basic,e,Q01_basic removal:b,not_resolved,revision,pass,not_resolved,,1
+fixtures_runs.jsonl,Q01_basic,e,Q01_basic removal:d,resolved,revision,pass,resolved,,1
+fixtures_runs.jsonl,Q01_basic,e,Q01_basic causa_secondary:a,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q01_basic,e,Q01_basic causa_joint,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q01_basic,e,Q01_basic coef_joint,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q01_basic,e,Q01_basic tighten_all,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q01_basic,e,Q01_basic greedy_largest_band,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q01_basic,e,Q01_basic exhaustive:a,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q01_basic,e,Q01_basic exhaustive:d,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q02_coupling_reversal,e,Q02_coupling_reversal removal:s1,not_resolved,revision,pass,not_resolved,,1
+fixtures_runs.jsonl,Q02_coupling_reversal,e,Q02_coupling_reversal removal:s2,not_resolved,revision,pass,not_resolved,,1
+fixtures_runs.jsonl,Q02_coupling_reversal,e,Q02_coupling_reversal removal:t,resolved,revision,pass,resolved,,1
+fixtures_runs.jsonl,Q02_coupling_reversal,e,Q02_coupling_reversal causa_joint,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q02_coupling_reversal,e,Q02_coupling_reversal coef_joint,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q02_coupling_reversal,e,Q02_coupling_reversal tighten_all,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q02_coupling_reversal,e,Q02_coupling_reversal greedy_largest_band,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q02_coupling_reversal,e,Q02_coupling_reversal exhaustive:t,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q03_coupling_only_source,e,Q03_coupling_only_source removal:s1,resolved,revision,pass,resolved,,1
+fixtures_runs.jsonl,Q03_coupling_only_source,e,Q03_coupling_only_source removal:s2,resolved,revision,pass,resolved,,1
+fixtures_runs.jsonl,Q03_coupling_only_source,e,Q03_coupling_only_source removal:s3,not_resolved,revision,pass,not_resolved,,1
+fixtures_runs.jsonl,Q03_coupling_only_source,e,Q03_coupling_only_source causa_secondary:s1,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q03_coupling_only_source,e,Q03_coupling_only_source causa_secondary:s2,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q03_coupling_only_source,e,Q03_coupling_only_source causa_joint,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q03_coupling_only_source,e,Q03_coupling_only_source coef_joint,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q03_coupling_only_source,e,Q03_coupling_only_source tighten_all,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q03_coupling_only_source,e,Q03_coupling_only_source greedy_largest_band,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q03_coupling_only_source,e,Q03_coupling_only_source exhaustive:s1,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q03_coupling_only_source,e,Q03_coupling_only_source exhaustive:s2,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q04_zero_centre,e,Q04_zero_centre removal:a,resolved,revision,pass,resolved,,1
+fixtures_runs.jsonl,Q04_zero_centre,e,Q04_zero_centre removal:b,not_resolved,revision,pass,not_resolved,,1
+fixtures_runs.jsonl,Q04_zero_centre,e,Q04_zero_centre removal:d,resolved,revision,pass,resolved,,1
+fixtures_runs.jsonl,Q04_zero_centre,e,Q04_zero_centre causa_secondary:a,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q04_zero_centre,e,Q04_zero_centre causa_joint,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q04_zero_centre,e,Q04_zero_centre coef_joint,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q04_zero_centre,e,Q04_zero_centre tighten_all,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q04_zero_centre,e,Q04_zero_centre exhaustive:a,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q04_zero_centre,e,Q04_zero_centre exhaustive:d,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q05_nonlinear_readback,e,Q05_nonlinear_readback removal:u,resolved,revision,pass,resolved,,1
+fixtures_runs.jsonl,Q05_nonlinear_readback,e,Q05_nonlinear_readback removal:v,not_resolved,revision,pass,not_resolved,,1
+fixtures_runs.jsonl,Q05_nonlinear_readback,e,Q05_nonlinear_readback causa_secondary:u,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q05_nonlinear_readback,e,Q05_nonlinear_readback causa_joint,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q05_nonlinear_readback,e,Q05_nonlinear_readback coef_joint,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q05_nonlinear_readback,e,Q05_nonlinear_readback tighten_all,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q05_nonlinear_readback,e,Q05_nonlinear_readback greedy_largest_band,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q05_nonlinear_readback,e,Q05_nonlinear_readback exhaustive:u,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap removal:s01,not_resolved,revision,pass,not_resolved,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap removal:s02,not_resolved,revision,pass,not_resolved,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap removal:s03,not_resolved,revision,pass,not_resolved,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap removal:s04,not_resolved,revision,pass,not_resolved,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap removal:s05,not_resolved,revision,pass,not_resolved,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap removal:s06,not_resolved,revision,pass,not_resolved,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap removal:s07,not_resolved,revision,pass,not_resolved,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap removal:s08,not_resolved,revision,pass,not_resolved,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap removal:s09,not_resolved,revision,pass,not_resolved,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap removal:s10,not_resolved,revision,pass,not_resolved,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap removal:s11,not_resolved,revision,pass,not_resolved,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap removal:s12,not_resolved,revision,pass,not_resolved,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap causa_joint,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap coef_joint,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap tighten_all,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap greedy_largest_band,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s05 s06 s07,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s05 s06 s08,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s05 s06 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s05 s06 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s05 s06 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s05 s06 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s05 s07 s08,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s05 s07 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s05 s07 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s05 s07 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s05 s07 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s05 s08 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s05 s08 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s05 s08 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s05 s08 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s05 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s05 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s05 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s05 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s05 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s05 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s06 s07 s08,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s06 s07 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s06 s07 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s06 s07 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s06 s07 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s06 s08 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s06 s08 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s06 s08 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s06 s08 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s06 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s06 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s06 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s06 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s06 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s06 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s07 s08 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s07 s08 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s07 s08 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s07 s08 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s07 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s07 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s07 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s07 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s07 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s07 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s04 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s06 s07 s08,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s06 s07 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s06 s07 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s06 s07 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s06 s07 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s06 s08 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s06 s08 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s06 s08 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s06 s08 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s06 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s06 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s06 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s06 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s06 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s06 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s07 s08 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s07 s08 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s07 s08 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s07 s08 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s07 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s07 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s07 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s07 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s07 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s07 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s05 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s06 s07 s08 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s06 s07 s08 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s06 s07 s08 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s06 s07 s08 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s06 s07 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s06 s07 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s06 s07 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s06 s07 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s06 s07 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s06 s07 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s06 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s06 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s06 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s06 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s06 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s06 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s06 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s06 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s06 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s06 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s07 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s07 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s07 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s07 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s07 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s07 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s07 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s07 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s07 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s07 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s03 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s06 s07 s08,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s06 s07 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s06 s07 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s06 s07 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s06 s07 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s06 s08 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s06 s08 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s06 s08 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s06 s08 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s06 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s06 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s06 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s06 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s06 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s06 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s07 s08 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s07 s08 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s07 s08 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s07 s08 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s07 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s07 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s07 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s07 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s07 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s07 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s05 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s06 s07 s08 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s06 s07 s08 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s06 s07 s08 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s06 s07 s08 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s06 s07 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s06 s07 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s06 s07 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s06 s07 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s06 s07 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s06 s07 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s06 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s06 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s06 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s06 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s06 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s06 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s06 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s06 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s06 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s06 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s07 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s07 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s07 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s07 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s07 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s07 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s07 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s07 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s07 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s07 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s04 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s06 s07 s08 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s06 s07 s08 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s06 s07 s08 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s06 s07 s08 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s06 s07 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s06 s07 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s06 s07 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s06 s07 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s06 s07 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s06 s07 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s06 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s06 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s06 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s06 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s06 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s06 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s06 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s06 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s06 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s06 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s07 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s07 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s07 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s07 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s07 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s07 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s07 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s07 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s07 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s07 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s05 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s06 s07 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s06 s07 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s06 s07 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s06 s07 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s06 s07 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s06 s07 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s06 s07 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s06 s07 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s06 s07 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s06 s07 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s06 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s06 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s06 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s06 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s06 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s07 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s07 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s07 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s07 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s07 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s02 s08 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s06 s07 s08,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s06 s07 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s06 s07 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s06 s07 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s06 s07 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s06 s08 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s06 s08 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s06 s08 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s06 s08 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s06 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s06 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s06 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s06 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s06 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s06 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s07 s08 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s07 s08 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s07 s08 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s07 s08 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s07 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s07 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s07 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s07 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s07 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s07 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s05 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s06 s07 s08 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s06 s07 s08 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s06 s07 s08 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s06 s07 s08 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s06 s07 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s06 s07 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s06 s07 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s06 s07 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s06 s07 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s06 s07 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s06 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s06 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s06 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s06 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s06 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s06 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s06 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s06 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s06 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s06 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s07 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s07 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s07 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s07 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s07 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s07 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s07 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s07 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s07 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s07 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s04 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s06 s07 s08 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s06 s07 s08 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s06 s07 s08 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s06 s07 s08 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s06 s07 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s06 s07 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s06 s07 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s06 s07 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s06 s07 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s06 s07 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s06 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s06 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s06 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s06 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s06 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s06 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s06 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s06 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s06 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s06 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s07 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s07 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s07 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s07 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s07 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s07 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s07 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s07 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s07 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s07 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s05 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s06 s07 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s06 s07 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s06 s07 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s06 s07 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s06 s07 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s06 s07 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s06 s07 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s06 s07 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s06 s07 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s06 s07 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s06 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s06 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s06 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s06 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s06 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s07 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s07 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s07 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s07 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s07 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s03 s08 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s06 s07 s08 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s06 s07 s08 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s06 s07 s08 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s06 s07 s08 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s06 s07 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s06 s07 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s06 s07 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s06 s07 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s06 s07 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s06 s07 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s06 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s06 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s06 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s06 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s06 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s06 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s06 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s06 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s06 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s06 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s07 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s07 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s07 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s07 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s07 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s07 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s07 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s07 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s07 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s07 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s05 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s06 s07 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s06 s07 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s06 s07 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s06 s07 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s06 s07 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s06 s07 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s06 s07 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s06 s07 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s06 s07 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s06 s07 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s06 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s06 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s06 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s06 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s06 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s07 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s07 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s07 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s07 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s07 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s04 s08 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s05 s06 s07 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s05 s06 s07 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s05 s06 s07 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s05 s06 s07 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s05 s06 s07 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s05 s06 s07 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s05 s06 s07 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s05 s06 s07 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s05 s06 s07 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s05 s06 s07 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s05 s06 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s05 s06 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s05 s06 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s05 s06 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s05 s06 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s05 s07 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s05 s07 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s05 s07 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s05 s07 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s05 s07 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s05 s08 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s06 s07 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s06 s07 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s06 s07 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s06 s07 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s06 s07 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s06 s08 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s01 s07 s08 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s06 s07 s08,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s06 s07 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s06 s07 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s06 s07 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s06 s07 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s06 s08 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s06 s08 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s06 s08 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s06 s08 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s06 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s06 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s06 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s06 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s06 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s06 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s07 s08 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s07 s08 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s07 s08 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s07 s08 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s07 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s07 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s07 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s07 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s07 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s07 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s05 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s06 s07 s08 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s06 s07 s08 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s06 s07 s08 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s06 s07 s08 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s06 s07 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s06 s07 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s06 s07 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s06 s07 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s06 s07 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s06 s07 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s06 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s06 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s06 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s06 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s06 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s06 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s06 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s06 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s06 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s06 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s07 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s07 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s07 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s07 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s07 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s07 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s07 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s07 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s07 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s07 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s04 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s06 s07 s08 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s06 s07 s08 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s06 s07 s08 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s06 s07 s08 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s06 s07 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s06 s07 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s06 s07 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s06 s07 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s06 s07 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s06 s07 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s06 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s06 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s06 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s06 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s06 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s06 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s06 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s06 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s06 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s06 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s07 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s07 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s07 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s07 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s07 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s07 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s07 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s07 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s07 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s07 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s05 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s06 s07 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s06 s07 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s06 s07 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s06 s07 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s06 s07 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s06 s07 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s06 s07 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s06 s07 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s06 s07 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s06 s07 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s06 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s06 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s06 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s06 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s06 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s07 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s07 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s07 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s07 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s07 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s03 s08 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s06 s07 s08 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s06 s07 s08 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s06 s07 s08 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s06 s07 s08 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s06 s07 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s06 s07 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s06 s07 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s06 s07 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s06 s07 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s06 s07 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s06 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s06 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s06 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s06 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s06 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s06 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s06 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s06 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s06 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s06 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s07 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s07 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s07 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s07 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s07 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s07 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s07 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s07 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s07 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s07 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s05 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s06 s07 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s06 s07 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s06 s07 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s06 s07 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s06 s07 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s06 s07 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s06 s07 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s06 s07 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s06 s07 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s06 s07 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s06 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s06 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s06 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s06 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s06 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s07 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s07 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s07 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s07 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s07 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s04 s08 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s05 s06 s07 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s05 s06 s07 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s05 s06 s07 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s05 s06 s07 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s05 s06 s07 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s05 s06 s07 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s05 s06 s07 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s05 s06 s07 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s05 s06 s07 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s05 s06 s07 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s05 s06 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s05 s06 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s05 s06 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s05 s06 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s05 s06 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s05 s07 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s05 s07 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s05 s07 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s05 s07 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s05 s07 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s05 s08 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s06 s07 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s06 s07 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s06 s07 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s06 s07 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s06 s07 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s06 s08 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s02 s07 s08 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s06 s07 s08 s09,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s06 s07 s08 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s06 s07 s08 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s06 s07 s08 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s06 s07 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s06 s07 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s06 s07 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s06 s07 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s06 s07 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s06 s07 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s06 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s06 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s06 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s06 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s06 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s06 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s06 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s06 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s06 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s06 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s07 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s07 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s07 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s07 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s07 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s07 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s07 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s07 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s07 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s07 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s05 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s06 s07 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s06 s07 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s06 s07 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s06 s07 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s06 s07 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s06 s07 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s06 s07 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s06 s07 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s06 s07 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s06 s07 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s06 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s06 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s06 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s06 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s06 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s07 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s07 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s07 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s07 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s07 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s04 s08 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s05 s06 s07 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s05 s06 s07 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s05 s06 s07 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s05 s06 s07 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s05 s06 s07 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s05 s06 s07 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s05 s06 s07 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s05 s06 s07 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s05 s06 s07 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s05 s06 s07 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s05 s06 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s05 s06 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s05 s06 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s05 s06 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s05 s06 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s05 s07 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s05 s07 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s05 s07 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s05 s07 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s05 s07 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s05 s08 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s06 s07 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s06 s07 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s06 s07 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s06 s07 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s06 s07 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s06 s08 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s03 s07 s08 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s05 s06 s07 s08 s09 s10,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s05 s06 s07 s08 s09 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s05 s06 s07 s08 s09 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s05 s06 s07 s08 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s05 s06 s07 s08 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s05 s06 s07 s08 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s05 s06 s07 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s05 s06 s07 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s05 s06 s07 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s05 s06 s07 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s05 s06 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s05 s06 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s05 s06 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s05 s06 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s05 s06 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s05 s07 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s05 s07 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s05 s07 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s05 s07 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s05 s07 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s05 s08 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s06 s07 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s06 s07 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s06 s07 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s06 s07 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s06 s07 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s06 s08 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s04 s07 s08 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s05 s06 s07 s08 s09 s10 s11,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s05 s06 s07 s08 s09 s10 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s05 s06 s07 s08 s09 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s05 s06 s07 s08 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s05 s06 s07 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s05 s06 s08 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s05 s07 s08 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q08_exhaustive_cap,e,Q08_exhaustive_cap exhaustive:s06 s07 s08 s09 s10 s11 s12,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q09_unrepresentable_k,e,Q09_unrepresentable_k removal:a,resolved,revision,pass,resolved,,1
+fixtures_runs.jsonl,Q09_unrepresentable_k,e,Q09_unrepresentable_k removal:b,resolved,revision,pass,resolved,,1
+fixtures_runs.jsonl,Q09_unrepresentable_k,e,Q09_unrepresentable_k causa_secondary:a,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q09_unrepresentable_k,e,Q09_unrepresentable_k causa_joint,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q09_unrepresentable_k,e,Q09_unrepresentable_k coef_joint,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q09_unrepresentable_k,e,Q09_unrepresentable_k tighten_all,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q09_unrepresentable_k,e,Q09_unrepresentable_k greedy_largest_band,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q09_unrepresentable_k,e,Q09_unrepresentable_k exhaustive:a,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q09_unrepresentable_k,e,Q09_unrepresentable_k exhaustive:b,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,Q10_codeviating_rounding,e,Q10_codeviating_rounding removal:s1,resolved,revision,pass,resolved,,1
+fixtures_runs.jsonl,Q10_codeviating_rounding,e,Q10_codeviating_rounding removal:s2,not_resolved,revision,pass,not_resolved,,1
+fixtures_runs.jsonl,Q10_codeviating_rounding,e,Q10_codeviating_rounding removal:t,not_resolved,revision,pass,not_resolved,,1
+fixtures_runs.jsonl,Q10_codeviating_rounding,e,Q10_codeviating_rounding causa_secondary:s1,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q10_codeviating_rounding,e,Q10_codeviating_rounding causa_joint,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q10_codeviating_rounding,e,Q10_codeviating_rounding coef_joint,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q10_codeviating_rounding,e,Q10_codeviating_rounding tighten_all,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,Q10_codeviating_rounding,e,Q10_codeviating_rounding exhaustive:s1,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,cocome,RT,Q06_cocome removal:D_db,not_resolved,revision,pass,not_resolved,,1
+fixtures_runs.jsonl,cocome,RT,Q06_cocome removal:D_logic,not_resolved,revision,pass,not_resolved,,1
+fixtures_runs.jsonl,cocome,RT,Q06_cocome removal:D_sess,not_resolved,revision,pass,not_resolved,,1
+fixtures_runs.jsonl,cocome,RT,Q06_cocome removal:lambda,not_resolved,revision,pass,not_resolved,,1
+fixtures_runs.jsonl,cocome,RT,Q06_cocome tighten_all,ok,revision,pass,ok,,0
+fixtures_runs.jsonl,cocome,RT,Q06_cocome greedy_largest_band,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,cocome,RT,Q06_cocome exhaustive:D_db D_logic,ok,revision,pass,ok,,1
+fixtures_runs.jsonl,cocome,RT,Q06_cocome exhaustive:D_logic lambda,ok,revision,pass,ok,,1
+v2_kmin0_rules.csv,v2/automotive,T_motor_max,R-AUTO-1,realizable,revision,pass,realizable,,1
+v2_kmin0_rules.csv,v2/automotive,P_min,R-AUTO-2,realizable,revision,pass,realizable,,1
+v2_kmin0_rules.csv,v2/automotive,K_min,R-AUTO-3,excluded,unchanged,not_applicable,excluded,,0
+v2_kmin0_rules.csv,v2/brake_caliper,c_max,R-BRAKE-1,realizable,revision,pass,realizable,,1
+v2_kmin0_rules.csv,v2/brake_caliper,c_max,R-BRAKE-2,realizable,revision,pass,realizable,,1
+v2_kmin0_rules.csv,v2/brake_caliper,c_max,R-BRAKE-3,excluded,unchanged,not_applicable,excluded,,0
+v2_kmin0_rules.csv,v2/building_hvac,T_max,R-HVAC-1,realizable,revision,pass,realizable,,1
+v2_kmin0_rules.csv,v2/building_hvac,U_max,R-HVAC-2,realizable,revision,pass,realizable,,1
+v2_kmin0_rules.csv,v2/building_hvac,T_max,R-HVAC-3,excluded,unchanged,not_applicable,excluded,,0
+v2_kmin0_rules.csv,v2/deltaiot,SNR_m4_gw,R-IOT-1,excluded,,no_record,excluded,,
+v2_kmin0_rules.csv,v2/deltaiot,SNR_m4_gw,R-IOT-2,excluded,,no_record,excluded,,
+v2_kmin0_rules.csv,v2/deltaiot,SNR_m4_gw,R-IOT-3,excluded,,no_record,excluded,,
+v2_kmin0_rules.csv,v2/medical,P_max,R-MED-1,realizable,revision,pass,realizable,,1
+v2_kmin0_rules.csv,v2/medical,CO_min,R-MED-2,realizable,revision,pass,realizable,,1
+v2_kmin0_rules.csv,v2/medical,C_max,R-MED-3,excluded,unchanged,not_applicable,excluded,,0
+v2_kmin0_rules.csv,v2/railway,d_brake_max,R-RAIL-1,realizable,revision,pass,realizable,,1
+v2_kmin0_rules.csv,v2/railway,cant_max,R-RAIL-2,realizable,revision,pass,realizable,,1
+v2_kmin0_rules.csv,v2/railway,d_brake_max,R-RAIL-3,excluded,unchanged,not_applicable,excluded,,0
+v2_kmin0_rules.csv,v2/robot_welding,tol_r,R-ROB-1,realizable,revision,pass,realizable,,1
+v2_kmin0_rules.csv,v2/robot_welding,m_max,R-ROB-2,realizable,revision,pass,realizable,,1
+v2_kmin0_rules.csv,v2/robot_welding,tol_r,R-ROB-3,excluded,unchanged,not_applicable,excluded,,0
+v2_kmin0_rules.csv,v2/satellite,SOC_min,R-SAT-1,realizable,revision,pass,realizable,,1
+v2_kmin0_rules.csv,v2/satellite,mem_max,R-SAT-2,realizable,revision,pass,realizable,,1
+v2_kmin0_rules.csv,v2/satellite,f_min,R-SAT-3,excluded,unchanged,not_applicable,excluded,,0
+v2_kmin0_rules.csv,v2/smart_grid,f_min,R-GRID-1,realizable,revision,pass,realizable,,1
+v2_kmin0_rules.csv,v2/smart_grid,S_max,R-GRID-2,realizable,revision,pass,realizable,,1
+v2_kmin0_rules.csv,v2/smart_grid,P_min,R-GRID-3,excluded,unchanged,not_applicable,excluded,,0
+v2_kmin0_rules.csv,v2/water_process,pH_max,R-WATER-1,realizable,revision,pass,realizable,,1
+v2_kmin0_rules.csv,v2/water_process,Cl_max,R-WATER-2,realizable,revision,pass,realizable,,1
+v2_kmin0_rules.csv,v2/water_process,T_max,R-WATER-3,realizable,revision,pass,realizable,,1
+v2_kmin0_rules.csv,v2/wind_turbine,P_elec_min,R-WIND-1,realizable,revision,pass,realizable,,1
+v2_kmin0_rules.csv,v2/wind_turbine,u_max,R-WIND-2,realizable,revision,pass,realizable,,1
+v2_kmin0_rules.csv,v2/wind_turbine,N_min,R-WIND-3,excluded,unchanged,not_applicable,excluded,,0
+v2_kmin0_joint.csv,v2/automotive,T_motor_max,joint[R-AUTO-1 R-AUTO-2] R-AUTO-1,realizable,revision,pass,realizable,,1
+v2_kmin0_joint.csv,v2/automotive,P_min,joint[R-AUTO-1 R-AUTO-2] R-AUTO-2,realizable,revision,pass,realizable,,1
+v2_kmin0_joint.csv,v2/brake_caliper,c_max,joint[R-BRAKE-1 R-BRAKE-2] R-BRAKE-1,realizable,revision,pass,realizable,,1
+v2_kmin0_joint.csv,v2/brake_caliper,c_max,joint[R-BRAKE-1 R-BRAKE-2] R-BRAKE-2,realizable,revision,pass,realizable,,1
+v2_kmin0_joint.csv,v2/building_hvac,T_max,joint[R-HVAC-1 R-HVAC-2] R-HVAC-1,realizable,revision,pass,realizable,,1
+v2_kmin0_joint.csv,v2/building_hvac,U_max,joint[R-HVAC-1 R-HVAC-2] R-HVAC-2,realizable,revision,pass,realizable,,1
+v2_kmin0_joint.csv,v2/medical,P_max,joint[R-MED-1 R-MED-2] R-MED-1,realizable,revision,pass,realizable,,1
+v2_kmin0_joint.csv,v2/medical,CO_min,joint[R-MED-1 R-MED-2] R-MED-2,realizable,revision,pass,realizable,,1
+v2_kmin0_joint.csv,v2/railway,d_brake_max,joint[R-RAIL-1 R-RAIL-2] R-RAIL-1,realizable,revision,pass,realizable,,1
+v2_kmin0_joint.csv,v2/railway,cant_max,joint[R-RAIL-1 R-RAIL-2] R-RAIL-2,realizable,revision,pass,realizable,,1
+v2_kmin0_joint.csv,v2/robot_welding,tol_r,joint[R-ROB-1] R-ROB-1,realizable,revision,pass,realizable,,1
+v2_kmin0_joint.csv,v2/robot_welding,m_max,joint[R-ROB-2] R-ROB-2,realizable,revision,pass,realizable,,1
+v2_kmin0_joint.csv,v2/satellite,SOC_min,joint[R-SAT-1] R-SAT-1,realizable,revision,pass,realizable,,1
+v2_kmin0_joint.csv,v2/satellite,mem_max,joint[R-SAT-2] R-SAT-2,realizable,revision,pass,realizable,,1
+v2_kmin0_joint.csv,v2/smart_grid,f_min,joint[R-GRID-1 R-GRID-2] R-GRID-1,realizable,revision,pass,realizable,,1
+v2_kmin0_joint.csv,v2/smart_grid,S_max,joint[R-GRID-1 R-GRID-2] R-GRID-2,realizable,revision,pass,realizable,,1
+v2_kmin0_joint.csv,v2/water_process,pH_max,joint[R-WATER-1 R-WATER-2] R-WATER-1,realizable,revision,pass,realizable,,1
+v2_kmin0_joint.csv,v2/water_process,Cl_max,joint[R-WATER-1 R-WATER-2] R-WATER-2,realizable,revision,pass,realizable,,1
+v2_kmin0_joint.csv,v2/water_process,T_max,joint[R-WATER-3] R-WATER-3,realizable,revision,pass,realizable,,1
+v2_kmin0_joint.csv,v2/wind_turbine,P_elec_min,joint[R-WIND-1 R-WIND-2] R-WIND-1,realizable,revision,pass,realizable,,1
+v2_kmin0_joint.csv,v2/wind_turbine,u_max,joint[R-WIND-1 R-WIND-2] R-WIND-2,realizable,revision,pass,realizable,,1
+v2_kmin0.5_rules.csv,v2/automotive,T_motor_max,R-AUTO-1,realizable,revision,pass,realizable,,0
+v2_kmin0.5_rules.csv,v2/automotive,P_min,R-AUTO-2,realizable,revision,pass,realizable,,0
+v2_kmin0.5_rules.csv,v2/automotive,K_min,R-AUTO-3,excluded,unchanged,not_applicable,excluded,,0
+v2_kmin0.5_rules.csv,v2/brake_caliper,c_max,R-BRAKE-1,realizable,revision,pass,realizable,,0
+v2_kmin0.5_rules.csv,v2/brake_caliper,c_max,R-BRAKE-2,realizable,revision,pass,realizable,,0
+v2_kmin0.5_rules.csv,v2/brake_caliper,c_max,R-BRAKE-3,excluded,unchanged,not_applicable,excluded,,0
+v2_kmin0.5_rules.csv,v2/building_hvac,T_max,R-HVAC-1,unrealizable,box,pass,unrealizable,,0
+v2_kmin0.5_rules.csv,v2/building_hvac,U_max,R-HVAC-2,unrealizable,box,pass,unrealizable,,0
+v2_kmin0.5_rules.csv,v2/building_hvac,T_max,R-HVAC-3,excluded,unchanged,not_applicable,excluded,,0
+v2_kmin0.5_rules.csv,v2/deltaiot,SNR_m4_gw,R-IOT-1,excluded,,no_record,excluded,,
+v2_kmin0.5_rules.csv,v2/deltaiot,SNR_m4_gw,R-IOT-2,excluded,,no_record,excluded,,
+v2_kmin0.5_rules.csv,v2/deltaiot,SNR_m4_gw,R-IOT-3,excluded,,no_record,excluded,,
+v2_kmin0.5_rules.csv,v2/medical,P_max,R-MED-1,unrealizable,box,pass,unrealizable,,0
+v2_kmin0.5_rules.csv,v2/medical,CO_min,R-MED-2,unrealizable,box,pass,unrealizable,,0
+v2_kmin0.5_rules.csv,v2/medical,C_max,R-MED-3,excluded,unchanged,not_applicable,excluded,,0
+v2_kmin0.5_rules.csv,v2/railway,d_brake_max,R-RAIL-1,unrealizable,box,pass,unrealizable,,0
+v2_kmin0.5_rules.csv,v2/railway,cant_max,R-RAIL-2,unrealizable,box,pass,unrealizable,,0
+v2_kmin0.5_rules.csv,v2/railway,d_brake_max,R-RAIL-3,excluded,unchanged,not_applicable,excluded,,0
+v2_kmin0.5_rules.csv,v2/robot_welding,tol_r,R-ROB-1,unrealizable,box,pass,unrealizable,,0
+v2_kmin0.5_rules.csv,v2/robot_welding,m_max,R-ROB-2,unrealizable,box,pass,unrealizable,,0
+v2_kmin0.5_rules.csv,v2/robot_welding,tol_r,R-ROB-3,excluded,unchanged,not_applicable,excluded,,0
+v2_kmin0.5_rules.csv,v2/satellite,SOC_min,R-SAT-1,realizable,revision,pass,realizable,,0
+v2_kmin0.5_rules.csv,v2/satellite,mem_max,R-SAT-2,unrealizable,box,pass,unrealizable,,0
+v2_kmin0.5_rules.csv,v2/satellite,f_min,R-SAT-3,excluded,unchanged,not_applicable,excluded,,0
+v2_kmin0.5_rules.csv,v2/smart_grid,f_min,R-GRID-1,unrealizable,box,pass,unrealizable,,0
+v2_kmin0.5_rules.csv,v2/smart_grid,S_max,R-GRID-2,realizable,revision,pass,realizable,,0
+v2_kmin0.5_rules.csv,v2/smart_grid,P_min,R-GRID-3,excluded,unchanged,not_applicable,excluded,,0
+v2_kmin0.5_rules.csv,v2/water_process,pH_max,R-WATER-1,realizable,revision,pass,realizable,,0
+v2_kmin0.5_rules.csv,v2/water_process,Cl_max,R-WATER-2,realizable,revision,pass,realizable,,0
+v2_kmin0.5_rules.csv,v2/water_process,T_max,R-WATER-3,realizable,revision,pass,realizable,,0
+v2_kmin0.5_rules.csv,v2/wind_turbine,P_elec_min,R-WIND-1,unrealizable,box,pass,unrealizable,,0
+v2_kmin0.5_rules.csv,v2/wind_turbine,u_max,R-WIND-2,unrealizable,box,pass,unrealizable,,0
+v2_kmin0.5_rules.csv,v2/wind_turbine,N_min,R-WIND-3,excluded,unchanged,not_applicable,excluded,,0
+v2_kmin0.5_joint.csv,v2/automotive,T_motor_max,joint[R-AUTO-1 R-AUTO-2] R-AUTO-1,realizable,revision,pass,realizable,,0
+v2_kmin0.5_joint.csv,v2/automotive,P_min,joint[R-AUTO-1 R-AUTO-2] R-AUTO-2,realizable,revision,pass,realizable,,0
+v2_kmin0.5_joint.csv,v2/brake_caliper,c_max,joint[R-BRAKE-1 R-BRAKE-2] R-BRAKE-1,realizable,revision,pass,realizable,,0
+v2_kmin0.5_joint.csv,v2/brake_caliper,c_max,joint[R-BRAKE-1 R-BRAKE-2] R-BRAKE-2,realizable,revision,pass,realizable,,0
+v2_kmin0.5_joint.csv,v2/building_hvac,T_max,joint[R-HVAC-1 R-HVAC-2] R-HVAC-1,unrealizable,box,pass,unrealizable,,0
+v2_kmin0.5_joint.csv,v2/building_hvac,U_max,joint[R-HVAC-1 R-HVAC-2] R-HVAC-2,unrealizable,box,pass,unrealizable,,0
+v2_kmin0.5_joint.csv,v2/medical,P_max,joint[R-MED-1 R-MED-2] R-MED-1,unrealizable,box,pass,unrealizable,,0
+v2_kmin0.5_joint.csv,v2/medical,CO_min,joint[R-MED-1 R-MED-2] R-MED-2,unrealizable,box,pass,unrealizable,,0
+v2_kmin0.5_joint.csv,v2/railway,d_brake_max,joint[R-RAIL-1 R-RAIL-2] R-RAIL-1,unrealizable,box,pass,unrealizable,,0
+v2_kmin0.5_joint.csv,v2/railway,cant_max,joint[R-RAIL-1 R-RAIL-2] R-RAIL-2,unrealizable,box,pass,unrealizable,,0
+v2_kmin0.5_joint.csv,v2/robot_welding,tol_r,joint[R-ROB-1] R-ROB-1,unrealizable,box,pass,unrealizable,,0
+v2_kmin0.5_joint.csv,v2/robot_welding,m_max,joint[R-ROB-2] R-ROB-2,unrealizable,box,pass,unrealizable,,0
+v2_kmin0.5_joint.csv,v2/satellite,SOC_min,joint[R-SAT-1] R-SAT-1,realizable,revision,pass,realizable,,0
+v2_kmin0.5_joint.csv,v2/satellite,mem_max,joint[R-SAT-2] R-SAT-2,unrealizable,box,pass,unrealizable,,0
+v2_kmin0.5_joint.csv,v2/smart_grid,f_min,joint[R-GRID-1 R-GRID-2] R-GRID-1,unrealizable,box,pass,unrealizable,,0
+v2_kmin0.5_joint.csv,v2/smart_grid,S_max,joint[R-GRID-1 R-GRID-2] R-GRID-2,unrealizable,box,pass,unrealizable,,0
+v2_kmin0.5_joint.csv,v2/water_process,pH_max,joint[R-WATER-1 R-WATER-2] R-WATER-1,realizable,revision,pass,realizable,,0
+v2_kmin0.5_joint.csv,v2/water_process,Cl_max,joint[R-WATER-1 R-WATER-2] R-WATER-2,realizable,revision,pass,realizable,,0
+v2_kmin0.5_joint.csv,v2/water_process,T_max,joint[R-WATER-3] R-WATER-3,realizable,revision,pass,realizable,,0
+v2_kmin0.5_joint.csv,v2/wind_turbine,P_elec_min,joint[R-WIND-1 R-WIND-2] R-WIND-1,unrealizable,box,pass,unrealizable,,0
+v2_kmin0.5_joint.csv,v2/wind_turbine,u_max,joint[R-WIND-1 R-WIND-2] R-WIND-2,unrealizable,box,pass,unrealizable,,0
+cocome_kmin0_rules.csv,cocome,RT,C-RT,unrealizable,box,pass,unrealizable,,0
+cocome_kmin0_joint.csv,cocome,RT,joint[C-RT] C-RT,unrealizable,box,pass,unrealizable,,0
+cocome_kmin0.5_rules.csv,cocome,RT,C-RT,unrealizable,box,pass,unrealizable,,0
+cocome_kmin0.5_joint.csv,cocome,RT,joint[C-RT] C-RT,unrealizable,box,pass,unrealizable,,0
+fixtures_rules.csv,U01_running_example,g,q1,realizable,revision,pass,realizable,,1
+fixtures_rules.csv,U02_running_example_kd_fixed,g,q1,unrealizable,box,pass,unrealizable,,0
+fixtures_rules.csv,U03_running_example_correlated_kd_fixed,g,q1,unrealizable,box,pass,unrealizable,,0
+fixtures_rules.csv,U04_joint_only,e1,q1,realizable,revision,pass,realizable,,1
+fixtures_rules.csv,U04_joint_only,e2,q2,realizable,revision,pass,realizable,,0
+fixtures_rules.csv,U05_coupled_not_separable,e,q1,realizable,revision,pass,realizable,,0
+fixtures_rules.csv,U06_coupled_nondeg_fixed,e,q1,unrealizable,box,pass,unrealizable,,0
+fixtures_rules.csv,U07_coupled_nondeg_revisable,e,q1,realizable,revision,pass,realizable,,0
+fixtures_rules.csv,U08_retained_realizable,e,q1,undecided,unchanged,not_applicable,undecided,,0
+fixtures_rules.csv,U09_retained_unrealizable,e,q1,undecided,unchanged,not_applicable,undecided,,0
+fixtures_rules.csv,U10_src_unrealizable,e,q1,unrealizable,box,pass,unrealizable,,0
+fixtures_rules.csv,U11_lambda_held,v,q1,unrealizable,box,pass,unrealizable,,0
+fixtures_rules.csv,U12_retained_correlated_band,e,q1,undecided,unchanged,not_applicable,undecided,,0
+fixtures_rules.csv,U13_retained_nonempty_realizable,e,q1,undecided,unchanged,not_applicable,undecided,,0
+fixtures_rules.csv,U14_retained_nonempty_unrealizable,e,q1,undecided,unchanged,not_applicable,undecided,,0
+fixtures_rules.csv,U15_running_example_correlated_revisable,g,q1,realizable,revision,pass,realizable,,1
+fixtures_rules.csv,U16_perfectly_correlated_nondeg,e,q1,realizable,revision,pass,realizable,,0
+fixtures_rules.csv,U17_slack_below_tolerance,e,q1,realizable,revision,pass,realizable,,0
+fixtures_rules.csv,M01_joint_only_magnitude,e1,q1,realizable,revision,pass,realizable,,0
+fixtures_rules.csv,M01_joint_only_magnitude,e2,q2,realizable,revision,pass,realizable,,1
+fixtures_rules.csv,M02_lambda_held_realizable,v,q1,realizable,revision,pass,realizable,,1
+fixtures_rules.csv,M03_exact_boundary_realizable,e,q1,realizable,revision,pass,realizable,,0
+fixtures_rules.csv,M04_one_ulp_below_unrealizable,e,q1,unrealizable,box,pass,unrealizable,,0
+fixtures_rules.csv,M05_disjunctive,e,q1,undecided,unchanged,not_applicable,undecided,,0
+fixtures_rules.csv,M06_limit_realizable,e,q1,realizable,revision,pass,realizable,,1
+fixtures_rules.csv,M07_limit_kmin_unrealizable,e,q1,unrealizable,box,pass,unrealizable,,0
+fixtures_rules.csv,M08_limit_lambda_held_unrealizable,e,q1,unrealizable,box,pass,unrealizable,,0
+fixtures_rules.csv,M09_equality_rows_unrealizable,e,q1,unrealizable,box,pass,unrealizable,,0
+fixtures_rules.csv,M10_equality_rows_boundary_realizable,e,q1,realizable,revision,pass,realizable,,0
+fixtures_rules.csv,M11_src_coupled_unrealizable,e,q1,unrealizable,box,pass,unrealizable,,0
+fixtures_rules.csv,M12_src_coupled_realizable,e,q1,realizable,revision,pass,realizable,,1
+fixtures_rules.csv,M13_src_not_a_source,e,q1,excluded,unchanged,not_applicable,excluded,,0
+fixtures_rules.csv,M14_src_source_not_in_row,e,q1,realizable,revision,pass,realizable,,0
+fixtures_rules.csv,M15_mag_and_src,e,q1,realizable,revision,pass,realizable,,1
+fixtures_rules.csv,M16_mag_and_src_unrealizable,e,q1,unrealizable,box,pass,unrealizable,,0
+fixtures_rules.csv,M17_mag_and_nondeg_realizable,e,q1,realizable,revision,pass,realizable,,0
+fixtures_rules.csv,M18_mag_zero_and_nondeg,e,q1,unrealizable,box,pass,unrealizable,,0
+fixtures_rules.csv,M19_nondeg_implicit_equality,e,q1,unrealizable,box,pass,unrealizable,,0
+fixtures_rules.csv,M20_nondeg_lambda_only,v,q1,realizable,revision,pass,realizable,,0
+fixtures_joint.csv,U01_running_example,g,joint[q1] q1,realizable,revision,pass,realizable,,1
+fixtures_joint.csv,U02_running_example_kd_fixed,g,joint[q1] q1,unrealizable,box,pass,unrealizable,,0
+fixtures_joint.csv,U03_running_example_correlated_kd_fixed,g,joint[q1] q1,unrealizable,box,pass,unrealizable,,0
+fixtures_joint.csv,U04_joint_only,e1,joint[q1 q2] q1,unrealizable,box,pass,unrealizable,,0
+fixtures_joint.csv,U04_joint_only,e2,joint[q1 q2] q2,unrealizable,box,pass,unrealizable,,0
+fixtures_joint.csv,U05_coupled_not_separable,e,joint[q1] q1,realizable,revision,pass,realizable,,0
+fixtures_joint.csv,U06_coupled_nondeg_fixed,e,joint[q1] q1,unrealizable,box,pass,unrealizable,,0
+fixtures_joint.csv,U07_coupled_nondeg_revisable,e,joint[q1] q1,realizable,revision,pass,realizable,,0
+fixtures_joint.csv,U08_retained_realizable,e,joint[q1] q1,undecided,unchanged,not_applicable,undecided,,0
+fixtures_joint.csv,U09_retained_unrealizable,e,joint[q1] q1,undecided,unchanged,not_applicable,undecided,,0
+fixtures_joint.csv,U10_src_unrealizable,e,joint[q1] q1,unrealizable,box,pass,unrealizable,,0
+fixtures_joint.csv,U11_lambda_held,v,joint[q1] q1,unrealizable,box,pass,unrealizable,,0
+fixtures_joint.csv,U12_retained_correlated_band,e,joint[q1] q1,undecided,unchanged,not_applicable,undecided,,0
+fixtures_joint.csv,U13_retained_nonempty_realizable,e,joint[q1] q1,undecided,unchanged,not_applicable,undecided,,0
+fixtures_joint.csv,U14_retained_nonempty_unrealizable,e,joint[q1] q1,undecided,unchanged,not_applicable,undecided,,0
+fixtures_joint.csv,U15_running_example_correlated_revisable,g,joint[q1] q1,realizable,revision,pass,realizable,,1
+fixtures_joint.csv,U16_perfectly_correlated_nondeg,e,joint[q1] q1,realizable,revision,pass,realizable,,0
+fixtures_joint.csv,U17_slack_below_tolerance,e,joint[q1] q1,realizable,revision,pass,realizable,,0
+fixtures_joint.csv,M01_joint_only_magnitude,e1,joint[q1 q2] q1,unrealizable,box,pass,unrealizable,,0
+fixtures_joint.csv,M01_joint_only_magnitude,e2,joint[q1 q2] q2,unrealizable,box,pass,unrealizable,,0
+fixtures_joint.csv,M02_lambda_held_realizable,v,joint[q1] q1,realizable,revision,pass,realizable,,1
+fixtures_joint.csv,M03_exact_boundary_realizable,e,joint[q1] q1,realizable,revision,pass,realizable,,0
+fixtures_joint.csv,M04_one_ulp_below_unrealizable,e,joint[q1] q1,unrealizable,box,pass,unrealizable,,0
+fixtures_joint.csv,M05_disjunctive,e,joint[q1] q1,undecided,unchanged,not_applicable,undecided,,0
+fixtures_joint.csv,M06_limit_realizable,e,joint[q1] q1,realizable,revision,pass,realizable,,1
+fixtures_joint.csv,M07_limit_kmin_unrealizable,e,joint[q1] q1,unrealizable,box,pass,unrealizable,,0
+fixtures_joint.csv,M08_limit_lambda_held_unrealizable,e,joint[q1] q1,unrealizable,box,pass,unrealizable,,0
+fixtures_joint.csv,M09_equality_rows_unrealizable,e,joint[q1] q1,unrealizable,box,pass,unrealizable,,0
+fixtures_joint.csv,M10_equality_rows_boundary_realizable,e,joint[q1] q1,realizable,revision,pass,realizable,,0
+fixtures_joint.csv,M11_src_coupled_unrealizable,e,joint[q1] q1,unrealizable,box,pass,unrealizable,,0
+fixtures_joint.csv,M12_src_coupled_realizable,e,joint[q1] q1,realizable,revision,pass,realizable,,1
+fixtures_joint.csv,M14_src_source_not_in_row,e,joint[q1] q1,realizable,revision,pass,realizable,,0
+fixtures_joint.csv,M15_mag_and_src,e,joint[q1] q1,realizable,revision,pass,realizable,,1
+fixtures_joint.csv,M16_mag_and_src_unrealizable,e,joint[q1] q1,unrealizable,box,pass,unrealizable,,0
+fixtures_joint.csv,M17_mag_and_nondeg_realizable,e,joint[q1] q1,realizable,revision,pass,realizable,,0
+fixtures_joint.csv,M18_mag_zero_and_nondeg,e,joint[q1] q1,unrealizable,box,pass,unrealizable,,0
+fixtures_joint.csv,M19_nondeg_implicit_equality,e,joint[q1] q1,unrealizable,box,pass,unrealizable,,0
+fixtures_joint.csv,M20_nondeg_lambda_only,v,joint[q1] q1,realizable,revision,pass,realizable,,0

@@ -1,0 +1,182 @@
+{
+  "id": "M06_spec_bound_retained",
+  "covers": [
+    "mapping: retained reading on a spec bound passes through to the bounded quantity",
+    "OQ-12: the bounded quantity has a value limit (its rule edge), so its retained reading is defined even without a band"
+  ],
+  "elements": [
+    {
+      "name": "s1",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "s2",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "g",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "g_max",
+      "band": false,
+      "value": 5.0
+    },
+    {
+      "name": "h",
+      "band": false,
+      "value": null
+    },
+    {
+      "name": "h_min",
+      "band": false,
+      "value": 2.0
+    }
+  ],
+  "relations": [
+    {
+      "id": "R1",
+      "kind": "physical",
+      "target": "g",
+      "inputs": [
+        "s1",
+        "s2"
+      ],
+      "form": "affine",
+      "coeffs": [
+        1,
+        1
+      ],
+      "offset": 0
+    },
+    {
+      "id": "R2",
+      "kind": "physical",
+      "target": "h",
+      "inputs": [
+        "s1",
+        "s2"
+      ],
+      "form": "affine",
+      "coeffs": [
+        1,
+        -1
+      ],
+      "offset": 0
+    },
+    {
+      "id": "CR1",
+      "kind": "rule_edge",
+      "bounded": "g",
+      "bound": "g_max",
+      "operator": "<="
+    },
+    {
+      "id": "CR2",
+      "kind": "rule_edge",
+      "bounded": "h",
+      "bound": "h_min",
+      "operator": ">="
+    }
+  ],
+  "rules": [
+    {
+      "id": "q1",
+      "element": "g_max",
+      "phi": {
+        "op": "mag",
+        "k": "ret",
+        "eps": 1
+      }
+    },
+    {
+      "id": "q2",
+      "element": "g",
+      "phi": {
+        "op": "mag",
+        "k": "arr",
+        "eps": 0.5
+      }
+    },
+    {
+      "id": "q3",
+      "element": "h_min",
+      "phi": {
+        "op": "mag",
+        "k": "ret",
+        "eps": 1
+      }
+    },
+    {
+      "id": "q4",
+      "element": "g_max",
+      "phi": {
+        "op": "nondeg",
+        "k": "ret"
+      }
+    }
+  ],
+  "expected": {
+    "rules": {
+      "q1": {
+        "status": "defined",
+        "group": [
+          "g"
+        ],
+        "redundancy": "redundant",
+        "conditional": true
+      },
+      "q2": {
+        "status": "defined",
+        "group": [
+          "g"
+        ],
+        "redundancy": "irredundant"
+      },
+      "q3": {
+        "status": "defined",
+        "group": [
+          "h"
+        ],
+        "redundancy": "irredundant"
+      },
+      "q4": {
+        "status": "defined",
+        "group": [
+          "g"
+        ],
+        "redundancy": "irredundant"
+      }
+    },
+    "groups": [
+      {
+        "base_elements": [
+          "g"
+        ],
+        "rules": [
+          "q1",
+          "q2",
+          "q4"
+        ],
+        "contradiction": false,
+        "mus": [],
+        "equivalence_classes": []
+      },
+      {
+        "base_elements": [
+          "h"
+        ],
+        "rules": [
+          "q3"
+        ],
+        "contradiction": false,
+        "mus": [],
+        "equivalence_classes": []
+      }
+    ]
+  },
+  "derivation": "g_max is the bound of one rule edge with bounded element g, so rho_g_max = rho_g (pass-through, decided 2026-09-30). rho_g is defined because g has a defining relation and its own band. Without the pass-through, g_max has neither, and q1 and q4 would be undefined; with it, both are defined. The group g is sat at rho=0.25, r=0.5, a(s1)=0.5. q1 redundant: q2 AND rho>1 needs rho <= r <= 0.5, unsat. Not vacuous: facts allow rho=r=2. q2 irredundant: q1, q4 AND r>0.5 is sat at r=1, rho=0.5, a(s1)=1. q4 irredundant: q1, q2 AND rho<=0 is sat at rho=0. No equivalences: q1 AND r>0.5 is sat. q3: h_min passes through to h, which has a defining relation but no own band, so rho is undefined with reason ret_no_own_band. The >= operator does not change the mapping. [OQ-12 amendment: h is the bounded side of CR2 (h >= h_min), so h declares a value limit; with its defining relation R2, rho_h is defined although h has no band. q3 (rho_h <= 1, via the pass-through from h_min) is the only rule on h: sat at 0, irredundant because facts AND rho_h > 1 is sat (rho = r = 2, a(s1) = 2). Previously expected undefined (ret_no_own_band).] [P-A1 conditional_on_definedness: q1 (mag_ret, via pass-through) is redundant and reads a retained reading.]"
+}

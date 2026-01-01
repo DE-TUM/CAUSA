@@ -1,0 +1,7 @@
+2026-10-06 12:00:03 pid 210 waiter start; yield='' grace=1800s
+2026-10-06 12:03:25 pid 247 waiter start; yield='' grace=1800s
+2026-10-06 12:47:48 pid 1074 waiter start; yield='' grace=1800s allow_other_matlab=1
+2026-10-06 12:47:48 pid 1074 lock acquired
+2026-10-06 12:47:48 pid 1074 MMSCORE_IFS_CORE=<HOME>/AppData/Local/Temp/claude/ANON-WORK-MATLAB-source-workspace-MMSCORE/fbfe383e-6234-4e91-b9bc-d8043cb3f143/scratchpad/core_84262bf
+2026-10-06 12:54:45 pid 1074 matlab exited
+2026-10-06 12:54:46 pid 1074 lock released (content verified ours)

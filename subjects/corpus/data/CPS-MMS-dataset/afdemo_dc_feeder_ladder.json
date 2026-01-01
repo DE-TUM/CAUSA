@@ -1,0 +1,270 @@
+[
+  {
+    "scenario_id": "afdemo_03_dc_resistive_feeder",
+    "name": "DC Resistive Feeder Ladder (affine demonstrator)",
+    "description": "48V DC feeder with three cascaded buses. Each bus voltage is a fixed fraction of the upstream bus (constant resistive-divider ratio), an exact affine map.",
+    "nl_description": "48V DC feeder with three cascaded buses. Each bus voltage is a fixed fraction of the upstream bus (constant resistive-divider ratio), an exact affine map.",
+    "models": [
+      {
+        "id": "M1",
+        "name": "Source Bus",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e1",
+            "name": "V0",
+            "symbol": "V0",
+            "unit": "V",
+            "uncertainty": {
+              "min": 47.0,
+              "max": 49.0,
+              "source": "48V DC bus nominal; +/-1V regulation",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 48.0,
+                "G": [
+                  1.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M2",
+        "name": "Bus 1",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e2",
+            "name": "V1",
+            "symbol": "V1",
+            "unit": "V",
+            "uncertainty": {
+              "min": 44.4,
+              "max": 46.800000000000004,
+              "source": "Feeder segment 1 divider ratio 0.95 (fixed R); native +/-1.2V",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 45.6,
+                "G": [
+                  1.2
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M3",
+        "name": "Bus 2",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e3",
+            "name": "V2",
+            "symbol": "V2",
+            "unit": "V",
+            "uncertainty": {
+              "min": 40.908,
+              "max": 43.908,
+              "source": "Feeder segment 2 divider ratio 0.93 (fixed R); native +/-1.5V",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 42.408,
+                "G": [
+                  1.5
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M4",
+        "name": "Load Bus",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e4",
+            "name": "V3",
+            "symbol": "V3",
+            "unit": "V",
+            "uncertainty": {
+              "min": 36.367200000000004,
+              "max": 39.9672,
+              "source": "Feeder segment 3 divider ratio 0.90 (fixed R); native +/-1.8V",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 38.1672,
+                "G": [
+                  1.8
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M5",
+        "name": "Voltage Requirements",
+        "type": "RequirementModel",
+        "elements": [
+          {
+            "id": "f5",
+            "name": "Min Load Voltage",
+            "symbol": "V_min",
+            "unit": "V",
+            "fixed_value": 36.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement"
+            }
+          }
+        ]
+      }
+    ],
+    "consistency_relations": [
+      {
+        "id": "CR1",
+        "from_element_id": "e1",
+        "to_element_id": "e2",
+        "operator": "parametric",
+        "expression": "V1 = 0.95 * V0",
+        "description": "Feeder segment 1 divider ratio 0.95.",
+        "upr_type": "affine",
+        "upr_sigma": "sigma(V0) = 0.95*V0 + 0.0 (exact constant-coefficient linear map)",
+        "upr_description": "",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine UPR - exact constant-coefficient linear map",
+          "witness": 0,
+          "margin": 0,
+          "note": ""
+        },
+        "affine_coeff": 0.95,
+        "affine_offset": 0.0
+      },
+      {
+        "id": "CR2",
+        "from_element_id": "e2",
+        "to_element_id": "e3",
+        "operator": "parametric",
+        "expression": "V2 = 0.93 * V1",
+        "description": "Feeder segment 2 divider ratio 0.93.",
+        "upr_type": "affine",
+        "upr_sigma": "sigma(V1) = 0.93*V1 + 0.0 (exact constant-coefficient linear map)",
+        "upr_description": "",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine UPR - exact constant-coefficient linear map",
+          "witness": 0,
+          "margin": 0,
+          "note": ""
+        },
+        "affine_coeff": 0.93,
+        "affine_offset": 0.0
+      },
+      {
+        "id": "CR3",
+        "from_element_id": "e3",
+        "to_element_id": "e4",
+        "operator": "parametric",
+        "expression": "V3 = 0.90 * V2",
+        "description": "Feeder segment 3 divider ratio 0.90.",
+        "upr_type": "affine",
+        "upr_sigma": "sigma(V2) = 0.9*V2 + 0.0 (exact constant-coefficient linear map)",
+        "upr_description": "",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine UPR - exact constant-coefficient linear map",
+          "witness": 0,
+          "margin": 0,
+          "note": ""
+        },
+        "affine_coeff": 0.9,
+        "affine_offset": 0.0
+      },
+      {
+        "id": "CR4",
+        "from_element_id": "e4",
+        "to_element_id": "f5",
+        "operator": ">=",
+        "expression": "V3 >= V_min",
+        "description": "",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: V3 >= V_min",
+        "upr_description": "",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "parametric_propagation",
+          "witness": 0,
+          "margin": 0,
+          "note": "threshold=36.0"
+        },
+        "affine_coeff": null,
+        "affine_offset": null
+      }
+    ],
+    "provenance": {
+      "created_by": "SEAMS evaluation scenario generator",
+      "date": "2026-07-09",
+      "references": [
+        "Linear resistive-divider / DC feeder-drop network; Ohm + Kirchhoff with fixed resistances."
+      ],
+      "purpose": "Realistic MMS scenario with non-identity propagation and domain-grounded parameters."
+    }
+  }
+]

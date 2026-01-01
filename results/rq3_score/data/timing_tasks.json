@@ -1,0 +1,3127 @@
+[
+ {
+  "subject": "UncertainTree",
+  "id": "utree/cps4/UT-OV-1",
+  "file": "data/external/uncertaintree/utree_cps4DiscreteAndContinousUncertaintyTest_mms.json",
+  "sid": "utree_cps4DiscreteAndContinousUncertaintyTest",
+  "element": "overlap",
+  "kind": "mag",
+  "bound": 2.0,
+  "names": [
+   "caliper_x",
+   "d_disc"
+  ]
+ },
+ {
+  "subject": "UncertainTree",
+  "id": "utree/cps4/UT-OV-2",
+  "file": "data/external/uncertaintree/utree_cps4DiscreteAndContinousUncertaintyTest_mms.json",
+  "sid": "utree_cps4DiscreteAndContinousUncertaintyTest",
+  "element": "overlap",
+  "kind": "mag",
+  "bound": 4.0,
+  "names": [
+   "caliper_x",
+   "d_disc"
+  ]
+ },
+ {
+  "subject": "corpus",
+  "id": "v2/automotive/R-AUTO-1",
+  "file": "data/CPS-MMS-dataset/ev_powertrain_mms.json",
+  "sid": "auto_mms_01_electric_racing_vehicle",
+  "element": "T_motor",
+  "kind": "mag",
+  "bound": 20.0,
+  "names": [
+   "P_motor",
+   "R_rad",
+   "R_th_motor",
+   "T_amb",
+   "eta_nom"
+  ]
+ },
+ {
+  "subject": "corpus",
+  "id": "v2/building_hvac/R-HVAC-1",
+  "file": "data/CPS-MMS-dataset/office_thermal_balance_mms.json",
+  "sid": "bldg_mms_01_smart_office_building",
+  "element": "T_room",
+  "kind": "mag",
+  "bound": 2.0,
+  "names": [
+   "A_facade",
+   "A_window",
+   "I_solar",
+   "K_zone",
+   "N_occ",
+   "R_struct",
+   "R_surf",
+   "SHGC",
+   "T_supply",
+   "dT_coil",
+   "d_ins",
+   "deltaT_env",
+   "lambda_ins",
+   "mdot_air",
+   "q_person"
+  ]
+ },
+ {
+  "subject": "corpus",
+  "id": "v2/building_hvac/R-HVAC-2",
+  "file": "data/CPS-MMS-dataset/office_thermal_balance_mms.json",
+  "sid": "bldg_mms_01_smart_office_building",
+  "element": "U_facade",
+  "kind": "mag",
+  "bound": 0.05,
+  "names": [
+   "R_struct",
+   "R_surf",
+   "d_ins",
+   "lambda_ins"
+  ]
+ },
+ {
+  "subject": "corpus",
+  "id": "v2/medical/R-MED-1",
+  "file": "data/CPS-MMS-dataset/icu_hemodynamics_mms.json",
+  "sid": "med_mms_01_icu_patient_monitoring",
+  "element": "P_sys",
+  "kind": "mag",
+  "bound": 15.0,
+  "names": [
+   "CVP",
+   "C_art",
+   "EDV",
+   "ESV",
+   "HR",
+   "SVR"
+  ]
+ },
+ {
+  "subject": "corpus",
+  "id": "v2/medical/R-MED-2",
+  "file": "data/CPS-MMS-dataset/icu_hemodynamics_mms.json",
+  "sid": "med_mms_01_icu_patient_monitoring",
+  "element": "CO",
+  "kind": "mag",
+  "bound": 1.0,
+  "names": [
+   "EDV",
+   "ESV",
+   "HR"
+  ]
+ },
+ {
+  "subject": "corpus",
+  "id": "v2/railway/R-RAIL-1",
+  "file": "data/CPS-MMS-dataset/railway_etcs_braking_mms.json",
+  "sid": "rail_mms_01_etcs_signalling_traction",
+  "element": "d_safe",
+  "kind": "mag",
+  "bound": 200.0,
+  "names": [
+   "C_aero",
+   "P_panto",
+   "a_roll",
+   "err_fixed",
+   "eta_drive",
+   "f_contam",
+   "i_grad",
+   "k_adh",
+   "m_car",
+   "m_loco",
+   "mu_dry",
+   "n_cars",
+   "odo_pct",
+   "t_bw",
+   "t_react"
+  ]
+ },
+ {
+  "subject": "corpus",
+  "id": "v2/railway/R-RAIL-2",
+  "file": "data/CPS-MMS-dataset/railway_etcs_braking_mms.json",
+  "sid": "rail_mms_01_etcs_signalling_traction",
+  "element": "delta_cant",
+  "kind": "mag",
+  "bound": 20.0,
+  "names": [
+   "C_aero",
+   "E_applied",
+   "P_panto",
+   "R_curve",
+   "a_roll",
+   "eta_drive",
+   "m_car",
+   "m_loco",
+   "n_cars"
+  ]
+ },
+ {
+  "subject": "corpus",
+  "id": "v2/satellite/R-SAT-2",
+  "file": "data/CPS-MMS-dataset/cubesat_power_budget_mms.json",
+  "sid": "sat_mms_01_cubesat_power_adcs",
+  "element": "mem_used",
+  "kind": "mag",
+  "bound": 64.0,
+  "names": [
+   "EbN0_req",
+   "G_rx",
+   "G_tx",
+   "L_misc",
+   "N_orbit",
+   "P_tx",
+   "R_payload",
+   "T_contact",
+   "T_orbit",
+   "T_sys",
+   "d_slant",
+   "f_dl"
+  ]
+ },
+ {
+  "subject": "corpus",
+  "id": "v2/smart_grid/R-GRID-1",
+  "file": "data/CPS-MMS-dataset/grid_frequency_response_mms.json",
+  "sid": "grid_mms_01_grid_stability_storage",
+  "element": "f_nadir",
+  "kind": "mag",
+  "bound": 0.2,
+  "names": [
+   "E_cap",
+   "H_conv",
+   "P_imb",
+   "SOC",
+   "S_base_load",
+   "c_arr",
+   "dr_fraction",
+   "eta_cell",
+   "eta_conv",
+   "f_sync",
+   "t_disch"
+  ]
+ },
+ {
+  "subject": "corpus",
+  "id": "v21/brake_caliper/R-BRAKE-1",
+  "file": "data/CPS-MMS-dataset/brake_caliper_clearance_mms.json",
+  "sid": "brake_mms_01_karacing_caliper_clearance",
+  "element": "g_bridge",
+  "kind": "mag",
+  "bound": 2.0,
+  "names": [
+   "E_brake",
+   "d_back",
+   "d_disc_cold",
+   "d_pad_new",
+   "d_wear"
+  ]
+ },
+ {
+  "subject": "corpus",
+  "id": "v21/robot_welding/R-ROB-1",
+  "file": "data/CPS-MMS-dataset/robot_welding_cell_mms.json",
+  "sid": "robot_mms_01_robotic_welding_cell",
+  "element": "r_tcp",
+  "kind": "mag",
+  "bound": 0.5,
+  "names": [
+   "L_reach",
+   "epsilon_vis",
+   "theta_1",
+   "theta_kin_x",
+   "theta_kin_y"
+  ]
+ },
+ {
+  "subject": "corpus",
+  "id": "v21/robot_welding/R-ROB-2",
+  "file": "data/CPS-MMS-dataset/robot_welding_cell_mms.json",
+  "sid": "robot_mms_01_robotic_welding_cell",
+  "element": "m_eff",
+  "kind": "mag",
+  "bound": 0.3,
+  "names": [
+   "b_grip",
+   "m_tool_base",
+   "m_tool_extra"
+  ]
+ },
+ {
+  "subject": "corpus",
+  "id": "v21/water_process/R-WATER-1",
+  "file": "data/CPS-MMS-dataset/water_dosing_thermal_mms.json",
+  "sid": "proc_mms_01_swat_tep_coupled_process",
+  "element": "AIT202",
+  "kind": "mag",
+  "bound": 0.3,
+  "names": [
+   "FIT101",
+   "R_dose",
+   "pH_raw"
+  ]
+ },
+ {
+  "subject": "corpus",
+  "id": "v21/water_process/R-WATER-2",
+  "file": "data/CPS-MMS-dataset/water_dosing_thermal_mms.json",
+  "sid": "proc_mms_01_swat_tep_coupled_process",
+  "element": "Cl_res",
+  "kind": "mag",
+  "bound": 0.5,
+  "names": [
+   "Cl_demand",
+   "FIT101",
+   "R_dose"
+  ]
+ },
+ {
+  "subject": "corpus",
+  "id": "v21/wind_turbine/R-WIND-1",
+  "file": "data/CPS-MMS-dataset/wind_turbine_fatigue_mms.json",
+  "sid": "wind_mms_01_full_turbine_system",
+  "element": "P_elec",
+  "kind": "mag",
+  "bound": 2000.0,
+  "names": [
+   "Cp_op",
+   "eta_dt",
+   "rho_air",
+   "v_hub"
+  ]
+ },
+ {
+  "subject": "corpus",
+  "id": "v21/wind_turbine/R-WIND-2",
+  "file": "data/CPS-MMS-dataset/wind_turbine_fatigue_mms.json",
+  "sid": "wind_mms_01_full_turbine_system",
+  "element": "u_tower",
+  "kind": "mag",
+  "bound": 0.25,
+  "names": [
+   "Ct_op",
+   "k_tower",
+   "rho_air",
+   "v_hub"
+  ]
+ },
+ {
+  "subject": "CoCoME",
+  "id": "cocome/RT",
+  "file": "data/CoCoME-data/cocome_mms.json",
+  "sid": "cocome_qos_01_trading_system_sale",
+  "element": "RT",
+  "kind": "limit_hi",
+  "bound": 13.2,
+  "names": [
+   "D_db",
+   "D_logic",
+   "D_sess",
+   "lambda"
+  ]
+ },
+ {
+  "subject": "CoCoME",
+  "id": "cocome/RT-arr174",
+  "file": "data/CoCoME-data/cocome_mms.json",
+  "sid": "cocome_qos_01_trading_system_sale",
+  "element": "RT",
+  "kind": "mag",
+  "bound": 1.74,
+  "names": [
+   "D_db",
+   "D_logic",
+   "D_sess",
+   "lambda"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef0/valhi",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms.json",
+  "sid": "aadl_esweek_ex3_integration_functional",
+  "element": "L_etef0",
+  "kind": "limit_hi",
+  "bound": 10000.0,
+  "names": [
+   "Lp_ac_thr_f0",
+   "Lp_cooler_f0",
+   "Lp_filtering_thr_f0",
+   "Lp_sensor0_f0",
+   "Ls_ac_thr_corrected_value",
+   "Ls_filtering_thr_raw_value0"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef0/mag",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms.json",
+  "sid": "aadl_esweek_ex3_integration_functional",
+  "element": "L_etef0",
+  "kind": "mag",
+  "bound": 2500.0,
+  "names": [
+   "Lp_ac_thr_f0",
+   "Lp_cooler_f0",
+   "Lp_filtering_thr_f0",
+   "Lp_sensor0_f0",
+   "Ls_ac_thr_corrected_value",
+   "Ls_filtering_thr_raw_value0"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef1/valhi",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms.json",
+  "sid": "aadl_esweek_ex3_integration_functional",
+  "element": "L_etef1",
+  "kind": "limit_hi",
+  "bound": 10000.0,
+  "names": [
+   "Lp_ac_thr_f1",
+   "Lp_filtering_thr_f0",
+   "Lp_heater_f0",
+   "Lp_sensor0_f0",
+   "Ls_ac_thr_corrected_value",
+   "Ls_filtering_thr_raw_value0"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef1/mag",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms.json",
+  "sid": "aadl_esweek_ex3_integration_functional",
+  "element": "L_etef1",
+  "kind": "mag",
+  "bound": 2500.0,
+  "names": [
+   "Lp_ac_thr_f1",
+   "Lp_filtering_thr_f0",
+   "Lp_heater_f0",
+   "Lp_sensor0_f0",
+   "Ls_ac_thr_corrected_value",
+   "Ls_filtering_thr_raw_value0"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef2/valhi",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms.json",
+  "sid": "aadl_esweek_ex3_integration_functional",
+  "element": "L_etef2",
+  "kind": "limit_hi",
+  "bound": 10000.0,
+  "names": [
+   "Lp_ac_thr_f0",
+   "Lp_cooler_f0",
+   "Lp_filtering_thr_f1",
+   "Lp_sensor1_f0",
+   "Ls_ac_thr_corrected_value",
+   "Ls_filtering_thr_raw_value1"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef2/mag",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms.json",
+  "sid": "aadl_esweek_ex3_integration_functional",
+  "element": "L_etef2",
+  "kind": "mag",
+  "bound": 2500.0,
+  "names": [
+   "Lp_ac_thr_f0",
+   "Lp_cooler_f0",
+   "Lp_filtering_thr_f1",
+   "Lp_sensor1_f0",
+   "Ls_ac_thr_corrected_value",
+   "Ls_filtering_thr_raw_value1"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef3/valhi",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms.json",
+  "sid": "aadl_esweek_ex3_integration_functional",
+  "element": "L_etef3",
+  "kind": "limit_hi",
+  "bound": 10000.0,
+  "names": [
+   "Lp_ac_thr_f1",
+   "Lp_filtering_thr_f1",
+   "Lp_heater_f0",
+   "Lp_sensor1_f0",
+   "Ls_ac_thr_corrected_value",
+   "Ls_filtering_thr_raw_value1"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef3/mag",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms.json",
+  "sid": "aadl_esweek_ex3_integration_functional",
+  "element": "L_etef3",
+  "kind": "mag",
+  "bound": 2500.0,
+  "names": [
+   "Lp_ac_thr_f1",
+   "Lp_filtering_thr_f1",
+   "Lp_heater_f0",
+   "Lp_sensor1_f0",
+   "Ls_ac_thr_corrected_value",
+   "Ls_filtering_thr_raw_value1"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef0/valhi",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms.json",
+  "sid": "aadl_esweek_ex3_integration_local",
+  "element": "L_etef0",
+  "kind": "limit_hi",
+  "bound": 10000.0,
+  "names": [
+   "Lp_ac_thr_f0",
+   "Lp_cooler_f0",
+   "Lp_filtering_thr_f0",
+   "Lp_sensor0_f0",
+   "Ls_ac_thr_corrected_value",
+   "Ls_filtering_thr_raw_value0",
+   "TTb_discrete_sensor0",
+   "TTf_discrete_cooler",
+   "TTf_discrete_sensor0"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef0/mag",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms.json",
+  "sid": "aadl_esweek_ex3_integration_local",
+  "element": "L_etef0",
+  "kind": "mag",
+  "bound": 2500.0,
+  "names": [
+   "Lp_ac_thr_f0",
+   "Lp_cooler_f0",
+   "Lp_filtering_thr_f0",
+   "Lp_sensor0_f0",
+   "Ls_ac_thr_corrected_value",
+   "Ls_filtering_thr_raw_value0",
+   "TTb_discrete_sensor0",
+   "TTf_discrete_cooler",
+   "TTf_discrete_sensor0"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef1/valhi",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms.json",
+  "sid": "aadl_esweek_ex3_integration_local",
+  "element": "L_etef1",
+  "kind": "limit_hi",
+  "bound": 10000.0,
+  "names": [
+   "Lp_ac_thr_f1",
+   "Lp_filtering_thr_f0",
+   "Lp_heater_f0",
+   "Lp_sensor0_f0",
+   "Ls_ac_thr_corrected_value",
+   "Ls_filtering_thr_raw_value0",
+   "TTb_discrete_sensor0",
+   "TTf_discrete_heater",
+   "TTf_discrete_sensor0"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef1/mag",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms.json",
+  "sid": "aadl_esweek_ex3_integration_local",
+  "element": "L_etef1",
+  "kind": "mag",
+  "bound": 2500.0,
+  "names": [
+   "Lp_ac_thr_f1",
+   "Lp_filtering_thr_f0",
+   "Lp_heater_f0",
+   "Lp_sensor0_f0",
+   "Ls_ac_thr_corrected_value",
+   "Ls_filtering_thr_raw_value0",
+   "TTb_discrete_sensor0",
+   "TTf_discrete_heater",
+   "TTf_discrete_sensor0"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef2/valhi",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms.json",
+  "sid": "aadl_esweek_ex3_integration_local",
+  "element": "L_etef2",
+  "kind": "limit_hi",
+  "bound": 10000.0,
+  "names": [
+   "Lp_ac_thr_f0",
+   "Lp_cooler_f0",
+   "Lp_filtering_thr_f1",
+   "Lp_sensor1_f0",
+   "Ls_ac_thr_corrected_value",
+   "Ls_filtering_thr_raw_value1",
+   "TTb_discrete_sensor1",
+   "TTf_discrete_cooler",
+   "TTf_discrete_sensor1"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef2/mag",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms.json",
+  "sid": "aadl_esweek_ex3_integration_local",
+  "element": "L_etef2",
+  "kind": "mag",
+  "bound": 2500.0,
+  "names": [
+   "Lp_ac_thr_f0",
+   "Lp_cooler_f0",
+   "Lp_filtering_thr_f1",
+   "Lp_sensor1_f0",
+   "Ls_ac_thr_corrected_value",
+   "Ls_filtering_thr_raw_value1",
+   "TTb_discrete_sensor1",
+   "TTf_discrete_cooler",
+   "TTf_discrete_sensor1"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef3/valhi",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms.json",
+  "sid": "aadl_esweek_ex3_integration_local",
+  "element": "L_etef3",
+  "kind": "limit_hi",
+  "bound": 10000.0,
+  "names": [
+   "Lp_ac_thr_f1",
+   "Lp_filtering_thr_f1",
+   "Lp_heater_f0",
+   "Lp_sensor1_f0",
+   "Ls_ac_thr_corrected_value",
+   "Ls_filtering_thr_raw_value1",
+   "TTb_discrete_sensor1",
+   "TTf_discrete_heater",
+   "TTf_discrete_sensor1"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef3/mag",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms.json",
+  "sid": "aadl_esweek_ex3_integration_local",
+  "element": "L_etef3",
+  "kind": "mag",
+  "bound": 2500.0,
+  "names": [
+   "Lp_ac_thr_f1",
+   "Lp_filtering_thr_f1",
+   "Lp_heater_f0",
+   "Lp_sensor1_f0",
+   "Ls_ac_thr_corrected_value",
+   "Ls_filtering_thr_raw_value1",
+   "TTb_discrete_sensor1",
+   "TTf_discrete_heater",
+   "TTf_discrete_sensor1"
+  ]
+ },
+ {
+  "subject": "AADL B",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local_b/etef0/valhi",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms_B.json",
+  "sid": "aadl_esweek_ex3_integration_local_b",
+  "element": "L_etef0",
+  "kind": "limit_hi",
+  "bound": 10000.0,
+  "names": [
+   "TTb_discrete_sensor0",
+   "TTf_discrete_cooler",
+   "TTf_discrete_sensor0"
+  ]
+ },
+ {
+  "subject": "AADL B",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local_b/etef1/valhi",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms_B.json",
+  "sid": "aadl_esweek_ex3_integration_local_b",
+  "element": "L_etef1",
+  "kind": "limit_hi",
+  "bound": 10000.0,
+  "names": [
+   "TTb_discrete_sensor0",
+   "TTf_discrete_heater",
+   "TTf_discrete_sensor0"
+  ]
+ },
+ {
+  "subject": "AADL B",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local_b/etef2/valhi",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms_B.json",
+  "sid": "aadl_esweek_ex3_integration_local_b",
+  "element": "L_etef2",
+  "kind": "limit_hi",
+  "bound": 10000.0,
+  "names": [
+   "TTb_discrete_sensor1",
+   "TTf_discrete_cooler",
+   "TTf_discrete_sensor1"
+  ]
+ },
+ {
+  "subject": "AADL B",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local_b/etef3/valhi",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms_B.json",
+  "sid": "aadl_esweek_ex3_integration_local_b",
+  "element": "L_etef3",
+  "kind": "limit_hi",
+  "bound": 10000.0,
+  "names": [
+   "TTb_discrete_sensor1",
+   "TTf_discrete_heater",
+   "TTf_discrete_sensor1"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef0/valhi",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms.json",
+  "sid": "aadl_esweek_ex3_integration_distributed",
+  "element": "L_etef0",
+  "kind": "limit_hi",
+  "bound": 10000.0,
+  "names": [
+   "Lp_ac_thr_f0",
+   "Lp_cooler_f0",
+   "Lp_filtering_thr_f0",
+   "Lp_sensor0_f0",
+   "Ls_ac_thr_corrected_value",
+   "Ls_filtering_thr_raw_value0",
+   "TTb_discrete_sensor0",
+   "TTb_eth0",
+   "TTf_discrete_cooler",
+   "TTf_discrete_sensor0",
+   "TTf_eth0"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef0/mag",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms.json",
+  "sid": "aadl_esweek_ex3_integration_distributed",
+  "element": "L_etef0",
+  "kind": "mag",
+  "bound": 2500.0,
+  "names": [
+   "Lp_ac_thr_f0",
+   "Lp_cooler_f0",
+   "Lp_filtering_thr_f0",
+   "Lp_sensor0_f0",
+   "Ls_ac_thr_corrected_value",
+   "Ls_filtering_thr_raw_value0",
+   "TTb_discrete_sensor0",
+   "TTb_eth0",
+   "TTf_discrete_cooler",
+   "TTf_discrete_sensor0",
+   "TTf_eth0"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef1/valhi",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms.json",
+  "sid": "aadl_esweek_ex3_integration_distributed",
+  "element": "L_etef1",
+  "kind": "limit_hi",
+  "bound": 10000.0,
+  "names": [
+   "Lp_ac_thr_f1",
+   "Lp_filtering_thr_f0",
+   "Lp_heater_f0",
+   "Lp_sensor0_f0",
+   "Ls_ac_thr_corrected_value",
+   "Ls_filtering_thr_raw_value0",
+   "TTb_discrete_sensor0",
+   "TTb_eth0",
+   "TTf_discrete_heater",
+   "TTf_discrete_sensor0",
+   "TTf_eth0"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef1/mag",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms.json",
+  "sid": "aadl_esweek_ex3_integration_distributed",
+  "element": "L_etef1",
+  "kind": "mag",
+  "bound": 2500.0,
+  "names": [
+   "Lp_ac_thr_f1",
+   "Lp_filtering_thr_f0",
+   "Lp_heater_f0",
+   "Lp_sensor0_f0",
+   "Ls_ac_thr_corrected_value",
+   "Ls_filtering_thr_raw_value0",
+   "TTb_discrete_sensor0",
+   "TTb_eth0",
+   "TTf_discrete_heater",
+   "TTf_discrete_sensor0",
+   "TTf_eth0"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef2/valhi",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms.json",
+  "sid": "aadl_esweek_ex3_integration_distributed",
+  "element": "L_etef2",
+  "kind": "limit_hi",
+  "bound": 10000.0,
+  "names": [
+   "Lp_ac_thr_f0",
+   "Lp_cooler_f0",
+   "Lp_filtering_thr_f1",
+   "Lp_sensor1_f0",
+   "Ls_ac_thr_corrected_value",
+   "Ls_filtering_thr_raw_value1",
+   "TTb_discrete_sensor1",
+   "TTb_eth0",
+   "TTf_discrete_cooler",
+   "TTf_discrete_sensor1",
+   "TTf_eth0"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef2/mag",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms.json",
+  "sid": "aadl_esweek_ex3_integration_distributed",
+  "element": "L_etef2",
+  "kind": "mag",
+  "bound": 2500.0,
+  "names": [
+   "Lp_ac_thr_f0",
+   "Lp_cooler_f0",
+   "Lp_filtering_thr_f1",
+   "Lp_sensor1_f0",
+   "Ls_ac_thr_corrected_value",
+   "Ls_filtering_thr_raw_value1",
+   "TTb_discrete_sensor1",
+   "TTb_eth0",
+   "TTf_discrete_cooler",
+   "TTf_discrete_sensor1",
+   "TTf_eth0"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef3/valhi",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms.json",
+  "sid": "aadl_esweek_ex3_integration_distributed",
+  "element": "L_etef3",
+  "kind": "limit_hi",
+  "bound": 10000.0,
+  "names": [
+   "Lp_ac_thr_f1",
+   "Lp_filtering_thr_f1",
+   "Lp_heater_f0",
+   "Lp_sensor1_f0",
+   "Ls_ac_thr_corrected_value",
+   "Ls_filtering_thr_raw_value1",
+   "TTb_discrete_sensor1",
+   "TTb_eth0",
+   "TTf_discrete_heater",
+   "TTf_discrete_sensor1",
+   "TTf_eth0"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef3/mag",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms.json",
+  "sid": "aadl_esweek_ex3_integration_distributed",
+  "element": "L_etef3",
+  "kind": "mag",
+  "bound": 2500.0,
+  "names": [
+   "Lp_ac_thr_f1",
+   "Lp_filtering_thr_f1",
+   "Lp_heater_f0",
+   "Lp_sensor1_f0",
+   "Ls_ac_thr_corrected_value",
+   "Ls_filtering_thr_raw_value1",
+   "TTb_discrete_sensor1",
+   "TTb_eth0",
+   "TTf_discrete_heater",
+   "TTf_discrete_sensor1",
+   "TTf_eth0"
+  ]
+ },
+ {
+  "subject": "AADL B",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed_b/etef0/valhi",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms_B.json",
+  "sid": "aadl_esweek_ex3_integration_distributed_b",
+  "element": "L_etef0",
+  "kind": "limit_hi",
+  "bound": 10000.0,
+  "names": [
+   "TTb_discrete_sensor0",
+   "TTb_eth0",
+   "TTf_discrete_cooler",
+   "TTf_discrete_sensor0",
+   "TTf_eth0"
+  ]
+ },
+ {
+  "subject": "AADL B",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed_b/etef1/valhi",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms_B.json",
+  "sid": "aadl_esweek_ex3_integration_distributed_b",
+  "element": "L_etef1",
+  "kind": "limit_hi",
+  "bound": 10000.0,
+  "names": [
+   "TTb_discrete_sensor0",
+   "TTb_eth0",
+   "TTf_discrete_heater",
+   "TTf_discrete_sensor0",
+   "TTf_eth0"
+  ]
+ },
+ {
+  "subject": "AADL B",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed_b/etef2/valhi",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms_B.json",
+  "sid": "aadl_esweek_ex3_integration_distributed_b",
+  "element": "L_etef2",
+  "kind": "limit_hi",
+  "bound": 10000.0,
+  "names": [
+   "TTb_discrete_sensor1",
+   "TTb_eth0",
+   "TTf_discrete_cooler",
+   "TTf_discrete_sensor1",
+   "TTf_eth0"
+  ]
+ },
+ {
+  "subject": "AADL B",
+  "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed_b/etef3/valhi",
+  "file": "subjects/aadl/esweek_ex3/esweek_ex3_mms_B.json",
+  "sid": "aadl_esweek_ex3_integration_distributed_b",
+  "element": "L_etef3",
+  "kind": "limit_hi",
+  "bound": 10000.0,
+  "names": [
+   "TTb_discrete_sensor1",
+   "TTb_eth0",
+   "TTf_discrete_heater",
+   "TTf_discrete_sensor1",
+   "TTf_eth0"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/a.actuating_sink/valhi",
+  "file": "subjects/aadl/latency_cs/latency_cs_mms.json",
+  "sid": "aadl_latency_cs_integration_software_generic",
+  "element": "Lpath_a_actuating_sink",
+  "kind": "limit_hi",
+  "bound": 7.0,
+  "names": [
+   "Lp_a_tc_collect_path",
+   "Lp_a_td_display_sink",
+   "Ls_a_tc_datain"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/a.actuating_sink/mag",
+  "file": "subjects/aadl/latency_cs/latency_cs_mms.json",
+  "sid": "aadl_latency_cs_integration_software_generic",
+  "element": "Lpath_a_actuating_sink",
+  "kind": "mag",
+  "bound": 1.0,
+  "names": [
+   "Lp_a_tc_collect_path",
+   "Lp_a_td_display_sink",
+   "Ls_a_tc_datain"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/p.processing_path0/valhi",
+  "file": "subjects/aadl/latency_cs/latency_cs_mms.json",
+  "sid": "aadl_latency_cs_integration_software_generic",
+  "element": "Lpath_p_processing_path0",
+  "kind": "limit_hi",
+  "bound": 4.0,
+  "names": [
+   "Lp_p_tf_filter_path0",
+   "Ls_p_tf_datain1"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/p.processing_path0/mag",
+  "file": "subjects/aadl/latency_cs/latency_cs_mms.json",
+  "sid": "aadl_latency_cs_integration_software_generic",
+  "element": "Lpath_p_processing_path0",
+  "kind": "mag",
+  "bound": 0.5,
+  "names": [
+   "Lp_p_tf_filter_path0",
+   "Ls_p_tf_datain1"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/etef0/valhi",
+  "file": "subjects/aadl/latency_cs/latency_cs_mms.json",
+  "sid": "aadl_latency_cs_integration_software_generic",
+  "element": "L_etef0",
+  "kind": "limit_hi",
+  "bound": 30.0,
+  "names": [
+   "Lp_a_tc_collect_path",
+   "Lp_a_td_display_sink",
+   "Lp_p_tf_filter_path0",
+   "Lp_s1_ts_sensing_source",
+   "Ls_a_tc_datain",
+   "Ls_p_tf_datain1"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/etef0/mag",
+  "file": "subjects/aadl/latency_cs/latency_cs_mms.json",
+  "sid": "aadl_latency_cs_integration_software_generic",
+  "element": "L_etef0",
+  "kind": "mag",
+  "bound": 5.0,
+  "names": [
+   "Lp_a_tc_collect_path",
+   "Lp_a_td_display_sink",
+   "Lp_p_tf_filter_path0",
+   "Lp_s1_ts_sensing_source",
+   "Ls_a_tc_datain",
+   "Ls_p_tf_datain1"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/p.processing_path1/valhi",
+  "file": "subjects/aadl/latency_cs/latency_cs_mms.json",
+  "sid": "aadl_latency_cs_integration_software_generic",
+  "element": "Lpath_p_processing_path1",
+  "kind": "limit_hi",
+  "bound": 4.0,
+  "names": [
+   "Lp_p_tf_filter_path1",
+   "Ls_p_tf_datain2"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/p.processing_path1/mag",
+  "file": "subjects/aadl/latency_cs/latency_cs_mms.json",
+  "sid": "aadl_latency_cs_integration_software_generic",
+  "element": "Lpath_p_processing_path1",
+  "kind": "mag",
+  "bound": 0.5,
+  "names": [
+   "Lp_p_tf_filter_path1",
+   "Ls_p_tf_datain2"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/etef1/valhi",
+  "file": "subjects/aadl/latency_cs/latency_cs_mms.json",
+  "sid": "aadl_latency_cs_integration_software_generic",
+  "element": "L_etef1",
+  "kind": "limit_hi",
+  "bound": 30.0,
+  "names": [
+   "Lp_a_tc_collect_path",
+   "Lp_a_td_display_sink",
+   "Lp_p_tf_filter_path1",
+   "Lp_s2_ts_sensing_source",
+   "Ls_a_tc_datain",
+   "Ls_p_tf_datain2"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/etef1/mag",
+  "file": "subjects/aadl/latency_cs/latency_cs_mms.json",
+  "sid": "aadl_latency_cs_integration_software_generic",
+  "element": "L_etef1",
+  "kind": "mag",
+  "bound": 5.0,
+  "names": [
+   "Lp_a_tc_collect_path",
+   "Lp_a_td_display_sink",
+   "Lp_p_tf_filter_path1",
+   "Lp_s2_ts_sensing_source",
+   "Ls_a_tc_datain",
+   "Ls_p_tf_datain2"
+  ]
+ },
+ {
+  "subject": "AADL B",
+  "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic_b/a.actuating_sink/valhi",
+  "file": "subjects/aadl/latency_cs/latency_cs_mms_B.json",
+  "sid": "aadl_latency_cs_integration_software_generic_b",
+  "element": "Lpath_a_actuating_sink",
+  "kind": "limit_hi",
+  "bound": 7.0,
+  "names": [
+   "Lp_a_tc_collect_path",
+   "Lp_a_td_display_sink"
+  ]
+ },
+ {
+  "subject": "AADL B",
+  "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic_b/a.actuating_sink/mag",
+  "file": "subjects/aadl/latency_cs/latency_cs_mms_B.json",
+  "sid": "aadl_latency_cs_integration_software_generic_b",
+  "element": "Lpath_a_actuating_sink",
+  "kind": "mag",
+  "bound": 1.0,
+  "names": [
+   "Lp_a_tc_collect_path",
+   "Lp_a_td_display_sink"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/a.actuating_sink/valhi",
+  "file": "subjects/aadl/latency_cs/latency_cs_mms.json",
+  "sid": "aadl_latency_cs_integration_software_distributed",
+  "element": "Lpath_a_actuating_sink",
+  "kind": "limit_hi",
+  "bound": 7.0,
+  "names": [
+   "Lp_a_tc_collect_path",
+   "Lp_a_td_display_sink",
+   "Ls_a_tc_datain"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/a.actuating_sink/mag",
+  "file": "subjects/aadl/latency_cs/latency_cs_mms.json",
+  "sid": "aadl_latency_cs_integration_software_distributed",
+  "element": "Lpath_a_actuating_sink",
+  "kind": "mag",
+  "bound": 1.0,
+  "names": [
+   "Lp_a_tc_collect_path",
+   "Lp_a_td_display_sink",
+   "Ls_a_tc_datain"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/p.processing_path0/valhi",
+  "file": "subjects/aadl/latency_cs/latency_cs_mms.json",
+  "sid": "aadl_latency_cs_integration_software_distributed",
+  "element": "Lpath_p_processing_path0",
+  "kind": "limit_hi",
+  "bound": 4.0,
+  "names": [
+   "Lp_p_tf_filter_path0",
+   "Ls_p_tf_datain1"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/p.processing_path0/mag",
+  "file": "subjects/aadl/latency_cs/latency_cs_mms.json",
+  "sid": "aadl_latency_cs_integration_software_distributed",
+  "element": "Lpath_p_processing_path0",
+  "kind": "mag",
+  "bound": 0.5,
+  "names": [
+   "Lp_p_tf_filter_path0",
+   "Ls_p_tf_datain1"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/etef0/valhi",
+  "file": "subjects/aadl/latency_cs/latency_cs_mms.json",
+  "sid": "aadl_latency_cs_integration_software_distributed",
+  "element": "L_etef0",
+  "kind": "limit_hi",
+  "bound": 30.0,
+  "names": [
+   "Lb_generic_protocol",
+   "Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0",
+   "Lp_a_tc_collect_path",
+   "Lp_a_td_display_sink",
+   "Lp_p_tf_filter_path0",
+   "Lp_s1_ts_sensing_source",
+   "Ls_a_tc_datain",
+   "Ls_p_tf_datain1",
+   "TTb_p_a_bus",
+   "TTb_s_p_bus",
+   "TTf_p_a_bus",
+   "TTf_s_p_bus"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/etef0/mag",
+  "file": "subjects/aadl/latency_cs/latency_cs_mms.json",
+  "sid": "aadl_latency_cs_integration_software_distributed",
+  "element": "L_etef0",
+  "kind": "mag",
+  "bound": 5.0,
+  "names": [
+   "Lb_generic_protocol",
+   "Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0",
+   "Lp_a_tc_collect_path",
+   "Lp_a_td_display_sink",
+   "Lp_p_tf_filter_path0",
+   "Lp_s1_ts_sensing_source",
+   "Ls_a_tc_datain",
+   "Ls_p_tf_datain1",
+   "TTb_p_a_bus",
+   "TTb_s_p_bus",
+   "TTf_p_a_bus",
+   "TTf_s_p_bus"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/p.processing_path1/valhi",
+  "file": "subjects/aadl/latency_cs/latency_cs_mms.json",
+  "sid": "aadl_latency_cs_integration_software_distributed",
+  "element": "Lpath_p_processing_path1",
+  "kind": "limit_hi",
+  "bound": 4.0,
+  "names": [
+   "Lp_p_tf_filter_path1",
+   "Ls_p_tf_datain2"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/p.processing_path1/mag",
+  "file": "subjects/aadl/latency_cs/latency_cs_mms.json",
+  "sid": "aadl_latency_cs_integration_software_distributed",
+  "element": "Lpath_p_processing_path1",
+  "kind": "mag",
+  "bound": 0.5,
+  "names": [
+   "Lp_p_tf_filter_path1",
+   "Ls_p_tf_datain2"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/etef1/valhi",
+  "file": "subjects/aadl/latency_cs/latency_cs_mms.json",
+  "sid": "aadl_latency_cs_integration_software_distributed",
+  "element": "L_etef1",
+  "kind": "limit_hi",
+  "bound": 30.0,
+  "names": [
+   "Lb_generic_protocol",
+   "Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1",
+   "Lp_a_tc_collect_path",
+   "Lp_a_td_display_sink",
+   "Lp_p_tf_filter_path1",
+   "Lp_s2_ts_sensing_source",
+   "Ls_a_tc_datain",
+   "Ls_p_tf_datain2",
+   "TTb_p_a_bus",
+   "TTb_s_p_bus",
+   "TTf_p_a_bus",
+   "TTf_s_p_bus"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/etef1/mag",
+  "file": "subjects/aadl/latency_cs/latency_cs_mms.json",
+  "sid": "aadl_latency_cs_integration_software_distributed",
+  "element": "L_etef1",
+  "kind": "mag",
+  "bound": 5.0,
+  "names": [
+   "Lb_generic_protocol",
+   "Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1",
+   "Lp_a_tc_collect_path",
+   "Lp_a_td_display_sink",
+   "Lp_p_tf_filter_path1",
+   "Lp_s2_ts_sensing_source",
+   "Ls_a_tc_datain",
+   "Ls_p_tf_datain2",
+   "TTb_p_a_bus",
+   "TTb_s_p_bus",
+   "TTf_p_a_bus",
+   "TTf_s_p_bus"
+  ]
+ },
+ {
+  "subject": "AADL B",
+  "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed_b/a.actuating_sink/valhi",
+  "file": "subjects/aadl/latency_cs/latency_cs_mms_B.json",
+  "sid": "aadl_latency_cs_integration_software_distributed_b",
+  "element": "Lpath_a_actuating_sink",
+  "kind": "limit_hi",
+  "bound": 7.0,
+  "names": [
+   "Lp_a_tc_collect_path",
+   "Lp_a_td_display_sink"
+  ]
+ },
+ {
+  "subject": "AADL B",
+  "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed_b/a.actuating_sink/mag",
+  "file": "subjects/aadl/latency_cs/latency_cs_mms_B.json",
+  "sid": "aadl_latency_cs_integration_software_distributed_b",
+  "element": "Lpath_a_actuating_sink",
+  "kind": "mag",
+  "bound": 1.0,
+  "names": [
+   "Lp_a_tc_collect_path",
+   "Lp_a_td_display_sink"
+  ]
+ },
+ {
+  "subject": "AADL B",
+  "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed_b/etef0/valhi",
+  "file": "subjects/aadl/latency_cs/latency_cs_mms_B.json",
+  "sid": "aadl_latency_cs_integration_software_distributed_b",
+  "element": "L_etef0",
+  "kind": "limit_hi",
+  "bound": 30.0,
+  "names": [
+   "Lb_generic_protocol",
+   "Lp_a_tc_collect_path",
+   "Lp_a_td_display_sink",
+   "Lp_p_tf_filter_path0",
+   "Lp_s1_ts_sensing_source",
+   "TTb_p_a_bus",
+   "TTb_s_p_bus",
+   "TTf_p_a_bus",
+   "TTf_s_p_bus"
+  ]
+ },
+ {
+  "subject": "AADL B",
+  "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed_b/etef1/valhi",
+  "file": "subjects/aadl/latency_cs/latency_cs_mms_B.json",
+  "sid": "aadl_latency_cs_integration_software_distributed_b",
+  "element": "L_etef1",
+  "kind": "limit_hi",
+  "bound": 30.0,
+  "names": [
+   "Lb_generic_protocol",
+   "Lp_a_tc_collect_path",
+   "Lp_a_td_display_sink",
+   "Lp_p_tf_filter_path1",
+   "Lp_s2_ts_sensing_source",
+   "TTb_p_a_bus",
+   "TTb_s_p_bus",
+   "TTf_p_a_bus",
+   "TTf_s_p_bus"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_generic/etef0/valhi",
+  "file": "subjects/aadl/latency_distributed/latency_distributed_mms.json",
+  "sid": "aadl_latency_distributed_latencytest_generic",
+  "element": "L_etef0",
+  "kind": "limit_hi",
+  "bound": 10.0,
+  "names": [
+   "Lp_r_task1_fsink",
+   "Lp_s_task1_fsource",
+   "Ls_r_task1_inp"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_generic/etef0/mag",
+  "file": "subjects/aadl/latency_distributed/latency_distributed_mms.json",
+  "sid": "aadl_latency_distributed_latencytest_generic",
+  "element": "L_etef0",
+  "kind": "mag",
+  "bound": 2.5,
+  "names": [
+   "Lp_r_task1_fsink",
+   "Lp_s_task1_fsource",
+   "Ls_r_task1_inp"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_distributed/etef0/valhi",
+  "file": "subjects/aadl/latency_distributed/latency_distributed_mms.json",
+  "sid": "aadl_latency_distributed_latencytest_distributed",
+  "element": "L_etef0",
+  "kind": "limit_hi",
+  "bound": 10.0,
+  "names": [
+   "Lp_r_task1_fsink",
+   "Lp_s_task1_fsource",
+   "Ls_r_task1_inp"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_distributed/etef0/mag",
+  "file": "subjects/aadl/latency_distributed/latency_distributed_mms.json",
+  "sid": "aadl_latency_distributed_latencytest_distributed",
+  "element": "L_etef0",
+  "kind": "mag",
+  "bound": 2.5,
+  "names": [
+   "Lp_r_task1_fsink",
+   "Lp_s_task1_fsource",
+   "Ls_r_task1_inp"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_normal/etef0/valhi",
+  "file": "subjects/aadl/latency_distributed/latency_distributed_mms.json",
+  "sid": "aadl_latency_distributed_latencytest_normal",
+  "element": "L_etef0",
+  "kind": "limit_hi",
+  "bound": 10.0,
+  "names": [
+   "Lp_r_task1_fsink",
+   "Lp_s_task1_fsource",
+   "Ls_r_task1_inp",
+   "TTb_b",
+   "TTf_b"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_normal/etef0/mag",
+  "file": "subjects/aadl/latency_distributed/latency_distributed_mms.json",
+  "sid": "aadl_latency_distributed_latencytest_normal",
+  "element": "L_etef0",
+  "kind": "mag",
+  "bound": 2.5,
+  "names": [
+   "Lp_r_task1_fsink",
+   "Lp_s_task1_fsource",
+   "Ls_r_task1_inp",
+   "TTb_b",
+   "TTf_b"
+  ]
+ },
+ {
+  "subject": "AADL B",
+  "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_normal_b/etef0/valhi",
+  "file": "subjects/aadl/latency_distributed/latency_distributed_mms_B.json",
+  "sid": "aadl_latency_distributed_latencytest_normal_b",
+  "element": "L_etef0",
+  "kind": "limit_hi",
+  "bound": 10.0,
+  "names": [
+   "TTb_b",
+   "TTf_b"
+  ]
+ },
+ {
+  "subject": "AADL B",
+  "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_normal_b/etef0/mag",
+  "file": "subjects/aadl/latency_distributed/latency_distributed_mms_B.json",
+  "sid": "aadl_latency_distributed_latencytest_normal_b",
+  "element": "L_etef0",
+  "kind": "mag",
+  "bound": 2.5,
+  "names": [
+   "TTb_b",
+   "TTf_b"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_nobus/etef0/valhi",
+  "file": "subjects/aadl/latency_distributed/latency_distributed_mms.json",
+  "sid": "aadl_latency_distributed_latencytest_nobus",
+  "element": "L_etef0",
+  "kind": "limit_hi",
+  "bound": 10.0,
+  "names": [
+   "Lp_r_task1_fsink",
+   "Lp_s_task1_fsource",
+   "Ls_r_task1_inp"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_nobus/etef0/mag",
+  "file": "subjects/aadl/latency_distributed/latency_distributed_mms.json",
+  "sid": "aadl_latency_distributed_latencytest_nobus",
+  "element": "L_etef0",
+  "kind": "mag",
+  "bound": 2.5,
+  "names": [
+   "Lp_r_task1_fsink",
+   "Lp_s_task1_fsource",
+   "Ls_r_task1_inp"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_unbound/etef0/valhi",
+  "file": "subjects/aadl/latency_distributed/latency_distributed_mms.json",
+  "sid": "aadl_latency_distributed_latencytest_unbound",
+  "element": "L_etef0",
+  "kind": "limit_hi",
+  "bound": 10.0,
+  "names": [
+   "Lp_r_task1_fsink",
+   "Lp_s_task1_fsource",
+   "Ls_r_task1_inp"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_unbound/etef0/mag",
+  "file": "subjects/aadl/latency_distributed/latency_distributed_mms.json",
+  "sid": "aadl_latency_distributed_latencytest_unbound",
+  "element": "L_etef0",
+  "kind": "mag",
+  "bound": 2.5,
+  "names": [
+   "Lp_r_task1_fsink",
+   "Lp_s_task1_fsource",
+   "Ls_r_task1_inp"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/patterns/aadl_patterns_producer_consumer_example_i/f0/valhi",
+  "file": "subjects/aadl/patterns/patterns_mms.json",
+  "sid": "aadl_patterns_producer_consumer_example_i",
+  "element": "L_f0",
+  "kind": "limit_hi",
+  "bound": 50.0,
+  "names": [
+   "Lp_consumer_prs_thr_f0",
+   "Lp_producer_prs_thr_f0",
+   "Ls_consumer_prs_thr_datain",
+   "TTb_eth",
+   "TTf_eth"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/patterns/aadl_patterns_producer_consumer_example_i/f0/mag",
+  "file": "subjects/aadl/patterns/patterns_mms.json",
+  "sid": "aadl_patterns_producer_consumer_example_i",
+  "element": "L_f0",
+  "kind": "mag",
+  "bound": 15.0,
+  "names": [
+   "Lp_consumer_prs_thr_f0",
+   "Lp_producer_prs_thr_f0",
+   "Ls_consumer_prs_thr_datain",
+   "TTb_eth",
+   "TTf_eth"
+  ]
+ },
+ {
+  "subject": "AADL B",
+  "id": "aadl/patterns/aadl_patterns_producer_consumer_example_i_b/f0/valhi",
+  "file": "subjects/aadl/patterns/patterns_mms_B.json",
+  "sid": "aadl_patterns_producer_consumer_example_i_b",
+  "element": "L_f0",
+  "kind": "limit_hi",
+  "bound": 50.0,
+  "names": [
+   "TTb_eth",
+   "TTf_eth"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/patterns/aadl_patterns_sense_actuate_example_i/f0/valhi",
+  "file": "subjects/aadl/patterns/patterns_mms.json",
+  "sid": "aadl_patterns_sense_actuate_example_i",
+  "element": "L_f0",
+  "kind": "limit_hi",
+  "bound": 50.0,
+  "names": [
+   "Lbq_eth0_processing_command_value_actuate_command_val_c1",
+   "Lbq_eth0_sensor_sensing_val_processing_sensing_value_c0",
+   "TTb_eth0",
+   "TTf_eth0"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/patterns/aadl_patterns_sense_actuate_example_i/f0/mag",
+  "file": "subjects/aadl/patterns/patterns_mms.json",
+  "sid": "aadl_patterns_sense_actuate_example_i",
+  "element": "L_f0",
+  "kind": "mag",
+  "bound": 15.0,
+  "names": [
+   "Lbq_eth0_processing_command_value_actuate_command_val_c1",
+   "Lbq_eth0_sensor_sensing_val_processing_sensing_value_c0",
+   "TTb_eth0",
+   "TTf_eth0"
+  ]
+ },
+ {
+  "subject": "AADL B",
+  "id": "aadl/patterns/aadl_patterns_sense_actuate_example_i_b/f0/valhi",
+  "file": "subjects/aadl/patterns/patterns_mms_B.json",
+  "sid": "aadl_patterns_sense_actuate_example_i_b",
+  "element": "L_f0",
+  "kind": "limit_hi",
+  "bound": 50.0,
+  "names": [
+   "TTb_eth0",
+   "TTf_eth0"
+  ]
+ },
+ {
+  "subject": "AADL B",
+  "id": "aadl/patterns/aadl_patterns_sense_actuate_example_i_b/f0/mag",
+  "file": "subjects/aadl/patterns/patterns_mms_B.json",
+  "sid": "aadl_patterns_sense_actuate_example_i_b",
+  "element": "L_f0",
+  "kind": "mag",
+  "bound": 15.0,
+  "names": [
+   "TTb_eth0",
+   "TTf_eth0"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/patterns/aadl_patterns_voter_example_i/f0/valhi",
+  "file": "subjects/aadl/patterns/patterns_mms.json",
+  "sid": "aadl_patterns_voter_example_i",
+  "element": "L_f0",
+  "kind": "limit_hi",
+  "bound": 50.0,
+  "names": [
+   "Lbq_eth_producer0_prs_producer_thr_dataout_voter_aab958",
+   "Lp_producer0_prs_producer_thr_f0",
+   "Lp_voter_prs_voter_thr_f0",
+   "Ls_voter_prs_voter_thr_datain0",
+   "TTb_eth",
+   "TTf_eth"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/patterns/aadl_patterns_voter_example_i/f0/mag",
+  "file": "subjects/aadl/patterns/patterns_mms.json",
+  "sid": "aadl_patterns_voter_example_i",
+  "element": "L_f0",
+  "kind": "mag",
+  "bound": 15.0,
+  "names": [
+   "Lbq_eth_producer0_prs_producer_thr_dataout_voter_aab958",
+   "Lp_producer0_prs_producer_thr_f0",
+   "Lp_voter_prs_voter_thr_f0",
+   "Ls_voter_prs_voter_thr_datain0",
+   "TTb_eth",
+   "TTf_eth"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/patterns/aadl_patterns_voter_example_i/f1/valhi",
+  "file": "subjects/aadl/patterns/patterns_mms.json",
+  "sid": "aadl_patterns_voter_example_i",
+  "element": "L_f1",
+  "kind": "limit_hi",
+  "bound": 50.0,
+  "names": [
+   "Lbq_eth_producer1_prs_producer_thr_dataout_voter_136cad",
+   "Lp_producer1_prs_producer_thr_f0",
+   "Lp_voter_prs_voter_thr_f1",
+   "Ls_voter_prs_voter_thr_datain1",
+   "TTb_eth",
+   "TTf_eth"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/patterns/aadl_patterns_voter_example_i/f1/mag",
+  "file": "subjects/aadl/patterns/patterns_mms.json",
+  "sid": "aadl_patterns_voter_example_i",
+  "element": "L_f1",
+  "kind": "mag",
+  "bound": 15.0,
+  "names": [
+   "Lbq_eth_producer1_prs_producer_thr_dataout_voter_136cad",
+   "Lp_producer1_prs_producer_thr_f0",
+   "Lp_voter_prs_voter_thr_f1",
+   "Ls_voter_prs_voter_thr_datain1",
+   "TTb_eth",
+   "TTf_eth"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/patterns/aadl_patterns_voter_example_i/f2/valhi",
+  "file": "subjects/aadl/patterns/patterns_mms.json",
+  "sid": "aadl_patterns_voter_example_i",
+  "element": "L_f2",
+  "kind": "limit_hi",
+  "bound": 50.0,
+  "names": [
+   "Lbq_eth_producer2_prs_producer_thr_dataout_voter_26f581",
+   "Lp_producer2_prs_producer_thr_f0",
+   "Lp_voter_prs_voter_thr_f2",
+   "Ls_voter_prs_voter_thr_datain2",
+   "TTb_eth",
+   "TTf_eth"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/patterns/aadl_patterns_voter_example_i/f2/mag",
+  "file": "subjects/aadl/patterns/patterns_mms.json",
+  "sid": "aadl_patterns_voter_example_i",
+  "element": "L_f2",
+  "kind": "mag",
+  "bound": 15.0,
+  "names": [
+   "Lbq_eth_producer2_prs_producer_thr_dataout_voter_26f581",
+   "Lp_producer2_prs_producer_thr_f0",
+   "Lp_voter_prs_voter_thr_f2",
+   "Ls_voter_prs_voter_thr_datain2",
+   "TTb_eth",
+   "TTf_eth"
+  ]
+ },
+ {
+  "subject": "AADL B",
+  "id": "aadl/patterns/aadl_patterns_voter_example_i_b/f0/valhi",
+  "file": "subjects/aadl/patterns/patterns_mms_B.json",
+  "sid": "aadl_patterns_voter_example_i_b",
+  "element": "L_f0",
+  "kind": "limit_hi",
+  "bound": 50.0,
+  "names": [
+   "TTb_eth",
+   "TTf_eth"
+  ]
+ },
+ {
+  "subject": "AADL B",
+  "id": "aadl/patterns/aadl_patterns_voter_example_i_b/f1/valhi",
+  "file": "subjects/aadl/patterns/patterns_mms_B.json",
+  "sid": "aadl_patterns_voter_example_i_b",
+  "element": "L_f1",
+  "kind": "limit_hi",
+  "bound": 50.0,
+  "names": [
+   "TTb_eth",
+   "TTf_eth"
+  ]
+ },
+ {
+  "subject": "AADL B",
+  "id": "aadl/patterns/aadl_patterns_voter_example_i_b/f2/valhi",
+  "file": "subjects/aadl/patterns/patterns_mms_B.json",
+  "sid": "aadl_patterns_voter_example_i_b",
+  "element": "L_f2",
+  "kind": "limit_hi",
+  "bound": 50.0,
+  "names": [
+   "TTb_eth",
+   "TTf_eth"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/samplework/aadl_samplework_sensorprocessing_impl/processingflow/mag",
+  "file": "subjects/aadl/samplework/samplework_mms.json",
+  "sid": "aadl_samplework_sensorprocessing_impl",
+  "element": "L_datasetProcessing_processingflow",
+  "kind": "mag",
+  "bound": 250.0,
+  "names": [
+   "Lp_datasetProcessing_tg_taskA_flowThruThreadA",
+   "Lp_datasetProcessing_tg_taskB_flowThruThreadB",
+   "Lp_datasetProcessing_tg_taskC_flowThruThreadC",
+   "Lp_datasetProcessing_tg_taskD_flowThruThreadD",
+   "Lq_datasetProcessing_tg_taskA_samplesIn",
+   "Lq_datasetProcessing_tg_taskB_samplesIn",
+   "Lq_datasetProcessing_tg_taskC_samplesIn",
+   "Lq_datasetProcessing_tg_taskD_samplesIn"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/speed_regulation/aadl_speed_regulation_integration_generic/f0/mag",
+  "file": "subjects/aadl/speed_regulation/speed_regulation_mms.json",
+  "sid": "aadl_speed_regulation_integration_generic",
+  "element": "L_f0",
+  "kind": "mag",
+  "bound": 100.0,
+  "names": [
+   "Lp_emergency_detection_thr_f1",
+   "Lp_image_acquisition_thr_acq_f0",
+   "Lp_obstacle_camera_f0",
+   "Lp_obstacle_detection_thr_f0",
+   "Lp_obstacle_distance_evaluation_thr_f1",
+   "Lp_warning_activation_thr_f0",
+   "Lp_warning_alert_f0",
+   "Ls_emergency_detection_thr_obstacle_distance",
+   "Ls_image_acquisition_thr_acq_picture",
+   "Ls_obstacle_detection_thr_camera",
+   "Ls_obstacle_distance_evaluation_thr_obstacle_detected",
+   "Ls_warning_activation_thr_emergency_detected",
+   "Ls_warning_alert_warning"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/speed_regulation/aadl_speed_regulation_integration_implementation1/f0/mag",
+  "file": "subjects/aadl/speed_regulation/speed_regulation_mms.json",
+  "sid": "aadl_speed_regulation_integration_implementation1",
+  "element": "L_f0",
+  "kind": "mag",
+  "bound": 100.0,
+  "names": [
+   "Lp_emergency_detection_thr_f1",
+   "Lp_image_acquisition_thr_acq_f0",
+   "Lp_obstacle_camera_f0",
+   "Lp_obstacle_detection_thr_f0",
+   "Lp_obstacle_distance_evaluation_thr_f1",
+   "Lp_warning_activation_thr_f0",
+   "Lp_warning_alert_f0",
+   "Ls_emergency_detection_thr_obstacle_distance",
+   "Ls_image_acquisition_thr_acq_picture",
+   "Ls_obstacle_detection_thr_camera",
+   "Ls_obstacle_distance_evaluation_thr_obstacle_detected",
+   "Ls_warning_activation_thr_emergency_detected",
+   "Ls_warning_alert_warning",
+   "TTb_can",
+   "TTf_can"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/speed_regulation/aadl_speed_regulation_integration_implementation2/f0/valhi",
+  "file": "subjects/aadl/speed_regulation/speed_regulation_mms.json",
+  "sid": "aadl_speed_regulation_integration_implementation2",
+  "element": "L_f0",
+  "kind": "limit_hi",
+  "bound": 900.0,
+  "names": [
+   "Lp_emergency_detection_thr_f1",
+   "Lp_image_acquisition_thr_acq_f0",
+   "Lp_obstacle_camera_f0",
+   "Lp_obstacle_detection_thr_f0",
+   "Lp_obstacle_distance_evaluation_thr_f1",
+   "Lp_warning_activation_thr_f0",
+   "Lp_warning_alert_f0",
+   "Ls_emergency_detection_thr_obstacle_distance",
+   "Ls_image_acquisition_thr_acq_picture",
+   "Ls_obstacle_detection_thr_camera",
+   "Ls_obstacle_distance_evaluation_thr_obstacle_detected",
+   "Ls_warning_activation_thr_emergency_detected",
+   "Ls_warning_alert_warning",
+   "TTb_bus1",
+   "TTf_bus1"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/speed_regulation/aadl_speed_regulation_integration_implementation2/f0/mag",
+  "file": "subjects/aadl/speed_regulation/speed_regulation_mms.json",
+  "sid": "aadl_speed_regulation_integration_implementation2",
+  "element": "L_f0",
+  "kind": "mag",
+  "bound": 100.0,
+  "names": [
+   "Lp_emergency_detection_thr_f1",
+   "Lp_image_acquisition_thr_acq_f0",
+   "Lp_obstacle_camera_f0",
+   "Lp_obstacle_detection_thr_f0",
+   "Lp_obstacle_distance_evaluation_thr_f1",
+   "Lp_warning_activation_thr_f0",
+   "Lp_warning_alert_f0",
+   "Ls_emergency_detection_thr_obstacle_distance",
+   "Ls_image_acquisition_thr_acq_picture",
+   "Ls_obstacle_detection_thr_camera",
+   "Ls_obstacle_distance_evaluation_thr_obstacle_detected",
+   "Ls_warning_activation_thr_emergency_detected",
+   "Ls_warning_alert_warning",
+   "TTb_bus1",
+   "TTf_bus1"
+  ]
+ },
+ {
+  "subject": "AADL B",
+  "id": "aadl/speed_regulation/aadl_speed_regulation_integration_implementation2_b/f0/valhi",
+  "file": "subjects/aadl/speed_regulation/speed_regulation_mms_B.json",
+  "sid": "aadl_speed_regulation_integration_implementation2_b",
+  "element": "L_f0",
+  "kind": "limit_hi",
+  "bound": 900.0,
+  "names": [
+   "Lp_image_acquisition_thr_acq_f0",
+   "Lp_obstacle_camera_f0",
+   "Lp_obstacle_detection_thr_f0",
+   "TTb_bus1",
+   "TTf_bus1"
+  ]
+ },
+ {
+  "subject": "AADL B",
+  "id": "aadl/speed_regulation/aadl_speed_regulation_integration_implementation2_b/f0/mag",
+  "file": "subjects/aadl/speed_regulation/speed_regulation_mms_B.json",
+  "sid": "aadl_speed_regulation_integration_implementation2_b",
+  "element": "L_f0",
+  "kind": "mag",
+  "bound": 100.0,
+  "names": [
+   "Lp_image_acquisition_thr_acq_f0",
+   "Lp_obstacle_camera_f0",
+   "Lp_obstacle_detection_thr_f0",
+   "TTb_bus1",
+   "TTf_bus1"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/stabilator/aadl_stabilator_aircraftstabilator_i/critical1/valhi",
+  "file": "subjects/aadl/stabilator/stabilator_mms.json",
+  "sid": "aadl_stabilator_aircraftstabilator_i",
+  "element": "L_critical1",
+  "kind": "limit_hi",
+  "bound": 20.0,
+  "names": [
+   "Lp_StabAct1_fs",
+   "Lp_StabilatorController_CLTask_CmdFlow",
+   "Lp_StabilatorPositionSensor_f1",
+   "Ls_StabilatorController_CLTask_Position"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/stabilator/aadl_stabilator_aircraftstabilator_i/critical1/mag",
+  "file": "subjects/aadl/stabilator/stabilator_mms.json",
+  "sid": "aadl_stabilator_aircraftstabilator_i",
+  "element": "L_critical1",
+  "kind": "mag",
+  "bound": 2.5,
+  "names": [
+   "Lp_StabAct1_fs",
+   "Lp_StabilatorController_CLTask_CmdFlow",
+   "Lp_StabilatorPositionSensor_f1",
+   "Ls_StabilatorController_CLTask_Position"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/stabilator/aadl_stabilator_aircraftstabilator_i/critical2/valhi",
+  "file": "subjects/aadl/stabilator/stabilator_mms.json",
+  "sid": "aadl_stabilator_aircraftstabilator_i",
+  "element": "L_critical2",
+  "kind": "limit_hi",
+  "bound": 20.0,
+  "names": [
+   "Lp_StabAct2_fs",
+   "Lp_StabilatorController_CLTask_CmdFlow",
+   "Lp_StabilatorPositionSensor_f1",
+   "Ls_StabilatorController_CLTask_Position"
+  ]
+ },
+ {
+  "subject": "AADL A",
+  "id": "aadl/stabilator/aadl_stabilator_aircraftstabilator_i/critical2/mag",
+  "file": "subjects/aadl/stabilator/stabilator_mms.json",
+  "sid": "aadl_stabilator_aircraftstabilator_i",
+  "element": "L_critical2",
+  "kind": "mag",
+  "bound": 2.5,
+  "names": [
+   "Lp_StabAct2_fs",
+   "Lp_StabilatorController_CLTask_CmdFlow",
+   "Lp_StabilatorPositionSensor_f1",
+   "Ls_StabilatorController_CLTask_Position"
+  ]
+ },
+ {
+  "subject": "AADL B",
+  "id": "aadl/stabilator/aadl_stabilator_aircraftstabilator_i_b/critical1/valhi",
+  "file": "subjects/aadl/stabilator/stabilator_mms_B.json",
+  "sid": "aadl_stabilator_aircraftstabilator_i_b",
+  "element": "L_critical1",
+  "kind": "limit_hi",
+  "bound": 20.0,
+  "names": [
+   "Lp_StabAct1_fs",
+   "Lp_StabilatorPositionSensor_f1"
+  ]
+ },
+ {
+  "subject": "AADL B",
+  "id": "aadl/stabilator/aadl_stabilator_aircraftstabilator_i_b/critical2/valhi",
+  "file": "subjects/aadl/stabilator/stabilator_mms_B.json",
+  "sid": "aadl_stabilator_aircraftstabilator_i_b",
+  "element": "L_critical2",
+  "kind": "limit_hi",
+  "bound": 20.0,
+  "names": [
+   "Lp_StabAct2_fs",
+   "Lp_StabilatorPositionSensor_f1"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "IDEAS.Examples.PPD12.Structure|wHallwayAvg",
+  "rhs": "s10/2 + s11/2",
+  "in_safe": [
+   "s10",
+   "s11"
+  ],
+  "lo": [
+   0.99,
+   1.26
+  ],
+  "hi": [
+   1.21,
+   1.54
+  ],
+  "names": [
+   "wHallway1",
+   "wHallway2"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "IDEAS.Examples.PPD12.Structure|wPorch",
+  "rhs": "-s12 + s9",
+  "in_safe": [
+   "s12",
+   "s9"
+  ],
+  "lo": [
+   1.26,
+   4.14
+  ],
+  "hi": [
+   1.54,
+   5.06
+  ],
+  "names": [
+   "wKitchen",
+   "wBuilding"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "IDEAS.Examples.PPD12.Structure|wZon",
+  "rhs": "s13/2 + s7/2",
+  "in_safe": [
+   "s13",
+   "s7"
+  ],
+  "lo": [
+   2.88,
+   2.565
+  ],
+  "hi": [
+   3.52,
+   3.135
+  ],
+  "names": [
+   "wZonStr",
+   "wBathroom"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "IDEAS.Examples.PPD12.Structure|Porch.l",
+  "rhs": "-s12 + s9",
+  "in_safe": [
+   "s12",
+   "s9"
+  ],
+  "lo": [
+   1.26,
+   4.14
+  ],
+  "hi": [
+   1.54,
+   5.06
+  ],
+  "names": [
+   "wKitchen",
+   "wBuilding"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "IDEAS.Examples.PPD12.Structure|hallway.l",
+  "rhs": "s10/2 + s11/2",
+  "in_safe": [
+   "s10",
+   "s11"
+  ],
+  "lo": [
+   0.99,
+   1.26
+  ],
+  "hi": [
+   1.21,
+   1.54
+  ],
+  "names": [
+   "wHallway1",
+   "wHallway2"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "IDEAS.Examples.PPD12.Structure|living.l",
+  "rhs": "s13/2 + s7/2",
+  "in_safe": [
+   "s13",
+   "s7"
+  ],
+  "lo": [
+   2.88,
+   2.565
+  ],
+  "hi": [
+   3.52,
+   3.135
+  ],
+  "names": [
+   "wZonStr",
+   "wBathroom"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator|C",
+  "rhs": "0.025*s3/(s0*s2)",
+  "in_safe": [
+   "s0",
+   "s2",
+   "s3"
+  ],
+  "lo": [
+   900.0,
+   9.0,
+   13.5
+  ],
+  "hi": [
+   1100.0,
+   11.0,
+   16.5
+  ],
+  "names": [
+   "R",
+   "VAmp",
+   "Vps"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator|R2",
+  "rhs": "s1*s3/s2",
+  "in_safe": [
+   "s1",
+   "s2",
+   "s3"
+  ],
+  "lo": [
+   950.0,
+   9.0,
+   13.5
+  ],
+  "hi": [
+   1050.0,
+   11.0,
+   16.5
+  ],
+  "names": [
+   "R1",
+   "VAmp",
+   "Vps"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator|c.C",
+  "rhs": "0.025*s3/(s0*s2)",
+  "in_safe": [
+   "s0",
+   "s2",
+   "s3"
+  ],
+  "lo": [
+   900.0,
+   9.0,
+   13.5
+  ],
+  "hi": [
+   1100.0,
+   11.0,
+   16.5
+  ],
+  "names": [
+   "R",
+   "VAmp",
+   "Vps"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator|r2.R",
+  "rhs": "s1*s3/s2",
+  "in_safe": [
+   "s1",
+   "s2",
+   "s3"
+  ],
+  "lo": [
+   950.0,
+   9.0,
+   13.5
+  ],
+  "hi": [
+   1050.0,
+   11.0,
+   16.5
+  ],
+  "names": [
+   "R1",
+   "VAmp",
+   "Vps"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap|leftLeg.l",
+  "rhs": "-s0 + s2",
+  "in_safe": [
+   "s0",
+   "s2"
+  ],
+  "lo": [
+   0.0098,
+   0.0997
+  ],
+  "hi": [
+   0.0102,
+   0.1003
+  ],
+  "names": [
+   "a",
+   "l"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap|lowerYoke.l",
+  "rhs": "-s0 + s2",
+  "in_safe": [
+   "s0",
+   "s2"
+  ],
+  "lo": [
+   0.0098,
+   0.0997
+  ],
+  "hi": [
+   0.0102,
+   0.1003
+  ],
+  "names": [
+   "a",
+   "l"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap|rightLeg.l",
+  "rhs": "-s0 - s1 + s2",
+  "in_safe": [
+   "s0",
+   "s1",
+   "s2"
+  ],
+  "lo": [
+   0.0098,
+   0.0009,
+   0.0997
+  ],
+  "hi": [
+   0.0102,
+   0.0011,
+   0.1003
+  ],
+  "names": [
+   "a",
+   "delta",
+   "l"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap|upperYoke.l",
+  "rhs": "-s0 + s2",
+  "in_safe": [
+   "s0",
+   "s2"
+  ],
+  "lo": [
+   0.0098,
+   0.0997
+  ],
+  "hi": [
+   0.0102,
+   0.1003
+  ],
+  "names": [
+   "a",
+   "l"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer1PhaseWithHysteresis|L1",
+  "rhs": "2.4*s0 + 2.4*s1",
+  "in_safe": [
+   "s0",
+   "s1"
+  ],
+  "lo": [
+   0.0135,
+   0.009
+  ],
+  "hi": [
+   0.0165,
+   0.011
+  ],
+  "names": [
+   "a",
+   "b"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer1PhaseWithHysteresis|L2",
+  "rhs": "2.4*s0 + 2.4*s1",
+  "in_safe": [
+   "s0",
+   "s1"
+  ],
+  "lo": [
+   0.0135,
+   0.009
+  ],
+  "hi": [
+   0.0165,
+   0.011
+  ],
+  "names": [
+   "a",
+   "b"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer1PhaseWithHysteresis|resistor1.R",
+  "rhs": "40.0*s3*(2.4*s0 + 2.4*s1)/(pi*s2^2)",
+  "in_safe": [
+   "s0",
+   "s1",
+   "s2",
+   "s3"
+  ],
+  "lo": [
+   0.0135,
+   0.009,
+   0.000475,
+   1.5941e-08
+  ],
+  "hi": [
+   0.0165,
+   0.011,
+   0.000525,
+   1.7619e-08
+  ],
+  "names": [
+   "a",
+   "b",
+   "d1",
+   "rho1"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer1PhaseWithHysteresis|resistor2.R",
+  "rhs": "40.0*s3*(2.4*s0 + 2.4*s1)/(pi*s2^2)",
+  "in_safe": [
+   "s0",
+   "s1",
+   "s2",
+   "s3"
+  ],
+  "lo": [
+   0.0135,
+   0.009,
+   0.000475,
+   1.5941e-08
+  ],
+  "hi": [
+   0.0165,
+   0.011,
+   0.000525,
+   1.7619e-08
+  ],
+  "names": [
+   "a",
+   "b",
+   "d1",
+   "rho1"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis|L1",
+  "rhs": "2.4*s4 + 2.4*s5",
+  "in_safe": [
+   "s4",
+   "s5"
+  ],
+  "lo": [
+   0.0135,
+   0.009
+  ],
+  "hi": [
+   0.0165,
+   0.011
+  ],
+  "names": [
+   "a",
+   "b"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis|L2",
+  "rhs": "2.4*s4 + 2.4*s5",
+  "in_safe": [
+   "s4",
+   "s5"
+  ],
+  "lo": [
+   0.0135,
+   0.009
+  ],
+  "hi": [
+   0.0165,
+   0.011
+  ],
+  "names": [
+   "a",
+   "b"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis|core1.l",
+  "rhs": "s7 + 2*s8",
+  "in_safe": [
+   "s7",
+   "s8"
+  ],
+  "lo": [
+   0.0397,
+   0.0597
+  ],
+  "hi": [
+   0.0403,
+   0.0603
+  ],
+  "names": [
+   "l1",
+   "l2"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis|core3.l",
+  "rhs": "s7 + 2*s8",
+  "in_safe": [
+   "s7",
+   "s8"
+  ],
+  "lo": [
+   0.0397,
+   0.0597
+  ],
+  "hi": [
+   0.0403,
+   0.0603
+  ],
+  "names": [
+   "l1",
+   "l2"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis|resistor11.R",
+  "rhs": "40.0*s10*(2.4*s4 + 2.4*s5)/(pi*s6^2)",
+  "in_safe": [
+   "s10",
+   "s4",
+   "s5",
+   "s6"
+  ],
+  "lo": [
+   1.5941e-08,
+   0.0135,
+   0.009,
+   0.000475
+  ],
+  "hi": [
+   1.7619e-08,
+   0.0165,
+   0.011,
+   0.000525
+  ],
+  "names": [
+   "rho1",
+   "a",
+   "b",
+   "d1"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis|resistor12.R",
+  "rhs": "40.0*s10*(2.4*s4 + 2.4*s5)/(pi*s6^2)",
+  "in_safe": [
+   "s10",
+   "s4",
+   "s5",
+   "s6"
+  ],
+  "lo": [
+   1.5941e-08,
+   0.0135,
+   0.009,
+   0.000475
+  ],
+  "hi": [
+   1.7619e-08,
+   0.0165,
+   0.011,
+   0.000525
+  ],
+  "names": [
+   "rho1",
+   "a",
+   "b",
+   "d1"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis|resistor13.R",
+  "rhs": "40.0*s10*(2.4*s4 + 2.4*s5)/(pi*s6^2)",
+  "in_safe": [
+   "s10",
+   "s4",
+   "s5",
+   "s6"
+  ],
+  "lo": [
+   1.5941e-08,
+   0.0135,
+   0.009,
+   0.000475
+  ],
+  "hi": [
+   1.7619e-08,
+   0.0165,
+   0.011,
+   0.000525
+  ],
+  "names": [
+   "rho1",
+   "a",
+   "b",
+   "d1"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis|resistor21.R",
+  "rhs": "40.0*s10*(2.4*s4 + 2.4*s5)/(pi*s6^2)",
+  "in_safe": [
+   "s10",
+   "s4",
+   "s5",
+   "s6"
+  ],
+  "lo": [
+   1.5941e-08,
+   0.0135,
+   0.009,
+   0.000475
+  ],
+  "hi": [
+   1.7619e-08,
+   0.0165,
+   0.011,
+   0.000525
+  ],
+  "names": [
+   "rho1",
+   "a",
+   "b",
+   "d1"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis|resistor22.R",
+  "rhs": "40.0*s10*(2.4*s4 + 2.4*s5)/(pi*s6^2)",
+  "in_safe": [
+   "s10",
+   "s4",
+   "s5",
+   "s6"
+  ],
+  "lo": [
+   1.5941e-08,
+   0.0135,
+   0.009,
+   0.000475
+  ],
+  "hi": [
+   1.7619e-08,
+   0.0165,
+   0.011,
+   0.000525
+  ],
+  "names": [
+   "rho1",
+   "a",
+   "b",
+   "d1"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis|resistor23.R",
+  "rhs": "40.0*s10*(2.4*s4 + 2.4*s5)/(pi*s6^2)",
+  "in_safe": [
+   "s10",
+   "s4",
+   "s5",
+   "s6"
+  ],
+  "lo": [
+   1.5941e-08,
+   0.0135,
+   0.009,
+   0.000475
+  ],
+  "hi": [
+   1.7619e-08,
+   0.0165,
+   0.011,
+   0.000525
+  ],
+  "names": [
+   "rho1",
+   "a",
+   "b",
+   "d1"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.MovingCoilActuator.Components.PermeanceActuator|g_mLeak1.r_1",
+  "rhs": "s0 + s1 + s2",
+  "in_safe": [
+   "s0",
+   "s1",
+   "s2"
+  ],
+  "lo": [
+   0.0034,
+   0.0029,
+   0.0123
+  ],
+  "hi": [
+   0.0036,
+   0.0031,
+   0.0127
+  ],
+  "names": [
+   "l_PM",
+   "l_air",
+   "r_core"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.MovingCoilActuator.Components.PermeanceActuator|g_mLeak1.r_2",
+  "rhs": "s0 + s1 + s2 + 0.004",
+  "in_safe": [
+   "s0",
+   "s1",
+   "s2"
+  ],
+  "lo": [
+   0.0034,
+   0.0029,
+   0.0123
+  ],
+  "hi": [
+   0.0036,
+   0.0031,
+   0.0127
+  ],
+  "names": [
+   "l_PM",
+   "l_air",
+   "r_core"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.MovingCoilActuator.Components.PermeanceActuator|g_mLeak2.l",
+  "rhs": "2*pi*(s0/2 + s1/2 + s2)",
+  "in_safe": [
+   "s0",
+   "s1",
+   "s2"
+  ],
+  "lo": [
+   0.0034,
+   0.0029,
+   0.0123
+  ],
+  "hi": [
+   0.0036,
+   0.0031,
+   0.0127
+  ],
+  "names": [
+   "l_PM",
+   "l_air",
+   "r_core"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.MovingCoilActuator.Components.PermeanceActuator|g_ma.r_o",
+  "rhs": "s0 + s1 + s2",
+  "in_safe": [
+   "s0",
+   "s1",
+   "s2"
+  ],
+  "lo": [
+   0.0034,
+   0.0029,
+   0.0123
+  ],
+  "hi": [
+   0.0036,
+   0.0031,
+   0.0127
+  ],
+  "names": [
+   "l_PM",
+   "l_air",
+   "r_core"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.MovingCoilActuator.Components.PermeanceActuator|g_mb.r_o",
+  "rhs": "s0 + s1 + s2",
+  "in_safe": [
+   "s0",
+   "s1",
+   "s2"
+  ],
+  "lo": [
+   0.0034,
+   0.0029,
+   0.0123
+  ],
+  "hi": [
+   0.0036,
+   0.0031,
+   0.0127
+  ],
+  "names": [
+   "l_PM",
+   "l_air",
+   "r_core"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid|g_mAirPar.r_o",
+  "rhs": "s5 + s8",
+  "in_safe": [
+   "s5",
+   "s8"
+  ],
+  "lo": [
+   0.0045,
+   0.00055
+  ],
+  "hi": [
+   0.0055,
+   0.00075
+  ],
+  "names": [
+   "r_arm",
+   "t_airPar"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid|g_mFeArm.l",
+  "rhs": "-s10/2 - s11/2 - s12/2 - s3 + s4 - s9/2",
+  "in_safe": [
+   "s10",
+   "s11",
+   "s12",
+   "s3",
+   "s4",
+   "s9"
+  ],
+  "lo": [
+   0.0034,
+   0.0045,
+   0.000225,
+   0.0063,
+   0.0347,
+   0.0034
+  ],
+  "hi": [
+   0.0036,
+   0.0055,
+   0.000275,
+   0.0067,
+   0.0353,
+   0.0036
+  ],
+  "names": [
+   "t_yokeBot",
+   "x_max",
+   "x_min",
+   "l_pole",
+   "l_yoke",
+   "t_poleBot"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid|g_mFeYokeBot.r_i",
+  "rhs": "s5 + s8",
+  "in_safe": [
+   "s5",
+   "s8"
+  ],
+  "lo": [
+   0.0045,
+   0.00055
+  ],
+  "hi": [
+   0.0055,
+   0.00075
+  ],
+  "names": [
+   "r_arm",
+   "t_airPar"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid|g_mLeak1.l",
+  "rhs": "2*pi*(s5 + s8/2)",
+  "in_safe": [
+   "s5",
+   "s8"
+  ],
+  "lo": [
+   0.0045,
+   0.00055
+  ],
+  "hi": [
+   0.0055,
+   0.00075
+  ],
+  "names": [
+   "r_arm",
+   "t_airPar"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid|g_mLeak3.l",
+  "rhs": "2*pi*(s5 + s8/2)",
+  "in_safe": [
+   "s5",
+   "s8"
+  ],
+  "lo": [
+   0.0045,
+   0.00055
+  ],
+  "hi": [
+   0.0055,
+   0.00075
+  ],
+  "names": [
+   "r_arm",
+   "t_airPar"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid|g_mAirPar.r_o",
+  "rhs": "s2 + s4",
+  "in_safe": [
+   "s2",
+   "s4"
+  ],
+  "lo": [
+   0.0045,
+   0.00055
+  ],
+  "hi": [
+   0.0055,
+   0.00075
+  ],
+  "names": [
+   "r_arm",
+   "t_airPar"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid|g_mFeArm.l",
+  "rhs": "-s0 + s1 - s5/2 - s6/2 - s7/2 - s8/2",
+  "in_safe": [
+   "s0",
+   "s1",
+   "s5",
+   "s6",
+   "s7",
+   "s8"
+  ],
+  "lo": [
+   0.0063,
+   0.0347,
+   0.0034,
+   0.0034,
+   0.0045,
+   0.000225
+  ],
+  "hi": [
+   0.0067,
+   0.0353,
+   0.0036,
+   0.0036,
+   0.0055,
+   0.000275
+  ],
+  "names": [
+   "l_pole",
+   "l_yoke",
+   "t_poleBot",
+   "t_yokeBot",
+   "x_max",
+   "x_min"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid|g_mFeYokeBot.r_i",
+  "rhs": "s2 + s4",
+  "in_safe": [
+   "s2",
+   "s4"
+  ],
+  "lo": [
+   0.0045,
+   0.00055
+  ],
+  "hi": [
+   0.0055,
+   0.00075
+  ],
+  "names": [
+   "r_arm",
+   "t_airPar"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid|g_mFeYokeSide.l",
+  "rhs": "s1 - s5/2 - s6/2",
+  "in_safe": [
+   "s1",
+   "s5",
+   "s6"
+  ],
+  "lo": [
+   0.0347,
+   0.0034,
+   0.0034
+  ],
+  "hi": [
+   0.0353,
+   0.0036,
+   0.0036
+  ],
+  "names": [
+   "l_yoke",
+   "t_poleBot",
+   "t_yokeBot"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid|g_mLeak1.l",
+  "rhs": "2*pi*(s2 + s4/2)",
+  "in_safe": [
+   "s2",
+   "s4"
+  ],
+  "lo": [
+   0.0045,
+   0.00055
+  ],
+  "hi": [
+   0.0055,
+   0.00075
+  ],
+  "names": [
+   "r_arm",
+   "t_airPar"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap|leftLeg.l",
+  "rhs": "-s0 + s2",
+  "in_safe": [
+   "s0",
+   "s2"
+  ],
+  "lo": [
+   0.0098,
+   0.0997
+  ],
+  "hi": [
+   0.0102,
+   0.1003
+  ],
+  "names": [
+   "a",
+   "l"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap|lowerYoke.l",
+  "rhs": "-s0 + s2",
+  "in_safe": [
+   "s0",
+   "s2"
+  ],
+  "lo": [
+   0.0098,
+   0.0997
+  ],
+  "hi": [
+   0.0102,
+   0.1003
+  ],
+  "names": [
+   "a",
+   "l"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap|rightLeg.l",
+  "rhs": "-s0 - s1 + s2",
+  "in_safe": [
+   "s0",
+   "s1",
+   "s2"
+  ],
+  "lo": [
+   0.0098,
+   0.0009,
+   0.0997
+  ],
+  "hi": [
+   0.0102,
+   0.0011,
+   0.1003
+  ],
+  "names": [
+   "a",
+   "delta",
+   "l"
+  ]
+ },
+ {
+  "subject": "libraries",
+  "id": "Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap|upperYoke.l",
+  "rhs": "-s0 + s2",
+  "in_safe": [
+   "s0",
+   "s2"
+  ],
+  "lo": [
+   0.0098,
+   0.0997
+  ],
+  "hi": [
+   0.0102,
+   0.1003
+  ],
+  "names": [
+   "a",
+   "l"
+  ]
+ }
+]

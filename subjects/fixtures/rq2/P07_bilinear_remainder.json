@@ -1,0 +1,177 @@
+[
+ {
+  "scenario_id": "P07_bilinear_remainder",
+  "name": "P07_bilinear_remainder",
+  "description": "v = a*b: one lambda factor, exact symmetric remainder; w = v - 3a cancels a exactly.",
+  "models": [
+   {
+    "id": "M",
+    "name": "M",
+    "elements": [
+     {
+      "id": "e_a",
+      "name": "a",
+      "symbol": "a",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 2,
+        "G": [
+         0.5
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_b",
+      "name": "b",
+      "symbol": "b",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 3,
+        "G": [
+         1
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_v",
+      "name": "v",
+      "symbol": "v",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 6,
+        "G": [
+         5
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_w",
+      "name": "w",
+      "symbol": "w",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0,
+        "G": [
+         5
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "N1",
+    "from_element_id": "e_a",
+    "to_element_id": "e_v",
+    "operator": "parametric",
+    "upr_type": "parametric",
+    "expression": "v = a * b",
+    "description": "Phase-2 fixture"
+   },
+   {
+    "id": "N2",
+    "from_element_id": "e_b",
+    "to_element_id": "e_v",
+    "operator": "parametric",
+    "upr_type": "parametric",
+    "expression": "v = a * b",
+    "description": "Phase-2 fixture"
+   },
+   {
+    "id": "A1",
+    "from_element_id": "e_v",
+    "to_element_id": "e_w",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "w = v - 3*a",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-2 fixture"
+   },
+   {
+    "id": "A2",
+    "from_element_id": "e_a",
+    "to_element_id": "e_w",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "w = v - 3*a",
+    "affine_coeff": [
+     -3
+    ],
+    "affine_offset": 0,
+    "description": "Phase-2 fixture"
+   }
+  ]
+ }
+]

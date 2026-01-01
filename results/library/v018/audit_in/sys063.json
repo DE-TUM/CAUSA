@@ -1,0 +1,326 @@
+{
+ "id": "MSL/Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Initialize",
+ "elements": [
+  {
+   "name": "imcData_Jr",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "imcData_Rr",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "imcData_Rs",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "JLoad",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q__imc_Jr",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__imc_Js",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__imc_Rr",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__imc_Rs",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__imcData_Js",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__imcQS_Jr",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__imcQS_Js",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__imcQS_Rr",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__imcQS_Rs",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__loadInertia_J",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__loadInertiaQS_J",
+   "band": false,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "kind": "physical",
+   "target": "q__imc_Jr",
+   "inputs": [
+    "imcData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R2",
+   "kind": "physical",
+   "target": "q__imc_Js",
+   "inputs": [
+    "imcData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R3",
+   "kind": "physical",
+   "target": "q__imc_Rr",
+   "inputs": [
+    "imcData_Rr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R4",
+   "kind": "physical",
+   "target": "q__imc_Rs",
+   "inputs": [
+    "imcData_Rs"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R5",
+   "kind": "physical",
+   "target": "q__imcData_Js",
+   "inputs": [
+    "imcData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R6",
+   "kind": "physical",
+   "target": "q__imcQS_Jr",
+   "inputs": [
+    "imcData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R7",
+   "kind": "physical",
+   "target": "q__imcQS_Js",
+   "inputs": [
+    "imcData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R8",
+   "kind": "physical",
+   "target": "q__imcQS_Rr",
+   "inputs": [
+    "imcData_Rr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R9",
+   "kind": "physical",
+   "target": "q__imcQS_Rs",
+   "inputs": [
+    "imcData_Rs"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R10",
+   "kind": "physical",
+   "target": "q__loadInertia_J",
+   "inputs": [
+    "JLoad"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R11",
+   "kind": "physical",
+   "target": "q__loadInertiaQS_J",
+   "inputs": [
+    "JLoad"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  }
+ ],
+ "rules": [
+  {
+   "id": "B4__imc_Jr",
+   "element": "q__imc_Jr",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B4__imc_Js",
+   "element": "q__imc_Js",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B1__imc_Rr",
+   "element": "q__imc_Rr",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B1__imc_Rs",
+   "element": "q__imc_Rs",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0015
+   }
+  },
+  {
+   "id": "B4__imcData_Js",
+   "element": "q__imcData_Js",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B4__imcQS_Jr",
+   "element": "q__imcQS_Jr",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B4__imcQS_Js",
+   "element": "q__imcQS_Js",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B1__imcQS_Rr",
+   "element": "q__imcQS_Rr",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B1__imcQS_Rs",
+   "element": "q__imcQS_Rs",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0015
+   }
+  },
+  {
+   "id": "B4__loadInertia_J",
+   "element": "q__loadInertia_J",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B4__loadInertiaQS_J",
+   "element": "q__loadInertiaQS_J",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  }
+ ]
+}

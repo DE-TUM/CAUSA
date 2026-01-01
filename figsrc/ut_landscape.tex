@@ -1,0 +1,46 @@
+% UncertainTree (cps4) Adjust landscape for the clearance `overlap`, single column, 5.5 cm high.
+% r_hat(k) = 5 k_caliper + 3 k_disc (checked on a 101 x 101 grid against the counterfactual,
+% results/a11/landscape_grid.csv). Boundaries r_hat = 2 (UT-OV-1) and r_hat = 4 (UT-OV-2), their
+% feasible regions shaded, the declared point (1, 1), the certified least-tightening revision per rule
+% (records at tag icsa2027-eval), and the line k_caliper = 1 (mount fixed).
+% Data: ../figsrc/data/ut_landscape_{boundaries,regions,points}.csv, written by eval_fix/a11/a11_landscape.py;
+% the record paths and provenance stamps are in their '#' lines. Style: ../figsrc/common.tex.
+\documentclass[border=1pt]{standalone}
+\input{common}
+\pgfplotstableread[col sep=comma, comment chars={\#}]{data/ut_landscape_boundaries.csv}\utbnd
+\pgfplotstableread[col sep=comma, comment chars={\#}]{data/ut_landscape_regions.csv}\utreg
+\pgfplotstableread[col sep=comma, comment chars={\#}]{data/ut_landscape_points.csv}\utpts
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[
+  width=8.4cm, height=5.5cm, scale only axis=false,
+  /tikz/font=\scriptsize,
+  axis line style={Muted}, tick style={Muted},
+  xmin=0, xmax=1, ymin=0, ymax=1, xtick={0,0.2,...,1}, ytick={0,0.2,...,1},
+  xmajorgrids, ymajorgrids, major grid style={Muted!20},
+  xlabel={$k_{\mathrm{caliper}}$}, ylabel={$k_{\mathrm{disc}}$},
+  clip=false]
+% feasible regions r_hat <= eps, shaded lightly
+\addplot[fill=Stwo, fill opacity=0.10, draw=none, forget plot,
+  restrict expr to domain={\thisrow{eps}}{3.5:4.5}] table[x=k_caliper, y=k_disc] {\utreg};
+\addplot[fill=Sthree, fill opacity=0.14, draw=none, forget plot,
+  restrict expr to domain={\thisrow{eps}}{1.5:2.5}] table[x=k_caliper, y=k_disc] {\utreg};
+% boundaries r_hat = eps
+\addplot[Sthree, line width=0.9pt, restrict expr to domain={\thisrow{eps}}{1.5:2.5}] table[x=k_caliper, y=k_disc] {\utbnd};
+\addplot[Stwo, line width=0.9pt, restrict expr to domain={\thisrow{eps}}{3.5:4.5}] table[x=k_caliper, y=k_disc] {\utbnd};
+\path (axis cs:0,0.6666666666666666) -- (axis cs:0.4,0) node[pos=0.55, sloped, above, font=\scriptsize, Sthree] {$\hat r = 2$};
+\path (axis cs:0.2,1) -- (axis cs:0.8,0) node[pos=0.55, sloped, above, font=\scriptsize, Stwo] {$\hat r = 4$};
+% k_caliper = 1: mount fixed
+\draw[Muted, dashed, line width=0.7pt] (axis cs:1,0) -- (axis cs:1,1);
+\node[font=\scriptsize, Muted, anchor=south, rotate=90] at (axis cs:1,0.5) {mount fixed};
+% declared point and least-tightening revisions
+\addplot[only marks, mark=star, mark size=3pt, color=Muted, line width=0.7pt,
+  restrict expr to domain={\thisrow{eps}}{-0.5:0.5}] table[x=k_caliper, y=k_disc] {\utpts};
+\node[font=\scriptsize, Muted, anchor=north east] at (axis cs:0.985,0.97) {declared};
+\addplot[only marks, mark=*, mark size=1.9pt, color=Sone,
+  restrict expr to domain={\thisrow{eps}}{0.5:10}] table[x=k_caliper, y=k_disc] {\utpts};
+\node[font=\scriptsize, Sone, anchor=west] at (axis cs:0.025,0.667) {UT-OV-1};
+\node[font=\scriptsize, Sone, anchor=north west] at (axis cs:0.215,0.985) {UT-OV-2};
+\end{axis}
+\end{tikzpicture}
+\end{document}

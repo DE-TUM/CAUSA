@@ -1,0 +1,751 @@
+{
+ "id": "IDEAS/IDEAS.Examples.PPD12.Structure",
+ "elements": [
+  {
+   "name": "wHallway1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "wHallway2",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "wKitchen",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "wBuilding",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "wZonStr",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "wBathroom",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "hFloor0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "lPorch",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "hFloor1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "lHalfBuilding",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "hFloor2",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q__wHallwayAvg",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__wPorch",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__wZon",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__Diner_h",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__Porch_l",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__Porch_w",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__bathRoom_h",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__bathRoom_hFloor",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__bathRoom_l",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__bathRoom_w",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__bedRoom1_h",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__bedRoom1_hFloor",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__bedRoom1_w",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__bedRoom2_h",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__bedRoom2_w",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__bedRoom3_h",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__bedRoom3_w",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__hallway_h",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__hallway_l",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__living_h",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__living_l",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__stairWay_h",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__stairWay_hFloor",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__stairWay_l",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__stairWay_w",
+   "band": false,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "kind": "physical",
+   "target": "q__wHallwayAvg",
+   "inputs": [
+    "wHallway1",
+    "wHallway2"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.5,
+    0.5
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R2",
+   "kind": "physical",
+   "target": "q__wPorch",
+   "inputs": [
+    "wKitchen",
+    "wBuilding"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0,
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R3",
+   "kind": "physical",
+   "target": "q__wZon",
+   "inputs": [
+    "wZonStr",
+    "wBathroom"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.5,
+    0.5
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R4",
+   "kind": "physical",
+   "target": "q__Diner_h",
+   "inputs": [
+    "hFloor0"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R5",
+   "kind": "physical",
+   "target": "q__Porch_l",
+   "inputs": [
+    "wKitchen",
+    "wBuilding"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0,
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R6",
+   "kind": "physical",
+   "target": "q__Porch_w",
+   "inputs": [
+    "lPorch"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R7",
+   "kind": "physical",
+   "target": "q__bathRoom_h",
+   "inputs": [
+    "hFloor1"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R8",
+   "kind": "physical",
+   "target": "q__bathRoom_hFloor",
+   "inputs": [
+    "hFloor0"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.3
+  },
+  {
+   "id": "R9",
+   "kind": "physical",
+   "target": "q__bathRoom_l",
+   "inputs": [
+    "wBathroom"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R10",
+   "kind": "physical",
+   "target": "q__bathRoom_w",
+   "inputs": [
+    "lHalfBuilding"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R11",
+   "kind": "physical",
+   "target": "q__bedRoom1_h",
+   "inputs": [
+    "hFloor1"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R12",
+   "kind": "physical",
+   "target": "q__bedRoom1_hFloor",
+   "inputs": [
+    "hFloor0"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.3
+  },
+  {
+   "id": "R13",
+   "kind": "physical",
+   "target": "q__bedRoom1_w",
+   "inputs": [
+    "lHalfBuilding"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R14",
+   "kind": "physical",
+   "target": "q__bedRoom2_h",
+   "inputs": [
+    "hFloor2"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R15",
+   "kind": "physical",
+   "target": "q__bedRoom2_w",
+   "inputs": [
+    "lHalfBuilding"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R16",
+   "kind": "physical",
+   "target": "q__bedRoom3_h",
+   "inputs": [
+    "hFloor2"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R17",
+   "kind": "physical",
+   "target": "q__bedRoom3_w",
+   "inputs": [
+    "lHalfBuilding"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R18",
+   "kind": "physical",
+   "target": "q__hallway_h",
+   "inputs": [
+    "hFloor0"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R19",
+   "kind": "physical",
+   "target": "q__hallway_l",
+   "inputs": [
+    "wHallway1",
+    "wHallway2"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.5,
+    0.5
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R20",
+   "kind": "physical",
+   "target": "q__living_h",
+   "inputs": [
+    "hFloor0"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R21",
+   "kind": "physical",
+   "target": "q__living_l",
+   "inputs": [
+    "wZonStr",
+    "wBathroom"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.5,
+    0.5
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R22",
+   "kind": "physical",
+   "target": "q__stairWay_h",
+   "inputs": [
+    "hFloor1"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R23",
+   "kind": "physical",
+   "target": "q__stairWay_hFloor",
+   "inputs": [
+    "hFloor0"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.3
+  },
+  {
+   "id": "R24",
+   "kind": "physical",
+   "target": "q__stairWay_l",
+   "inputs": [
+    "wHallway2"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R25",
+   "kind": "physical",
+   "target": "q__stairWay_w",
+   "inputs": [
+    "lHalfBuilding"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  }
+ ],
+ "rules": [
+  {
+   "id": "B5__wHallwayAvg",
+   "element": "q__wHallwayAvg",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0012
+   }
+  },
+  {
+   "id": "B5__wPorch",
+   "element": "q__wPorch",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B5__wZon",
+   "element": "q__wZon",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B5__Diner_h",
+   "element": "q__Diner_h",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B5__Porch_l",
+   "element": "q__Porch_l",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B5__Porch_w",
+   "element": "q__Porch_w",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0012
+   }
+  },
+  {
+   "id": "B5__bathRoom_h",
+   "element": "q__bathRoom_h",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B5__bathRoom_hFloor",
+   "element": "q__bathRoom_hFloor",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B5__bathRoom_l",
+   "element": "q__bathRoom_l",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B5__bathRoom_w",
+   "element": "q__bathRoom_w",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B5__bedRoom1_h",
+   "element": "q__bedRoom1_h",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B5__bedRoom1_hFloor",
+   "element": "q__bedRoom1_hFloor",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B5__bedRoom1_w",
+   "element": "q__bedRoom1_w",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B5__bedRoom2_h",
+   "element": "q__bedRoom2_h",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B5__bedRoom2_w",
+   "element": "q__bedRoom2_w",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B5__bedRoom3_h",
+   "element": "q__bedRoom3_h",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B5__bedRoom3_w",
+   "element": "q__bedRoom3_w",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B5__hallway_h",
+   "element": "q__hallway_h",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B5__hallway_l",
+   "element": "q__hallway_l",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0012
+   }
+  },
+  {
+   "id": "B5__living_h",
+   "element": "q__living_h",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B5__living_l",
+   "element": "q__living_l",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B5__stairWay_h",
+   "element": "q__stairWay_h",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B5__stairWay_hFloor",
+   "element": "q__stairWay_hFloor",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B5__stairWay_l",
+   "element": "q__stairWay_l",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0012
+   }
+  },
+  {
+   "id": "B5__stairWay_w",
+   "element": "q__stairWay_w",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  }
+ ]
+}

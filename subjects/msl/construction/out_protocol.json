@@ -1,0 +1,1405 @@
+{
+ "ge2_roots|CauerLowPassOPV": {
+  "system": "CauerLowPassOPV",
+  "comp_elements": 9,
+  "placed": 3,
+  "rows": [
+   {
+    "el": "C1.C",
+    "nominal": 1.3358017774665776,
+    "unit": "F",
+    "roots": [
+     "c1",
+     "l1"
+    ],
+    "dev": 0.13651130860739769,
+    "lin": 0.13358017774665776,
+    "rel": 0.10219428579163817,
+    "affine": false,
+    "std_bound": 0.06679008887332888,
+    "std_label": "E24 (+-5%)"
+   },
+   {
+    "el": "C6.C",
+    "nominal": 2.7823396109613743,
+    "unit": "F",
+    "roots": [
+     "c3",
+     "l1",
+     "l2"
+    ],
+    "dev": 0.290459956773486,
+    "lin": 0.2782339610961374,
+    "rel": 0.10439414212024396,
+    "affine": false,
+    "std_bound": 0.13911698054806873,
+    "std_label": "E24 (+-5%)"
+   },
+   {
+    "el": "C9.C",
+    "nominal": 1.5627378334947966,
+    "unit": "F",
+    "roots": [
+     "c5",
+     "l2"
+    ],
+    "dev": 0.16556864816608852,
+    "lin": 0.1562737833494796,
+    "rel": 0.10594780814631106,
+    "affine": false,
+    "std_bound": 0.07813689167473983,
+    "std_label": "E24 (+-5%)"
+   }
+  ],
+  "std_applicable": 3,
+  "std_violated": 3,
+  "eps1_violated": 3,
+  "eps2_violated": 3,
+  "eps5_violated": 3,
+  "rel_min": 0.10219428579163817,
+  "rel_med": 0.10439414212024396,
+  "rel_max": 0.10594780814631106
+ },
+ "ge2_roots|RobotR3_Motor": {
+  "system": "RobotR3_Motor",
+  "comp_elements": 1,
+  "placed": 0,
+  "rows": [],
+  "std_applicable": 0,
+  "std_violated": 0,
+  "eps1_violated": 0,
+  "eps2_violated": 0,
+  "eps5_violated": 0,
+  "rel_min": null,
+  "rel_med": null,
+  "rel_max": null
+ },
+ "ge2_roots|PreLoad": {
+  "system": "PreLoad",
+  "comp_elements": 0,
+  "placed": 0,
+  "rows": [],
+  "std_applicable": 0,
+  "std_violated": 0,
+  "eps1_violated": 0,
+  "eps2_violated": 0,
+  "eps5_violated": 0,
+  "rel_min": null,
+  "rel_med": null,
+  "rel_max": null
+ },
+ "ge2_roots|CompareTransformers": {
+  "system": "CompareTransformers",
+  "comp_elements": 2,
+  "placed": 0,
+  "rows": [],
+  "std_applicable": 0,
+  "std_violated": 0,
+  "eps1_violated": 0,
+  "eps2_violated": 0,
+  "eps5_violated": 0,
+  "rel_min": null,
+  "rel_med": null,
+  "rel_max": null
+ },
+ "ge2_roots|IndirectCooling": {
+  "system": "IndirectCooling",
+  "comp_elements": 0,
+  "placed": 0,
+  "rows": [],
+  "std_applicable": 0,
+  "std_violated": 0,
+  "eps1_violated": 0,
+  "eps2_violated": 0,
+  "eps5_violated": 0,
+  "rel_min": null,
+  "rel_med": null,
+  "rel_max": null
+ },
+ "ge2_roots|TwoMass": {
+  "system": "TwoMass",
+  "comp_elements": 0,
+  "placed": 0,
+  "rows": [],
+  "std_applicable": 0,
+  "std_violated": 0,
+  "eps1_violated": 0,
+  "eps2_violated": 0,
+  "eps5_violated": 0,
+  "rel_min": null,
+  "rel_med": null,
+  "rel_max": null
+ },
+ "ge2_roots|AdvancedSolenoid": {
+  "system": "AdvancedSolenoid",
+  "comp_elements": 38,
+  "placed": 8,
+  "rows": [
+   {
+    "el": "g_mFeYokeSide1.l",
+    "nominal": 0.01575,
+    "unit": "m",
+    "roots": [
+     "l_yoke",
+     "t_poleBot"
+    ],
+    "dev": 0.0001999999999999988,
+    "lin": 0.00019999999999999912,
+    "rel": 0.012698412698412622,
+    "affine": true,
+    "std_bound": 0.0001,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mFeArm.l",
+    "nominal": 0.022375000000000003,
+    "unit": "m",
+    "roots": [
+     "l_pole",
+     "l_yoke",
+     "t_poleBot",
+     "t_yokeBot",
+     "x_max",
+     "x_min"
+    ],
+    "dev": 0.0008624999999999917,
+    "lin": 0.0008624999999999984,
+    "rel": 0.03854748603351918,
+    "affine": true,
+    "std_bound": 0.0001,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mFeYokeBot.r_i",
+    "nominal": 0.0056500000000000005,
+    "unit": "m",
+    "roots": [
+     "r_arm",
+     "t_airPar"
+    ],
+    "dev": 0.0005999999999999998,
+    "lin": 0.0006000000000000001,
+    "rel": 0.10619469026548668,
+    "affine": true,
+    "std_bound": 5e-05,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mAirPar.r_o",
+    "nominal": 0.0056500000000000005,
+    "unit": "m",
+    "roots": [
+     "r_arm",
+     "t_airPar"
+    ],
+    "dev": 0.0005999999999999998,
+    "lin": 0.0006000000000000001,
+    "rel": 0.10619469026548668,
+    "affine": true,
+    "std_bound": 5e-05,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "armature.m",
+    "nominal": 0.01603610262061642,
+    "unit": "kg",
+    "roots": [
+     "l_arm",
+     "r_arm",
+     "rho_steel"
+    ],
+    "dev": 0.007442355226228076,
+    "lin": 0.006414441048246566,
+    "rel": 0.46409999999999973,
+    "affine": false,
+    "std_bound": null,
+    "std_label": "none cited"
+   },
+   {
+    "el": "g_mLeak1.l",
+    "nominal": 0.0334579617607313,
+    "unit": "m",
+    "roots": [
+     "r_arm",
+     "t_airPar"
+    ],
+    "dev": 0.003455751918948771,
+    "lin": 0.0034557519189487725,
+    "rel": 0.10328638497652577,
+    "affine": true,
+    "std_bound": 0.00015,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mFeYokeSide2.l",
+    "nominal": 0.01575,
+    "unit": "m",
+    "roots": [
+     "l_yoke",
+     "t_yokeBot"
+    ],
+    "dev": 0.0001999999999999988,
+    "lin": 0.00019999999999999912,
+    "rel": 0.012698412698412622,
+    "affine": true,
+    "std_bound": 0.0001,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mLeak3.l",
+    "nominal": 0.0334579617607313,
+    "unit": "m",
+    "roots": [
+     "r_arm",
+     "t_airPar"
+    ],
+    "dev": 0.003455751918948771,
+    "lin": 0.0034557519189487725,
+    "rel": 0.10328638497652577,
+    "affine": true,
+    "std_bound": 0.00015,
+    "std_label": "ISO2768-1 f"
+   }
+  ],
+  "std_applicable": 7,
+  "std_violated": 7,
+  "eps1_violated": 8,
+  "eps2_violated": 6,
+  "eps5_violated": 5,
+  "rel_min": 0.012698412698412622,
+  "rel_med": 0.10328638497652577,
+  "rel_max": 0.46409999999999973
+ },
+ "ge2_roots|IncompressibleFluidNetwork": {
+  "system": "IncompressibleFluidNetwork",
+  "comp_elements": 0,
+  "placed": 0,
+  "rows": [],
+  "std_applicable": 0,
+  "std_violated": 0,
+  "eps1_violated": 0,
+  "eps2_violated": 0,
+  "eps5_violated": 0,
+  "rel_min": null,
+  "rel_med": null,
+  "rel_max": null
+ },
+ "ge2_direct|CauerLowPassOPV": {
+  "system": "CauerLowPassOPV",
+  "comp_elements": 9,
+  "placed": 3,
+  "rows": [
+   {
+    "el": "C1.C",
+    "nominal": 1.3358017774665776,
+    "unit": "F",
+    "roots": [
+     "c1",
+     "l1"
+    ],
+    "dev": 0.13651130860739769,
+    "lin": 0.13358017774665776,
+    "rel": 0.10219428579163817,
+    "affine": false,
+    "std_bound": 0.06679008887332888,
+    "std_label": "E24 (+-5%)"
+   },
+   {
+    "el": "C6.C",
+    "nominal": 2.7823396109613743,
+    "unit": "F",
+    "roots": [
+     "c3",
+     "l1",
+     "l2"
+    ],
+    "dev": 0.290459956773486,
+    "lin": 0.2782339610961374,
+    "rel": 0.10439414212024396,
+    "affine": false,
+    "std_bound": 0.13911698054806873,
+    "std_label": "E24 (+-5%)"
+   },
+   {
+    "el": "C9.C",
+    "nominal": 1.5627378334947966,
+    "unit": "F",
+    "roots": [
+     "c5",
+     "l2"
+    ],
+    "dev": 0.16556864816608852,
+    "lin": 0.1562737833494796,
+    "rel": 0.10594780814631106,
+    "affine": false,
+    "std_bound": 0.07813689167473983,
+    "std_label": "E24 (+-5%)"
+   }
+  ],
+  "std_applicable": 3,
+  "std_violated": 3,
+  "eps1_violated": 3,
+  "eps2_violated": 3,
+  "eps5_violated": 3,
+  "rel_min": 0.10219428579163817,
+  "rel_med": 0.10439414212024396,
+  "rel_max": 0.10594780814631106
+ },
+ "ge2_direct|RobotR3_Motor": {
+  "system": "RobotR3_Motor",
+  "comp_elements": 1,
+  "placed": 0,
+  "rows": [],
+  "std_applicable": 0,
+  "std_violated": 0,
+  "eps1_violated": 0,
+  "eps2_violated": 0,
+  "eps5_violated": 0,
+  "rel_min": null,
+  "rel_med": null,
+  "rel_max": null
+ },
+ "ge2_direct|PreLoad": {
+  "system": "PreLoad",
+  "comp_elements": 0,
+  "placed": 0,
+  "rows": [],
+  "std_applicable": 0,
+  "std_violated": 0,
+  "eps1_violated": 0,
+  "eps2_violated": 0,
+  "eps5_violated": 0,
+  "rel_min": null,
+  "rel_med": null,
+  "rel_max": null
+ },
+ "ge2_direct|CompareTransformers": {
+  "system": "CompareTransformers",
+  "comp_elements": 2,
+  "placed": 0,
+  "rows": [],
+  "std_applicable": 0,
+  "std_violated": 0,
+  "eps1_violated": 0,
+  "eps2_violated": 0,
+  "eps5_violated": 0,
+  "rel_min": null,
+  "rel_med": null,
+  "rel_max": null
+ },
+ "ge2_direct|IndirectCooling": {
+  "system": "IndirectCooling",
+  "comp_elements": 0,
+  "placed": 0,
+  "rows": [],
+  "std_applicable": 0,
+  "std_violated": 0,
+  "eps1_violated": 0,
+  "eps2_violated": 0,
+  "eps5_violated": 0,
+  "rel_min": null,
+  "rel_med": null,
+  "rel_max": null
+ },
+ "ge2_direct|TwoMass": {
+  "system": "TwoMass",
+  "comp_elements": 0,
+  "placed": 0,
+  "rows": [],
+  "std_applicable": 0,
+  "std_violated": 0,
+  "eps1_violated": 0,
+  "eps2_violated": 0,
+  "eps5_violated": 0,
+  "rel_min": null,
+  "rel_med": null,
+  "rel_max": null
+ },
+ "ge2_direct|AdvancedSolenoid": {
+  "system": "AdvancedSolenoid",
+  "comp_elements": 38,
+  "placed": 8,
+  "rows": [
+   {
+    "el": "g_mFeYokeSide1.l",
+    "nominal": 0.01575,
+    "unit": "m",
+    "roots": [
+     "l_yoke",
+     "t_poleBot"
+    ],
+    "dev": 0.0001999999999999988,
+    "lin": 0.00019999999999999912,
+    "rel": 0.012698412698412622,
+    "affine": true,
+    "std_bound": 0.0001,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mFeArm.l",
+    "nominal": 0.022375000000000003,
+    "unit": "m",
+    "roots": [
+     "l_pole",
+     "l_yoke",
+     "t_poleBot",
+     "t_yokeBot",
+     "x_max",
+     "x_min"
+    ],
+    "dev": 0.0008624999999999917,
+    "lin": 0.0008624999999999984,
+    "rel": 0.03854748603351918,
+    "affine": true,
+    "std_bound": 0.0001,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mFeYokeBot.r_i",
+    "nominal": 0.0056500000000000005,
+    "unit": "m",
+    "roots": [
+     "r_arm",
+     "t_airPar"
+    ],
+    "dev": 0.0005999999999999998,
+    "lin": 0.0006000000000000001,
+    "rel": 0.10619469026548668,
+    "affine": true,
+    "std_bound": 5e-05,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mAirPar.r_o",
+    "nominal": 0.0056500000000000005,
+    "unit": "m",
+    "roots": [
+     "r_arm",
+     "t_airPar"
+    ],
+    "dev": 0.0005999999999999998,
+    "lin": 0.0006000000000000001,
+    "rel": 0.10619469026548668,
+    "affine": true,
+    "std_bound": 5e-05,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "armature.m",
+    "nominal": 0.01603610262061642,
+    "unit": "kg",
+    "roots": [
+     "l_arm",
+     "r_arm",
+     "rho_steel"
+    ],
+    "dev": 0.007442355226228076,
+    "lin": 0.006414441048246566,
+    "rel": 0.46409999999999973,
+    "affine": false,
+    "std_bound": null,
+    "std_label": "none cited"
+   },
+   {
+    "el": "g_mLeak1.l",
+    "nominal": 0.0334579617607313,
+    "unit": "m",
+    "roots": [
+     "r_arm",
+     "t_airPar"
+    ],
+    "dev": 0.003455751918948771,
+    "lin": 0.0034557519189487725,
+    "rel": 0.10328638497652577,
+    "affine": true,
+    "std_bound": 0.00015,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mFeYokeSide2.l",
+    "nominal": 0.01575,
+    "unit": "m",
+    "roots": [
+     "l_yoke",
+     "t_yokeBot"
+    ],
+    "dev": 0.0001999999999999988,
+    "lin": 0.00019999999999999912,
+    "rel": 0.012698412698412622,
+    "affine": true,
+    "std_bound": 0.0001,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mLeak3.l",
+    "nominal": 0.0334579617607313,
+    "unit": "m",
+    "roots": [
+     "r_arm",
+     "t_airPar"
+    ],
+    "dev": 0.003455751918948771,
+    "lin": 0.0034557519189487725,
+    "rel": 0.10328638497652577,
+    "affine": true,
+    "std_bound": 0.00015,
+    "std_label": "ISO2768-1 f"
+   }
+  ],
+  "std_applicable": 7,
+  "std_violated": 7,
+  "eps1_violated": 8,
+  "eps2_violated": 6,
+  "eps5_violated": 5,
+  "rel_min": 0.012698412698412622,
+  "rel_med": 0.10328638497652577,
+  "rel_max": 0.46409999999999973
+ },
+ "ge2_direct|IncompressibleFluidNetwork": {
+  "system": "IncompressibleFluidNetwork",
+  "comp_elements": 0,
+  "placed": 0,
+  "rows": [],
+  "std_applicable": 0,
+  "std_violated": 0,
+  "eps1_violated": 0,
+  "eps2_violated": 0,
+  "eps5_violated": 0,
+  "rel_min": null,
+  "rel_med": null,
+  "rel_max": null
+ },
+ "ge1|CauerLowPassOPV": {
+  "system": "CauerLowPassOPV",
+  "comp_elements": 9,
+  "placed": 9,
+  "rows": [
+   {
+    "el": "C1.C",
+    "nominal": 1.3358017774665776,
+    "unit": "F",
+    "roots": [
+     "c1",
+     "l1"
+    ],
+    "dev": 0.13651130860739769,
+    "lin": 0.13358017774665776,
+    "rel": 0.10219428579163817,
+    "affine": false,
+    "std_bound": 0.06679008887332888,
+    "std_label": "E24 (+-5%)"
+   },
+   {
+    "el": "C2.C",
+    "nominal": 0.26380177746657757,
+    "unit": "F",
+    "roots": [
+     "l1"
+    ],
+    "dev": 0.029311308607397557,
+    "lin": 0.02638017774665775,
+    "rel": 0.1111111111111113,
+    "affine": false,
+    "std_bound": 0.013190088873328879,
+    "std_label": "E24 (+-5%)"
+   },
+   {
+    "el": "C3.C",
+    "nominal": 1.304,
+    "unit": "F",
+    "roots": [
+     "l1"
+    ],
+    "dev": 0.13040000000000007,
+    "lin": 0.13039999999999996,
+    "rel": 0.10000000000000005,
+    "affine": true,
+    "std_bound": 0.06520000000000001,
+    "std_label": "E24 (+-5%)"
+   },
+   {
+    "el": "C4.C",
+    "nominal": 0.8365378334947966,
+    "unit": "F",
+    "roots": [
+     "l2"
+    ],
+    "dev": 0.09294864816608861,
+    "lin": 0.08365378334947965,
+    "rel": 0.11111111111111123,
+    "affine": false,
+    "std_bound": 0.04182689167473983,
+    "std_label": "E24 (+-5%)"
+   },
+   {
+    "el": "C5.C",
+    "nominal": 0.26380177746657757,
+    "unit": "F",
+    "roots": [
+     "l1"
+    ],
+    "dev": 0.029311308607397557,
+    "lin": 0.02638017774665775,
+    "rel": 0.1111111111111113,
+    "affine": false,
+    "std_bound": 0.013190088873328879,
+    "std_label": "E24 (+-5%)"
+   },
+   {
+    "el": "C6.C",
+    "nominal": 2.7823396109613743,
+    "unit": "F",
+    "roots": [
+     "c3",
+     "l1",
+     "l2"
+    ],
+    "dev": 0.290459956773486,
+    "lin": 0.2782339610961374,
+    "rel": 0.10439414212024396,
+    "affine": false,
+    "std_bound": 0.13911698054806873,
+    "std_label": "E24 (+-5%)"
+   },
+   {
+    "el": "C7.C",
+    "nominal": 0.8586,
+    "unit": "F",
+    "roots": [
+     "l2"
+    ],
+    "dev": 0.08586000000000005,
+    "lin": 0.08585999999999999,
+    "rel": 0.10000000000000005,
+    "affine": true,
+    "std_bound": 0.04293,
+    "std_label": "E24 (+-5%)"
+   },
+   {
+    "el": "C8.C",
+    "nominal": 0.8365378334947966,
+    "unit": "F",
+    "roots": [
+     "l2"
+    ],
+    "dev": 0.09294864816608861,
+    "lin": 0.08365378334947965,
+    "rel": 0.11111111111111123,
+    "affine": false,
+    "std_bound": 0.04182689167473983,
+    "std_label": "E24 (+-5%)"
+   },
+   {
+    "el": "C9.C",
+    "nominal": 1.5627378334947966,
+    "unit": "F",
+    "roots": [
+     "c5",
+     "l2"
+    ],
+    "dev": 0.16556864816608852,
+    "lin": 0.1562737833494796,
+    "rel": 0.10594780814631106,
+    "affine": false,
+    "std_bound": 0.07813689167473983,
+    "std_label": "E24 (+-5%)"
+   }
+  ],
+  "std_applicable": 9,
+  "std_violated": 9,
+  "eps1_violated": 9,
+  "eps2_violated": 9,
+  "eps5_violated": 9,
+  "rel_min": 0.10000000000000005,
+  "rel_med": 0.10594780814631106,
+  "rel_max": 0.1111111111111113
+ },
+ "ge1|RobotR3_Motor": {
+  "system": "RobotR3_Motor",
+  "comp_elements": 1,
+  "placed": 1,
+  "rows": [
+   {
+    "el": "Jmotor.J",
+    "nominal": 0.0013,
+    "unit": "kg.m2",
+    "roots": [
+     "J"
+    ],
+    "dev": 0.0001299999999999999,
+    "lin": 0.00013000000000000002,
+    "rel": 0.09999999999999994,
+    "affine": true,
+    "std_bound": null,
+    "std_label": "none cited"
+   }
+  ],
+  "std_applicable": 0,
+  "std_violated": 0,
+  "eps1_violated": 1,
+  "eps2_violated": 1,
+  "eps5_violated": 1,
+  "rel_min": 0.09999999999999994,
+  "rel_med": 0.09999999999999994,
+  "rel_max": 0.09999999999999994
+ },
+ "ge1|PreLoad": {
+  "system": "PreLoad",
+  "comp_elements": 0,
+  "placed": 0,
+  "rows": [],
+  "std_applicable": 0,
+  "std_violated": 0,
+  "eps1_violated": 0,
+  "eps2_violated": 0,
+  "eps5_violated": 0,
+  "rel_min": null,
+  "rel_med": null,
+  "rel_max": null
+ },
+ "ge1|CompareTransformers": {
+  "system": "CompareTransformers",
+  "comp_elements": 2,
+  "placed": 2,
+  "rows": [
+   {
+    "el": "resistor11.R",
+    "nominal": 0.01,
+    "unit": "Ohm",
+    "roots": [
+     "R1"
+    ],
+    "dev": 0.0005000000000000004,
+    "lin": 0.0005000000000000004,
+    "rel": 0.050000000000000044,
+    "affine": true,
+    "std_bound": 0.0002,
+    "std_label": "E48 (+-2%)"
+   },
+   {
+    "el": "resistor21.R",
+    "nominal": 0.01,
+    "unit": "Ohm",
+    "roots": [
+     "R1"
+    ],
+    "dev": 0.0005000000000000004,
+    "lin": 0.0005000000000000004,
+    "rel": 0.050000000000000044,
+    "affine": true,
+    "std_bound": 0.0002,
+    "std_label": "E48 (+-2%)"
+   }
+  ],
+  "std_applicable": 2,
+  "std_violated": 2,
+  "eps1_violated": 2,
+  "eps2_violated": 2,
+  "eps5_violated": 2,
+  "rel_min": 0.050000000000000044,
+  "rel_med": 0.050000000000000044,
+  "rel_max": 0.050000000000000044
+ },
+ "ge1|IndirectCooling": {
+  "system": "IndirectCooling",
+  "comp_elements": 0,
+  "placed": 0,
+  "rows": [],
+  "std_applicable": 0,
+  "std_violated": 0,
+  "eps1_violated": 0,
+  "eps2_violated": 0,
+  "eps5_violated": 0,
+  "rel_min": null,
+  "rel_med": null,
+  "rel_max": null
+ },
+ "ge1|TwoMass": {
+  "system": "TwoMass",
+  "comp_elements": 0,
+  "placed": 0,
+  "rows": [],
+  "std_applicable": 0,
+  "std_violated": 0,
+  "eps1_violated": 0,
+  "eps2_violated": 0,
+  "eps5_violated": 0,
+  "rel_min": null,
+  "rel_med": null,
+  "rel_max": null
+ },
+ "ge1|AdvancedSolenoid": {
+  "system": "AdvancedSolenoid",
+  "comp_elements": 38,
+  "placed": 38,
+  "rows": [
+   {
+    "el": "r_1.R",
+    "nominal": 5.0,
+    "unit": "Ohm",
+    "roots": [
+     "R"
+    ],
+    "dev": 0.25,
+    "lin": 0.25,
+    "rel": 0.05,
+    "affine": true,
+    "std_bound": 0.1,
+    "std_label": "E48 (+-2%)"
+   },
+   {
+    "el": "g_mFeYokeSide1.l",
+    "nominal": 0.01575,
+    "unit": "m",
+    "roots": [
+     "l_yoke",
+     "t_poleBot"
+    ],
+    "dev": 0.0001999999999999988,
+    "lin": 0.00019999999999999912,
+    "rel": 0.012698412698412622,
+    "affine": true,
+    "std_bound": 0.0001,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mFeYokeSide1.r_i",
+    "nominal": 0.0135,
+    "unit": "m",
+    "roots": [
+     "r_yokeIn"
+    ],
+    "dev": 0.00020000000000000052,
+    "lin": 0.00020000000000000052,
+    "rel": 0.014814814814814854,
+    "affine": true,
+    "std_bound": 0.0001,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mFeYokeSide1.r_o",
+    "nominal": 0.015,
+    "unit": "m",
+    "roots": [
+     "r_yokeOut"
+    ],
+    "dev": 0.0001999999999999988,
+    "lin": 0.00019999999999999966,
+    "rel": 0.013333333333333253,
+    "affine": true,
+    "std_bound": 0.0001,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mFeArm.l",
+    "nominal": 0.022375000000000003,
+    "unit": "m",
+    "roots": [
+     "l_pole",
+     "l_yoke",
+     "t_poleBot",
+     "t_yokeBot",
+     "x_max",
+     "x_min"
+    ],
+    "dev": 0.0008624999999999917,
+    "lin": 0.0008624999999999984,
+    "rel": 0.03854748603351918,
+    "affine": true,
+    "std_bound": 0.0001,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mFeArm.r_o",
+    "nominal": 0.005,
+    "unit": "m",
+    "roots": [
+     "r_arm"
+    ],
+    "dev": 0.0004999999999999996,
+    "lin": 0.0005,
+    "rel": 0.09999999999999991,
+    "affine": true,
+    "std_bound": 5e-05,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mAirWork.r_o",
+    "nominal": 0.005,
+    "unit": "m",
+    "roots": [
+     "r_arm"
+    ],
+    "dev": 0.0004999999999999996,
+    "lin": 0.0005,
+    "rel": 0.09999999999999991,
+    "affine": true,
+    "std_bound": 5e-05,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mFeYokeBot.l",
+    "nominal": 0.0035,
+    "unit": "m",
+    "roots": [
+     "t_yokeBot"
+    ],
+    "dev": 9.999999999999983e-05,
+    "lin": 0.00010000000000000005,
+    "rel": 0.028571428571428522,
+    "affine": true,
+    "std_bound": 5e-05,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mFeYokeBot.r_i",
+    "nominal": 0.0056500000000000005,
+    "unit": "m",
+    "roots": [
+     "r_arm",
+     "t_airPar"
+    ],
+    "dev": 0.0005999999999999998,
+    "lin": 0.0006000000000000001,
+    "rel": 0.10619469026548668,
+    "affine": true,
+    "std_bound": 5e-05,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mFeYokeBot.r_o",
+    "nominal": 0.0135,
+    "unit": "m",
+    "roots": [
+     "r_yokeIn"
+    ],
+    "dev": 0.00020000000000000052,
+    "lin": 0.00020000000000000052,
+    "rel": 0.014814814814814854,
+    "affine": true,
+    "std_bound": 0.0001,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mAirPar.l",
+    "nominal": 0.0035,
+    "unit": "m",
+    "roots": [
+     "t_yokeBot"
+    ],
+    "dev": 9.999999999999983e-05,
+    "lin": 0.00010000000000000005,
+    "rel": 0.028571428571428522,
+    "affine": true,
+    "std_bound": 5e-05,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mAirPar.r_i",
+    "nominal": 0.005,
+    "unit": "m",
+    "roots": [
+     "r_arm"
+    ],
+    "dev": 0.0004999999999999996,
+    "lin": 0.0005,
+    "rel": 0.09999999999999991,
+    "affine": true,
+    "std_bound": 5e-05,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mAirPar.r_o",
+    "nominal": 0.0056500000000000005,
+    "unit": "m",
+    "roots": [
+     "r_arm",
+     "t_airPar"
+    ],
+    "dev": 0.0005999999999999998,
+    "lin": 0.0006000000000000001,
+    "rel": 0.10619469026548668,
+    "affine": true,
+    "std_bound": 5e-05,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mFePoleBot.l",
+    "nominal": 0.0035,
+    "unit": "m",
+    "roots": [
+     "t_poleBot"
+    ],
+    "dev": 9.999999999999983e-05,
+    "lin": 0.00010000000000000005,
+    "rel": 0.028571428571428522,
+    "affine": true,
+    "std_bound": 5e-05,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mFePoleBot.r_i",
+    "nominal": 0.005,
+    "unit": "m",
+    "roots": [
+     "r_arm"
+    ],
+    "dev": 0.0004999999999999996,
+    "lin": 0.0005,
+    "rel": 0.09999999999999991,
+    "affine": true,
+    "std_bound": 5e-05,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mFePoleBot.r_o",
+    "nominal": 0.0135,
+    "unit": "m",
+    "roots": [
+     "r_yokeIn"
+    ],
+    "dev": 0.00020000000000000052,
+    "lin": 0.00020000000000000052,
+    "rel": 0.014814814814814854,
+    "affine": true,
+    "std_bound": 0.0001,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mFePole.l",
+    "nominal": 0.0065,
+    "unit": "m",
+    "roots": [
+     "l_pole"
+    ],
+    "dev": 0.00019999999999999966,
+    "lin": 0.0002000000000000001,
+    "rel": 0.03076923076923072,
+    "affine": true,
+    "std_bound": 0.0001,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mFePole.r_o",
+    "nominal": 0.005,
+    "unit": "m",
+    "roots": [
+     "r_arm"
+    ],
+    "dev": 0.0004999999999999996,
+    "lin": 0.0005,
+    "rel": 0.09999999999999991,
+    "affine": true,
+    "std_bound": 5e-05,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "armature.x_max",
+    "nominal": 0.005,
+    "unit": "m",
+    "roots": [
+     "x_max"
+    ],
+    "dev": 0.0004999999999999996,
+    "lin": 0.0005,
+    "rel": 0.09999999999999991,
+    "affine": true,
+    "std_bound": 5e-05,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "armature.x_min",
+    "nominal": 0.00025,
+    "unit": "m",
+    "roots": [
+     "x_min"
+    ],
+    "dev": 2.500000000000001e-05,
+    "lin": 2.500000000000001e-05,
+    "rel": 0.10000000000000005,
+    "affine": true,
+    "std_bound": null,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "armature.m",
+    "nominal": 0.01603610262061642,
+    "unit": "kg",
+    "roots": [
+     "l_arm",
+     "r_arm",
+     "rho_steel"
+    ],
+    "dev": 0.007442355226228076,
+    "lin": 0.006414441048246566,
+    "rel": 0.46409999999999973,
+    "affine": false,
+    "std_bound": null,
+    "std_label": "none cited"
+   },
+   {
+    "el": "armature.c",
+    "nominal": 100000000000.0,
+    "unit": "N/m",
+    "roots": [
+     "c"
+    ],
+    "dev": 10000000000.0,
+    "lin": 10000000000.0,
+    "rel": 0.1,
+    "affine": true,
+    "std_bound": null,
+    "std_label": "none cited"
+   },
+   {
+    "el": "armature.d",
+    "nominal": 400.0,
+    "unit": "N.s/m",
+    "roots": [
+     "d"
+    ],
+    "dev": 40.0,
+    "lin": 40.0,
+    "rel": 0.1,
+    "affine": true,
+    "std_bound": null,
+    "std_label": "none cited"
+   },
+   {
+    "el": "g_mLeak1.l",
+    "nominal": 0.0334579617607313,
+    "unit": "m",
+    "roots": [
+     "r_arm",
+     "t_airPar"
+    ],
+    "dev": 0.003455751918948771,
+    "lin": 0.0034557519189487725,
+    "rel": 0.10328638497652577,
+    "affine": true,
+    "std_bound": 0.00015,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mLeak2.l",
+    "nominal": 0.031415926535897934,
+    "unit": "m",
+    "roots": [
+     "r_arm"
+    ],
+    "dev": 0.003141592653589792,
+    "lin": 0.0031415926535897933,
+    "rel": 0.09999999999999995,
+    "affine": true,
+    "std_bound": 0.00015,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "c_par1.C",
+    "nominal": 1e-09,
+    "unit": "F",
+    "roots": [
+     "C_par"
+    ],
+    "dev": 9.999999999999996e-11,
+    "lin": 9.999999999999996e-11,
+    "rel": 0.09999999999999996,
+    "affine": true,
+    "std_bound": 5.000000000000001e-11,
+    "std_label": "E24 (+-5%)"
+   },
+   {
+    "el": "G_mLeakRad.r_i",
+    "nominal": 0.005,
+    "unit": "m",
+    "roots": [
+     "r_arm"
+    ],
+    "dev": 0.0004999999999999996,
+    "lin": 0.0005,
+    "rel": 0.09999999999999991,
+    "affine": true,
+    "std_bound": 5e-05,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "G_mLeakRad.r_o",
+    "nominal": 0.0135,
+    "unit": "m",
+    "roots": [
+     "r_yokeIn"
+    ],
+    "dev": 0.00020000000000000052,
+    "lin": 0.00020000000000000052,
+    "rel": 0.014814814814814854,
+    "affine": true,
+    "std_bound": 0.0001,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "G_mLeakRad.l",
+    "nominal": 0.00875,
+    "unit": "m",
+    "roots": [
+     "l_yoke"
+    ],
+    "dev": 7.499999999999868e-05,
+    "lin": 7.499999999999955e-05,
+    "rel": 0.00857142857142842,
+    "affine": true,
+    "std_bound": 0.0001,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mFeYokeSide2.l",
+    "nominal": 0.01575,
+    "unit": "m",
+    "roots": [
+     "l_yoke",
+     "t_yokeBot"
+    ],
+    "dev": 0.0001999999999999988,
+    "lin": 0.00019999999999999912,
+    "rel": 0.012698412698412622,
+    "affine": true,
+    "std_bound": 0.0001,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mFeYokeSide2.r_i",
+    "nominal": 0.0135,
+    "unit": "m",
+    "roots": [
+     "r_yokeIn"
+    ],
+    "dev": 0.00020000000000000052,
+    "lin": 0.00020000000000000052,
+    "rel": 0.014814814814814854,
+    "affine": true,
+    "std_bound": 0.0001,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mFeYokeSide2.r_o",
+    "nominal": 0.015,
+    "unit": "m",
+    "roots": [
+     "r_yokeOut"
+    ],
+    "dev": 0.0001999999999999988,
+    "lin": 0.00019999999999999966,
+    "rel": 0.013333333333333253,
+    "affine": true,
+    "std_bound": 0.0001,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "c_par2.C",
+    "nominal": 1e-09,
+    "unit": "F",
+    "roots": [
+     "C_par"
+    ],
+    "dev": 9.999999999999996e-11,
+    "lin": 9.999999999999996e-11,
+    "rel": 0.09999999999999996,
+    "affine": true,
+    "std_bound": 5.000000000000001e-11,
+    "std_label": "E24 (+-5%)"
+   },
+   {
+    "el": "r_par1.R",
+    "nominal": 100000.0,
+    "unit": "Ohm",
+    "roots": [
+     "R_par"
+    ],
+    "dev": 5000.0,
+    "lin": 5000.0,
+    "rel": 0.05,
+    "affine": true,
+    "std_bound": 2000.0,
+    "std_label": "E48 (+-2%)"
+   },
+   {
+    "el": "r_par2.R",
+    "nominal": 100000.0,
+    "unit": "Ohm",
+    "roots": [
+     "R_par"
+    ],
+    "dev": 5000.0,
+    "lin": 5000.0,
+    "rel": 0.05,
+    "affine": true,
+    "std_bound": 2000.0,
+    "std_label": "E48 (+-2%)"
+   },
+   {
+    "el": "r_2.R",
+    "nominal": 5.0,
+    "unit": "Ohm",
+    "roots": [
+     "R"
+    ],
+    "dev": 0.25,
+    "lin": 0.25,
+    "rel": 0.05,
+    "affine": true,
+    "std_bound": 0.1,
+    "std_label": "E48 (+-2%)"
+   },
+   {
+    "el": "g_mLeak3.l",
+    "nominal": 0.0334579617607313,
+    "unit": "m",
+    "roots": [
+     "r_arm",
+     "t_airPar"
+    ],
+    "dev": 0.003455751918948771,
+    "lin": 0.0034557519189487725,
+    "rel": 0.10328638497652577,
+    "affine": true,
+    "std_bound": 0.00015,
+    "std_label": "ISO2768-1 f"
+   },
+   {
+    "el": "g_mLeakWork.w",
+    "nominal": 0.04084070449666732,
+    "unit": "m",
+    "roots": [
+     "r_arm"
+    ],
+    "dev": 0.003141592653589799,
+    "lin": 0.0031415926535897933,
+    "rel": 0.07692307692307705,
+    "affine": true,
+    "std_bound": 0.00015,
+    "std_label": "ISO2768-1 f"
+   }
+  ],
+  "std_applicable": 34,
+  "std_violated": 33,
+  "eps1_violated": 37,
+  "eps2_violated": 28,
+  "eps5_violated": 19,
+  "rel_min": 0.00857142857142842,
+  "rel_med": 0.06346153846153853,
+  "rel_max": 0.46409999999999973
+ },
+ "ge1|IncompressibleFluidNetwork": {
+  "system": "IncompressibleFluidNetwork",
+  "comp_elements": 0,
+  "placed": 0,
+  "rows": [],
+  "std_applicable": 0,
+  "std_violated": 0,
+  "eps1_violated": 0,
+  "eps2_violated": 0,
+  "eps5_violated": 0,
+  "rel_min": null,
+  "rel_med": null,
+  "rel_max": null
+ }
+}

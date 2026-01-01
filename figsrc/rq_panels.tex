@@ -1,0 +1,79 @@
+% Two-panel figure, full text width, total height 7 cm. Left (A12 task 3): measured against predicted
+% removal effect, one marker per corpus removal (16 multi-source pairs); filled = Xi_e separable,
+% hollow = not separable; second palette colour = nonlinear element. Right: joint repair as in
+% fig-restyle 22cb363 (rq2_rel), with its own row labels.
+% Data: ../figsrc/data/rq_attr.csv (figsrc/make_attr_data.py, from results/a12/attribution.csv) and
+% ../figsrc/data/rq2_rel.csv (figsrc/make_fig_data.py, from the stamped A5 records at tag icsa2027-eval);
+% the record paths and provenance stamps are in the '#' lines of both data files.
+\documentclass[border=1pt]{standalone}
+\input{common}
+\usetikzlibrary{arrows.meta,calc}
+\usepgfplotslibrary{groupplots}
+\pgfplotstableread[comment chars={\#}]{data/rq_attr.csv}\rqattr
+\pgfplotstableread[comment chars={\#}]{data/rq2_rel.csv}\rqtwo
+\pgfplotstablegetrowsof{\rqtwo}\pgfmathtruncatemacro{\npairs}{\pgfplotsretval}
+\begin{document}
+\begin{tikzpicture}
+\begin{groupplot}[
+  group style={group size=2 by 1, horizontal sep=22mm},
+  scale only axis, height=4.41cm,
+  /tikz/font=\scriptsize,
+  axis line style={Muted}, tick style={Muted},
+  major grid style={Muted!20},
+  unbounded coords=discard, clip=false]
+% ---------------- left: measured against predicted removal effect
+\nextgroupplot[
+  width=4.41cm,
+  xmin=0, xmax=1, ymin=0, ymax=1, xtick={0,0.2,...,1}, ytick={0,0.2,...,1},
+  xmajorgrids, ymajorgrids,
+  xlabel={measured removal effect, $(r_e - r'_e)/r_e$},
+  ylabel={predicted, $(r_e - \hat r_e)/r_e$},
+  legend to name=rqlegend, legend columns=4, legend cell align=left,
+  legend style={font=\scriptsize, draw=none, fill=none, /tikz/every even column/.append style={column sep=6pt}}]
+\addplot[Muted!60, line width=0.3pt, domain=0:1] {x};
+\addlegendentry{measured = predicted}
+\addplot[only marks, mark=*, mark size=1.4pt, color=Sone,
+  restrict expr to domain={\thisrow{separable}+2*\thisrow{nonlinear}}{0.5:1.5}] table[x=measured, y=predicted] {\rqattr};
+\addlegendentry{separable, affine}
+\addplot[only marks, mark=*, mark size=1.4pt, color=Stwo,
+  restrict expr to domain={\thisrow{separable}+2*\thisrow{nonlinear}}{2.5:3.5}] table[x=measured, y=predicted] {\rqattr};
+\addlegendentry{separable, nonlinear}
+\addplot[only marks, mark=o, mark size=1.8pt, color=Sone, line width=0.5pt, forget plot,
+  restrict expr to domain={\thisrow{separable}+2*\thisrow{nonlinear}}{-0.5:0.5}] table[x=measured, y=predicted] {\rqattr};
+\addplot[only marks, mark=o, mark size=1.8pt, color=Stwo, line width=0.5pt, forget plot,
+  restrict expr to domain={\thisrow{separable}+2*\thisrow{nonlinear}}{1.5:2.5}] table[x=measured, y=predicted] {\rqattr};
+% right-panel entries (markers as in rq2_rel), so that one legend serves both panels
+\addlegendimage{only marks, mark=o, mark size=2.6pt, color=Sthree, line width=0.6pt}
+\addlegendentry{\approach{} without constraints}
+\addlegendimage{only marks, mark=square*, mark size=1.5pt, color=Stwo}
+\addlegendentry{tighten all uniformly}
+\addlegendimage{only marks, mark=triangle, mark size=2.4pt, color=Alert, line width=0.6pt}
+\addlegendentry{greedy largest band}
+\addlegendimage{only marks, mark=diamond*, mark size=1.9pt, color=Muted}
+\addlegendentry{exhaustive search (fewest sources)}
+% ---------------- right: joint repair (rq2_rel; own row labels)
+\nextgroupplot[
+  width=8.0cm,
+  xmajorgrids,
+  ymin=-0.6, ymax=\npairs+0.6, y dir=reverse, ytick={1,...,\npairs},
+  y tick label style={font=\scriptsize},
+  yticklabels from table={\rqtwo}{pair},
+  xmin=0, xmax=6, xtick={0,1,2,3,4,5,6}, xticklabels={0,1$\times$,2$\times$,3$\times$,4$\times$,5$\times$,6$\times$},
+  xlabel={total tightening relative to \approach{} (= 1), lower is better}]
+\addplot[only marks, mark=square*, mark size=1.5pt, color=Stwo] table[x=tightenall, y=y] {\rqtwo};
+\addplot[only marks, mark=triangle, mark size=2.4pt, color=Alert, line width=0.6pt] table[x=greedy, y=y] {\rqtwo};
+\addplot[only marks, mark=diamond*, mark size=1.9pt, color=Muted] table[x=exhaustive, y=y] {\rqtwo};
+\addplot[only marks, mark=o, mark size=2.6pt, color=Sthree, line width=0.6pt,
+  restrict expr to domain={\thisrow{ablation_differs}}{0.5:1.5}] table[x=coefficient, y=y] {\rqtwo};
+\draw[Sone, line width=0.9pt] (axis cs:1,-0.6) -- (axis cs:1,\npairs+0.6);
+\node[font=\scriptsize, Sone, anchor=south] at (axis cs:1,-0.55) {\approach};
+\node[font=\scriptsize, Alert, anchor=west] at (axis cs:2.0,1) {greedy n/a};
+\node[font=\scriptsize, Alert, anchor=west] at (axis cs:3.5,10) {greedy n/a};
+\node[font=\scriptsize, Sone, anchor=west] at (axis cs:1.08,7) {\approach{} undecided: no ratio};
+\draw[-{Stealth[length=3pt]}, Sthree, line width=0.5pt] (axis cs:3.3,11.9) -- (axis cs:1.10,12.9);
+\draw[-{Stealth[length=3pt]}, Sthree, line width=0.5pt] (axis cs:3.3,11.9) -- (axis cs:1.15,13.85);
+\node[font=\scriptsize, Sthree, anchor=west, align=left] at (axis cs:3.3,11.9) {constraints change\\the revision};
+\end{groupplot}
+\node[anchor=south] at ($(group c1r1.north)!0.5!(group c2r1.north) + (0,5mm)$) {\pgfplotslegendfromname{rqlegend}};
+\end{tikzpicture}
+\end{document}

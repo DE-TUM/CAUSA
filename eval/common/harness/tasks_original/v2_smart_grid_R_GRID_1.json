@@ -1,0 +1,11 @@
+[
+ {
+  "id": "v2/smart_grid/R-GRID-1",
+  "file": "data/CPS-MMS-dataset/grid_frequency_response_mms.json",
+  "sid": "grid_mms_01_grid_stability_storage",
+  "element": "f_nadir",
+  "kind": "mag",
+  "eps": 0.2,
+  "rule_element": "f_min"
+ }
+]

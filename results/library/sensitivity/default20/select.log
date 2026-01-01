@@ -1,0 +1,7 @@
+systems per library (catalog / selected / after dedup):
+  MSL         599    65    65
+  Buildings   750    10    10
+  AixLib      539     6     3
+  IDEAS       477     7     4
+  total              88    82
+copy clusters with >1 selected member: 3; copies dropped: 6; is_copy links: 1085

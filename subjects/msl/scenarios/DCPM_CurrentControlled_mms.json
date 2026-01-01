@@ -1,0 +1,1149 @@
+[
+ {
+  "scenario_id": "msl_Modelica.Electrical.Machines.Examples.DCMachines.DCPM_CurrentControlled",
+  "name": "Modelica.Electrical.Machines.Examples.DCMachines.DCPM_CurrentControlled",
+  "description": "MSL parameter-binding layer of Modelica.Electrical.Machines.Examples.DCMachines.DCPM_CurrentControlled (ICSA package v0.1); intervals from the overlay.",
+  "nl_description": "",
+  "models": [
+   {
+    "id": "SYSTEM",
+    "name": "SYSTEM",
+    "type": "SystemParameters",
+    "elements": [
+     {
+      "id": "JLoad",
+      "name": "JLoad",
+      "symbol": "JLoad",
+      "unit": "kg.m2",
+      "uncertainty": {
+       "min": 0.15,
+       "max": 0.15,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.15,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.015,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "Ra",
+      "name": "Ra",
+      "symbol": "Ra",
+      "unit": "Ohm",
+      "uncertainty": {
+       "min": 0.05,
+       "max": 0.05,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.05,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.005000000000000001,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "TLoad",
+      "name": "TLoad",
+      "symbol": "TLoad",
+      "unit": "N.m",
+      "uncertainty": {
+       "min": 63.66197723675815,
+       "max": 63.66197723675815,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 63.66197723675815,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.33506303808820087,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "Ta",
+      "name": "Ta",
+      "symbol": "Ta",
+      "unit": "s",
+      "uncertainty": {
+       "min": 0.03,
+       "max": 0.03,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.03,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.006,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "Ti",
+      "name": "Ti",
+      "symbol": "Ti",
+      "unit": "s",
+      "uncertainty": {
+       "min": 0.03,
+       "max": 0.03,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.03,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.006,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "Ts",
+      "name": "Ts",
+      "symbol": "Ts",
+      "unit": "s",
+      "uncertainty": {
+       "min": 0.0009,
+       "max": 0.0011,
+       "type": "interval",
+       "source": "default tier, rule D1: default rule",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.001,
+        "G": [
+         0.00010000000000000005
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "modelica_msl"
+      },
+      "value_source": "package:compiler",
+      "inferred": false
+     },
+     {
+      "id": "ViNominal",
+      "name": "ViNominal",
+      "symbol": "ViNominal",
+      "unit": "V",
+      "uncertainty": {
+       "min": 95.0,
+       "max": 95.0,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 95.0,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.5000000000000001,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "dcpmData__Js",
+      "name": "dcpmData.Js",
+      "symbol": "dcpmData__Js",
+      "unit": "kg.m2",
+      "uncertainty": {
+       "min": 0.15,
+       "max": 0.15,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.15,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.015,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "dcpmData__ViNominal",
+      "name": "dcpmData.ViNominal",
+      "symbol": "dcpmData__ViNominal",
+      "unit": "V",
+      "uncertainty": {
+       "min": 95.0,
+       "max": 95.0,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 95.0,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "k",
+      "name": "k",
+      "symbol": "k",
+      "unit": "Ohm",
+      "uncertainty": {
+       "min": 0.75,
+       "max": 0.75,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.75,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.15000000000000002,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "kPhi",
+      "name": "kPhi",
+      "symbol": "kPhi",
+      "unit": "Wb",
+      "uncertainty": {
+       "min": 0.6366197723675815,
+       "max": 0.6366197723675815,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.6366197723675815,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.003350630380882008,
+      "value_source": "package:inlined",
+      "inferred": false
+     }
+    ]
+   },
+   {
+    "id": "PID",
+    "name": "PID",
+    "type": "Modelica.Blocks.Continuous.LimPID",
+    "elements": [
+     {
+      "id": "PID__Ti",
+      "name": "PID.Ti",
+      "symbol": "PID__Ti",
+      "unit": "s",
+      "uncertainty": {
+       "min": 0.03,
+       "max": 0.03,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.03,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.006,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "PID__k",
+      "name": "PID.k",
+      "symbol": "PID__k",
+      "unit": "",
+      "uncertainty": {
+       "min": 0.75,
+       "max": 0.75,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.75,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.15000000000000002,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "PID__kFF",
+      "name": "PID.kFF",
+      "symbol": "PID__kFF",
+      "unit": "",
+      "uncertainty": {
+       "min": 0.6366197723675815,
+       "max": 0.6366197723675815,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.6366197723675815,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.003350630380882008,
+      "value_source": "package:inlined",
+      "inferred": false
+     }
+    ]
+   },
+   {
+    "id": "dcpm",
+    "name": "dcpm",
+    "type": "Modelica.Electrical.Machines.BasicMachines.DCMachines.DC_PermanentMagnet",
+    "elements": [
+     {
+      "id": "dcpm__Jr",
+      "name": "dcpm.Jr",
+      "symbol": "dcpm__Jr",
+      "unit": "",
+      "uncertainty": {
+       "min": 0.15,
+       "max": 0.15,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.15,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.015,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "dcpm__Js",
+      "name": "dcpm.Js",
+      "symbol": "dcpm__Js",
+      "unit": "",
+      "uncertainty": {
+       "min": 0.15,
+       "max": 0.15,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.15,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.015,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "dcpm__La",
+      "name": "dcpm.La",
+      "symbol": "dcpm__La",
+      "unit": "",
+      "uncertainty": {
+       "min": 0.0015,
+       "max": 0.0015,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0015,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.00014999999999999996,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "dcpm__Ra",
+      "name": "dcpm.Ra",
+      "symbol": "dcpm__Ra",
+      "unit": "",
+      "uncertainty": {
+       "min": 0.05,
+       "max": 0.05,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.05,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.005000000000000001,
+      "value_source": "package:inlined",
+      "inferred": false
+     }
+    ]
+   },
+   {
+    "id": "dcpmData",
+    "name": "dcpmData",
+    "type": "ParameterRecord",
+    "elements": [
+     {
+      "id": "dcpmData__Jr",
+      "name": "dcpmData.Jr",
+      "symbol": "dcpmData__Jr",
+      "unit": "kg.m2",
+      "uncertainty": {
+       "min": 0.135,
+       "max": 0.16499999999999998,
+       "type": "interval",
+       "source": "default tier, rule D1: default rule",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.15,
+        "G": [
+         0.015
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "modelica_msl"
+      },
+      "value_source": "package:compiler",
+      "inferred": false
+     },
+     {
+      "id": "dcpmData__La",
+      "name": "dcpmData.La",
+      "symbol": "dcpmData__La",
+      "unit": "H",
+      "uncertainty": {
+       "min": 0.00135,
+       "max": 0.00165,
+       "type": "interval",
+       "source": "default tier, rule D1: default rule",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0015,
+        "G": [
+         0.00014999999999999996
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "modelica_msl"
+      },
+      "value_source": "package:compiler",
+      "inferred": false
+     },
+     {
+      "id": "dcpmData__Ra",
+      "name": "dcpmData.Ra",
+      "symbol": "dcpmData__Ra",
+      "unit": "Ohm",
+      "uncertainty": {
+       "min": 0.045,
+       "max": 0.05500000000000001,
+       "type": "interval",
+       "source": "default tier, rule D1: default rule",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.05,
+        "G": [
+         0.005000000000000001
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "modelica_msl"
+      },
+      "value_source": "package:compiler",
+      "inferred": false
+     }
+    ]
+   },
+   {
+    "id": "firstOrder",
+    "name": "firstOrder",
+    "type": "Modelica.Blocks.Continuous.FirstOrder",
+    "elements": [
+     {
+      "id": "firstOrder__T",
+      "name": "firstOrder.T",
+      "symbol": "firstOrder__T",
+      "unit": "s",
+      "uncertainty": {
+       "min": 0.001,
+       "max": 0.001,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.001,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.00010000000000000005,
+      "value_source": "package:inlined",
+      "inferred": false
+     }
+    ]
+   },
+   {
+    "id": "loadInertia",
+    "name": "loadInertia",
+    "type": "Modelica.Mechanics.Rotational.Components.Inertia",
+    "elements": [
+     {
+      "id": "loadInertia__J",
+      "name": "loadInertia.J",
+      "symbol": "loadInertia__J",
+      "unit": "kg.m2",
+      "uncertainty": {
+       "min": 0.15,
+       "max": 0.15,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.15,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.015,
+      "value_source": "package:inlined",
+      "inferred": false
+     }
+    ]
+   },
+   {
+    "id": "loadTorque",
+    "name": "loadTorque",
+    "type": "Modelica.Mechanics.Rotational.Sources.QuadraticSpeedDependentTorque",
+    "elements": [
+     {
+      "id": "loadTorque__tau_nominal",
+      "name": "loadTorque.tau_nominal",
+      "symbol": "loadTorque__tau_nominal",
+      "unit": "N.m",
+      "uncertainty": {
+       "min": -63.66197723675815,
+       "max": -63.66197723675815,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": -63.66197723675815,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.33506303808820087,
+      "value_source": "package:inlined",
+      "inferred": false
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "CR1",
+    "from_element_id": "dcpmData__Jr",
+    "to_element_id": "JLoad",
+    "operator": "affine",
+    "expression": "JLoad = 1.0*dcpmData__Jr + 0.0",
+    "description": "binding JLoad = dcpmData.Jr",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "dcpmData.Jr"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(dcpmData.Jr) = 1.0*dcpmData.Jr affine",
+    "inferred": false
+   },
+   {
+    "id": "CR2",
+    "from_element_id": "Ti",
+    "to_element_id": "PID__Ti",
+    "operator": "affine",
+    "expression": "PID__Ti = 1.0*Ti + 0.0",
+    "description": "binding PID.Ti = Ti",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "Ti"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(Ti) = 1.0*Ti affine",
+    "inferred": false
+   },
+   {
+    "id": "CR3",
+    "from_element_id": "k",
+    "to_element_id": "PID__k",
+    "operator": "affine",
+    "expression": "PID__k = 1.0*k + 0.0",
+    "description": "binding PID.k = k",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "k"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(k) = 1.0*k affine",
+    "inferred": false
+   },
+   {
+    "id": "CR4",
+    "from_element_id": "kPhi",
+    "to_element_id": "PID__kFF",
+    "operator": "affine",
+    "expression": "PID__kFF = 1.0*kPhi + 0.0",
+    "description": "binding PID.kFF = kPhi",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "kPhi"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(kPhi) = 1.0*kPhi affine",
+    "inferred": false
+   },
+   {
+    "id": "CR5",
+    "from_element_id": "dcpmData__Ra",
+    "to_element_id": "Ra",
+    "operator": "affine",
+    "expression": "Ra = 1.0*dcpmData__Ra + 0.0",
+    "description": "binding Ra = ((dcpmData.Ra)*(1 + (((dcpmData.alpha20a))/(1 + ((dcpmData.alpha20a))*(((dcpmData.TaRef)) - (293.15))))*((dcpmData.TaNominal) - (dcpmData.TaRef))))",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "((dcpmData.Ra)*(1 + (((dcpmData.alpha20a))/(1 + ((dcpmData.alpha20a))*(((dcpmData.TaRef)) - (293.15))))*((dcpmData.TaNominal) - (dcpmData.TaRef))))"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(dcpmData.Ra) = 1.0*dcpmData.Ra affine",
+    "inferred": false
+   },
+   {
+    "id": "CR6",
+    "from_element_id": "ViNominal",
+    "to_element_id": "TLoad",
+    "operator": "affine",
+    "expression": "TLoad = 0.6701260761764015*ViNominal + 0.0",
+    "description": "binding TLoad = ViNominal*dcpmData.IaNominal/dcpmData.wNominal",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "ViNominal*dcpmData.IaNominal/dcpmData.wNominal"
+    },
+    "affine_coeff": 0.6701260761764015,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(ViNominal) = 0.6701260761764015*ViNominal affine",
+    "inferred": false
+   },
+   {
+    "id": "CR7",
+    "from_element_id": "Ra",
+    "to_element_id": "Ta",
+    "operator": "nonlinear",
+    "expression": "Ta = dcpmData__La/Ra",
+    "description": "binding Ta = dcpmData.La/Ra",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "dcpmData.La/Ra"
+    },
+    "operator_note": "nonlinear:taylor_enclosure; operators=division by parameter",
+    "upr_sigma": "nonlinear binding; Taylor enclosure required",
+    "inferred": false
+   },
+   {
+    "id": "CR8",
+    "from_element_id": "dcpmData__La",
+    "to_element_id": "Ta",
+    "operator": "nonlinear",
+    "expression": "Ta = dcpmData__La/Ra",
+    "description": "binding Ta = dcpmData.La/Ra",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "dcpmData.La/Ra"
+    },
+    "operator_note": "nonlinear:taylor_enclosure; operators=division by parameter",
+    "upr_sigma": "nonlinear binding; Taylor enclosure required",
+    "inferred": false
+   },
+   {
+    "id": "CR9",
+    "from_element_id": "Ta",
+    "to_element_id": "Ti",
+    "operator": "affine",
+    "expression": "Ti = 1.0*Ta + 0.0",
+    "description": "binding Ti = Ta",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "Ta"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(Ta) = 1.0*Ta affine",
+    "inferred": false
+   },
+   {
+    "id": "CR10",
+    "from_element_id": "Ra",
+    "to_element_id": "ViNominal",
+    "operator": "affine",
+    "expression": "ViNominal = -100.0*Ra + 100.0",
+    "description": "binding ViNominal = dcpmData.VaNominal - Ra*dcpmData.IaNominal",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "dcpmData.VaNominal - Ra*dcpmData.IaNominal"
+    },
+    "affine_coeff": -100.0,
+    "affine_offset": 100.0,
+    "upr_sigma": "sigma(Ra) = -100.0*Ra affine",
+    "inferred": false
+   },
+   {
+    "id": "CR11",
+    "from_element_id": "dcpmData__Jr",
+    "to_element_id": "dcpm__Jr",
+    "operator": "affine",
+    "expression": "dcpm__Jr = 1.0*dcpmData__Jr + 0.0",
+    "description": "binding dcpm.Jr = dcpmData.Jr",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "dcpmData.Jr"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(dcpmData.Jr) = 1.0*dcpmData.Jr affine",
+    "inferred": false
+   },
+   {
+    "id": "CR12",
+    "from_element_id": "dcpmData__Js",
+    "to_element_id": "dcpm__Js",
+    "operator": "affine",
+    "expression": "dcpm__Js = 1.0*dcpmData__Js + 0.0",
+    "description": "binding dcpm.Js = dcpmData.Js",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "dcpmData.Js"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(dcpmData.Js) = 1.0*dcpmData.Js affine",
+    "inferred": false
+   },
+   {
+    "id": "CR13",
+    "from_element_id": "dcpmData__La",
+    "to_element_id": "dcpm__La",
+    "operator": "affine",
+    "expression": "dcpm__La = 1.0*dcpmData__La + 0.0",
+    "description": "binding dcpm.La = dcpmData.La",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "dcpmData.La"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(dcpmData.La) = 1.0*dcpmData.La affine",
+    "inferred": false
+   },
+   {
+    "id": "CR14",
+    "from_element_id": "dcpmData__Ra",
+    "to_element_id": "dcpm__Ra",
+    "operator": "affine",
+    "expression": "dcpm__Ra = 1.0*dcpmData__Ra + 0.0",
+    "description": "binding dcpm.Ra = dcpmData.Ra",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "dcpmData.Ra"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(dcpmData.Ra) = 1.0*dcpmData.Ra affine",
+    "inferred": false
+   },
+   {
+    "id": "CR15",
+    "from_element_id": "dcpmData__Jr",
+    "to_element_id": "dcpmData__Js",
+    "operator": "affine",
+    "expression": "dcpmData__Js = 1.0*dcpmData__Jr + 0.0",
+    "description": "binding dcpmData.Js = dcpmData.Jr",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "dcpmData.Jr"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(dcpmData.Jr) = 1.0*dcpmData.Jr affine",
+    "inferred": false
+   },
+   {
+    "id": "CR16",
+    "from_element_id": "Ts",
+    "to_element_id": "firstOrder__T",
+    "operator": "affine",
+    "expression": "firstOrder__T = 1.0*Ts + 0.0",
+    "description": "binding firstOrder.T = Ts",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "Ts"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(Ts) = 1.0*Ts affine",
+    "inferred": false
+   },
+   {
+    "id": "CR17",
+    "from_element_id": "Ra",
+    "to_element_id": "k",
+    "operator": "nonlinear",
+    "expression": "k = Ra*Ta/(2*Ts)",
+    "description": "binding k = Ra*Ta/(2*Ts)",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "Ra*Ta/(2*Ts)"
+    },
+    "operator_note": "nonlinear:taylor_enclosure; operators=division by parameter,product",
+    "upr_sigma": "nonlinear binding; Taylor enclosure required",
+    "inferred": false
+   },
+   {
+    "id": "CR18",
+    "from_element_id": "Ta",
+    "to_element_id": "k",
+    "operator": "nonlinear",
+    "expression": "k = Ra*Ta/(2*Ts)",
+    "description": "binding k = Ra*Ta/(2*Ts)",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "Ra*Ta/(2*Ts)"
+    },
+    "operator_note": "nonlinear:taylor_enclosure; operators=division by parameter,product",
+    "upr_sigma": "nonlinear binding; Taylor enclosure required",
+    "inferred": false
+   },
+   {
+    "id": "CR19",
+    "from_element_id": "Ts",
+    "to_element_id": "k",
+    "operator": "nonlinear",
+    "expression": "k = Ra*Ta/(2*Ts)",
+    "description": "binding k = Ra*Ta/(2*Ts)",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "Ra*Ta/(2*Ts)"
+    },
+    "operator_note": "nonlinear:taylor_enclosure; operators=division by parameter,product",
+    "upr_sigma": "nonlinear binding; Taylor enclosure required",
+    "inferred": false
+   },
+   {
+    "id": "CR20",
+    "from_element_id": "ViNominal",
+    "to_element_id": "kPhi",
+    "operator": "affine",
+    "expression": "kPhi = 0.006701260761764015*ViNominal + 0.0",
+    "description": "binding kPhi = ViNominal/dcpmData.wNominal",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "ViNominal/dcpmData.wNominal"
+    },
+    "affine_coeff": 0.006701260761764015,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(ViNominal) = 0.006701260761764015*ViNominal affine",
+    "inferred": false
+   },
+   {
+    "id": "CR21",
+    "from_element_id": "JLoad",
+    "to_element_id": "loadInertia__J",
+    "operator": "affine",
+    "expression": "loadInertia__J = 1.0*JLoad + 0.0",
+    "description": "binding loadInertia.J = JLoad",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "JLoad"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(JLoad) = 1.0*JLoad affine",
+    "inferred": false
+   },
+   {
+    "id": "CR22",
+    "from_element_id": "TLoad",
+    "to_element_id": "loadTorque__tau_nominal",
+    "operator": "affine",
+    "expression": "loadTorque__tau_nominal = -1.0*TLoad + 0.0",
+    "description": "binding loadTorque.tau_nominal = -TLoad",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "-TLoad"
+    },
+    "affine_coeff": -1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(TLoad) = -1.0*TLoad affine",
+    "inferred": false
+   }
+  ],
+  "provenance": {
+   "created_by": "msl_to_mmscore.py",
+   "library": "MSL 4.2.0 dev",
+   "library_commit": "4c40388dde27ccb6702cea876adbf54c76d75b97",
+   "core_only": true,
+   "hypothetical_eps": null,
+   "unfilled_fields": [
+    "derived elements: native half-width not set (G empty); propagation must supply the arrival. Predicted linear arrival is stored in expected_linear_arriving_half_width for validation only.",
+    "record-valued bindings (component.material=material, medium=...) omitted: record internals are not exposed by the package.",
+    "connect() relations omitted (acausal; out of scope).",
+    "nonlinear relations carry no affine_coeff/affine_offset; the propagator must Taylor-enclose from the expression.",
+    "fixed (interval-free) parameters are folded to nominal constants inside expressions and are not elements."
+   ],
+   "n_elements": 24,
+   "n_relations": 22,
+   "n_fixed_edges_folded": 24,
+   "source_package": "icsa_reconvergence_scenarios_v0.2.2 (sha256 0b945b0eaf7aae80a137470063c1d23f6378ddf1091f50384953ba892498dcec, commit ec7641b)",
+   "unresolved_nodes": 4,
+   "inferred_vectorgroup": [],
+   "pairs_status": {
+    "modelled": 2
+   },
+   "notes": [
+    "INFERRED: element depends on a VectorGroup string read off the component type name; not a producer-supplied value"
+   ]
+  }
+ }
+]

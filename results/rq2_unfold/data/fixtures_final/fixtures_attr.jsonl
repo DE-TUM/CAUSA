@@ -1,0 +1,43 @@
+# provenance analysis=f80429e65758 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-03T14:14:51
+{"label":"P01_free_intermediate","element":"m","sources":["x","y","m","e"],"a":[1,0.5,0,0],"a_lambda":0,"r_e":1.5}
+{"label":"P01_free_intermediate","element":"e","sources":["x","y","m","e"],"a":[3,1.5,0,0],"a_lambda":0,"r_e":4.5}
+{"label":"P02_source_Ab_rows","element":"e","sources":["s","t","e"],"a":[3.5999999999999992,1,0],"a_lambda":0,"r_e":4.5999999999999988}
+{"label":"P03_joint_equations","element":"e","error":"contributions of \"e\" are undefined: designation_missing (several determining equations, none marked \"defining\")"}
+{"label":"P03_joint_equations","element":"f","sources":["x","y","e","f"],"a":[1,0,0,0],"a_lambda":0,"r_e":1}
+{"label":"P04_correlated_sources","element":"e","sources":["s1","s2","s3","e","g","h","k"],"a":[1,1,0,0,0,0,0],"a_lambda":0,"r_e":1}
+{"label":"P04_correlated_sources","element":"g","sources":["s1","s2","s3","e","g","h","k"],"a":[1,1,0,0,0,0,0],"a_lambda":0,"r_e":2}
+{"label":"P04_correlated_sources","element":"h","sources":["s1","s2","s3","e","g","h","k"],"a":[1,0,1,0,0,0,0],"a_lambda":0,"r_e":2}
+{"label":"P04_correlated_sources","element":"k","sources":["s1","s2","s3","e","g","h","k"],"a":[0,1,1,0,0,0,0],"a_lambda":0,"r_e":2}
+{"label":"P05_own_band_only_in_B","element":"e","sources":["x","y","e","f","d"],"a":[2,1,0,0,0],"a_lambda":0,"r_e":3}
+{"label":"P05_own_band_only_in_B","element":"f","sources":["x","y","e","f","d"],"a":[2,0,0,0,0],"a_lambda":0,"r_e":2}
+{"label":"P05_own_band_only_in_B","element":"d","sources":["x","y","e","f","d"],"a":[2,0,0,0,0],"a_lambda":0,"r_e":2}
+{"label":"P06_ancestor_closure","element":"x","sources":["s1","s2","x","y"],"a":[1,1,0,0],"a_lambda":0,"r_e":2}
+{"label":"P06_ancestor_closure","element":"y","sources":["s1","s2","x","y"],"a":[2,2,0,0],"a_lambda":0,"r_e":4}
+{"label":"P07_bilinear_remainder","element":"v","sources":["a","b","v","w"],"a":[1.5,2,0,0],"a_lambda":0.50000000001,"r_e":4.0000000000100009}
+{"label":"P07_bilinear_remainder","element":"w","sources":["a","b","v","w"],"a":[0,2,0,0],"a_lambda":0.50000000001,"r_e":2.50000000001}
+{"label":"P08_asymmetric_remainder","element":"v","sources":["x","v"],"a":[1,0],"a_lambda":0.12500000000225001,"r_e":1.1250000000022498}
+{"label":"P09_nonlinear_chain","element":"u","sources":["x","y","u","v","w"],"a":[1.5,2,0,0,0],"a_lambda":0.50000000001,"r_e":4.0000000000100009}
+{"label":"P09_nonlinear_chain","element":"v","sources":["x","y","u","v","w"],"a":[18,24,0,0,0],"a_lambda":14.000000000260004,"r_e":56.000000000260002}
+{"label":"P09_nonlinear_chain","element":"w","sources":["x","y","u","v","w"],"a":[0,0,0,0,0],"a_lambda":8.0000000001400036,"r_e":8.0000000001400053}
+{"label":"P10_symbolic_affine_no_zeroing","element":"v1","sources":["x","p","q","v1","v2","v3","v4"],"a":[1,0,0,0,0,0,0],"a_lambda":1.500000000003,"r_e":2.5000000000030003}
+{"label":"P10_symbolic_affine_no_zeroing","element":"v2","sources":["x","p","q","v1","v2","v3","v4"],"a":[0,0,0,0,0,0,0],"a_lambda":0,"r_e":0}
+{"label":"P10_symbolic_affine_no_zeroing","element":"v3","sources":["x","p","q","v1","v2","v3","v4"],"a":[0,9.9999999999999995e-07,9.9999999999999995e-07,0,0,0,0],"a_lambda":2.0000019999474893e-12,"r_e":2.0000020000132679e-06}
+{"label":"P10_symbolic_affine_no_zeroing","element":"v4","sources":["x","p","q","v1","v2","v3","v4"],"a":[3,0,0,0,0,0,0],"a_lambda":3.0000000000000001e-12,"r_e":3.0000000000029998}
+{"label":"P12_limit_cuts_D","element":"e","sources":["x","y","e"],"a":[2,1,0],"a_lambda":0,"r_e":3}
+{"label":"P13_limit_not_cutting","element":"e","sources":["x","y","e"],"a":[2,1,0],"a_lambda":0,"r_e":3}
+{"label":"P14_limit_beyond_D","element":"e","sources":["x","y","e"],"a":[2,1,0],"a_lambda":0,"r_e":3}
+{"label":"P15_two_limits","element":"e","sources":["x","y","e"],"a":[2,1,0],"a_lambda":0,"r_e":3}
+{"label":"P16_no_limit","element":"e","sources":["x","y","e"],"a":[2,1,0],"a_lambda":0,"r_e":3}
+{"label":"P17_designation_missing","element":"v","error":"contributions of \"v\" are undefined: designation_missing (several determining equations, none marked \"defining\")"}
+{"label":"P18_designation_declared","element":"v","sources":["s1","s2","v"],"a":[0,1,0],"a_lambda":0,"r_e":1}
+{"label":"lp_joint_tiny","element":"m","error":"contributions of \"m\" are undefined: designation_missing (several determining equations, none marked \"defining\")"}
+{"label":"lp_joint_tiny","element":"e","sources":["x","y","m","e"],"a":[1e-10,0,0,0],"a_lambda":0,"r_e":1e-10}
+{"label":"lp_tiny_contribution","element":"e","sources":["x","y","e"],"a":[1,3e-09,0],"a_lambda":0,"r_e":1.000000003}
+{"label":"od1_intermediate_narrow_band","element":"m","sources":["x","y","m","e"],"a":[1,1,0,0],"a_lambda":0,"r_e":2}
+{"label":"od1_intermediate_narrow_band","element":"e","sources":["x","y","m","e"],"a":[2,2,0,0],"a_lambda":0,"r_e":4}
+{"label":"od1_joint_determinations","element":"e","error":"contributions of \"e\" are undefined: designation_missing (several determining equations, none marked \"defining\")"}
+{"label":"od1_source_Ab_through_relation","element":"e","sources":["r","e"],"a":[2.3999999999999999,0],"a_lambda":0,"r_e":2.3999999999999986}
+{"label":"two_model_shared_factor","element":"c","sources":["a","c","b"],"a":[1,0,1],"a_lambda":0,"r_e":0}
+{"label":"cocome_mms","element":"D_tot","sources":["D_db","D_sess","D_logic","lambda","D_tot","U","RT","RT_max"],"a":[0.45662126670223824,0.06750732218756203,0.84521393816210888,0,0,0,0,0],"a_lambda":0,"r_e":1.3693425270519093}
+{"label":"cocome_mms","element":"U","sources":["D_db","D_sess","D_logic","lambda","D_tot","U","RT","RT_max"],"a":[0.026557967020452891,0.0039263550934553349,0.04915926070866547,0.059999999999999998,0,0,0,0],"a_lambda":0.011946537423937647,"r_e":0.15159012024651131}
+{"label":"cocome_mms","element":"RT","sources":["D_db","D_sess","D_logic","lambda","D_tot","U","RT","RT_max"],"a":[1.2683924075062174,0.18752033940989454,2.3478164948947473,1.1462254530516431,0,0,0,0],"a_lambda":1.8557432261734492,"r_e":6.8056979210359501}

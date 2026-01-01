@@ -1,0 +1,532 @@
+{
+ "id": "Buildings/Buildings.Electrical.AC.ThreePhasesUnbalanced.Lines.Examples.ACLine_RLC",
+ "elements": [
+  {
+   "name": "RBase",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "CBase",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q__LBase",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__RLCLine_1_C",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__RLCLine_1_L",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__RLCLine_1_R",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__RLCLine_2a_C",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__RLCLine_2a_L",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__RLCLine_2a_R",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__RLCLine_2b_C",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__RLCLine_2b_L",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__RLCLine_2b_R",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__RLCLine_3a_C",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__RLCLine_3a_L",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__RLCLine_3a_R",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__RLCLine_3b_C",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__RLCLine_3b_L",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__RLCLine_3b_R",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__RLCLine_sc_C",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__RLCLine_sc_L",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__RLCLine_sc_R",
+   "band": false,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "kind": "physical",
+   "target": "q__LBase",
+   "inputs": [
+    "RBase"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.002652582384864922
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R2",
+   "kind": "physical",
+   "target": "q__RLCLine_1_C",
+   "inputs": [
+    "CBase"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R3",
+   "kind": "physical",
+   "target": "q__RLCLine_1_L",
+   "inputs": [
+    "RBase"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.002652582384864922
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R4",
+   "kind": "physical",
+   "target": "q__RLCLine_1_R",
+   "inputs": [
+    "RBase"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R5",
+   "kind": "physical",
+   "target": "q__RLCLine_2a_C",
+   "inputs": [
+    "CBase"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.5
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R6",
+   "kind": "physical",
+   "target": "q__RLCLine_2a_L",
+   "inputs": [
+    "RBase"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.001326291192432461
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R7",
+   "kind": "physical",
+   "target": "q__RLCLine_2a_R",
+   "inputs": [
+    "RBase"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.5
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R8",
+   "kind": "physical",
+   "target": "q__RLCLine_2b_C",
+   "inputs": [
+    "CBase"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.5
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R9",
+   "kind": "physical",
+   "target": "q__RLCLine_2b_L",
+   "inputs": [
+    "RBase"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.001326291192432461
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R10",
+   "kind": "physical",
+   "target": "q__RLCLine_2b_R",
+   "inputs": [
+    "RBase"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.5
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R11",
+   "kind": "physical",
+   "target": "q__RLCLine_3a_C",
+   "inputs": [
+    "CBase"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.5
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R12",
+   "kind": "physical",
+   "target": "q__RLCLine_3a_L",
+   "inputs": [
+    "RBase"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.005305164769729844
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R13",
+   "kind": "physical",
+   "target": "q__RLCLine_3a_R",
+   "inputs": [
+    "RBase"
+   ],
+   "form": "affine",
+   "coeffs": [
+    2.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R14",
+   "kind": "physical",
+   "target": "q__RLCLine_3b_C",
+   "inputs": [
+    "CBase"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.5
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R15",
+   "kind": "physical",
+   "target": "q__RLCLine_3b_L",
+   "inputs": [
+    "RBase"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.005305164769729844
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R16",
+   "kind": "physical",
+   "target": "q__RLCLine_3b_R",
+   "inputs": [
+    "RBase"
+   ],
+   "form": "affine",
+   "coeffs": [
+    2.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R17",
+   "kind": "physical",
+   "target": "q__RLCLine_sc_C",
+   "inputs": [
+    "CBase"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R18",
+   "kind": "physical",
+   "target": "q__RLCLine_sc_L",
+   "inputs": [
+    "RBase"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.002652582384864922
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R19",
+   "kind": "physical",
+   "target": "q__RLCLine_sc_R",
+   "inputs": [
+    "RBase"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  }
+ ],
+ "rules": [
+  {
+   "id": "B3__LBase",
+   "element": "q__LBase",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.015915494309189534
+   }
+  },
+  {
+   "id": "B2__RLCLine_1_C",
+   "element": "q__RLCLine_1_C",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 7.957747154594769e-05
+   }
+  },
+  {
+   "id": "B3__RLCLine_1_L",
+   "element": "q__RLCLine_1_L",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.015915494309189534
+   }
+  },
+  {
+   "id": "B1__RLCLine_1_R",
+   "element": "q__RLCLine_1_R",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 1.5
+   }
+  },
+  {
+   "id": "B2__RLCLine_2a_C",
+   "element": "q__RLCLine_2a_C",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 3.9788735772973844e-05
+   }
+  },
+  {
+   "id": "B3__RLCLine_2a_L",
+   "element": "q__RLCLine_2a_L",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.007957747154594767
+   }
+  },
+  {
+   "id": "B1__RLCLine_2a_R",
+   "element": "q__RLCLine_2a_R",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.75
+   }
+  },
+  {
+   "id": "B2__RLCLine_2b_C",
+   "element": "q__RLCLine_2b_C",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 3.9788735772973844e-05
+   }
+  },
+  {
+   "id": "B3__RLCLine_2b_L",
+   "element": "q__RLCLine_2b_L",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.007957747154594767
+   }
+  },
+  {
+   "id": "B1__RLCLine_2b_R",
+   "element": "q__RLCLine_2b_R",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.75
+   }
+  },
+  {
+   "id": "B2__RLCLine_3a_C",
+   "element": "q__RLCLine_3a_C",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 3.9788735772973844e-05
+   }
+  },
+  {
+   "id": "B3__RLCLine_3a_L",
+   "element": "q__RLCLine_3a_L",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.03183098861837907
+   }
+  },
+  {
+   "id": "B1__RLCLine_3a_R",
+   "element": "q__RLCLine_3a_R",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 3.0
+   }
+  },
+  {
+   "id": "B2__RLCLine_3b_C",
+   "element": "q__RLCLine_3b_C",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 3.9788735772973844e-05
+   }
+  },
+  {
+   "id": "B3__RLCLine_3b_L",
+   "element": "q__RLCLine_3b_L",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.03183098861837907
+   }
+  },
+  {
+   "id": "B1__RLCLine_3b_R",
+   "element": "q__RLCLine_3b_R",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 3.0
+   }
+  },
+  {
+   "id": "B2__RLCLine_sc_C",
+   "element": "q__RLCLine_sc_C",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 7.957747154594769e-05
+   }
+  },
+  {
+   "id": "B3__RLCLine_sc_L",
+   "element": "q__RLCLine_sc_L",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.015915494309189534
+   }
+  },
+  {
+   "id": "B1__RLCLine_sc_R",
+   "element": "q__RLCLine_sc_R",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 1.5
+   }
+  }
+ ]
+}

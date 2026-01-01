@@ -1,0 +1,10 @@
+label,element,key,verdict,boxes,detail
+P07_bilinear_remainder,v,v||v = a * b,verified,279,
+P08_asymmetric_remainder,v,v||v = x^2,verified,147,
+P09_nonlinear_chain,u,u||u = x * y,verified,279,
+P09_nonlinear_chain,v,v||v = u^2,verified,147,
+P10_symbolic_affine_no_zeroing,v1,v1||v1 = x + x^4 - x^2,verified,7,
+P10_symbolic_affine_no_zeroing,v3,v3||v3 = p * q,verified,1,
+P10_symbolic_affine_no_zeroing,v4,v4||v4 = x * k,verified,1,
+cocome_mms,U,U||U = lambda * D_tot,verified,243,
+cocome_mms,RT,RT||RT = D_tot / (1 - U),verified,159,

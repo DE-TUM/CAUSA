@@ -1,0 +1,480 @@
+[
+ {
+  "scenario_id": "utree_caliperBridgeBlockCoordinateUncertaintyWithDiameterUIVsumStExpTest",
+  "name": "UncertainTree brake case - caliperBridgeBlockCoordinateUncertaintyWithDiameterUIVsumStExpTest",
+  "description": "Adapted READ-ONLY from the UncertainTree replication package (md5 8642f0a4a6a90c7ef4e78f254b51aead), CPS brake case study, scenario caliperBridgeBlockCoordinateUncertaintyWithDiameterUIVsumStExpTest. Numeric subset only: the brakesystem<->CAD subgraph, every coefficient quoted from the reactions files. Excluded: boolean/existence/string/reference domains, the Math.round CAD->brakesystem write-back, and the Simulink subgraph.",
+  "nl_description": "Disc diameter drives the CAD cylinder radius at coefficient 0.5; caliper position and radius together determine the clearance. The two bounds are the OCL invariants that carry a number: the linearised cylinder/box clearance and diameterInMM >= 336.",
+  "models": [
+   {
+    "id": "M1",
+    "name": "Brake Specification Model",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e_d_disc",
+      "name": "d_disc",
+      "symbol": "d_disc",
+      "unit": "mm",
+      "uncertainty": {
+       "min": 328.0,
+       "max": 335.0,
+       "source": "BrakeDiscDiameterDiameterUncertainty [ParameterizedDiscreteRange] Parameterized: signed OFFSETS from the current value 330 -> [330-2, 330+5]",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 331.5,
+        "G": [
+         3.5
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     },
+     {
+      "id": "e_d_centering",
+      "name": "d_centering",
+      "symbol": "d_centering",
+      "unit": "mm",
+      "uncertainty": {
+       "min": 164.0,
+       "max": 169.0,
+       "source": "BrakeDiscCenteringDiameterDiameterUncertainty [ParameterizedDiscreteRange] Parameterized: signed OFFSETS from the current value 166 -> [166-2, 166+3]",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 166.5,
+        "G": [
+         2.5
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     },
+     {
+      "id": "e_t_disc",
+      "name": "t_disc",
+      "symbol": "t_disc",
+      "unit": "mm",
+      "uncertainty": {
+       "min": 23.0,
+       "max": 23.0,
+       "source": "no declared uncertainty in this scenario (point value)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 23.0,
+        "G": [
+         0.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     },
+     {
+      "id": "e_t_min",
+      "name": "t_min",
+      "symbol": "t_min",
+      "unit": "mm",
+      "uncertainty": {
+       "min": 21.0,
+       "max": 21.0,
+       "source": "no declared uncertainty in this scenario (point value)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 21.0,
+        "G": [
+         0.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   },
+   {
+    "id": "M2",
+    "name": "CAD Model",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e_r_disc",
+      "name": "r_disc",
+      "symbol": "r_disc",
+      "unit": "mm",
+      "uncertainty": {
+       "min": 164.0,
+       "max": 167.5,
+       "source": "derived: 0.5 * d_disc (brakesystem2cad.reactions:276)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 165.75,
+        "G": [
+         1.75
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     },
+     {
+      "id": "e_p_diam",
+      "name": "p_diameter",
+      "symbol": "p_diameter",
+      "unit": "mm",
+      "uncertainty": {
+       "min": 328.0,
+       "max": 335.0,
+       "source": "derived: 1.0 * d_disc (brakesystem2cad.reactions:272)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 331.5,
+        "G": [
+         3.5
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     },
+     {
+      "id": "e_bridge_dx",
+      "name": "bridge_dx",
+      "symbol": "bridge_dx",
+      "unit": "mm",
+      "uncertainty": {
+       "min": -5.0,
+       "max": 5.0,
+       "source": "BrakeCaliperBridgeElementPositionUncertainty [ParameterizedDiscreteRange] Parameterized: signed OFFSETS from the current value 0 -> [0-5, 0+5] | GROUPED shared offset",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         5.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     },
+     {
+      "id": "e_bridge_p1_x",
+      "name": "bridge_p1_x",
+      "symbol": "bridge_p1_x",
+      "unit": "mm",
+      "uncertainty": {
+       "min": 160.0,
+       "max": 170.0,
+       "source": "bridge block coordinate 1, driven by the shared offset",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 165.0,
+        "G": [
+         5.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     },
+     {
+      "id": "e_bridge_p2_x",
+      "name": "bridge_p2_x",
+      "symbol": "bridge_p2_x",
+      "unit": "mm",
+      "uncertainty": {
+       "min": 170.0,
+       "max": 180.0,
+       "source": "bridge block coordinate 2, driven by the shared offset",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 175.0,
+        "G": [
+         5.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     },
+     {
+      "id": "e_bridge_p3_x",
+      "name": "bridge_p3_x",
+      "symbol": "bridge_p3_x",
+      "unit": "mm",
+      "uncertainty": {
+       "min": 160.0,
+       "max": 170.0,
+       "source": "bridge block coordinate 3, driven by the shared offset",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 165.0,
+        "G": [
+         5.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     },
+     {
+      "id": "e_bridge_p4_x",
+      "name": "bridge_p4_x",
+      "symbol": "bridge_p4_x",
+      "unit": "mm",
+      "uncertainty": {
+       "min": 170.0,
+       "max": 180.0,
+       "source": "bridge block coordinate 4, driven by the shared offset",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 175.0,
+        "G": [
+         5.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   },
+   {
+    "id": "M4",
+    "name": "Requirements (OCL invariants)",
+    "type": "RequirementModel",
+    "elements": [
+     {
+      "id": "f_vent",
+      "name": "Max disc diameter (ventilated invariant)",
+      "symbol": "d_disc_max",
+      "unit": "mm",
+      "fixed_value": 336.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement",
+       "note": "brakesystem::BrakeDisk inv ventilated"
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "UT_R1",
+    "from_element_id": "e_d_disc",
+    "to_element_id": "e_r_disc",
+    "operator": "affine",
+    "expression": "r_disc = 0.5 * d_disc",
+    "description": "disc diameter to CAD cylinder radius",
+    "upr_type": "parametric",
+    "affine_coeff": 0.5,
+    "affine_offset": 0.0,
+    "provenance": "brakesystem2cad.reactions:276  brakeDiscCylinder.setRadius(disk.diameterInMM / 2.0f)"
+   },
+   {
+    "id": "UT_R2",
+    "from_element_id": "e_d_disc",
+    "to_element_id": "e_p_diam",
+    "operator": "affine",
+    "expression": "p_diameter = 1 * d_disc",
+    "description": "disc diameter to CAD numeric parameter",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "provenance": "brakesystem2cad.reactions:272  pDiameter.setValue(disk.diameterInMM)"
+   },
+   {
+    "id": "UT_B2",
+    "from_element_id": "e_d_disc",
+    "to_element_id": "f_vent",
+    "operator": "<=",
+    "expression": "d_disc <= d_disc_max",
+    "description": "brakesystem::BrakeDisk inv ventilated: diameterInMM >= 336 implies ventilated == false; the fixture declares ventilated=true, so the invariant requires diameterInMM < 336",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: d_disc <= d_disc_max",
+    "upr_description": "brakesystem::BrakeDisk inv ventilated: diameterInMM >= 336 implies ventilated == false; the fixture declares ventilated=true, so the invariant requires diameterInMM < 336"
+   },
+   {
+    "id": "UT_G1",
+    "from_element_id": "e_bridge_dx",
+    "to_element_id": "e_bridge_p1_x",
+    "operator": "affine",
+    "expression": "bridge_p1_x = 1*bridge_dx + 165",
+    "description": "grouped bridge-block coordinate 1",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 165.0,
+    "provenance": "one shared generator expressed in the relation graph: MMSCORE's loader gives each element its own column block (load_mms_scenario.m:105-112). OPEN_DECISIONS.md D6"
+   },
+   {
+    "id": "UT_G2",
+    "from_element_id": "e_bridge_dx",
+    "to_element_id": "e_bridge_p2_x",
+    "operator": "affine",
+    "expression": "bridge_p2_x = 1*bridge_dx + 175",
+    "description": "grouped bridge-block coordinate 2",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 175.0,
+    "provenance": "one shared generator expressed in the relation graph: MMSCORE's loader gives each element its own column block (load_mms_scenario.m:105-112). OPEN_DECISIONS.md D6"
+   },
+   {
+    "id": "UT_G3",
+    "from_element_id": "e_bridge_dx",
+    "to_element_id": "e_bridge_p3_x",
+    "operator": "affine",
+    "expression": "bridge_p3_x = 1*bridge_dx + 165",
+    "description": "grouped bridge-block coordinate 3",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 165.0,
+    "provenance": "one shared generator expressed in the relation graph: MMSCORE's loader gives each element its own column block (load_mms_scenario.m:105-112). OPEN_DECISIONS.md D6"
+   },
+   {
+    "id": "UT_G4",
+    "from_element_id": "e_bridge_dx",
+    "to_element_id": "e_bridge_p4_x",
+    "operator": "affine",
+    "expression": "bridge_p4_x = 1*bridge_dx + 175",
+    "description": "grouped bridge-block coordinate 4",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 175.0,
+    "provenance": "one shared generator expressed in the relation graph: MMSCORE's loader gives each element its own column block (load_mms_scenario.m:105-112). OPEN_DECISIONS.md D6"
+   }
+  ],
+  "provenance": {
+   "author": "adapted from UncertainTree (Vitruvius / KIT-SDQ) by MMSCORE",
+   "note": "structure and values are theirs; the scoping and the linearisation are ours",
+   "source_package": "ReplicationPackage_UncertainTree.zip",
+   "source_scenario": "caliperBridgeBlockCoordinateUncertaintyWithDiameterUIVsumStExpTest",
+   "scoped_parts": [
+    "p_diameter",
+    "d_disc_max"
+   ],
+   "cad_variant": "parameters-only"
+  }
+ }
+]

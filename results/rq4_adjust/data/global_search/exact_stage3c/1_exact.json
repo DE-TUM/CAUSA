@@ -1,0 +1,40 @@
+{
+ "task": "cocome/RT",
+ "kind": "limit_hi",
+ "eps": 13.2,
+ "sources": [
+  "D_db",
+  "D_logic",
+  "D_sess",
+  "lambda"
+ ],
+ "status": "box_cap",
+ "boxes": 100000,
+ "gap": 0.016733825206756592,
+ "lower_bound": 1.8563130497932434,
+ "unresolved_lower_bound": 1.856313068419695,
+ "incumbent_objective": 1.873046875,
+ "k": {
+  "D_db": 0.98876953125,
+  "D_logic": 0.00048828125,
+  "D_sess": 0.99658203125,
+  "lambda": 0.14111328125
+ },
+ "incumbent_from": "bnb",
+ "rule_i_used": false,
+ "wall_s": 132.19319849996828,
+ "replays": 77841,
+ "true_evals": 21563712,
+ "pruned_i": 0,
+ "pruned_ii": 10775,
+ "solved": 168,
+ "split": 88141,
+ "dive": 68020,
+ "unresolved": 916,
+ "replay_value_at_incumbent": 13.199884023892054,
+ "true_inner_at_incumbent": 13.191670611582593,
+ "cora_hw_at_incumbent": 1.7052212371935767,
+ "true_inner_hw_at_incumbent": 1.6131328307658688,
+ "tape_stamp": "# provenance analysis=2cfa809ef56c core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-08T15:53:01",
+ "code": "5d0d0c74166a"
+}

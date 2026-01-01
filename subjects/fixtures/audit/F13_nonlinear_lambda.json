@@ -1,0 +1,41 @@
+{
+  "id": "F13_nonlinear_lambda",
+  "covers": ["a(lambda) free downstream of or at a nonlinear relation; zero otherwise"],
+  "elements": [
+    {"name": "s1", "band": true, "value": null},
+    {"name": "s2", "band": true, "value": null},
+    {"name": "s3", "band": true, "value": null},
+    {"name": "x",  "band": true, "value": null},
+    {"name": "y",  "band": true, "value": null},
+    {"name": "z",  "band": true, "value": null}
+  ],
+  "relations": [
+    {"id": "R1", "kind": "physical", "target": "x", "inputs": ["s1", "s2"], "form": "nonlinear", "expr": "s1*s2"},
+    {"id": "R2", "kind": "physical", "target": "y", "inputs": ["x", "s3"], "form": "affine", "coeffs": [1, 1], "offset": 0},
+    {"id": "R3", "kind": "physical", "target": "z", "inputs": ["s1", "s3"], "form": "affine", "coeffs": [1, 1], "offset": 0}
+  ],
+  "rules": [
+    {"id": "q1", "element": "x", "phi": {"op": "src", "eps": {"s1": 0, "s2": 0}}},
+    {"id": "q2", "element": "x", "phi": {"op": "nondeg", "k": "arr"}},
+    {"id": "q3", "element": "y", "phi": {"op": "src", "eps": {"s1": 0, "s2": 0, "s3": 0}}},
+    {"id": "q4", "element": "y", "phi": {"op": "nondeg", "k": "arr"}},
+    {"id": "q5", "element": "z", "phi": {"op": "src", "eps": {"s1": 0, "s3": 0}}},
+    {"id": "q6", "element": "z", "phi": {"op": "nondeg", "k": "arr"}}
+  ],
+  "expected": {
+    "rules": {
+      "q1": {"status": "defined", "group": ["x"], "redundancy": "irredundant"},
+      "q2": {"status": "defined", "group": ["x"], "redundancy": "irredundant"},
+      "q3": {"status": "defined", "group": ["y"], "redundancy": "irredundant"},
+      "q4": {"status": "defined", "group": ["y"], "redundancy": "irredundant"},
+      "q5": {"status": "defined", "group": ["z"], "redundancy": "not_assessed"},
+      "q6": {"status": "defined", "group": ["z"], "redundancy": "not_assessed"}
+    },
+    "groups": [
+      {"base_elements": ["x"], "rules": ["q1", "q2"], "contradiction": false, "mus": [], "equivalence_classes": []},
+      {"base_elements": ["y"], "rules": ["q3", "q4"], "contradiction": false, "mus": [], "equivalence_classes": []},
+      {"base_elements": ["z"], "rules": ["q5", "q6"], "contradiction": true, "mus": [["q5", "q6"]], "equivalence_classes": []}
+    ]
+  },
+  "derivation": "x's own defining relation is nonlinear, so a_x(lambda) is free (>=0). The pair q1, q2 is then sat at a(s1)=a(s2)=0, a(lambda)=1, r=1. q1 is irredundant (q2 AND a(s1)>0 is sat) and q2 is irredundant (q1 AND r<=0 is sat). y is linear, but R1 lies upstream, so a_y(lambda) is free: same reasoning, sat, both irredundant. z = s1+s3 is linear with nothing nonlinear upstream, so a_z(lambda)=0. s2 does not reach z, so a_z(s2)=0. Then r <= 0 contradicts q6. The group is contradictory with MUS {q5,q6}, and each rule alone is sat."
+}

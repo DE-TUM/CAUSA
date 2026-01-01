@@ -1,0 +1,529 @@
+{
+ "provenance": "analysis=2a6b44e021d0 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-22T11:55:08 generator=eval_fix/phase3_build/p3_plan.py from=aadl_stabilator_info.jsonl",
+ "tasks": [
+  {
+   "id": "aadl/stabilator/aadl_stabilator_aircraftstabilator_i/critical1/valhi",
+   "element": "L_critical1",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_StabAct1_fs",
+    "Lp_StabilatorController_CLTask_CmdFlow",
+    "Lp_StabilatorPositionSensor_f1",
+    "Ls_StabilatorController_CLTask_Position"
+   ],
+   "path": [
+    "Lp_StabilatorPositionSensor_f1",
+    "Lp_StabAct1_fs",
+    "Ls_StabilatorController_CLTask_Position",
+    "Lp_StabilatorController_CLTask_CmdFlow"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 21,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Lp_StabilatorController_CLTask_CmdFlow",
+    "Ls_StabilatorController_CLTask_Position"
+   ],
+   "affine": [
+    "Lp_StabilatorController_CLTask_CmdFlow",
+    "Ls_StabilatorController_CLTask_Position"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_StabilatorController_CLTask_CmdFlow"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_StabilatorController_CLTask_CmdFlow",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_StabilatorController_CLTask_CmdFlow",
+    "Ls_StabilatorController_CLTask_Position",
+    "Lp_StabAct1_fs",
+    "Lp_StabilatorPositionSensor_f1"
+   ],
+   "rel_band": {
+    "Lp_StabAct1_fs": 0.2,
+    "Lp_StabilatorController_CLTask_CmdFlow": 1.0,
+    "Lp_StabilatorPositionSensor_f1": 0.2,
+    "Ls_StabilatorController_CLTask_Position": 1.0
+   },
+   "contrib_order": [
+    "Lp_StabilatorController_CLTask_CmdFlow",
+    "Ls_StabilatorController_CLTask_Position",
+    "Lp_StabAct1_fs",
+    "Lp_StabilatorPositionSensor_f1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_StabilatorController_CLTask_CmdFlow",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "Ls_StabilatorController_CLTask_Position",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_StabAct1_fs": "platform",
+    "Lp_StabilatorController_CLTask_CmdFlow": "software",
+    "Lp_StabilatorPositionSensor_f1": "platform",
+    "Ls_StabilatorController_CLTask_Position": "software"
+   }
+  },
+  {
+   "id": "aadl/stabilator/aadl_stabilator_aircraftstabilator_i/critical1/mag",
+   "element": "L_critical1",
+   "kind": "mag",
+   "R_e": [
+    "Lp_StabAct1_fs",
+    "Lp_StabilatorController_CLTask_CmdFlow",
+    "Lp_StabilatorPositionSensor_f1",
+    "Ls_StabilatorController_CLTask_Position"
+   ],
+   "path": [
+    "Lp_StabilatorPositionSensor_f1",
+    "Lp_StabAct1_fs",
+    "Ls_StabilatorController_CLTask_Position",
+    "Lp_StabilatorController_CLTask_CmdFlow"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 21,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_StabAct1_fs": 1.0,
+     "Lp_StabilatorController_CLTask_CmdFlow": 0.14999999999975003,
+     "Lp_StabilatorPositionSensor_f1": 1.0,
+     "Ls_StabilatorController_CLTask_Position": 0.0
+    },
+    "rhat_cert": 2.4999999999975,
+    "sum_k": 2.14999999999975,
+    "sum_k_upper_bound": 2.15,
+    "gap": 2.499805917821618e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_StabAct1_fs": 1.0,
+     "Lp_StabilatorController_CLTask_CmdFlow": 0.0,
+     "Lp_StabilatorPositionSensor_f1": 1.0,
+     "Ls_StabilatorController_CLTask_Position": 0.14999999999975
+    },
+    "sum_k": 2.14999999999975,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 2.15,
+    "gap": 2.5000002068509277e-13,
+    "rounding_loss": 2.0685092754800933e-20,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Lp_StabilatorController_CLTask_CmdFlow",
+    "Ls_StabilatorController_CLTask_Position"
+   ],
+   "affine": [
+    "Lp_StabilatorController_CLTask_CmdFlow",
+    "Ls_StabilatorController_CLTask_Position"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_StabilatorController_CLTask_CmdFlow"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_StabilatorController_CLTask_CmdFlow",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_StabilatorController_CLTask_CmdFlow",
+    "Ls_StabilatorController_CLTask_Position",
+    "Lp_StabAct1_fs",
+    "Lp_StabilatorPositionSensor_f1"
+   ],
+   "rel_band": {
+    "Lp_StabAct1_fs": 0.2,
+    "Lp_StabilatorController_CLTask_CmdFlow": 1.0,
+    "Lp_StabilatorPositionSensor_f1": 0.2,
+    "Ls_StabilatorController_CLTask_Position": 1.0
+   },
+   "contrib_order": [
+    "Lp_StabilatorController_CLTask_CmdFlow",
+    "Ls_StabilatorController_CLTask_Position",
+    "Lp_StabAct1_fs",
+    "Lp_StabilatorPositionSensor_f1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_StabilatorController_CLTask_CmdFlow",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "Ls_StabilatorController_CLTask_Position",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_StabAct1_fs": "platform",
+    "Lp_StabilatorController_CLTask_CmdFlow": "software",
+    "Lp_StabilatorPositionSensor_f1": "platform",
+    "Ls_StabilatorController_CLTask_Position": "software"
+   }
+  },
+  {
+   "id": "aadl/stabilator/aadl_stabilator_aircraftstabilator_i/critical2/valhi",
+   "element": "L_critical2",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_StabAct2_fs",
+    "Lp_StabilatorController_CLTask_CmdFlow",
+    "Lp_StabilatorPositionSensor_f1",
+    "Ls_StabilatorController_CLTask_Position"
+   ],
+   "path": [
+    "Lp_StabilatorPositionSensor_f1",
+    "Lp_StabAct2_fs",
+    "Ls_StabilatorController_CLTask_Position",
+    "Lp_StabilatorController_CLTask_CmdFlow"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 21,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Lp_StabilatorController_CLTask_CmdFlow",
+    "Ls_StabilatorController_CLTask_Position"
+   ],
+   "affine": [
+    "Lp_StabilatorController_CLTask_CmdFlow",
+    "Ls_StabilatorController_CLTask_Position"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_StabilatorController_CLTask_CmdFlow"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_StabilatorController_CLTask_CmdFlow",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_StabilatorController_CLTask_CmdFlow",
+    "Ls_StabilatorController_CLTask_Position",
+    "Lp_StabAct2_fs",
+    "Lp_StabilatorPositionSensor_f1"
+   ],
+   "rel_band": {
+    "Lp_StabAct2_fs": 0.2,
+    "Lp_StabilatorController_CLTask_CmdFlow": 1.0,
+    "Lp_StabilatorPositionSensor_f1": 0.2,
+    "Ls_StabilatorController_CLTask_Position": 1.0
+   },
+   "contrib_order": [
+    "Lp_StabilatorController_CLTask_CmdFlow",
+    "Ls_StabilatorController_CLTask_Position",
+    "Lp_StabAct2_fs",
+    "Lp_StabilatorPositionSensor_f1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_StabilatorController_CLTask_CmdFlow",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "Ls_StabilatorController_CLTask_Position",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_StabAct2_fs": "platform",
+    "Lp_StabilatorController_CLTask_CmdFlow": "software",
+    "Lp_StabilatorPositionSensor_f1": "platform",
+    "Ls_StabilatorController_CLTask_Position": "software"
+   }
+  },
+  {
+   "id": "aadl/stabilator/aadl_stabilator_aircraftstabilator_i/critical2/mag",
+   "element": "L_critical2",
+   "kind": "mag",
+   "R_e": [
+    "Lp_StabAct2_fs",
+    "Lp_StabilatorController_CLTask_CmdFlow",
+    "Lp_StabilatorPositionSensor_f1",
+    "Ls_StabilatorController_CLTask_Position"
+   ],
+   "path": [
+    "Lp_StabilatorPositionSensor_f1",
+    "Lp_StabAct2_fs",
+    "Ls_StabilatorController_CLTask_Position",
+    "Lp_StabilatorController_CLTask_CmdFlow"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 21,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_StabAct2_fs": 1.0,
+     "Lp_StabilatorController_CLTask_CmdFlow": 0.14999999999975003,
+     "Lp_StabilatorPositionSensor_f1": 1.0,
+     "Ls_StabilatorController_CLTask_Position": 0.0
+    },
+    "rhat_cert": 2.4999999999975,
+    "sum_k": 2.14999999999975,
+    "sum_k_upper_bound": 2.15,
+    "gap": 2.499805917821618e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_StabAct2_fs": 1.0,
+     "Lp_StabilatorController_CLTask_CmdFlow": 0.0,
+     "Lp_StabilatorPositionSensor_f1": 1.0,
+     "Ls_StabilatorController_CLTask_Position": 0.14999999999975
+    },
+    "sum_k": 2.14999999999975,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 2.15,
+    "gap": 2.5000002068509277e-13,
+    "rounding_loss": 2.0685092754800933e-20,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Lp_StabilatorController_CLTask_CmdFlow",
+    "Ls_StabilatorController_CLTask_Position"
+   ],
+   "affine": [
+    "Lp_StabilatorController_CLTask_CmdFlow",
+    "Ls_StabilatorController_CLTask_Position"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_StabilatorController_CLTask_CmdFlow"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_StabilatorController_CLTask_CmdFlow",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_StabilatorController_CLTask_CmdFlow",
+    "Ls_StabilatorController_CLTask_Position",
+    "Lp_StabAct2_fs",
+    "Lp_StabilatorPositionSensor_f1"
+   ],
+   "rel_band": {
+    "Lp_StabAct2_fs": 0.2,
+    "Lp_StabilatorController_CLTask_CmdFlow": 1.0,
+    "Lp_StabilatorPositionSensor_f1": 0.2,
+    "Ls_StabilatorController_CLTask_Position": 1.0
+   },
+   "contrib_order": [
+    "Lp_StabilatorController_CLTask_CmdFlow",
+    "Ls_StabilatorController_CLTask_Position",
+    "Lp_StabAct2_fs",
+    "Lp_StabilatorPositionSensor_f1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_StabilatorController_CLTask_CmdFlow",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "Ls_StabilatorController_CLTask_Position",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_StabAct2_fs": "platform",
+    "Lp_StabilatorController_CLTask_CmdFlow": "software",
+    "Lp_StabilatorPositionSensor_f1": "platform",
+    "Ls_StabilatorController_CLTask_Position": "software"
+   }
+  },
+  {
+   "id": "aadl/stabilator/aadl_stabilator_aircraftstabilator_i_b/critical1/valhi",
+   "element": "L_critical1",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_StabAct1_fs",
+    "Lp_StabilatorPositionSensor_f1"
+   ],
+   "path": [
+    "Lp_StabilatorPositionSensor_f1",
+    "Lp_StabAct1_fs"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 1,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Lp_StabAct1_fs",
+    "Lp_StabilatorPositionSensor_f1"
+   ],
+   "affine": [
+    "Lp_StabAct1_fs",
+    "Lp_StabilatorPositionSensor_f1"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_StabAct1_fs"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_StabAct1_fs",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_StabAct1_fs",
+    "Lp_StabilatorPositionSensor_f1"
+   ],
+   "rel_band": {
+    "Lp_StabAct1_fs": 0.2,
+    "Lp_StabilatorPositionSensor_f1": 0.2
+   },
+   "contrib_order": [
+    "Lp_StabAct1_fs",
+    "Lp_StabilatorPositionSensor_f1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_StabAct1_fs",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "Lp_StabilatorPositionSensor_f1",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_StabAct1_fs": "platform",
+    "Lp_StabilatorPositionSensor_f1": "platform"
+   }
+  },
+  {
+   "id": "aadl/stabilator/aadl_stabilator_aircraftstabilator_i_b/critical2/valhi",
+   "element": "L_critical2",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_StabAct2_fs",
+    "Lp_StabilatorPositionSensor_f1"
+   ],
+   "path": [
+    "Lp_StabilatorPositionSensor_f1",
+    "Lp_StabAct2_fs"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 1,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Lp_StabAct2_fs",
+    "Lp_StabilatorPositionSensor_f1"
+   ],
+   "affine": [
+    "Lp_StabAct2_fs",
+    "Lp_StabilatorPositionSensor_f1"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_StabAct2_fs"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_StabAct2_fs",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_StabAct2_fs",
+    "Lp_StabilatorPositionSensor_f1"
+   ],
+   "rel_band": {
+    "Lp_StabAct2_fs": 0.2,
+    "Lp_StabilatorPositionSensor_f1": 0.2
+   },
+   "contrib_order": [
+    "Lp_StabAct2_fs",
+    "Lp_StabilatorPositionSensor_f1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_StabAct2_fs",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "Lp_StabilatorPositionSensor_f1",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_StabAct2_fs": "platform",
+    "Lp_StabilatorPositionSensor_f1": "platform"
+   }
+  }
+ ]
+}

@@ -1,0 +1,566 @@
+[
+ {
+  "scenario_id": "aadl_stabilator_aircraftstabilator_i",
+  "name": "PSSAFlightControlEGI/AircraftStabilator.aadl: AircraftStabilator.i",
+  "variant": "A",
+  "description": "Extracted by tools/aadl/extract.py from osate/examples@8db5647 under the OSATE flow latency semantics of osate2@d1aa7f7 (AS-MF-DL-EQ). Mapping: subjects/aadl/MAPPING.md.",
+  "nl_description": "End-to-end latency of each flow = sum of OSATE latency contributors; requirements from the flows' Latency properties (valhi(hi), mag_arr((hi-lo)/2)); functional flow budgets as rules on the realised flow-spec latency.",
+  "models": [
+   {
+    "id": "integration",
+    "name": "Integration/deployment view (bindings, end-to-end flows, requirements)",
+    "type": "AADL integration view",
+    "elements": [
+     {
+      "id": "e_L_critical1",
+      "name": "end-to-end latency of critical1",
+      "symbol": "L_critical1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 4.0,
+       "max": 46.0,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 25.0,
+        "G": [
+         21.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:critical1",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "PSSAFlightControlEGI/AircraftStabilator.aadl",
+        "line": 257,
+        "property": "end to end flow",
+        "note": "StabilatorPositionSensor.f1 -> sensedPosition -> StabilatorController.fp -> Stabilator1Cmd -> StabAct1.fs"
+       }
+      ]
+     },
+     {
+      "id": "e_L_critical1_max",
+      "name": "required maximum latency of critical1",
+      "symbol": "L_critical1_max",
+      "unit": "ms",
+      "fixed_value": 20.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:critical1",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "PSSAFlightControlEGI/AircraftStabilator.aadl",
+        "line": 260,
+        "property": "Latency (end to end flow)",
+        "note": "15.0 .. 20.0 ms"
+       }
+      ]
+     },
+     {
+      "id": "e_L_critical2",
+      "name": "end-to-end latency of critical2",
+      "symbol": "L_critical2",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 4.0,
+       "max": 46.0,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 25.0,
+        "G": [
+         21.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:critical2",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "PSSAFlightControlEGI/AircraftStabilator.aadl",
+        "line": 262,
+        "property": "end to end flow",
+        "note": "StabilatorPositionSensor.f1 -> sensedPosition -> StabilatorController.fp -> Stabilator2Cmd -> StabAct2.fs"
+       }
+      ]
+     },
+     {
+      "id": "e_L_critical2_max",
+      "name": "required maximum latency of critical2",
+      "symbol": "L_critical2_max",
+      "unit": "ms",
+      "fixed_value": 20.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:critical2",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "PSSAFlightControlEGI/AircraftStabilator.aadl",
+        "line": 265,
+        "property": "Latency (end to end flow)",
+        "note": "15.0 .. 20.0 ms"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Execution-platform view (processors, buses, devices, protocols)",
+    "type": "AADL platform view",
+    "elements": [
+     {
+      "id": "e_Lp_StabilatorPositionSensor_f1",
+      "name": "processing latency of StabilatorPositionSensor (f1): min SPECIFIED, max SPECIFIED",
+      "symbol": "Lp_StabilatorPositionSensor_f1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 2.0,
+       "max": 3.0,
+       "source": "authored range: Latency (flow spec) @ PSSAFlightControlEGI/AircraftStabilator.aadl:12",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 2.5,
+        "G": [
+         0.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SPECIFIED/SPECIFIED",
+       "instance": "StabilatorPositionSensor",
+       "key": "proc:StabilatorPositionSensor:f1",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Latency (flow spec)"
+      },
+      "provenance": [
+       {
+        "file": "PSSAFlightControlEGI/AircraftStabilator.aadl",
+        "line": 12,
+        "property": "Latency (flow spec)",
+        "note": "min and max",
+        "value": [
+         2.0,
+         3.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_StabAct1_fs",
+      "name": "processing latency of StabAct1 (fs): min SPECIFIED, max SPECIFIED",
+      "symbol": "Lp_StabAct1_fs",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 2.0,
+       "max": 3.0,
+       "source": "authored range: Latency (flow spec) @ PSSAFlightControlEGI/AircraftStabilator.aadl:74",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 2.5,
+        "G": [
+         0.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SPECIFIED/SPECIFIED",
+       "instance": "StabAct1",
+       "key": "proc:StabAct1:fs",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Latency (flow spec)"
+      },
+      "provenance": [
+       {
+        "file": "PSSAFlightControlEGI/AircraftStabilator.aadl",
+        "line": 74,
+        "property": "Latency (flow spec)",
+        "note": "min and max",
+        "value": [
+         2.0,
+         3.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_StabAct2_fs",
+      "name": "processing latency of StabAct2 (fs): min SPECIFIED, max SPECIFIED",
+      "symbol": "Lp_StabAct2_fs",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 2.0,
+       "max": 3.0,
+       "source": "authored range: Latency (flow spec) @ PSSAFlightControlEGI/AircraftStabilator.aadl:74",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 2.5,
+        "G": [
+         0.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SPECIFIED/SPECIFIED",
+       "instance": "StabAct2",
+       "key": "proc:StabAct2:fs",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Latency (flow spec)"
+      },
+      "provenance": [
+       {
+        "file": "PSSAFlightControlEGI/AircraftStabilator.aadl",
+        "line": 74,
+        "property": "Latency (flow spec)",
+        "note": "min and max",
+        "value": [
+         2.0,
+         3.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "software",
+    "name": "Software view (processes, threads, timing)",
+    "type": "AADL software view",
+    "elements": [
+     {
+      "id": "e_Lp_StabilatorController_Monitor_cmdflow",
+      "name": "processing latency of StabilatorController.Monitor (cmdflow): min UNKNOWN, max UNKNOWN (no value: OSATE contributes 0)",
+      "symbol": "Lp_StabilatorController_Monitor_cmdflow",
+      "unit": "ms",
+      "fixed_value": 0.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/UNKNOWN",
+       "instance": "StabilatorController.Monitor",
+       "key": "proc:StabilatorController.Monitor:cmdflow",
+       "flags": {},
+       "revision_meaning": ""
+      },
+      "provenance": []
+     },
+     {
+      "id": "e_Ls_StabilatorController_CLTask_Position",
+      "name": "sampling delay at StabilatorController.CLTask.Position (period 20 ms), asynchronous",
+      "symbol": "Ls_StabilatorController_CLTask_Position",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 20.0,
+       "source": "semantics-derived (OSATE SAMPLED): Period @ PSSAFlightControlEGI/AircraftStabilator.aadl:226",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.0,
+        "G": [
+         10.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SAMPLED",
+       "instance": "StabilatorController.CLTask.Position",
+       "key": "sampling:StabilatorController.CLTask.Position",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "sampling delay band [0, 20.0] ms of the periodic receiver, scaled about its centre 10.0 ms. k=0: fix the dispatch offset (time-triggered phasing): the receiver reads at a fixed, known phase after the sender. OSATE has no setting that gives this: under its synchronous-system setting the maximum becomes roundUpDiff(cumulative latency, P), in [0, P], only after an earlier sampling point; otherwise it stays P (LatencyReportEntry.getActualLatency). 0<k<1: phase jitter k*P. A shorter receiver period P'=k*P gives [0, k*P] instead (same width, centre moved): CAUSA's revision is the fixed-offset reading, not a period change."
+      },
+      "provenance": [
+       {
+        "file": "PSSAFlightControlEGI/AircraftStabilator.aadl",
+        "line": 226,
+        "property": "Period",
+        "note": "",
+        "value": [
+         20.0,
+         20.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_StabilatorController_CLTask_CmdFlow",
+      "name": "processing latency of StabilatorController.CLTask (CmdFlow): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_StabilatorController_CLTask_CmdFlow",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 20.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ PSSAFlightControlEGI/AircraftStabilator.aadl:226",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.0,
+        "G": [
+         10.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "StabilatorController.CLTask",
+       "key": "proc:StabilatorController.CLTask:CmdFlow",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "PSSAFlightControlEGI/AircraftStabilator.aadl",
+        "line": 226,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         20.0,
+         20.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "R_critical1_1",
+    "from_element_id": "e_Lp_StabAct1_fs",
+    "to_element_id": "e_L_critical1",
+    "operator": "affine",
+    "expression": "L_critical1 = 1.0*Lp_StabAct1_fs + 1.0*Lp_StabilatorController_CLTask_CmdFlow + 1.0*Lp_StabilatorController_Monitor_cmdflow + 1.0*Lp_StabilatorPositionSensor_f1 + 1.0*Ls_StabilatorController_CLTask_Position",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of critical1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_critical1_2",
+    "from_element_id": "e_Lp_StabilatorController_CLTask_CmdFlow",
+    "to_element_id": "e_L_critical1",
+    "operator": "affine",
+    "expression": "L_critical1 = 1.0*Lp_StabAct1_fs + 1.0*Lp_StabilatorController_CLTask_CmdFlow + 1.0*Lp_StabilatorController_Monitor_cmdflow + 1.0*Lp_StabilatorPositionSensor_f1 + 1.0*Ls_StabilatorController_CLTask_Position",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of critical1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_critical1_3",
+    "from_element_id": "e_Lp_StabilatorController_Monitor_cmdflow",
+    "to_element_id": "e_L_critical1",
+    "operator": "affine",
+    "expression": "L_critical1 = 1.0*Lp_StabAct1_fs + 1.0*Lp_StabilatorController_CLTask_CmdFlow + 1.0*Lp_StabilatorController_Monitor_cmdflow + 1.0*Lp_StabilatorPositionSensor_f1 + 1.0*Ls_StabilatorController_CLTask_Position",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of critical1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_critical1_4",
+    "from_element_id": "e_Lp_StabilatorPositionSensor_f1",
+    "to_element_id": "e_L_critical1",
+    "operator": "affine",
+    "expression": "L_critical1 = 1.0*Lp_StabAct1_fs + 1.0*Lp_StabilatorController_CLTask_CmdFlow + 1.0*Lp_StabilatorController_Monitor_cmdflow + 1.0*Lp_StabilatorPositionSensor_f1 + 1.0*Ls_StabilatorController_CLTask_Position",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of critical1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_critical1_5",
+    "from_element_id": "e_Ls_StabilatorController_CLTask_Position",
+    "to_element_id": "e_L_critical1",
+    "operator": "affine",
+    "expression": "L_critical1 = 1.0*Lp_StabAct1_fs + 1.0*Lp_StabilatorController_CLTask_CmdFlow + 1.0*Lp_StabilatorController_Monitor_cmdflow + 1.0*Lp_StabilatorPositionSensor_f1 + 1.0*Ls_StabilatorController_CLTask_Position",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of critical1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_critical1",
+    "from_element_id": "e_L_critical1",
+    "to_element_id": "e_L_critical1_max",
+    "operator": "<=",
+    "expression": "L_critical1 <= L_critical1_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_critical1 <= L_critical1_max",
+    "description": "valhi(20.0 ms) from Latency => 15.0 .. 20.0 ms",
+    "provenance": "PSSAFlightControlEGI/AircraftStabilator.aadl:260"
+   },
+   {
+    "id": "R_critical2_1",
+    "from_element_id": "e_Lp_StabAct2_fs",
+    "to_element_id": "e_L_critical2",
+    "operator": "affine",
+    "expression": "L_critical2 = 1.0*Lp_StabAct2_fs + 1.0*Lp_StabilatorController_CLTask_CmdFlow + 1.0*Lp_StabilatorController_Monitor_cmdflow + 1.0*Lp_StabilatorPositionSensor_f1 + 1.0*Ls_StabilatorController_CLTask_Position",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of critical2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_critical2_2",
+    "from_element_id": "e_Lp_StabilatorController_CLTask_CmdFlow",
+    "to_element_id": "e_L_critical2",
+    "operator": "affine",
+    "expression": "L_critical2 = 1.0*Lp_StabAct2_fs + 1.0*Lp_StabilatorController_CLTask_CmdFlow + 1.0*Lp_StabilatorController_Monitor_cmdflow + 1.0*Lp_StabilatorPositionSensor_f1 + 1.0*Ls_StabilatorController_CLTask_Position",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of critical2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_critical2_3",
+    "from_element_id": "e_Lp_StabilatorController_Monitor_cmdflow",
+    "to_element_id": "e_L_critical2",
+    "operator": "affine",
+    "expression": "L_critical2 = 1.0*Lp_StabAct2_fs + 1.0*Lp_StabilatorController_CLTask_CmdFlow + 1.0*Lp_StabilatorController_Monitor_cmdflow + 1.0*Lp_StabilatorPositionSensor_f1 + 1.0*Ls_StabilatorController_CLTask_Position",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of critical2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_critical2_4",
+    "from_element_id": "e_Lp_StabilatorPositionSensor_f1",
+    "to_element_id": "e_L_critical2",
+    "operator": "affine",
+    "expression": "L_critical2 = 1.0*Lp_StabAct2_fs + 1.0*Lp_StabilatorController_CLTask_CmdFlow + 1.0*Lp_StabilatorController_Monitor_cmdflow + 1.0*Lp_StabilatorPositionSensor_f1 + 1.0*Ls_StabilatorController_CLTask_Position",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of critical2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_critical2_5",
+    "from_element_id": "e_Ls_StabilatorController_CLTask_Position",
+    "to_element_id": "e_L_critical2",
+    "operator": "affine",
+    "expression": "L_critical2 = 1.0*Lp_StabAct2_fs + 1.0*Lp_StabilatorController_CLTask_CmdFlow + 1.0*Lp_StabilatorController_Monitor_cmdflow + 1.0*Lp_StabilatorPositionSensor_f1 + 1.0*Ls_StabilatorController_CLTask_Position",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of critical2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_critical2",
+    "from_element_id": "e_L_critical2",
+    "to_element_id": "e_L_critical2_max",
+    "operator": "<=",
+    "expression": "L_critical2 <= L_critical2_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_critical2 <= L_critical2_max",
+    "description": "valhi(20.0 ms) from Latency => 15.0 .. 20.0 ms",
+    "provenance": "PSSAFlightControlEGI/AircraftStabilator.aadl:265"
+   }
+  ],
+  "provenance": {
+   "author": "osate/examples (SEI), extracted by tools/aadl",
+   "source": "osate/examples@8db5647c7d9d",
+   "semantics": "osate/osate2@d1aa7f7fbca3",
+   "root": "AircraftStabilator.i",
+   "scoped_parts": [
+    "L_critical1",
+    "L_critical1_max",
+    "L_critical2",
+    "L_critical2_max"
+   ],
+   "variant": "A"
+  }
+ }
+]

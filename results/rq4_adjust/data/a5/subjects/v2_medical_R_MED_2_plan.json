@@ -1,0 +1,98 @@
+{
+ "provenance": "analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T14:44:41 generator=eval_fix/phase3_build/p3_plan.py from=v2_medical_R_MED_2_info.jsonl",
+ "tasks": [
+  {
+   "id": "v2/medical/R-MED-2",
+   "element": "CO",
+   "kind": "mag",
+   "R_e": [
+    "EDV",
+    "ESV",
+    "HR"
+   ],
+   "path": [
+    "HR",
+    "EDV",
+    "ESV"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 3.012900000165555,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "EDV": 0.0,
+     "ESV": 0.22177777781248395,
+     "HR": 1.0
+    },
+    "rhat_cert": 0.999999999999,
+    "sum_k": 1.2217777778124839,
+    "sum_k_upper_bound": 1.221777777813595,
+    "gap": 1.1111261778488657e-12,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "EDV": 0.0,
+     "ESV": 0.22177777781248392,
+     "HR": 1.0
+    },
+    "sum_k": 1.2217777778124839,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 1.221777777813595,
+    "gap": 1.1111212680879297e-12,
+    "rounding_loss": 1.015717726814819e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "EDV"
+   ],
+   "affine": [
+    "EDV"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "ESV"
+   },
+   "largest_band_evaldefs": {
+    "choice": "ESV",
+    "flagged": []
+   },
+   "greedy_order": [
+    "ESV",
+    "HR",
+    "EDV"
+   ],
+   "rel_band": {
+    "EDV": 0.14583333333333334,
+    "ESV": 0.22514071294559101,
+    "HR": 0.16
+   },
+   "contrib_order": [
+    "EDV",
+    "ESV",
+    "HR"
+   ],
+   "causa_secondary": [
+    {
+     "source": "EDV",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "EDV": "M1",
+    "ESV": "M1",
+    "HR": "M1"
+   }
+  }
+ ]
+}

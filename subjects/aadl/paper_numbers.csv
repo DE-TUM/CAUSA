@@ -1,0 +1,24 @@
+rq,quantity,A_rows,B_rows,A_distinct,B_distinct,note
+RQ1,mutants,212,189,,,per audit input (mutants are generated per scenario input; no distinct-rule analogue)
+RQ1,equivalent mutants,0,16,,,per audit input (mutants are generated per scenario input; no distinct-rule analogue)
+RQ1,defects detected / defects,212 / 212,173 / 173,,,per audit input (mutants are generated per scenario input; no distinct-rule analogue)
+RQ1,false reports,0,0,,,per audit input (mutants are generated per scenario input; no distinct-rule analogue)
+RQ1,"magnitude rules audited (clean inputs, controls)",44,44,36,36,
+RQ1,clean-input contradictions,0,0,0,0,
+RQ1,vacuous authored jitter rules,0,8,0,5,"every contributor semantics-derived (sampling [0, Period], Period as default Deadline), fixed in B: D_e a point, r_e = 0"
+RQ1,value bounds excluded from the audit,44,44,36,36,outside the audit semantics (Definition 2)
+RQ2,rules,88,88,72,72,mag_arr + valhi
+RQ2,rules whose D_e agrees with the oracle (rel. diff <= 1e-9),88,88,72,72,
+RQ3,violated magnitude rules,38,5,32,4,
+RQ3,... with several sources,38,5,32,4,"CAUSA attribution, a_e(s) > 0"
+RQ3,... with a source in another view than the rule element,37,5,31,4,
+RQ3,... largest contribution is the best single removal (re-propagated),38,5,32,4,of the multi-source ones
+RQ4,magnitude revisions certified and confirmed,38,5,32,4,
+RQ4,magnitude rules certified unrealizable,0,0,0,0,
+RQ4,violated value bounds,35,33,29,27,
+RQ4,value-bound revisions certified and confirmed,3,1,3,1,
+RQ4,value bounds certified unrealizable (nominal value exceeds the bound),32,32,26,26,
+RQ4,... of which zero-source (no source reaches the element),0,8,0,5,
+RQ4,certified revisions where joint equals greedy by contribution,41,6,35,5,never cheaper: separable affine sums (fractional knapsack)
+RQ3,median share of the excess removed by the largest (range),0.69 (0.40-1.00),1.00 (1.00-1.00),0.69 (0.40-1.00),1.00 (1.00-1.00),multi-source violated; capped at 1
+RQ4,"tighten-all cut / joint cut, median (range)",1.90 (1.21-5.88),2.00 (1.33-3.84),2.34 (1.21-5.88),2.00 (1.33-3.84),"uniform k, analytic for affine sums"

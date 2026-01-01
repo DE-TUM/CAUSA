@@ -1,0 +1,10 @@
+[
+ {
+  "id": "L03_square",
+  "file": "eval_fix/a6/fixtures/L03_square.json",
+  "sid": "L03_square",
+  "element": "y",
+  "kind": "mag",
+  "eps": 0.4
+ }
+]

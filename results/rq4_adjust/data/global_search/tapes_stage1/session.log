@@ -1,0 +1,12 @@
+MMSCORE 0.1.0-phase1 ready. iFS core pin 84262bf68497 @ <HOME>/AppData/Local/Temp/claude/ANON-WORK-MATLAB-source-workspace-MMSCORE/acd8169f-197d-42d7-99b9-1bd898f74985/scratchpad/core_84262bf
+MMSCORE 0.1.0-phase1 ready. iFS core pin 84262bf68497 @ <HOME>/AppData/Local/Temp/claude/ANON-WORK-MATLAB-source-workspace-MMSCORE/acd8169f-197d-42d7-99b9-1bd898f74985/scratchpad/core_84262bf
+# provenance analysis=2cfa809ef56c core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-08T15:52:59
+A9 tape: cocome/RT (7 elements, 3 equations, notes: )
+A9 tape: R-MSL-SignalGenerator-r2__i__start-eps10 (5 elements, 2 equations, notes: )
+A9 tape: R-MSL-SignalGenerator-r2__i__start-eps5 (5 elements, 2 equations, notes: )
+A9 tape: R-MSL-SignalGenerator-C-eps10 (4 elements, 1 equations, notes: )
+A9 tape: R-MSL-DCPM_CurrentControlled-k-eps10 (6 elements, 3 equations, notes: )
+A9 tape: R-MSL-SignalGenerator-r2__i__start-eps2 (5 elements, 2 equations, notes: )
+A9 tape: L03_square (2 elements, 1 equations, notes: )
+A9 tape: L05_product (3 elements, 1 equations, notes: )
+TIME tape 680.7 s

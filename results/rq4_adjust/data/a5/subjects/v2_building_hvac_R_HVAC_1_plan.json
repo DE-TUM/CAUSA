@@ -1,0 +1,194 @@
+{
+ "provenance": "analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-07T09:26:03 generator=eval_fix/phase3_build/p3_plan.py from=v2_building_hvac_R_HVAC_1_info.jsonl",
+ "tasks": [
+  {
+   "id": "v2/building_hvac/R-HVAC-1",
+   "element": "T_room",
+   "kind": "mag",
+   "R_e": [
+    "A_facade",
+    "A_window",
+    "I_solar",
+    "K_zone",
+    "N_occ",
+    "R_struct",
+    "R_surf",
+    "SHGC",
+    "T_supply",
+    "dT_coil",
+    "d_ins",
+    "deltaT_env",
+    "lambda_ins",
+    "mdot_air",
+    "q_person"
+   ],
+   "path": [
+    "q_person",
+    "N_occ",
+    "I_solar",
+    "A_window",
+    "SHGC",
+    "T_supply",
+    "K_zone",
+    "mdot_air",
+    "dT_coil",
+    "A_facade",
+    "d_ins",
+    "lambda_ins",
+    "R_struct",
+    "R_surf",
+    "deltaT_env"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 15.329171056304624,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "A_facade": 1.0,
+     "A_window": 1.0,
+     "I_solar": 0.0,
+     "K_zone": 0.29654507985377687,
+     "N_occ": 0.0,
+     "R_struct": 1.0,
+     "R_surf": 1.0,
+     "SHGC": 1.0,
+     "T_supply": 0.0,
+     "dT_coil": 0.0,
+     "d_ins": 0.0,
+     "deltaT_env": 0.0,
+     "lambda_ins": 1.0,
+     "mdot_air": 0.0,
+     "q_person": 0.0
+    },
+    "rhat_cert": 1.9999999999980003,
+    "sum_k": 6.296545079853777,
+    "sum_k_upper_bound": 6.296545079856525,
+    "gap": 2.7483195119121426e-12,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "A_facade": 1.0,
+     "A_window": 1.0,
+     "I_solar": 0.0,
+     "K_zone": 0.29654507985377654,
+     "N_occ": 0.0,
+     "R_struct": 1.0,
+     "R_surf": 1.0,
+     "SHGC": 1.0,
+     "T_supply": 0.0,
+     "dT_coil": 0.0,
+     "d_ins": 0.0,
+     "deltaT_env": 0.0,
+     "lambda_ins": 1.0,
+     "mdot_air": 0.0,
+     "q_person": 0.0
+    },
+    "sum_k": 6.296545079853777,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 6.296545079856525,
+    "gap": 2.748636112430351e-12,
+    "rounding_loss": 2.9159127733771465e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "dT_coil"
+   ],
+   "affine": [
+    "dT_coil"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "I_solar"
+   },
+   "largest_band_evaldefs": {
+    "choice": "I_solar",
+    "flagged": []
+   },
+   "greedy_order": [
+    "I_solar",
+    "dT_coil",
+    "deltaT_env",
+    "d_ins",
+    "N_occ",
+    "R_struct",
+    "mdot_air",
+    "SHGC",
+    "A_window",
+    "lambda_ins",
+    "q_person",
+    "K_zone",
+    "R_surf",
+    "T_supply",
+    "A_facade"
+   ],
+   "rel_band": {
+    "A_facade": 0.04,
+    "A_window": 0.2,
+    "I_solar": 0.6666666666666666,
+    "K_zone": 0.18181818181818182,
+    "N_occ": 0.4,
+    "R_struct": 0.39999999999999997,
+    "R_surf": 0.14018691588785046,
+    "SHGC": 0.24999999999999994,
+    "T_supply": 0.1111111111111111,
+    "dT_coil": 0.5,
+    "d_ins": 0.4000000000000001,
+    "deltaT_env": 0.43750911477322435,
+    "lambda_ins": 0.2,
+    "mdot_air": 0.3351206434316354,
+    "q_person": 0.2
+   },
+   "contrib_order": [
+    "dT_coil",
+    "T_supply",
+    "mdot_air",
+    "I_solar",
+    "N_occ",
+    "deltaT_env",
+    "q_person",
+    "d_ins",
+    "K_zone",
+    "SHGC",
+    "A_window",
+    "lambda_ins",
+    "A_facade",
+    "R_struct",
+    "R_surf"
+   ],
+   "causa_secondary": [
+    {
+     "source": "dT_coil",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "A_facade": "M3",
+    "A_window": "M1",
+    "I_solar": "M1",
+    "K_zone": "M1",
+    "N_occ": "M1",
+    "R_struct": "M3",
+    "R_surf": "M3",
+    "SHGC": "M1",
+    "T_supply": "M1",
+    "dT_coil": "M2",
+    "d_ins": "M3",
+    "deltaT_env": "M3",
+    "lambda_ins": "M3",
+    "mdot_air": "M2",
+    "q_person": "M1"
+   }
+  }
+ ]
+}

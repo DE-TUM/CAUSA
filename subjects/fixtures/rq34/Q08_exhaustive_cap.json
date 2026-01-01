@@ -1,0 +1,622 @@
+[
+ {
+  "scenario_id": "Q08_exhaustive_cap",
+  "name": "Q08_exhaustive_cap",
+  "description": "Phase-3 RQ3 fixture",
+  "models": [
+   {
+    "id": "M2",
+    "name": "M2",
+    "elements": [
+     {
+      "id": "e_s01",
+      "name": "s01",
+      "symbol": "s01",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-3 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1,
+        "G": [
+         1
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "M3",
+    "name": "M3",
+    "elements": [
+     {
+      "id": "e_s02",
+      "name": "s02",
+      "symbol": "s02",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-3 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1,
+        "G": [
+         1
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "M1",
+    "name": "M1",
+    "elements": [
+     {
+      "id": "e_s03",
+      "name": "s03",
+      "symbol": "s03",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-3 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1,
+        "G": [
+         1
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "M2",
+    "name": "M2",
+    "elements": [
+     {
+      "id": "e_s04",
+      "name": "s04",
+      "symbol": "s04",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-3 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1,
+        "G": [
+         1
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "M3",
+    "name": "M3",
+    "elements": [
+     {
+      "id": "e_s05",
+      "name": "s05",
+      "symbol": "s05",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-3 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1,
+        "G": [
+         1
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "M1",
+    "name": "M1",
+    "elements": [
+     {
+      "id": "e_s06",
+      "name": "s06",
+      "symbol": "s06",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-3 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1,
+        "G": [
+         1
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "M2",
+    "name": "M2",
+    "elements": [
+     {
+      "id": "e_s07",
+      "name": "s07",
+      "symbol": "s07",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-3 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1,
+        "G": [
+         1
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "M3",
+    "name": "M3",
+    "elements": [
+     {
+      "id": "e_s08",
+      "name": "s08",
+      "symbol": "s08",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-3 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1,
+        "G": [
+         1
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "M1",
+    "name": "M1",
+    "elements": [
+     {
+      "id": "e_s09",
+      "name": "s09",
+      "symbol": "s09",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-3 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1,
+        "G": [
+         1
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "M2",
+    "name": "M2",
+    "elements": [
+     {
+      "id": "e_s10",
+      "name": "s10",
+      "symbol": "s10",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-3 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1,
+        "G": [
+         1
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "M3",
+    "name": "M3",
+    "elements": [
+     {
+      "id": "e_s11",
+      "name": "s11",
+      "symbol": "s11",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-3 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1,
+        "G": [
+         1
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "M1",
+    "name": "M1",
+    "elements": [
+     {
+      "id": "e_s12",
+      "name": "s12",
+      "symbol": "s12",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-3 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1,
+        "G": [
+         1
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "MT",
+    "name": "MT",
+    "elements": [
+     {
+      "id": "e_e",
+      "name": "e",
+      "symbol": "e",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-3 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0,
+        "G": [
+         100
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "E1",
+    "from_element_id": "e_s01",
+    "to_element_id": "e_e",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "e = sum s",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-3 fixture"
+   },
+   {
+    "id": "E2",
+    "from_element_id": "e_s02",
+    "to_element_id": "e_e",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "e = sum s",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-3 fixture"
+   },
+   {
+    "id": "E3",
+    "from_element_id": "e_s03",
+    "to_element_id": "e_e",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "e = sum s",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-3 fixture"
+   },
+   {
+    "id": "E4",
+    "from_element_id": "e_s04",
+    "to_element_id": "e_e",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "e = sum s",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-3 fixture"
+   },
+   {
+    "id": "E5",
+    "from_element_id": "e_s05",
+    "to_element_id": "e_e",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "e = sum s",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-3 fixture"
+   },
+   {
+    "id": "E6",
+    "from_element_id": "e_s06",
+    "to_element_id": "e_e",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "e = sum s",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-3 fixture"
+   },
+   {
+    "id": "E7",
+    "from_element_id": "e_s07",
+    "to_element_id": "e_e",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "e = sum s",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-3 fixture"
+   },
+   {
+    "id": "E8",
+    "from_element_id": "e_s08",
+    "to_element_id": "e_e",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "e = sum s",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-3 fixture"
+   },
+   {
+    "id": "E9",
+    "from_element_id": "e_s09",
+    "to_element_id": "e_e",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "e = sum s",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-3 fixture"
+   },
+   {
+    "id": "E10",
+    "from_element_id": "e_s10",
+    "to_element_id": "e_e",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "e = sum s",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-3 fixture"
+   },
+   {
+    "id": "E11",
+    "from_element_id": "e_s11",
+    "to_element_id": "e_e",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "e = sum s",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-3 fixture"
+   },
+   {
+    "id": "E12",
+    "from_element_id": "e_s12",
+    "to_element_id": "e_e",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "e = sum s",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-3 fixture"
+   }
+  ]
+ }
+]

@@ -1,0 +1,32 @@
+{
+  "id": "M03_chain_contradiction_after_mapping",
+  "covers": ["mapping: chain of two affine relations plus a spec bound; contradiction appears only after mapping"],
+  "elements": [
+    {"name": "s1",    "band": true,  "value": null},
+    {"name": "s2",    "band": true,  "value": null},
+    {"name": "u",     "band": true,  "value": null},
+    {"name": "v",     "band": true,  "value": null},
+    {"name": "w",     "band": true,  "value": null},
+    {"name": "w_max", "band": false, "value": 10.0}
+  ],
+  "relations": [
+    {"id": "R1",  "kind": "physical",  "target": "u", "inputs": ["s1", "s2"], "form": "affine", "coeffs": [1, 1], "offset": 0},
+    {"id": "R2",  "kind": "physical",  "target": "v", "inputs": ["u"], "form": "affine", "coeffs": [0.5], "offset": 2},
+    {"id": "R3",  "kind": "physical",  "target": "w", "inputs": ["v"], "form": "affine", "coeffs": [4], "offset": -1},
+    {"id": "CR1", "kind": "rule_edge", "bounded": "w", "bound": "w_max", "operator": "<="}
+  ],
+  "rules": [
+    {"id": "q1", "element": "w_max", "phi": {"op": "mag", "k": "arr", "eps": 0}},
+    {"id": "q2", "element": "v",     "phi": {"op": "nondeg", "k": "arr"}}
+  ],
+  "expected": {
+    "rules": {
+      "q1": {"status": "defined", "group": ["u"], "redundancy": "not_assessed"},
+      "q2": {"status": "defined", "group": ["u"], "redundancy": "not_assessed"}
+    },
+    "groups": [
+      {"base_elements": ["u"], "rules": ["q1", "q2"], "contradiction": true, "mus": [["q1", "q2"]], "equivalence_classes": []}
+    ]
+  },
+  "derivation": "The mappings apply transitively: w_max maps to w (rule edge), w to v with factor 4 (R3), and v to u with factor 0.5 (R2). So r_w_max = 4 * 0.5 * r_u = 2 r_u, and r_v = 0.5 r_u. q1 becomes 2 r_u <= 0 and q2 becomes 0.5 r_u > 0: unsat, MUS {q1,q2}. Before mapping, q1 sits on a fixed-value root (r=0, sat) and q2 on v (sat), in different elements, so nothing is found. Only the mapping to the common base u exposes the contradiction."
+}

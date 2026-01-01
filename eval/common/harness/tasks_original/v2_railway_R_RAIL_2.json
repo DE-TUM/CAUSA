@@ -1,0 +1,11 @@
+[
+ {
+  "id": "v2/railway/R-RAIL-2",
+  "file": "data/CPS-MMS-dataset/railway_etcs_braking_mms.json",
+  "sid": "rail_mms_01_etcs_signalling_traction",
+  "element": "delta_cant",
+  "kind": "mag",
+  "eps": 20,
+  "rule_element": "cant_max"
+ }
+]

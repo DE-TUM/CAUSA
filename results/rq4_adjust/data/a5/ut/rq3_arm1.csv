@@ -1,0 +1,14 @@
+# provenance analysis=beeefa8f8ebb core=n/a declared=n/a python=3.14.3 at=2026-10-07T20:01:01 generator=eval_fix/phase3_build/p3_report.py
+task,code_commit,corpus_status,element,kind,bound,baseline,n_R_e,n_path,n_coupling_only,lambda_held,strategy,choice,ties,r_after,resolved,resolved_rule,expected_share,status,k,rhat
+utree/cps4/UT-OV-1,3b24467,stands for v2.1,overlap,mag,2,8,2,2,0,0,causa,caliper_x,1,3.0,0.0,0.0,0.8333333333333334,ok,,
+utree/cps4/UT-OV-1,3b24467,stands for v2.1,overlap,mag,2,8,2,2,0,0,affine,caliper_x,1,3.0,0.0,0.0,0.8333333333333334,ok,,
+utree/cps4/UT-OV-1,3b24467,stands for v2.1,overlap,mag,2,8,2,2,0,0,impact_analysis_uniform,caliper_x d_disc,2,4.0,0.0,0.0,0.6666666666666667,ok,,
+utree/cps4/UT-OV-1,3b24467,stands for v2.1,overlap,mag,2,8,2,2,0,0,largest_band,caliper_x,1,3,0,0,0.8333333333333334,ok,,
+utree/cps4/UT-OV-1,3b24467,stands for v2.1,overlap,mag,2,8,2,2,0,0,largest_band_EVALDEFS1,caliper_x,1,3,0,0,0.8333333333333334,ok,,
+utree/cps4/UT-OV-1,3b24467,stands for v2.1,overlap,mag,2,8,2,2,0,0,causa_secondary,caliper_x,,,,,,none,,
+utree/cps4/UT-OV-2,3b24467,stands for v2.1,overlap,mag,4,8,2,2,0,0,causa,caliper_x,1,3.0,1.0,1.0,1.25,ok,,
+utree/cps4/UT-OV-2,3b24467,stands for v2.1,overlap,mag,4,8,2,2,0,0,affine,caliper_x,1,3.0,1.0,1.0,1.25,ok,,
+utree/cps4/UT-OV-2,3b24467,stands for v2.1,overlap,mag,4,8,2,2,0,0,impact_analysis_uniform,caliper_x d_disc,2,4.0,0.5,0.5,1.0,ok,,
+utree/cps4/UT-OV-2,3b24467,stands for v2.1,overlap,mag,4,8,2,2,0,0,largest_band,caliper_x,1,3,1,1,1.25,ok,,
+utree/cps4/UT-OV-2,3b24467,stands for v2.1,overlap,mag,4,8,2,2,0,0,largest_band_EVALDEFS1,caliper_x,1,3,1,1,1.25,ok,,
+utree/cps4/UT-OV-2,3b24467,stands for v2.1,overlap,mag,4,8,2,2,0,0,causa_secondary,caliper_x,,3.9999999999959996,True,1,,ok,0.1999999999992,3.999999999996

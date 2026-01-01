@@ -1,0 +1,54 @@
+[
+ {
+  "id": "aadl/samplework/aadl_samplework_sensorprocessing_impl/processingflow/valhi",
+  "file": "subjects/aadl/samplework/samplework_mms.json",
+  "sid": "aadl_samplework_sensorprocessing_impl",
+  "element": "L_datasetProcessing_processingflow",
+  "kind": "limit_hi",
+  "rule_element": "L_datasetProcessing_processingflow",
+  "variant": "A",
+  "rule_type": "end_to_end",
+  "declared_by": "authored: Latency (end to end flow) => 1500 .. 2000 ms (core-examples/flowlatencyexamples/sampleWork.aadl:110)",
+  "violated_by_oracle": false,
+  "limit": 2000.0
+ },
+ {
+  "id": "aadl/samplework/aadl_samplework_sensorprocessing_impl/processingflow/mag",
+  "file": "subjects/aadl/samplework/samplework_mms.json",
+  "sid": "aadl_samplework_sensorprocessing_impl",
+  "element": "L_datasetProcessing_processingflow",
+  "kind": "mag",
+  "rule_element": "L_datasetProcessing_processingflow",
+  "variant": "A",
+  "rule_type": "end_to_end",
+  "declared_by": "authored: Latency (end to end flow) => 1500 .. 2000 ms (core-examples/flowlatencyexamples/sampleWork.aadl:110)",
+  "violated_by_oracle": true,
+  "eps": 250.0
+ },
+ {
+  "id": "aadl/samplework/aadl_samplework_sensorprocessing_impl_b/processingflow/valhi",
+  "file": "subjects/aadl/samplework/samplework_mms_B.json",
+  "sid": "aadl_samplework_sensorprocessing_impl_b",
+  "element": "L_datasetProcessing_processingflow",
+  "kind": "limit_hi",
+  "rule_element": "L_datasetProcessing_processingflow",
+  "variant": "B",
+  "rule_type": "end_to_end",
+  "declared_by": "authored: Latency (end to end flow) => 1500 .. 2000 ms (core-examples/flowlatencyexamples/sampleWork.aadl:110)",
+  "violated_by_oracle": false,
+  "limit": 2000.0
+ },
+ {
+  "id": "aadl/samplework/aadl_samplework_sensorprocessing_impl_b/processingflow/mag",
+  "file": "subjects/aadl/samplework/samplework_mms_B.json",
+  "sid": "aadl_samplework_sensorprocessing_impl_b",
+  "element": "L_datasetProcessing_processingflow",
+  "kind": "mag",
+  "rule_element": "L_datasetProcessing_processingflow",
+  "variant": "B",
+  "rule_type": "end_to_end",
+  "declared_by": "authored: Latency (end to end flow) => 1500 .. 2000 ms (core-examples/flowlatencyexamples/sampleWork.aadl:110)",
+  "violated_by_oracle": false,
+  "eps": 250.0
+ }
+]

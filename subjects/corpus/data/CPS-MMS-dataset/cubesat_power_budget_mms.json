@@ -1,0 +1,4929 @@
+[
+  {
+    "scenario_id": "sat_mms_01_cubesat_power_adcs",
+    "name": "CubeSAT Power and ADCS",
+    "description": "CubeSAT with restored chains, affine-only: solar generation, radiative thermal balance, disturbance-torque budget (GG+aero+SRP) -> pointing error, orbit energy balance -> SOC, link budget -> downlink rate, data balance -> memory, cantilever frequency. Each certified quantity is a chain endpoint; every propagating relation is an operating-point linearization (affine).",
+    "nl_description": "CubeSAT with restored chains, affine-only: solar generation, radiative thermal balance, disturbance-torque budget (GG+aero+SRP) -> pointing error, orbit energy balance -> SOC, link budget -> downlink rate, data balance -> memory, cantilever frequency. Each certified quantity is a chain endpoint; every propagating relation is an operating-point linearization (affine).",
+    "models": [
+      {
+        "id": "M1",
+        "name": "ADCS Attitude Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e2",
+            "name": "Reaction Wheel Speed",
+            "symbol": "omega_rw",
+            "unit": "rpm",
+            "uncertainty": {
+              "min": 2800.0,
+              "max": 3200.0,
+              "source": "ROOT: momentum-storage authority",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 3000.0,
+                "G": [
+                  200.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e3",
+            "name": "Reaction Wheel Torque",
+            "symbol": "tau_rw",
+            "unit": "Nm",
+            "uncertainty": {
+              "min": 0.0012,
+              "max": 0.0028,
+              "source": "ROOT: actuator torque authority",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.002,
+                "G": [
+                  0.0008
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e20",
+            "name": "Inertia Asymmetry",
+            "symbol": "dI",
+            "unit": "kg.m2",
+            "uncertainty": {
+              "min": 0.03,
+              "max": 0.04,
+              "source": "ROOT: |I_transverse-I_long| (42 inertia)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.035,
+                "G": [
+                  0.005
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e21",
+            "name": "Orbit Radius",
+            "symbol": "a_orb",
+            "unit": "m",
+            "uncertainty": {
+              "min": 6671000.0,
+              "max": 6871000.0,
+              "source": "ROOT: ~400 km altitude",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 6771000.0,
+                "G": [
+                  100000.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e22",
+            "name": "Atmospheric Density",
+            "symbol": "rho_atm",
+            "unit": "kg/m3",
+            "uncertainty": {
+              "min": -0.0,
+              "max": 0.0,
+              "source": "ROOT: thermospheric density",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 5e-12,
+                "G": [
+                  1e-11
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": "min/max left at v2 (0/0): the declared zonotope (centre 5e-12, G 1e-11) admits negative densities (hull [-5e-12, 1.5e-11]), so it is not restored"
+            }
+          },
+          {
+            "id": "e23",
+            "name": "Orbital Velocity",
+            "symbol": "v_orb",
+            "unit": "m/s",
+            "uncertainty": {
+              "min": 7620.0,
+              "max": 7720.0,
+              "source": "ROOT: LEO orbital velocity",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 7670.0,
+                "G": [
+                  50.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e24",
+            "name": "Drag Coefficient",
+            "symbol": "Cd",
+            "unit": "-",
+            "uncertainty": {
+              "min": 2.0,
+              "max": 2.4,
+              "source": "ROOT: free-molecular drag coeff",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2.2,
+                "G": [
+                  0.2
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e25",
+            "name": "Ram Area",
+            "symbol": "A_ram",
+            "unit": "m2",
+            "uncertainty": {
+              "min": 0.026,
+              "max": 0.034,
+              "source": "ROOT: 3U ram cross-section",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.03,
+                "G": [
+                  0.004
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e26",
+            "name": "CP-CG Offset",
+            "symbol": "d_cp_cg",
+            "unit": "m",
+            "uncertainty": {
+              "min": 0.01,
+              "max": 0.03,
+              "source": "ROOT: center-of-pressure/mass offset",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.02,
+                "G": [
+                  0.01
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e27",
+            "name": "Solar Radiation Pressure",
+            "symbol": "P_srp",
+            "unit": "Pa",
+            "uncertainty": {
+              "min": 4.4e-06,
+              "max": 4.6e-06,
+              "source": "ROOT: SRP at 1 AU",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 4.5e-06,
+                "G": [
+                  1e-07
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e28",
+            "name": "Surface Reflectivity",
+            "symbol": "q_refl",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.4,
+              "max": 0.8,
+              "source": "ROOT: surface reflectivity",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.6,
+                "G": [
+                  0.2
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e29",
+            "name": "Attitude Stiffness",
+            "symbol": "K_att",
+            "unit": "Nm/rad",
+            "uncertainty": {
+              "min": 2.35e-05,
+              "max": 3.75e-05,
+              "source": "ROOT: closed-loop RW PD stiffness",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 3.05e-05,
+                "G": [
+                  7e-06
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e30",
+            "name": "Gravity-Gradient Torque",
+            "symbol": "tau_gg",
+            "unit": "Nm",
+            "uncertainty": {
+              "min": 5.74121465708e-08,
+              "max": 7.74121465708e-08,
+              "source": "DERIVED: tau_gg",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 6.741214657083342e-08,
+                "G": [
+                  1e-08
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e31",
+            "name": "Aerodynamic Torque",
+            "symbol": "tau_aero",
+            "unit": "Nm",
+            "uncertainty": {
+              "min": 1.4413537e-07,
+              "max": 2.4413537e-07,
+              "source": "DERIVED: tau_aero",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1.9413536999999998e-07,
+                "G": [
+                  5e-08
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e32",
+            "name": "SRP Torque",
+            "symbol": "tau_srp",
+            "unit": "Nm",
+            "uncertainty": {
+              "min": 3.32e-09,
+              "max": 5.32e-09,
+              "source": "DERIVED: tau_srp",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 4.320000000000001e-09,
+                "G": [
+                  1e-09
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e33",
+            "name": "Total Disturbance Torque",
+            "symbol": "tau_dist",
+            "unit": "Nm",
+            "uncertainty": {
+              "min": 2.05867516571e-07,
+              "max": 3.25867516571e-07,
+              "source": "DERIVED: tau_dist",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2.6586751657083337e-07,
+                "G": [
+                  6e-08
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e1",
+            "name": "Pointing Error",
+            "symbol": "theta_err",
+            "unit": "deg",
+            "uncertainty": {
+              "min": 0.2994,
+              "max": 0.6994,
+              "source": "DERIVED: theta_err",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.49944546259453215,
+                "G": [
+                  0.2
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "M2",
+        "name": "Power Budget Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e5",
+            "name": "Load Power",
+            "symbol": "P_loads",
+            "unit": "W",
+            "uncertainty": {
+              "min": 4.7,
+              "max": 6.3,
+              "source": "ROOT: bus load power",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 5.5,
+                "G": [
+                  0.8
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e34",
+            "name": "Solar Flux",
+            "symbol": "S_flux",
+            "unit": "W/m2",
+            "uncertainty": {
+              "min": 1321.0,
+              "max": 1401.0,
+              "source": "ROOT (correlated, A!=[]): AM0 solar constant with correlated seasonal/measurement tolerance -> LP attribution. Drives both power generation and panel thermal.",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1361.0,
+                "G": [
+                  40.0,
+                  16.0
+                ],
+                "A": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e35",
+            "name": "Sun Incidence Angle",
+            "symbol": "sun_angle",
+            "unit": "deg",
+            "uncertainty": {
+              "min": 10.0,
+              "max": 50.0,
+              "source": "ROOT: sun-incidence over pointing envelope",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 30.0,
+                "G": [
+                  20.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e36",
+            "name": "Illuminated Cell Area",
+            "symbol": "A_ill",
+            "unit": "m2",
+            "uncertainty": {
+              "min": 0.018,
+              "max": 0.022,
+              "source": "ROOT: triple-junction cell area",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.02,
+                "G": [
+                  0.002
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e37",
+            "name": "Cell Efficiency",
+            "symbol": "eta_cell",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.28,
+              "max": 0.32,
+              "source": "ROOT: BOL triple-junction efficiency",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.3,
+                "G": [
+                  0.02
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e38",
+            "name": "Packing Factor",
+            "symbol": "eta_pack",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.97,
+              "max": 1.01,
+              "source": "ROOT: harness/MPPT factor",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.99,
+                "G": [
+                  0.02
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e39",
+            "name": "Eclipse Duration",
+            "symbol": "t_eclipse",
+            "unit": "s",
+            "uncertainty": {
+              "min": 2010.0,
+              "max": 2190.0,
+              "source": "ROOT: eclipse per orbit (~35 min)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2100.0,
+                "G": [
+                  90.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e40",
+            "name": "Battery Capacity",
+            "symbol": "C_batt_nom",
+            "unit": "Wh",
+            "uncertainty": {
+              "min": 14.06,
+              "max": 18.06,
+              "source": "ROOT: pack capacity at 15C",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 16.06,
+                "G": [
+                  2.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": "v2 named a source that does not state this value; citation removed"
+            }
+          },
+          {
+            "id": "e41",
+            "name": "Capacity Temp Coeff",
+            "symbol": "beta_T",
+            "unit": "1/C",
+            "uncertainty": {
+              "min": 0.004,
+              "max": 0.008,
+              "source": "ROOT: capacity derating coeff",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.006,
+                "G": [
+                  0.002
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e42",
+            "name": "Reference Temperature",
+            "symbol": "T_ref",
+            "unit": "C",
+            "uncertainty": {
+              "min": 14.999,
+              "max": 15.001,
+              "source": "ROOT: capacity reference temp",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 15.0,
+                "G": [
+                  0.001
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e43",
+            "name": "Normal Irradiance",
+            "symbol": "I_norm",
+            "unit": "W/m2",
+            "uncertainty": {
+              "min": 1028.6606,
+              "max": 1328.6606,
+              "source": "DERIVED: I_norm",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1178.660574550621,
+                "G": [
+                  150.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e4",
+            "name": "Solar Power",
+            "symbol": "P_solar",
+            "unit": "W",
+            "uncertainty": {
+              "min": 5.8012,
+              "max": 8.2012,
+              "source": "DERIVED: P_solar",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 7.0012438128306895,
+                "G": [
+                  1.2
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e44",
+            "name": "Net Charge Power",
+            "symbol": "P_net",
+            "unit": "W",
+            "uncertainty": {
+              "min": 1.0012,
+              "max": 2.0012,
+              "source": "DERIVED: P_net",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1.5012438128306895,
+                "G": [
+                  0.5
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e45",
+            "name": "Effective Capacity",
+            "symbol": "C_batt_eff",
+            "unit": "Wh",
+            "uncertainty": {
+              "min": 14.06,
+              "max": 18.06,
+              "source": "DERIVED: C_batt_eff",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 16.06,
+                "G": [
+                  2.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e46",
+            "name": "Eclipse Energy",
+            "symbol": "E_ecl",
+            "unit": "Wh",
+            "uncertainty": {
+              "min": 2.7083,
+              "max": 3.7083,
+              "source": "DERIVED: E_ecl",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 3.2083333333333335,
+                "G": [
+                  0.5
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e6",
+            "name": "Depth of Discharge",
+            "symbol": "DoD",
+            "unit": "%",
+            "uncertainty": {
+              "min": 14.9772,
+              "max": 24.9772,
+              "source": "DERIVED: DoD",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 19.977168949771695,
+                "G": [
+                  5.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e7",
+            "name": "State of Charge",
+            "symbol": "SOC_post",
+            "unit": "%",
+            "uncertainty": {
+              "min": 72.0228,
+              "max": 88.0228,
+              "source": "DERIVED: SOC_post",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 80.0228310502283,
+                "G": [
+                  8.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "M3",
+        "name": "Thermal Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e9",
+            "name": "Battery Temperature",
+            "symbol": "T_battery",
+            "unit": "C",
+            "uncertainty": {
+              "min": 7.0,
+              "max": 23.0,
+              "source": "ROOT: battery temperature (feeds capacity derating)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 15.0,
+                "G": [
+                  8.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e47",
+            "name": "Solar Absorptance",
+            "symbol": "alpha_s",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.855,
+              "max": 0.945,
+              "source": "ROOT: panel solar absorptance",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.9,
+                "G": [
+                  0.045
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e48",
+            "name": "IR Emittance",
+            "symbol": "eps_ir",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.81,
+              "max": 0.89,
+              "source": "ROOT: panel IR emittance",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.85,
+                "G": [
+                  0.04
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e49",
+            "name": "Incidence Cosine",
+            "symbol": "cos_inc",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.325,
+              "max": 0.675,
+              "source": "ROOT: orbit-averaged incidence cosine",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.5,
+                "G": [
+                  0.175
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e50",
+            "name": "Sunlit Fraction",
+            "symbol": "f_illum",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.545,
+              "max": 0.695,
+              "source": "ROOT: sunlit orbit fraction",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.62,
+                "G": [
+                  0.075
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e51",
+            "name": "View Factor Ratio",
+            "symbol": "k_view",
+            "unit": "-",
+            "uncertainty": {
+              "min": 1.39,
+              "max": 1.89,
+              "source": "ROOT: radiating/absorbing area ratio",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1.64,
+                "G": [
+                  0.25
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e52",
+            "name": "Absorbed Flux",
+            "symbol": "q_abs",
+            "unit": "W/m2",
+            "uncertainty": {
+              "min": 329.719,
+              "max": 429.719,
+              "source": "DERIVED: q_abs",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 379.71900000000005,
+                "G": [
+                  50.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e8",
+            "name": "Panel Temperature",
+            "symbol": "T_panel",
+            "unit": "C",
+            "uncertainty": {
+              "min": -34.7283,
+              "max": 15.2717,
+              "source": "DERIVED: T_panel",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": -9.728332625852659,
+                "G": [
+                  25.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "M4",
+        "name": "Communication Link Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e53",
+            "name": "Transmit Power",
+            "symbol": "P_tx",
+            "unit": "W",
+            "uncertainty": {
+              "min": 0.5,
+              "max": 1.5,
+              "source": "ROOT: RF output",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1.0,
+                "G": [
+                  0.5
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e54",
+            "name": "TX Antenna Gain",
+            "symbol": "G_tx",
+            "unit": "dBi",
+            "uncertainty": {
+              "min": 0.5,
+              "max": 3.5,
+              "source": "ROOT: spacecraft patch gain",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2.0,
+                "G": [
+                  1.5
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e55",
+            "name": "Downlink Frequency",
+            "symbol": "f_dl",
+            "unit": "Hz",
+            "uncertainty": {
+              "min": 435000000.0,
+              "max": 439000000.0,
+              "source": "ROOT: UHF downlink",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 437000000.0,
+                "G": [
+                  2000000.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e56",
+            "name": "Slant Range",
+            "symbol": "d_slant",
+            "unit": "m",
+            "uncertainty": {
+              "min": 1000000.0,
+              "max": 3000000.0,
+              "source": "ROOT: ground-station slant range",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2000000.0,
+                "G": [
+                  1000000.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e57",
+            "name": "RX Antenna Gain",
+            "symbol": "G_rx",
+            "unit": "dBi",
+            "uncertainty": {
+              "min": 13.0,
+              "max": 17.0,
+              "source": "ROOT: ground-station gain",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 15.0,
+                "G": [
+                  2.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e58",
+            "name": "System Noise Temp",
+            "symbol": "T_sys",
+            "unit": "K",
+            "uncertainty": {
+              "min": 225.0,
+              "max": 375.0,
+              "source": "ROOT: receiver noise temp",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 300.0,
+                "G": [
+                  75.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e59",
+            "name": "Link Margin Loss",
+            "symbol": "L_misc",
+            "unit": "dB",
+            "uncertainty": {
+              "min": 16.1,
+              "max": 24.1,
+              "source": "ROOT: pointing/polarization/atmos margin",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 20.1,
+                "G": [
+                  4.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e60",
+            "name": "Required Eb/N0",
+            "symbol": "EbN0_req",
+            "unit": "dB",
+            "uncertainty": {
+              "min": 8.6,
+              "max": 10.6,
+              "source": "ROOT: required Eb/N0 (BPSK BER 1e-5)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 9.6,
+                "G": [
+                  1.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e61",
+            "name": "Payload Data Rate",
+            "symbol": "R_payload",
+            "unit": "bps",
+            "uncertainty": {
+              "min": 150000.0,
+              "max": 250000.0,
+              "source": "ROOT: payload generation rate",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 200000.0,
+                "G": [
+                  50000.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e62",
+            "name": "Orbital Period",
+            "symbol": "T_orbit",
+            "unit": "s",
+            "uncertainty": {
+              "min": 5580.0,
+              "max": 5820.0,
+              "source": "ROOT: ~95 min period",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 5700.0,
+                "G": [
+                  120.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e63",
+            "name": "Contact Time",
+            "symbol": "T_contact",
+            "unit": "s",
+            "uncertainty": {
+              "min": 450.0,
+              "max": 750.0,
+              "source": "ROOT: downlink contact per pass",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 600.0,
+                "G": [
+                  150.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e64",
+            "name": "Accumulation Orbits",
+            "symbol": "N_orbit",
+            "unit": "-",
+            "uncertainty": {
+              "min": 2.91,
+              "max": 4.31,
+              "source": "ROOT: orbits before dump",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 3.61,
+                "G": [
+                  0.7
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e65",
+            "name": "EIRP",
+            "symbol": "EIRP",
+            "unit": "dBW",
+            "uncertainty": {
+              "min": 1.0,
+              "max": 3.0,
+              "source": "DERIVED: EIRP",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2.0,
+                "G": [
+                  1.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e66",
+            "name": "Free-Space Loss",
+            "symbol": "L_fs",
+            "unit": "dB",
+            "uncertainty": {
+              "min": 148.272,
+              "max": 154.272,
+              "source": "DERIVED: L_fs",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 151.27200083873674,
+                "G": [
+                  3.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e67",
+            "name": "G/T",
+            "symbol": "GT",
+            "unit": "dB/K",
+            "uncertainty": {
+              "min": -11.7712,
+              "max": -7.7712,
+              "source": "DERIVED: GT",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": -9.771212547196626,
+                "G": [
+                  2.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e68",
+            "name": "Carrier-to-Noise",
+            "symbol": "CN0",
+            "unit": "dB-Hz",
+            "uncertainty": {
+              "min": 46.4568,
+              "max": 52.4568,
+              "source": "DERIVED: CN0",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 49.45678661406663,
+                "G": [
+                  3.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e10",
+            "name": "Downlink Rate",
+            "symbol": "R_dl",
+            "unit": "bps",
+            "uncertainty": {
+              "min": 8475.6168,
+              "max": 10875.6168,
+              "source": "DERIVED: R_dl",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 9675.61683304751,
+                "G": [
+                  1200.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e69",
+            "name": "Data Generated",
+            "symbol": "D_gen",
+            "unit": "MB",
+            "uncertainty": {
+              "min": 122.5,
+              "max": 162.5,
+              "source": "DERIVED: D_gen",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 142.5,
+                "G": [
+                  20.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e70",
+            "name": "Data Downlinked",
+            "symbol": "D_dl",
+            "unit": "MB",
+            "uncertainty": {
+              "min": 0.4257,
+              "max": 1.0257,
+              "source": "DERIVED: D_dl",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.7256712624785633,
+                "G": [
+                  0.3
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e71",
+            "name": "Net Storage Growth",
+            "symbol": "D_net",
+            "unit": "MB",
+            "uncertainty": {
+              "min": 121.7743,
+              "max": 161.7743,
+              "source": "DERIVED: D_net",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 141.77432873752144,
+                "G": [
+                  20.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e11",
+            "name": "Memory Used",
+            "symbol": "mem_used",
+            "unit": "MB",
+            "uncertainty": {
+              "min": 447.8053,
+              "max": 575.8053,
+              "source": "DERIVED: mem_used",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 511.8053267424524,
+                "G": [
+                  64.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "M5",
+        "name": "Propulsion and Structural Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e12",
+            "name": "Propellant Mass",
+            "symbol": "m_prop",
+            "unit": "kg",
+            "uncertainty": {
+              "min": 0.08,
+              "max": 0.12,
+              "source": "ROOT: propellant mass",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.1,
+                "G": [
+                  0.02
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e72",
+            "name": "Young's Modulus",
+            "symbol": "E_mod",
+            "unit": "Pa",
+            "uncertainty": {
+              "min": 66000000000.0,
+              "max": 72000000000.0,
+              "source": "ROOT: Al-6061 modulus",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 69000000000.0,
+                "G": [
+                  3000000000.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e73",
+            "name": "Section Inertia",
+            "symbol": "I_area",
+            "unit": "m4",
+            "uncertainty": {
+              "min": 2.7e-08,
+              "max": 3.36e-08,
+              "source": "ROOT: frame second moment",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 3.03e-08,
+                "G": [
+                  3.3e-09
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e74",
+            "name": "Structure Length",
+            "symbol": "L_struct",
+            "unit": "m",
+            "uncertainty": {
+              "min": 0.33,
+              "max": 0.35,
+              "source": "ROOT: 3U primary structure length",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.34,
+                "G": [
+                  0.01
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e75",
+            "name": "Modal Mass",
+            "symbol": "m_dry",
+            "unit": "kg",
+            "uncertainty": {
+              "min": 1.7,
+              "max": 2.1,
+              "source": "ROOT: dry modal mass",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1.9,
+                "G": [
+                  0.2
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e76",
+            "name": "Stiffness Constant",
+            "symbol": "c_bc",
+            "unit": "-",
+            "uncertainty": {
+              "min": 2.999,
+              "max": 3.001,
+              "source": "ROOT: cantilever tip-stiffness constant",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 3.0,
+                "G": [
+                  0.001
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e77",
+            "name": "Effective Stiffness",
+            "symbol": "k_eff",
+            "unit": "N/m",
+            "uncertainty": {
+              "min": 139579.1777,
+              "max": 179579.1777,
+              "source": "DERIVED: k_eff",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 159579.17769183798,
+                "G": [
+                  20000.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e78",
+            "name": "Effective Mass",
+            "symbol": "m_eff",
+            "unit": "kg",
+            "uncertainty": {
+              "min": 1.8,
+              "max": 2.2,
+              "source": "DERIVED: m_eff",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2.0,
+                "G": [
+                  0.2
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e13",
+            "name": "Structural Frequency",
+            "symbol": "f_struct",
+            "unit": "Hz",
+            "uncertainty": {
+              "min": 39.9566,
+              "max": 49.9566,
+              "source": "DERIVED: f_struct",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 44.95657789524238,
+                "G": [
+                  5.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "M6",
+        "name": "Mission Requirements",
+        "type": "RequirementModel",
+        "elements": [
+          {
+            "id": "f14",
+            "name": "Max Pointing Error",
+            "symbol": "theta_max",
+            "unit": "deg",
+            "fixed_value": 1.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "payload pointing"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "f15",
+            "name": "Min State of Charge",
+            "symbol": "SOC_min",
+            "unit": "%",
+            "fixed_value": 60.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "battery health"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "f16",
+            "name": "Max Panel Temp",
+            "symbol": "T_max",
+            "unit": "C",
+            "fixed_value": 50.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "thermal limit"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "f17",
+            "name": "Min Solar Power",
+            "symbol": "P_min",
+            "unit": "W",
+            "fixed_value": 6.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "power margin"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "f18",
+            "name": "Min Downlink Rate",
+            "symbol": "R_min",
+            "unit": "bps",
+            "fixed_value": 4800.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "data return"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "f19",
+            "name": "Max Memory",
+            "symbol": "mem_max",
+            "unit": "MB",
+            "fixed_value": 900.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "storage limit"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "f20",
+            "name": "Min Structural Freq",
+            "symbol": "f_min",
+            "unit": "Hz",
+            "fixed_value": 30.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "launch survivability"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      }
+    ],
+    "consistency_relations": [
+      {
+        "id": "GG1",
+        "from_element_id": "e21",
+        "to_element_id": "e30",
+        "operator": "affine",
+        "expression": "e30 = -2.9868e-14*e21 + 1.92606e-06*e20 + 2.02236e-07",
+        "description": "affine de30/de21 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -2.986803126712528e-14
+        ],
+        "affine_offset": 2.0223643970732822e-07,
+        "upr_sigma": "sigma(e21) affine: coeff=-2.9868e-14 offset=2.02236e-07",
+        "upr_description": "affine de30/de21 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "GG2",
+        "from_element_id": "e20",
+        "to_element_id": "e30",
+        "operator": "affine",
+        "expression": "e30 = -2.9868e-14*e21 + 1.92606e-06*e20 + 2.02236e-07",
+        "description": "affine de30/de20 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.9260613306631567e-06
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e20) affine: coeff=1.92606e-06 offset=0",
+        "upr_description": "affine de30/de20 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "AERO1",
+        "from_element_id": "e22",
+        "to_element_id": "e31",
+        "operator": "affine",
+        "expression": "e31 = 38827.1*e22 + 5.0622e-11*e23 + 8.82434e-08*e24 + 6.47118e-06*e25 + 9.70677e-06*e26 + -9.70677e-07",
+        "description": "affine de31/de22 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          38827.074
+        ],
+        "affine_offset": -9.706768500026501e-07,
+        "upr_sigma": "sigma(e22) affine: coeff=38827.1 offset=-9.70677e-07",
+        "upr_description": "affine de31/de22 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "AERO2",
+        "from_element_id": "e23",
+        "to_element_id": "e31",
+        "operator": "affine",
+        "expression": "e31 = 38827.1*e22 + 5.0622e-11*e23 + 8.82434e-08*e24 + 6.47118e-06*e25 + 9.70677e-06*e26 + -9.70677e-07",
+        "description": "affine de31/de23 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          5.062200000055233e-11
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e23) affine: coeff=5.0622e-11 offset=0",
+        "upr_description": "affine de31/de23 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "AERO3",
+        "from_element_id": "e24",
+        "to_element_id": "e31",
+        "operator": "affine",
+        "expression": "e31 = 38827.1*e22 + 5.0622e-11*e23 + 8.82434e-08*e24 + 6.47118e-06*e25 + 9.70677e-06*e26 + -9.70677e-07",
+        "description": "affine de31/de24 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          8.82433500009628e-08
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e24) affine: coeff=8.82434e-08 offset=0",
+        "upr_description": "affine de31/de24 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "AERO4",
+        "from_element_id": "e25",
+        "to_element_id": "e31",
+        "operator": "affine",
+        "expression": "e31 = 38827.1*e22 + 5.0622e-11*e23 + 8.82434e-08*e24 + 6.47118e-06*e25 + 9.70677e-06*e26 + -9.70677e-07",
+        "description": "affine de31/de25 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          6.47117899989414e-06
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e25) affine: coeff=6.47118e-06 offset=0",
+        "upr_description": "affine de31/de25 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "AERO5",
+        "from_element_id": "e26",
+        "to_element_id": "e31",
+        "operator": "affine",
+        "expression": "e31 = 38827.1*e22 + 5.0622e-11*e23 + 8.82434e-08*e24 + 6.47118e-06*e25 + 9.70677e-06*e26 + -9.70677e-07",
+        "description": "affine de31/de26 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          9.70676849997356e-06
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e26) affine: coeff=9.70677e-06 offset=0",
+        "upr_description": "affine de31/de26 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "SRP1",
+        "from_element_id": "e27",
+        "to_element_id": "e32",
+        "operator": "affine",
+        "expression": "e32 = 0.00096*e27 + 1.44e-07*e25 + 2.7e-09*e28 + 2.16e-07*e26 + -1.026e-08",
+        "description": "affine de32/de27 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.0009600000000000009
+        ],
+        "affine_offset": -1.0259999999920515e-08,
+        "upr_sigma": "sigma(e27) affine: coeff=0.00096 offset=-1.026e-08",
+        "upr_description": "affine de32/de27 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "SRP2",
+        "from_element_id": "e25",
+        "to_element_id": "e32",
+        "operator": "affine",
+        "expression": "e32 = 0.00096*e27 + 1.44e-07*e25 + 2.7e-09*e28 + 2.16e-07*e26 + -1.026e-08",
+        "description": "affine de32/de25 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.4399999999213632e-07
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e25) affine: coeff=1.44e-07 offset=0",
+        "upr_description": "affine de32/de25 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "SRP3",
+        "from_element_id": "e28",
+        "to_element_id": "e32",
+        "operator": "affine",
+        "expression": "e32 = 0.00096*e27 + 1.44e-07*e25 + 2.7e-09*e28 + 2.16e-07*e26 + -1.026e-08",
+        "description": "affine de32/de28 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          2.700000000309229e-09
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e28) affine: coeff=2.7e-09 offset=0",
+        "upr_description": "affine de32/de28 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "SRP4",
+        "from_element_id": "e26",
+        "to_element_id": "e32",
+        "operator": "affine",
+        "expression": "e32 = 0.00096*e27 + 1.44e-07*e25 + 2.7e-09*e28 + 2.16e-07*e26 + -1.026e-08",
+        "description": "affine de32/de26 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          2.1599999999854424e-07
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e26) affine: coeff=2.16e-07 offset=0",
+        "upr_description": "affine de32/de26 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "TDIST1",
+        "from_element_id": "e30",
+        "to_element_id": "e33",
+        "operator": "affine",
+        "expression": "e33 = 1*e30 + 1*e31 + 1*e32 + 5.29396e-23",
+        "description": "affine de33/de30 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999999999999
+        ],
+        "affine_offset": 5.293955920339377e-23,
+        "upr_sigma": "sigma(e30) affine: coeff=1 offset=5.29396e-23",
+        "upr_description": "affine de33/de30 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "TDIST2",
+        "from_element_id": "e31",
+        "to_element_id": "e33",
+        "operator": "affine",
+        "expression": "e33 = 1*e30 + 1*e31 + 1*e32 + 5.29396e-23",
+        "description": "affine de33/de31 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999999999996
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e31) affine: coeff=1 offset=0",
+        "upr_description": "affine de33/de31 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "TDIST3",
+        "from_element_id": "e32",
+        "to_element_id": "e33",
+        "operator": "affine",
+        "expression": "e33 = 1*e30 + 1*e31 + 1*e32 + 5.29396e-23",
+        "description": "affine de33/de32 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999999999999
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e32) affine: coeff=1 offset=0",
+        "upr_description": "affine de33/de32 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PERR1",
+        "from_element_id": "e33",
+        "to_element_id": "e1",
+        "operator": "affine",
+        "expression": "e1 = 1.87855e+06*e33 + -16375.4*e29 + 0.499451",
+        "description": "affine de1/de33 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1878550.1479699123
+        ],
+        "affine_offset": 0.49945083159029385,
+        "upr_sigma": "sigma(e33) affine: coeff=1.87855e+06 offset=0.499451",
+        "upr_description": "affine de1/de33 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PERR2",
+        "from_element_id": "e29",
+        "to_element_id": "e1",
+        "operator": "affine",
+        "expression": "e1 = 1.87855e+06*e33 + -16375.4*e29 + 0.499451",
+        "description": "affine de1/de29 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -16375.437101321111
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e29) affine: coeff=-16375.4 offset=0",
+        "upr_description": "affine de1/de29 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "INORM1",
+        "from_element_id": "e34",
+        "to_element_id": "e43",
+        "operator": "affine",
+        "expression": "e43 = 0.866025*e34 + -11.877*e35 + 356.309",
+        "description": "affine de43/de34 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.8660254038382006
+        ],
+        "affine_offset": 356.308966770074,
+        "upr_sigma": "sigma(e34) affine: coeff=0.866025 offset=356.309",
+        "upr_description": "affine de43/de34 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "INORM2",
+        "from_element_id": "e35",
+        "to_element_id": "e43",
+        "operator": "affine",
+        "expression": "e43 = 0.866025*e34 + -11.877*e35 + 356.309",
+        "description": "affine de43/de35 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -11.876965561441468
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e35) affine: coeff=-11.877 offset=0",
+        "upr_description": "affine de43/de35 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PSOL1",
+        "from_element_id": "e43",
+        "to_element_id": "e4",
+        "operator": "affine",
+        "expression": "e4 = 0.00594*e43 + 350.062*e36 + 23.3375*e37 + 7.07196*e38 + -21.0037",
+        "description": "affine de4/de43 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.005940000000264819
+        ],
+        "affine_offset": -21.003731438585962,
+        "upr_sigma": "sigma(e43) affine: coeff=0.00594 offset=-21.0037",
+        "upr_description": "affine de4/de43 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PSOL2",
+        "from_element_id": "e36",
+        "to_element_id": "e4",
+        "operator": "affine",
+        "expression": "e4 = 0.00594*e43 + 350.062*e36 + 23.3375*e37 + 7.07196*e38 + -21.0037",
+        "description": "affine de4/de36 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          350.0621906438184
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e36) affine: coeff=350.062 offset=0",
+        "upr_description": "affine de4/de36 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PSOL3",
+        "from_element_id": "e37",
+        "to_element_id": "e4",
+        "operator": "affine",
+        "expression": "e4 = 0.00594*e43 + 350.062*e36 + 23.3375*e37 + 7.07196*e38 + -21.0037",
+        "description": "affine de4/de37 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          23.33747937566244
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e37) affine: coeff=23.3375 offset=0",
+        "upr_description": "affine de4/de37 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PSOL4",
+        "from_element_id": "e38",
+        "to_element_id": "e4",
+        "operator": "affine",
+        "expression": "e4 = 0.00594*e43 + 350.062*e36 + 23.3375*e37 + 7.07196*e38 + -21.0037",
+        "description": "affine de4/de38 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          7.071963447170436
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e38) affine: coeff=7.07196 offset=0",
+        "upr_description": "affine de4/de38 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PNET1",
+        "from_element_id": "e4",
+        "to_element_id": "e44",
+        "operator": "affine",
+        "expression": "e44 = 1*e4 + -1*e5 + 1.2558e-11",
+        "description": "affine de44/de4 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.0000000000445823
+        ],
+        "affine_offset": 1.255795467614007e-11,
+        "upr_sigma": "sigma(e4) affine: coeff=1 offset=1.2558e-11",
+        "upr_description": "affine de44/de4 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PNET2",
+        "from_element_id": "e5",
+        "to_element_id": "e44",
+        "operator": "affine",
+        "expression": "e44 = 1*e4 + -1*e5 + 1.2558e-11",
+        "description": "affine de44/de5 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -1.0000000000590346
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e5) affine: coeff=-1 offset=0",
+        "upr_description": "affine de44/de5 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "CEFF1",
+        "from_element_id": "e40",
+        "to_element_id": "e45",
+        "operator": "affine",
+        "expression": "e45 = 1*e40 + 0*e41 + -0.09636*e42 + 0.09636*e9 + -9.54437e-11",
+        "description": "affine de45/de40 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.000000000005943
+        ],
+        "affine_offset": -9.544365298097546e-11,
+        "upr_sigma": "sigma(e40) affine: coeff=1 offset=-9.54437e-11",
+        "upr_description": "affine de45/de40 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "CEFF2",
+        "from_element_id": "e41",
+        "to_element_id": "e45",
+        "operator": "affine",
+        "expression": "e45 = 1*e40 + 0*e41 + -0.09636*e42 + 0.09636*e9 + -9.54437e-11",
+        "description": "affine de45/de41 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.0
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e41) affine: coeff=0 offset=0",
+        "upr_description": "affine de45/de41 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "CEFF3",
+        "from_element_id": "e42",
+        "to_element_id": "e45",
+        "operator": "affine",
+        "expression": "e45 = 1*e40 + 0*e41 + -0.09636*e42 + 0.09636*e9 + -9.54437e-11",
+        "description": "affine de45/de42 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -0.09635999992004449
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e42) affine: coeff=-0.09636 offset=0",
+        "upr_description": "affine de45/de42 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "CEFF4",
+        "from_element_id": "e9",
+        "to_element_id": "e45",
+        "operator": "affine",
+        "expression": "e45 = 1*e40 + 0*e41 + -0.09636*e42 + 0.09636*e9 + -9.54437e-11",
+        "description": "affine de45/de9 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.09635999992004449
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e9) affine: coeff=0.09636 offset=0",
+        "upr_description": "affine de45/de9 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "EECL1",
+        "from_element_id": "e5",
+        "to_element_id": "e46",
+        "operator": "affine",
+        "expression": "e46 = 0.583333*e5 + 0.00152778*e39 + -3.20833",
+        "description": "affine de46/de5 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.5833333333946846
+        ],
+        "affine_offset": -3.208333334008197,
+        "upr_sigma": "sigma(e5) affine: coeff=0.583333 offset=-3.20833",
+        "upr_description": "affine de46/de5 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "EECL2",
+        "from_element_id": "e39",
+        "to_element_id": "e46",
+        "operator": "affine",
+        "expression": "e46 = 0.583333*e5 + 0.00152778*e39 + -3.20833",
+        "description": "affine de46/de39 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.0015277777779384599
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e39) affine: coeff=0.00152778 offset=0",
+        "upr_description": "affine de46/de39 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DOD1",
+        "from_element_id": "e46",
+        "to_element_id": "e6",
+        "operator": "affine",
+        "expression": "e6 = 6.22665*e46 + -1.24391*e45 + 19.9772",
+        "description": "affine de6/de46 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          6.2266500618436895
+        ],
+        "affine_offset": 19.977168951548048,
+        "upr_sigma": "sigma(e46) affine: coeff=6.22665 offset=19.9772",
+        "upr_description": "affine de6/de46 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DOD2",
+        "from_element_id": "e45",
+        "to_element_id": "e6",
+        "operator": "affine",
+        "expression": "e6 = 6.22665*e46 + -1.24391*e45 + 19.9772",
+        "description": "affine de6/de45 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -1.2439084028761849
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e45) affine: coeff=-1.24391 offset=0",
+        "upr_description": "affine de6/de45 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "SOC1",
+        "from_element_id": "e6",
+        "to_element_id": "e7",
+        "operator": "affine",
+        "expression": "e7 = -1*e6 + 100",
+        "description": "affine de7/de6 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -0.999999999843177
+        ],
+        "affine_offset": 99.99999999686712,
+        "upr_sigma": "sigma(e6) affine: coeff=-1 offset=100",
+        "upr_description": "affine de7/de6 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "QABS1",
+        "from_element_id": "e47",
+        "to_element_id": "e52",
+        "operator": "affine",
+        "expression": "e52 = 421.91*e47 + 0.279*e34 + 759.438*e49 + 612.45*e50 + -1139.16",
+        "description": "affine de52/de47 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          421.9100000252891
+        ],
+        "affine_offset": -1139.1570000910406,
+        "upr_sigma": "sigma(e47) affine: coeff=421.91 offset=-1139.16",
+        "upr_description": "affine de52/de47 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "QABS2",
+        "from_element_id": "e34",
+        "to_element_id": "e52",
+        "operator": "affine",
+        "expression": "e52 = 421.91*e47 + 0.279*e34 + 759.438*e49 + 612.45*e50 + -1139.16",
+        "description": "affine de52/de34 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.27900000003760606
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e34) affine: coeff=0.279 offset=0",
+        "upr_description": "affine de52/de34 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "QABS3",
+        "from_element_id": "e49",
+        "to_element_id": "e52",
+        "operator": "affine",
+        "expression": "e52 = 421.91*e47 + 0.279*e34 + 759.438*e49 + 612.45*e50 + -1139.16",
+        "description": "affine de52/de49 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          759.4380000455203
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e49) affine: coeff=759.438 offset=0",
+        "upr_description": "affine de52/de49 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "QABS4",
+        "from_element_id": "e50",
+        "to_element_id": "e52",
+        "operator": "affine",
+        "expression": "e52 = 421.91*e47 + 0.279*e34 + 759.438*e49 + 612.45*e50 + -1139.16",
+        "description": "affine de52/de50 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          612.4499999908685
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e50) affine: coeff=612.45 offset=0",
+        "upr_description": "affine de52/de50 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "TPAN1",
+        "from_element_id": "e52",
+        "to_element_id": "e8",
+        "operator": "affine",
+        "expression": "e8 = 0.173333*e52 + -40.1329*e51 + -77.4328*e48 + 56.0896",
+        "description": "affine de8/de52 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.17333321972943905
+        ],
+        "affine_offset": 56.08958423659024,
+        "upr_sigma": "sigma(e52) affine: coeff=0.173333 offset=56.0896",
+        "upr_description": "affine de8/de52 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "TPAN2",
+        "from_element_id": "e51",
+        "to_element_id": "e8",
+        "operator": "affine",
+        "expression": "e8 = 0.173333*e52 + -40.1329*e51 + -77.4328*e48 + 56.0896",
+        "description": "affine de8/de51 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -40.132876135635904
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e51) affine: coeff=-40.1329 offset=0",
+        "upr_description": "affine de8/de51 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "TPAN3",
+        "from_element_id": "e48",
+        "to_element_id": "e8",
+        "operator": "affine",
+        "expression": "e8 = 0.173333*e52 + -40.1329*e51 + -77.4328*e48 + 56.0896",
+        "description": "affine de8/de48 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -77.43284336757986
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e48) affine: coeff=-77.4328 offset=0",
+        "upr_description": "affine de8/de48 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "EIRP1",
+        "from_element_id": "e53",
+        "to_element_id": "e65",
+        "operator": "affine",
+        "expression": "e65 = 4.34294*e53 + 1*e54 + -4.34294",
+        "description": "affine de65/de53 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          4.342944818991334
+        ],
+        "affine_offset": -4.3429448189378235,
+        "upr_sigma": "sigma(e53) affine: coeff=4.34294 offset=-4.34294",
+        "upr_description": "affine de65/de53 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "EIRP2",
+        "from_element_id": "e54",
+        "to_element_id": "e65",
+        "operator": "affine",
+        "expression": "e65 = 4.34294*e53 + 1*e54 + -4.34294",
+        "description": "affine de65/de54 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999999732445
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e54) affine: coeff=1 offset=0",
+        "upr_description": "affine de65/de54 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "LFS1",
+        "from_element_id": "e56",
+        "to_element_id": "e66",
+        "operator": "affine",
+        "expression": "e66 = 4.34294e-06*e56 + 1.98762e-08*e55 + 133.9",
+        "description": "affine de66/de56 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          4.3429448197684906e-06
+        ],
+        "affine_offset": 133.90022155966278,
+        "upr_sigma": "sigma(e56) affine: coeff=4.34294e-06 offset=133.9",
+        "upr_description": "affine de66/de56 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "LFS2",
+        "from_element_id": "e55",
+        "to_element_id": "e66",
+        "operator": "affine",
+        "expression": "e66 = 4.34294e-06*e56 + 1.98762e-08*e55 + 133.9",
+        "description": "affine de66/de55 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.987617766484435e-08
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e55) affine: coeff=1.98762e-08 offset=0",
+        "upr_description": "affine de66/de55 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "GT1",
+        "from_element_id": "e57",
+        "to_element_id": "e67",
+        "operator": "affine",
+        "expression": "e67 = 1*e57 + -0.0144765*e58 + -20.4283",
+        "description": "affine de67/de57 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999999621424
+        ],
+        "affine_offset": -20.42826772686027,
+        "upr_sigma": "sigma(e57) affine: coeff=1 offset=-20.4283",
+        "upr_description": "affine de67/de57 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "GT2",
+        "from_element_id": "e58",
+        "to_element_id": "e67",
+        "operator": "affine",
+        "expression": "e67 = 1*e57 + -0.0144765*e58 + -20.4283",
+        "description": "affine de67/de58 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -0.014476482732561637
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e58) affine: coeff=-0.0144765 offset=0",
+        "upr_description": "affine de67/de58 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "CN01",
+        "from_element_id": "e65",
+        "to_element_id": "e68",
+        "operator": "affine",
+        "expression": "e68 = 1*e65 + -1*e66 + -1*e59 + 1*e67 + 228.6",
+        "description": "affine de68/de65 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999974752427
+        ],
+        "affine_offset": 228.60000000114516,
+        "upr_sigma": "sigma(e65) affine: coeff=1 offset=228.6",
+        "upr_description": "affine de68/de65 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "CN02",
+        "from_element_id": "e66",
+        "to_element_id": "e68",
+        "operator": "affine",
+        "expression": "e68 = 1*e65 + -1*e66 + -1*e59 + 1*e67 + 228.6",
+        "description": "affine de68/de66 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -0.999999999975158
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e66) affine: coeff=-1 offset=0",
+        "upr_description": "affine de68/de66 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "CN03",
+        "from_element_id": "e59",
+        "to_element_id": "e68",
+        "operator": "affine",
+        "expression": "e68 = 1*e65 + -1*e66 + -1*e59 + 1*e67 + 228.6",
+        "description": "affine de68/de59 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -1.0000000000204703
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e59) affine: coeff=-1 offset=0",
+        "upr_description": "affine de68/de59 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "CN04",
+        "from_element_id": "e67",
+        "to_element_id": "e68",
+        "operator": "affine",
+        "expression": "e68 = 1*e65 + -1*e66 + -1*e59 + 1*e67 + 228.6",
+        "description": "affine de68/de67 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.999999999942902
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e67) affine: coeff=1 offset=0",
+        "upr_description": "affine de68/de67 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "RDL1",
+        "from_element_id": "e68",
+        "to_element_id": "e10",
+        "operator": "affine",
+        "expression": "e10 = 2227.89*e68 + -2227.89*e60 + -79121",
+        "description": "affine de10/de68 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          2227.893108508781
+        ],
+        "affine_offset": -79121.043388258,
+        "upr_sigma": "sigma(e68) affine: coeff=2227.89 offset=-79121",
+        "upr_description": "affine de10/de68 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "RDL2",
+        "from_element_id": "e60",
+        "to_element_id": "e10",
+        "operator": "affine",
+        "expression": "e10 = 2227.89*e68 + -2227.89*e60 + -79121",
+        "description": "affine de10/de60 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -2227.893108871134
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e60) affine: coeff=-2227.89 offset=0",
+        "upr_description": "affine de10/de60 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DGEN1",
+        "from_element_id": "e61",
+        "to_element_id": "e69",
+        "operator": "affine",
+        "expression": "e69 = 0.0007125*e61 + 0.025*e62 + -142.5",
+        "description": "affine de69/de61 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.0007125000000485217
+        ],
+        "affine_offset": -142.50000001940867,
+        "upr_sigma": "sigma(e61) affine: coeff=0.0007125 offset=-142.5",
+        "upr_description": "affine de69/de61 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DGEN2",
+        "from_element_id": "e62",
+        "to_element_id": "e69",
+        "operator": "affine",
+        "expression": "e69 = 0.0007125*e61 + 0.025*e62 + -142.5",
+        "description": "affine de69/de62 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.025000000001702515
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e62) affine: coeff=0.025 offset=0",
+        "upr_description": "affine de69/de62 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DDL1",
+        "from_element_id": "e10",
+        "to_element_id": "e70",
+        "operator": "affine",
+        "expression": "e70 = 7.5e-05*e10 + 0.00120945*e63 + -0.725671",
+        "description": "affine de70/de10 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          7.499999999903764e-05
+        ],
+        "affine_offset": -0.7256712624044293,
+        "upr_sigma": "sigma(e10) affine: coeff=7.5e-05 offset=-0.725671",
+        "upr_description": "affine de70/de10 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DDL2",
+        "from_element_id": "e63",
+        "to_element_id": "e70",
+        "operator": "affine",
+        "expression": "e70 = 7.5e-05*e10 + 0.00120945*e63 + -0.725671",
+        "description": "affine de70/de63 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.0012094521040229012
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e63) affine: coeff=0.00120945 offset=0",
+        "upr_description": "affine de70/de63 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DNET1",
+        "from_element_id": "e69",
+        "to_element_id": "e71",
+        "operator": "affine",
+        "expression": "e71 = 1*e69 + -1*e70 + -1.57643e-08",
+        "description": "affine de71/de69 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.0000000000681004
+        ],
+        "affine_offset": -1.5764328509249026e-08,
+        "upr_sigma": "sigma(e69) affine: coeff=1 offset=-1.57643e-08",
+        "upr_description": "affine de71/de69 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DNET2",
+        "from_element_id": "e70",
+        "to_element_id": "e71",
+        "operator": "affine",
+        "expression": "e71 = 1*e69 + -1*e70 + -1.57643e-08",
+        "description": "affine de71/de70 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -0.9999999916490742
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e70) affine: coeff=-1 offset=0",
+        "upr_description": "affine de71/de70 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "MEM1",
+        "from_element_id": "e64",
+        "to_element_id": "e11",
+        "operator": "affine",
+        "expression": "e11 = 141.774*e64 + 3.61*e71 + -511.805",
+        "description": "affine de11/de64 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          141.7743287284463
+        ],
+        "affine_offset": -511.8053267337733,
+        "upr_sigma": "sigma(e64) affine: coeff=141.774 offset=-511.805",
+        "upr_description": "affine de11/de64 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "MEM2",
+        "from_element_id": "e71",
+        "to_element_id": "e11",
+        "operator": "affine",
+        "expression": "e11 = 141.774*e64 + 3.61*e71 + -511.805",
+        "description": "affine de11/de71 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          3.6100000001698627
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e71) affine: coeff=3.61 offset=0",
+        "upr_description": "affine de11/de71 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "KEFF1",
+        "from_element_id": "e76",
+        "to_element_id": "e77",
+        "operator": "affine",
+        "expression": "e77 = 53193.1*e76 + 2.31274e-06*e72 + 5.26664e+12*e73 + -1.40805e+06*e74 + 159579",
+        "description": "affine de77/de76 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          53193.05923088298
+        ],
+        "affine_offset": 159579.17766354518,
+        "upr_sigma": "sigma(e76) affine: coeff=53193.1 offset=159579",
+        "upr_description": "affine de77/de76 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "KEFF2",
+        "from_element_id": "e72",
+        "to_element_id": "e77",
+        "operator": "affine",
+        "expression": "e77 = 53193.1*e76 + 2.31274e-06*e72 + 5.26664e+12*e73 + -1.40805e+06*e74 + 159579",
+        "description": "affine de77/de72 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          2.3127417056905647e-06
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e72) affine: coeff=2.31274e-06 offset=0",
+        "upr_description": "affine de77/de72 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "KEFF3",
+        "from_element_id": "e73",
+        "to_element_id": "e77",
+        "operator": "affine",
+        "expression": "e77 = 53193.1*e76 + 2.31274e-06*e72 + 5.26664e+12*e73 + -1.40805e+06*e74 + 159579",
+        "description": "affine de77/de73 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          5266639527783.432
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e73) affine: coeff=5.26664e+12 offset=0",
+        "upr_description": "affine de77/de73 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "KEFF4",
+        "from_element_id": "e74",
+        "to_element_id": "e77",
+        "operator": "affine",
+        "expression": "e77 = 53193.1*e76 + 2.31274e-06*e72 + 5.26664e+12*e73 + -1.40805e+06*e74 + 159579",
+        "description": "affine de77/de74 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -1408051.5677907148
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e74) affine: coeff=-1.40805e+06 offset=0",
+        "upr_description": "affine de77/de74 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "MEFF1",
+        "from_element_id": "e75",
+        "to_element_id": "e78",
+        "operator": "affine",
+        "expression": "e78 = 1*e75 + 1*e12 + 5.3511e-11",
+        "description": "affine de78/de75 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999999995394
+        ],
+        "affine_offset": 5.3510973430093145e-11,
+        "upr_sigma": "sigma(e75) affine: coeff=1 offset=5.3511e-11",
+        "upr_description": "affine de78/de75 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "MEFF2",
+        "from_element_id": "e12",
+        "to_element_id": "e78",
+        "operator": "affine",
+        "expression": "e78 = 1*e75 + 1*e12 + 5.3511e-11",
+        "description": "affine de78/de12 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999994736442
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e12) affine: coeff=1 offset=0",
+        "upr_description": "affine de78/de12 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "FSTR1",
+        "from_element_id": "e77",
+        "to_element_id": "e13",
+        "operator": "affine",
+        "expression": "e13 = 0.00014086*e77 + -11.2391*e78 + 44.9566",
+        "description": "affine de13/de77 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.00014085978680083598
+        ],
+        "affine_offset": 44.956577895242376,
+        "upr_sigma": "sigma(e77) affine: coeff=0.00014086 offset=44.9566",
+        "upr_description": "affine de13/de77 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "FSTR2",
+        "from_element_id": "e78",
+        "to_element_id": "e13",
+        "operator": "affine",
+        "expression": "e13 = 0.00014086*e77 + -11.2391*e78 + 44.9566",
+        "description": "affine de13/de78 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -11.239144473762508
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e78) affine: coeff=-11.2391 offset=0",
+        "upr_description": "affine de13/de78 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "CR1",
+        "from_element_id": "e1",
+        "to_element_id": "f14",
+        "operator": "<=",
+        "expression": "theta_err <= theta_max",
+        "description": "pointing",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: theta_err <= theta_max",
+        "upr_description": "pointing",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 0.5,
+          "margin": 0.5,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "rule edge; provenance of its threshold theta_max"
+        }
+      },
+      {
+        "id": "CR2",
+        "from_element_id": "e7",
+        "to_element_id": "f15",
+        "operator": ">=",
+        "expression": "SOC_post >= SOC_min",
+        "description": "battery health",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: SOC_post >= SOC_min",
+        "upr_description": "battery health",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 80.0,
+          "margin": 20.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "rule edge; provenance of its threshold SOC_min"
+        }
+      },
+      {
+        "id": "CR3",
+        "from_element_id": "e8",
+        "to_element_id": "f16",
+        "operator": "<=",
+        "expression": "T_panel <= T_max",
+        "description": "thermal",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: T_panel <= T_max",
+        "upr_description": "thermal",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": -10.0,
+          "margin": 60.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "rule edge; provenance of its threshold T_max"
+        }
+      },
+      {
+        "id": "CR4",
+        "from_element_id": "e4",
+        "to_element_id": "f17",
+        "operator": ">=",
+        "expression": "P_solar >= P_min",
+        "description": "power margin",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: P_solar >= P_min",
+        "upr_description": "power margin",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 7.0,
+          "margin": 1.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "rule edge; provenance of its threshold P_min"
+        }
+      },
+      {
+        "id": "CR5",
+        "from_element_id": "e10",
+        "to_element_id": "f18",
+        "operator": ">=",
+        "expression": "R_dl >= R_min",
+        "description": "data return",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: R_dl >= R_min",
+        "upr_description": "data return",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 9600.0,
+          "margin": 4800.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "rule edge; provenance of its threshold R_min"
+        }
+      },
+      {
+        "id": "CR6",
+        "from_element_id": "e11",
+        "to_element_id": "f19",
+        "operator": "<=",
+        "expression": "mem_used <= mem_max",
+        "description": "storage",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: mem_used <= mem_max",
+        "upr_description": "storage",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 512.0,
+          "margin": 388.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "rule edge; provenance of its threshold mem_max"
+        }
+      },
+      {
+        "id": "CR7",
+        "from_element_id": "e13",
+        "to_element_id": "f20",
+        "operator": ">=",
+        "expression": "f_struct >= f_min",
+        "description": "launch survivability",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: f_struct >= f_min",
+        "upr_description": "launch survivability",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 45.0,
+          "margin": 15.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "rule edge; provenance of its threshold f_min"
+        }
+      }
+    ],
+    "provenance": {
+      "created_by": "corpus propagation-depth rebuild (MMSCORE phase2-gate)",
+      "date": "2026-08-19",
+      "references": [
+        "https://github.com/AcubeSAT/adcs-simulation",
+        "https://software.nasa.gov/software/GSC-17177-1",
+        "NASA PCoE battery datasets",
+        "3U CubeSat power-budget literature"
+      ],
+      "purpose": "Restore CubeSAT physics chains, affine-only: all propagating relations carry explicit affine_coeff/affine_offset (operating-point linearization); LP-attribution root preserved on S_flux (A!=[])."
+    }
+  }
+]

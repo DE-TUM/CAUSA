@@ -1,0 +1,179 @@
+{
+ "provenance": "analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T12:56:24 generator=eval_fix/phase3_build/p3_plan.py from=ut_ov_info.jsonl",
+ "tasks": [
+  {
+   "id": "utree/cps4/UT-OV-1",
+   "element": "overlap",
+   "kind": "mag",
+   "R_e": [
+    "caliper_x",
+    "d_disc"
+   ],
+   "path": [
+    "d_disc",
+    "caliper_x"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 8,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "caliper_x": 0.0,
+     "d_disc": 0.666666666666
+    },
+    "rhat_cert": 1.9999999999980003,
+    "sum_k": 0.666666666666,
+    "sum_k_upper_bound": 0.6666666666666667,
+    "gap": 6.666334151361752e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "caliper_x": 0.0,
+     "d_disc": 0.6666666666659999
+    },
+    "sum_k": 0.6666666666659999,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 0.6666666666666666,
+    "gap": 6.667259337215606e-13,
+    "rounding_loss": 5.926705489402115e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "caliper_x"
+   ],
+   "affine": [
+    "caliper_x"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "caliper_x"
+   },
+   "largest_band_evaldefs": {
+    "choice": "caliper_x",
+    "flagged": []
+   },
+   "greedy_order": [
+    "caliper_x",
+    "d_disc"
+   ],
+   "rel_band": {
+    "caliper_x": 0.030303030303030304,
+    "d_disc": 0.01812688821752266
+   },
+   "contrib_order": [
+    "caliper_x",
+    "d_disc"
+   ],
+   "causa_secondary": [
+    {
+     "source": "caliper_x",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "caliper_x": "M2",
+    "d_disc": "M1"
+   }
+  },
+  {
+   "id": "utree/cps4/UT-OV-2",
+   "element": "overlap",
+   "kind": "mag",
+   "R_e": [
+    "caliper_x",
+    "d_disc"
+   ],
+   "path": [
+    "d_disc",
+    "caliper_x"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 8,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "caliper_x": 0.1999999999992,
+     "d_disc": 1.0
+    },
+    "rhat_cert": 3.999999999996,
+    "sum_k": 1.1999999999992,
+    "sum_k_upper_bound": 1.2,
+    "gap": 7.999989559692722e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "caliper_x": 0.19999999999919998,
+     "d_disc": 1.0
+    },
+    "sum_k": 1.1999999999992,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 1.2,
+    "gap": 8.000156093146415e-13,
+    "rounding_loss": 1.5609314641567553e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "caliper_x"
+   ],
+   "affine": [
+    "caliper_x"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "caliper_x"
+   },
+   "largest_band_evaldefs": {
+    "choice": "caliper_x",
+    "flagged": []
+   },
+   "greedy_order": [
+    "caliper_x",
+    "d_disc"
+   ],
+   "rel_band": {
+    "caliper_x": 0.030303030303030304,
+    "d_disc": 0.01812688821752266
+   },
+   "contrib_order": [
+    "caliper_x",
+    "d_disc"
+   ],
+   "causa_secondary": [
+    {
+     "source": "caliper_x",
+     "status": "ok",
+     "k": 0.1999999999992,
+     "lps": 4,
+     "candidate": "C2_interior",
+     "rhat_cert": 3.999999999996,
+     "prop1_ii": "pass"
+    }
+   ],
+   "models": {
+    "caliper_x": "M2",
+    "d_disc": "M1"
+   }
+  }
+ ]
+}

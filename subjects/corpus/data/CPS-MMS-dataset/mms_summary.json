@@ -1,0 +1,131 @@
+[
+  {
+    "domain": "automotive",
+    "scenario_id": "auto_mms_01_electric_racing_vehicle",
+    "models": 7,
+    "uncertain_elements": 10,
+    "total_elements": 18,
+    "consistency_relations": 11,
+    "upr_types": [
+      "constraint_based",
+      "guarded",
+      "identity",
+      "identity_bidir",
+      "parametric"
+    ]
+  },
+  {
+    "domain": "building_hvac",
+    "scenario_id": "bldg_mms_01_smart_office_building",
+    "models": 7,
+    "uncertain_elements": 10,
+    "total_elements": 17,
+    "consistency_relations": 11,
+    "upr_types": [
+      "constraint_based",
+      "identity",
+      "identity_bidir",
+      "parametric",
+      "structural"
+    ]
+  },
+  {
+    "domain": "industrial_robot",
+    "scenario_id": "robot_mms_01_robotic_welding_cell",
+    "models": 7,
+    "uncertain_elements": 10,
+    "total_elements": 17,
+    "consistency_relations": 11,
+    "upr_types": [
+      "constraint_based",
+      "disambiguation",
+      "identity",
+      "parametric",
+      "structural"
+    ]
+  },
+  {
+    "domain": "medical_device",
+    "scenario_id": "med_mms_01_icu_patient_monitoring",
+    "models": 7,
+    "uncertain_elements": 10,
+    "total_elements": 19,
+    "consistency_relations": 12,
+    "upr_types": [
+      "constraint_based",
+      "identity_bidir",
+      "parametric",
+      "structural"
+    ]
+  },
+  {
+    "domain": "railway",
+    "scenario_id": "rail_mms_01_etcs_signalling_traction",
+    "models": 7,
+    "uncertain_elements": 10,
+    "total_elements": 18,
+    "consistency_relations": 11,
+    "upr_types": [
+      "constraint_based",
+      "identity_bidir",
+      "parametric",
+      "structural"
+    ]
+  },
+  {
+    "domain": "satellite_aerospace",
+    "scenario_id": "sat_mms_01_cubesat_power_adcs",
+    "models": 7,
+    "uncertain_elements": 10,
+    "total_elements": 19,
+    "consistency_relations": 12,
+    "upr_types": [
+      "constraint_based",
+      "identity_bidir",
+      "parametric",
+      "structural"
+    ]
+  },
+  {
+    "domain": "smart_grid",
+    "scenario_id": "grid_mms_01_grid_stability_storage",
+    "models": 7,
+    "uncertain_elements": 10,
+    "total_elements": 18,
+    "consistency_relations": 11,
+    "upr_types": [
+      "constraint_based",
+      "identity_bidir",
+      "parametric",
+      "structural"
+    ]
+  },
+  {
+    "domain": "water_chemical_process",
+    "scenario_id": "proc_mms_01_swat_tep_coupled_process",
+    "models": 7,
+    "uncertain_elements": 10,
+    "total_elements": 19,
+    "consistency_relations": 12,
+    "upr_types": [
+      "constraint_based",
+      "identity_bidir",
+      "parametric",
+      "structural"
+    ]
+  },
+  {
+    "domain": "wind_turbine",
+    "scenario_id": "wind_mms_01_full_turbine_system",
+    "models": 7,
+    "uncertain_elements": 10,
+    "total_elements": 19,
+    "consistency_relations": 12,
+    "upr_types": [
+      "constraint_based",
+      "identity_bidir",
+      "parametric",
+      "structural"
+    ]
+  }
+]

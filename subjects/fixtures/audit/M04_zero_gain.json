@@ -1,0 +1,128 @@
+{
+  "id": "M04_zero_gain",
+  "covers": [
+    "mapping: m = 0 gives zero arriving, retained and contributions"
+  ],
+  "elements": [
+    {
+      "name": "s1",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "s2",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "u",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "v",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "v_lim",
+      "band": false,
+      "value": 100.0
+    }
+  ],
+  "relations": [
+    {
+      "id": "R1",
+      "kind": "physical",
+      "target": "u",
+      "inputs": [
+        "s1",
+        "s2"
+      ],
+      "form": "affine",
+      "coeffs": [
+        1,
+        1
+      ],
+      "offset": 0
+    },
+    {
+      "id": "R2",
+      "kind": "physical",
+      "target": "v",
+      "inputs": [
+        "u"
+      ],
+      "form": "affine",
+      "coeffs": [
+        0
+      ],
+      "offset": 3
+    },
+    {
+      "id": "L_v",
+      "kind": "rule_edge",
+      "bounded": "v",
+      "bound": "v_lim",
+      "operator": "<="
+    }
+  ],
+  "rules": [
+    {
+      "id": "q1",
+      "element": "v",
+      "phi": {
+        "op": "nondeg",
+        "k": "arr"
+      }
+    },
+    {
+      "id": "q2",
+      "element": "v",
+      "phi": {
+        "op": "nondeg",
+        "k": "ret"
+      }
+    }
+  ],
+  "expected": {
+    "rules": {
+      "q1": {
+        "status": "defined",
+        "group": [
+          "v"
+        ],
+        "redundancy": "not_assessed"
+      },
+      "q2": {
+        "status": "defined",
+        "group": [
+          "v"
+        ],
+        "redundancy": "not_assessed"
+      }
+    },
+    "groups": [
+      {
+        "base_elements": [
+          "v"
+        ],
+        "rules": [
+          "q1",
+          "q2"
+        ],
+        "contradiction": true,
+        "mus": [
+          [
+            "q1"
+          ],
+          [
+            "q2"
+          ]
+        ],
+        "equivalence_classes": []
+      }
+    ]
+  },
+  "derivation": "v = 0*u + 3 is v's only equation, so r_v = rho_v = 0 and every a_v is 0. v maps to the constant 0 and anchors its own group [C]. rho_v is defined: v has a defining relation and its own band. q1: 0 > 0 is unsat on its own. q2: 0 > 0 is unsat on its own. So there are two singleton MUSes, {q1} and {q2}. [OQ-12 amendment 2026-10-01: retained readings need a declared value limit; limit added here so the tested facts are unchanged.]"
+}

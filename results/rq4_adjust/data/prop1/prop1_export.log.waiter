@@ -1,0 +1,8 @@
+2026-10-02 15:51:09 pid 115835 waiter start; yield='v21_final' grace=1800s
+2026-10-03 01:01:37 pid 115835 phase 1 done: no lock marked 'v21_final' (lock now: absent)
+2026-10-03 01:03:09 pid 115835 first slot taken by: session: MMSCORE wt-A fix-equation-writeback (claude session acd8169f)
+2026-10-03 01:06:13 pid 115835 first slot released by: session: MMSCORE wt-A fix-equation-writeback (claude session acd8169f)
+2026-10-03 01:06:15 pid 115835 lock acquired
+2026-10-03 01:06:16 pid 115835 MMSCORE_IFS_CORE=<HOME>/AppData/Local/Temp/claude/ANON-WORK-MATLAB-source-workspace-MMSCORE/fbfe383e-6234-4e91-b9bc-d8043cb3f143/scratchpad/core_84262bf
+2026-10-03 01:08:45 pid 115835 matlab exited
+2026-10-03 01:08:45 pid 115835 lock released (content verified ours)

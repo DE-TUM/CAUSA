@@ -1,0 +1,1129 @@
+{
+  "scenario_id": "deltaiot_01_smart_campus_network",
+  "name": "DeltaIoT Smart Campus IoT Network \u2014 SNR Propagation MMS",
+  "models": [
+    {
+      "id": "M0",
+      "name": "Interference sources (simulator)",
+      "elements": [
+        {
+          "id": "e18",
+          "name": "Global interference h = max(0, g)",
+          "symbol": "h",
+          "unit": "dB",
+          "uncertainty": {
+            "type": "interval",
+            "min": 0.0,
+            "max": 5.0,
+            "zonotope": {
+              "center": 2.5,
+              "G": [
+                2.5
+              ],
+              "A": [
+                [
+                  0
+                ]
+              ],
+              "b": [
+                0
+              ]
+            },
+            "source": "max(0, g), g ~ U[-5,5] per run: DeltaIoTSimulator.java:127, Link.java:131-132, DoubleRange.java"
+          },
+          "provenance": {
+            "status": "sourced",
+            "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+            "location": "DeltaIoTSimulator.java:127; domain/DoubleRange.java; domain/Link.java:131-132",
+            "note": "derived exactly from the simulator's g via max(0, .)"
+          }
+        },
+        {
+          "id": "e19",
+          "name": "Link m12 to m3 own interference profile p",
+          "symbol": "I_m12_m3",
+          "unit": "dB",
+          "uncertainty": {
+            "zonotope": {
+              "center": -0.693066543,
+              "G": [
+                14.7837427247
+              ],
+              "A": [
+                [
+                  0
+                ]
+              ],
+              "b": [
+                0
+              ]
+            },
+            "source_profile": "deltaiot/scenario_data/SNR2.txt",
+            "profile_stats": {
+              "count": 96,
+              "p5": -20.0443580575,
+              "median": -0.693066543,
+              "p95": 9.523127392,
+              "robust_center": -0.693066543,
+              "robust_half_width": 14.7837427247
+            },
+            "previous_raw_bound": {
+              "min": -42.19269974,
+              "max": 16.41852803,
+              "center_midpoint": -12.887085855,
+              "half_range": 29.305613885,
+              "note": "Replaced by robust p5/p95 bound to avoid outlier domination"
+            }
+          },
+          "provenance": {
+            "status": "sourced",
+            "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+            "location": "DeltaIoTSimulator.java:105; bin/deltaiot/scenario_data/SNR2.txt",
+            "note": "robust p5-p95 bound kept from v2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "M1",
+      "name": "Tier 1: Gateway-Adjacent Links",
+      "elements": [
+        {
+          "id": "e1",
+          "name": "Link m3 to Gateway SNR",
+          "symbol": "SNR_m3_gw",
+          "unit": "dB",
+          "nominal_snr": 4.6736842105,
+          "snr_equation": {
+            "multiplier": 0.0280701754386,
+            "constant": 4.25263157895,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": {
+              "center": 2.173684210529,
+              "G": [
+                2.5
+              ],
+              "A": [
+                [
+                  0
+                ]
+              ],
+              "b": [
+                0
+              ]
+            }
+          },
+          "provenance": {
+            "status": "sourced",
+            "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+            "location": "DeltaIoTSimulator.java:75-93, :110 (link and SNR equation); domain/Link.java:122-137",
+            "note": "derived: own equation at power 15 minus interference"
+          }
+        },
+        {
+          "id": "e2",
+          "name": "Link m4 to Gateway SNR (certified/protected)",
+          "symbol": "SNR_m4_gw",
+          "unit": "dB",
+          "snr_equation": {
+            "multiplier": 0.119298245614,
+            "constant": -1.49473684211,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": {
+              "center": -2.2052631579,
+              "G": [
+                2.5
+              ],
+              "A": [
+                [
+                  0
+                ]
+              ],
+              "b": [
+                0
+              ]
+            }
+          },
+          "provenance": {
+            "status": "sourced",
+            "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+            "location": "DeltaIoTSimulator.java:75-93, :110 (link and SNR equation); domain/Link.java:122-137",
+            "note": "derived: own equation at power 15 minus interference"
+          }
+        },
+        {
+          "id": "e3",
+          "name": "Link m8 to Gateway SNR",
+          "symbol": "SNR_m8_gw",
+          "unit": "dB",
+          "nominal_snr": 0.5052631579,
+          "snr_equation": {
+            "multiplier": 0.00350877192982,
+            "constant": 0.45263157895,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": {
+              "center": -1.9947368421027,
+              "G": [
+                2.5
+              ],
+              "A": [
+                [
+                  0
+                ]
+              ],
+              "b": [
+                0
+              ]
+            }
+          },
+          "provenance": {
+            "status": "sourced",
+            "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+            "location": "DeltaIoTSimulator.java:75-93, :110 (link and SNR equation); domain/Link.java:122-137",
+            "note": "derived: own equation at power 15 minus interference"
+          }
+        },
+        {
+          "id": "e4",
+          "name": "Link m9 to Gateway SNR",
+          "symbol": "SNR_m9_gw",
+          "unit": "dB",
+          "nominal_snr": 3.9473684211,
+          "snr_equation": {
+            "multiplier": 0.0701754385965,
+            "constant": 2.89473684211,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": {
+              "center": 1.4473684210575,
+              "G": [
+                2.5
+              ],
+              "A": [
+                [
+                  0
+                ]
+              ],
+              "b": [
+                0
+              ]
+            }
+          },
+          "provenance": {
+            "status": "sourced",
+            "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+            "location": "DeltaIoTSimulator.java:75-93, :110 (link and SNR equation); domain/Link.java:122-137",
+            "note": "derived: own equation at power 15 minus interference"
+          }
+        }
+      ]
+    },
+    {
+      "id": "M2",
+      "name": "Tier 2: Inner Relay Links",
+      "elements": [
+        {
+          "id": "e5",
+          "name": "Link m2 to m4 SNR",
+          "symbol": "SNR_m2_m4",
+          "unit": "dB",
+          "nominal_snr": -4.5842105263,
+          "snr_equation": {
+            "multiplier": 0.0473684210526,
+            "constant": -5.29473684211,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": {
+              "center": -7.084210526321,
+              "G": [
+                2.5
+              ],
+              "A": [
+                [
+                  0
+                ]
+              ],
+              "b": [
+                0
+              ]
+            }
+          },
+          "provenance": {
+            "status": "sourced",
+            "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+            "location": "DeltaIoTSimulator.java:75-93, :110 (link and SNR equation); domain/Link.java:122-137",
+            "note": "derived: own equation at power 15 minus interference"
+          }
+        },
+        {
+          "id": "e6",
+          "name": "Link m5 to m9 SNR",
+          "symbol": "SNR_m5_m9",
+          "unit": "dB",
+          "nominal_snr": 4.5105263158,
+          "snr_equation": {
+            "multiplier": -0.019298245614,
+            "constant": 4.8,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": {
+              "center": 2.01052631579,
+              "G": [
+                2.5
+              ],
+              "A": [
+                [
+                  0
+                ]
+              ],
+              "b": [
+                0
+              ]
+            }
+          },
+          "provenance": {
+            "status": "sourced",
+            "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+            "location": "DeltaIoTSimulator.java:75-93, :110 (link and SNR equation); domain/Link.java:122-137",
+            "note": "derived: own equation at power 15 minus interference"
+          }
+        },
+        {
+          "id": "e7",
+          "name": "Link m6 to m4 SNR",
+          "symbol": "SNR_m6_m4",
+          "unit": "dB",
+          "nominal_snr": -3.5789473684,
+          "snr_equation": {
+            "multiplier": 0.0175438596491,
+            "constant": -3.84210526316,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": {
+              "center": -6.0789473684235,
+              "G": [
+                2.5
+              ],
+              "A": [
+                [
+                  0
+                ]
+              ],
+              "b": [
+                0
+              ]
+            }
+          },
+          "provenance": {
+            "status": "sourced",
+            "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+            "location": "DeltaIoTSimulator.java:75-93, :110 (link and SNR equation); domain/Link.java:122-137",
+            "note": "derived: own equation at power 15 minus interference"
+          }
+        },
+        {
+          "id": "e8",
+          "name": "Link m7 to m2 SNR",
+          "symbol": "SNR_m7_m2",
+          "unit": "dB",
+          "nominal_snr": 3.5421052632,
+          "snr_equation": {
+            "multiplier": -0.0157894736842,
+            "constant": 3.77894736842,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": {
+              "center": 1.042105263157,
+              "G": [
+                2.5
+              ],
+              "A": [
+                [
+                  0
+                ]
+              ],
+              "b": [
+                0
+              ]
+            }
+          },
+          "provenance": {
+            "status": "sourced",
+            "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+            "location": "DeltaIoTSimulator.java:75-93, :110 (link and SNR equation); domain/Link.java:122-137",
+            "note": "derived: own equation at power 15 minus interference"
+          }
+        },
+        {
+          "id": "e9",
+          "name": "Link m7 to m3 SNR",
+          "symbol": "SNR_m7_m3",
+          "unit": "dB",
+          "nominal_snr": 4.8315789474,
+          "snr_equation": {
+            "multiplier": 0.168421052632,
+            "constant": 2.30526315789,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": {
+              "center": 2.3315789473699997,
+              "G": [
+                2.5
+              ],
+              "A": [
+                [
+                  0
+                ]
+              ],
+              "b": [
+                0
+              ]
+            }
+          },
+          "provenance": {
+            "status": "sourced",
+            "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+            "location": "DeltaIoTSimulator.java:75-93, :110 (link and SNR equation); domain/Link.java:122-137",
+            "note": "derived: own equation at power 15 minus interference"
+          }
+        },
+        {
+          "id": "e10",
+          "name": "Link m12 to m7 SNR",
+          "symbol": "SNR_m12_m7",
+          "unit": "dB",
+          "nominal_snr": 7.7210526316,
+          "snr_equation": {
+            "multiplier": 0.317543859649,
+            "constant": 2.95789473684,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": {
+              "center": 5.2210526315750005,
+              "G": [
+                2.5
+              ],
+              "A": [
+                [
+                  0
+                ]
+              ],
+              "b": [
+                0
+              ]
+            }
+          },
+          "provenance": {
+            "status": "sourced",
+            "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+            "location": "DeltaIoTSimulator.java:75-93, :110 (link and SNR equation); domain/Link.java:122-137",
+            "note": "derived: own equation at power 15 minus interference"
+          }
+        },
+        {
+          "id": "e11",
+          "name": "Link m12 to m3 SNR (field-measured interference)",
+          "symbol": "SNR_m12_m3",
+          "unit": "dB",
+          "nominal_snr": -4.0157894737,
+          "snr_equation": {
+            "multiplier": -0.0157894736842,
+            "constant": -3.77894736842,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": {
+              "center": -11.061127564532999,
+              "G": [
+                7.045338090849999
+              ],
+              "A": [
+                [
+                  0
+                ]
+              ],
+              "b": [
+                0
+              ]
+            }
+          },
+          "provenance": {
+            "status": "sourced",
+            "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+            "location": "DeltaIoTSimulator.java:75-93, :110 (link and SNR equation); domain/Link.java:122-137",
+            "note": "derived: own equation at power 15 minus interference"
+          }
+        }
+      ]
+    },
+    {
+      "id": "M3",
+      "name": "Tier 3: Outer Relay Links",
+      "elements": [
+        {
+          "id": "e12",
+          "name": "Link m10 to m6 SNR",
+          "symbol": "SNR_m10_m6",
+          "unit": "dB",
+          "nominal_snr": -2.2105263158,
+          "snr_equation": {
+            "multiplier": 3.51139336547e-16,
+            "constant": -2.21052631579,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": {
+              "center": -4.710526315789995,
+              "G": [
+                2.5
+              ],
+              "A": [
+                [
+                  0
+                ]
+              ],
+              "b": [
+                0
+              ]
+            }
+          },
+          "provenance": {
+            "status": "sourced",
+            "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+            "location": "DeltaIoTSimulator.java:75-93, :110 (link and SNR equation); domain/Link.java:122-137",
+            "note": "derived: own equation at power 15 minus interference"
+          }
+        },
+        {
+          "id": "e13",
+          "name": "Link m10 to m5 SNR",
+          "symbol": "SNR_m10_m5",
+          "unit": "dB",
+          "nominal_snr": 2.0052631579,
+          "snr_equation": {
+            "multiplier": 0.250877192982,
+            "constant": -1.75789473684,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": {
+              "center": -0.49473684211,
+              "G": [
+                2.5
+              ],
+              "A": [
+                [
+                  0
+                ]
+              ],
+              "b": [
+                0
+              ]
+            }
+          },
+          "provenance": {
+            "status": "sourced",
+            "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+            "location": "DeltaIoTSimulator.java:75-93, :110 (link and SNR equation); domain/Link.java:122-137",
+            "note": "derived: own equation at power 15 minus interference"
+          }
+        },
+        {
+          "id": "e14",
+          "name": "Link m11 to m7 SNR",
+          "symbol": "SNR_m11_m7",
+          "unit": "dB",
+          "nominal_snr": 3.5842105263,
+          "snr_equation": {
+            "multiplier": 0.380701754386,
+            "constant": -2.12631578947,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": {
+              "center": 1.0842105263200001,
+              "G": [
+                2.5
+              ],
+              "A": [
+                [
+                  0
+                ]
+              ],
+              "b": [
+                0
+              ]
+            }
+          },
+          "provenance": {
+            "status": "sourced",
+            "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+            "location": "DeltaIoTSimulator.java:75-93, :110 (link and SNR equation); domain/Link.java:122-137",
+            "note": "derived: own equation at power 15 minus interference"
+          }
+        },
+        {
+          "id": "e15",
+          "name": "Link m14 to m12 SNR",
+          "symbol": "SNR_m14_m12",
+          "unit": "dB",
+          "nominal_snr": 3.0894736842,
+          "snr_equation": {
+            "multiplier": 0.0333333333333,
+            "constant": 2.58947368421,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": {
+              "center": 0.5894736842095001,
+              "G": [
+                2.5
+              ],
+              "A": [
+                [
+                  0
+                ]
+              ],
+              "b": [
+                0
+              ]
+            }
+          },
+          "provenance": {
+            "status": "sourced",
+            "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+            "location": "DeltaIoTSimulator.java:75-93, :110 (link and SNR equation); domain/Link.java:122-137",
+            "note": "derived: own equation at power 15 minus interference"
+          }
+        },
+        {
+          "id": "e16",
+          "name": "Link m15 to m12 SNR",
+          "symbol": "SNR_m15_m12",
+          "unit": "dB",
+          "nominal_snr": 1.9736842105,
+          "snr_equation": {
+            "multiplier": 0.0438596491228,
+            "constant": 1.31578947368,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": {
+              "center": -0.5263157894780002,
+              "G": [
+                2.5
+              ],
+              "A": [
+                [
+                  0
+                ]
+              ],
+              "b": [
+                0
+              ]
+            }
+          },
+          "provenance": {
+            "status": "sourced",
+            "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+            "location": "DeltaIoTSimulator.java:75-93, :110 (link and SNR equation); domain/Link.java:122-137",
+            "note": "derived: own equation at power 15 minus interference"
+          }
+        }
+      ]
+    },
+    {
+      "id": "M4",
+      "name": "Tier 4: Edge Leaf Links",
+      "elements": [
+        {
+          "id": "e17",
+          "name": "Link m13 to m11 SNR",
+          "symbol": "SNR_m13_m11",
+          "unit": "dB",
+          "nominal_snr": -3.1263157895,
+          "snr_equation": {
+            "multiplier": -0.0210526315789,
+            "constant": -2.81052631579,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": {
+              "center": -5.6263157894735,
+              "G": [
+                2.5
+              ],
+              "A": [
+                [
+                  0
+                ]
+              ],
+              "b": [
+                0
+              ]
+            }
+          },
+          "provenance": {
+            "status": "sourced",
+            "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+            "location": "DeltaIoTSimulator.java:75-93, :110 (link and SNR equation); domain/Link.java:122-137",
+            "note": "derived: own equation at power 15 minus interference"
+          }
+        }
+      ]
+    }
+  ],
+  "consistency_relations": [
+    {
+      "id": "INT_SNR_m3_gw",
+      "from_element_id": "e18",
+      "to_element_id": "e1",
+      "upr_type": "parametric",
+      "operator": "affine",
+      "expression": "SNR_m3_gw = 4.6736842105 - h",
+      "description": "link SNR = own equation at power 15 minus the shared interference h = max(0, g) (Link.java:122-137)",
+      "affine_coeff": [
+        -1.0
+      ],
+      "affine_offset": 4.673684210529,
+      "provenance": {
+        "status": "sourced",
+        "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+        "location": "domain/Link.java:122-137; domain/SNREquation.java:13-14",
+        "note": null
+      }
+    },
+    {
+      "id": "INT_SNR_m4_gw",
+      "from_element_id": "e18",
+      "to_element_id": "e2",
+      "upr_type": "parametric",
+      "operator": "affine",
+      "expression": "SNR_m4_gw = 0.2947368421 - h",
+      "description": "link SNR = own equation at power 15 minus the shared interference h = max(0, g) (Link.java:122-137)",
+      "affine_coeff": [
+        -1.0
+      ],
+      "affine_offset": 0.29473684210000006,
+      "provenance": {
+        "status": "sourced",
+        "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+        "location": "domain/Link.java:122-137; domain/SNREquation.java:13-14",
+        "note": null
+      }
+    },
+    {
+      "id": "INT_SNR_m8_gw",
+      "from_element_id": "e18",
+      "to_element_id": "e3",
+      "upr_type": "parametric",
+      "operator": "affine",
+      "expression": "SNR_m8_gw = 0.5052631579 - h",
+      "description": "link SNR = own equation at power 15 minus the shared interference h = max(0, g) (Link.java:122-137)",
+      "affine_coeff": [
+        -1.0
+      ],
+      "affine_offset": 0.5052631578973,
+      "provenance": {
+        "status": "sourced",
+        "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+        "location": "domain/Link.java:122-137; domain/SNREquation.java:13-14",
+        "note": null
+      }
+    },
+    {
+      "id": "INT_SNR_m9_gw",
+      "from_element_id": "e18",
+      "to_element_id": "e4",
+      "upr_type": "parametric",
+      "operator": "affine",
+      "expression": "SNR_m9_gw = 3.9473684211 - h",
+      "description": "link SNR = own equation at power 15 minus the shared interference h = max(0, g) (Link.java:122-137)",
+      "affine_coeff": [
+        -1.0
+      ],
+      "affine_offset": 3.9473684210575,
+      "provenance": {
+        "status": "sourced",
+        "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+        "location": "domain/Link.java:122-137; domain/SNREquation.java:13-14",
+        "note": null
+      }
+    },
+    {
+      "id": "INT_SNR_m2_m4",
+      "from_element_id": "e18",
+      "to_element_id": "e5",
+      "upr_type": "parametric",
+      "operator": "affine",
+      "expression": "SNR_m2_m4 = -4.5842105263 - h",
+      "description": "link SNR = own equation at power 15 minus the shared interference h = max(0, g) (Link.java:122-137)",
+      "affine_coeff": [
+        -1.0
+      ],
+      "affine_offset": -4.584210526321,
+      "provenance": {
+        "status": "sourced",
+        "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+        "location": "domain/Link.java:122-137; domain/SNREquation.java:13-14",
+        "note": null
+      }
+    },
+    {
+      "id": "INT_SNR_m5_m9",
+      "from_element_id": "e18",
+      "to_element_id": "e6",
+      "upr_type": "parametric",
+      "operator": "affine",
+      "expression": "SNR_m5_m9 = 4.5105263158 - h",
+      "description": "link SNR = own equation at power 15 minus the shared interference h = max(0, g) (Link.java:122-137)",
+      "affine_coeff": [
+        -1.0
+      ],
+      "affine_offset": 4.51052631579,
+      "provenance": {
+        "status": "sourced",
+        "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+        "location": "domain/Link.java:122-137; domain/SNREquation.java:13-14",
+        "note": null
+      }
+    },
+    {
+      "id": "INT_SNR_m6_m4",
+      "from_element_id": "e18",
+      "to_element_id": "e7",
+      "upr_type": "parametric",
+      "operator": "affine",
+      "expression": "SNR_m6_m4 = -3.5789473684 - h",
+      "description": "link SNR = own equation at power 15 minus the shared interference h = max(0, g) (Link.java:122-137)",
+      "affine_coeff": [
+        -1.0
+      ],
+      "affine_offset": -3.5789473684235,
+      "provenance": {
+        "status": "sourced",
+        "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+        "location": "domain/Link.java:122-137; domain/SNREquation.java:13-14",
+        "note": null
+      }
+    },
+    {
+      "id": "INT_SNR_m7_m2",
+      "from_element_id": "e18",
+      "to_element_id": "e8",
+      "upr_type": "parametric",
+      "operator": "affine",
+      "expression": "SNR_m7_m2 = 3.5421052632 - h",
+      "description": "link SNR = own equation at power 15 minus the shared interference h = max(0, g) (Link.java:122-137)",
+      "affine_coeff": [
+        -1.0
+      ],
+      "affine_offset": 3.542105263157,
+      "provenance": {
+        "status": "sourced",
+        "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+        "location": "domain/Link.java:122-137; domain/SNREquation.java:13-14",
+        "note": null
+      }
+    },
+    {
+      "id": "INT_SNR_m7_m3",
+      "from_element_id": "e18",
+      "to_element_id": "e9",
+      "upr_type": "parametric",
+      "operator": "affine",
+      "expression": "SNR_m7_m3 = 4.8315789474 - h",
+      "description": "link SNR = own equation at power 15 minus the shared interference h = max(0, g) (Link.java:122-137)",
+      "affine_coeff": [
+        -1.0
+      ],
+      "affine_offset": 4.83157894737,
+      "provenance": {
+        "status": "sourced",
+        "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+        "location": "domain/Link.java:122-137; domain/SNREquation.java:13-14",
+        "note": null
+      }
+    },
+    {
+      "id": "INT_SNR_m12_m7",
+      "from_element_id": "e18",
+      "to_element_id": "e10",
+      "upr_type": "parametric",
+      "operator": "affine",
+      "expression": "SNR_m12_m7 = 7.7210526316 - h",
+      "description": "link SNR = own equation at power 15 minus the shared interference h = max(0, g) (Link.java:122-137)",
+      "affine_coeff": [
+        -1.0
+      ],
+      "affine_offset": 7.7210526315750005,
+      "provenance": {
+        "status": "sourced",
+        "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+        "location": "domain/Link.java:122-137; domain/SNREquation.java:13-14",
+        "note": null
+      }
+    },
+    {
+      "id": "INT_SNR_m10_m6",
+      "from_element_id": "e18",
+      "to_element_id": "e12",
+      "upr_type": "parametric",
+      "operator": "affine",
+      "expression": "SNR_m10_m6 = -2.2105263158 - h",
+      "description": "link SNR = own equation at power 15 minus the shared interference h = max(0, g) (Link.java:122-137)",
+      "affine_coeff": [
+        -1.0
+      ],
+      "affine_offset": -2.210526315789995,
+      "provenance": {
+        "status": "sourced",
+        "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+        "location": "domain/Link.java:122-137; domain/SNREquation.java:13-14",
+        "note": null
+      }
+    },
+    {
+      "id": "INT_SNR_m10_m5",
+      "from_element_id": "e18",
+      "to_element_id": "e13",
+      "upr_type": "parametric",
+      "operator": "affine",
+      "expression": "SNR_m10_m5 = 2.0052631579 - h",
+      "description": "link SNR = own equation at power 15 minus the shared interference h = max(0, g) (Link.java:122-137)",
+      "affine_coeff": [
+        -1.0
+      ],
+      "affine_offset": 2.00526315789,
+      "provenance": {
+        "status": "sourced",
+        "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+        "location": "domain/Link.java:122-137; domain/SNREquation.java:13-14",
+        "note": null
+      }
+    },
+    {
+      "id": "INT_SNR_m11_m7",
+      "from_element_id": "e18",
+      "to_element_id": "e14",
+      "upr_type": "parametric",
+      "operator": "affine",
+      "expression": "SNR_m11_m7 = 3.5842105263 - h",
+      "description": "link SNR = own equation at power 15 minus the shared interference h = max(0, g) (Link.java:122-137)",
+      "affine_coeff": [
+        -1.0
+      ],
+      "affine_offset": 3.58421052632,
+      "provenance": {
+        "status": "sourced",
+        "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+        "location": "domain/Link.java:122-137; domain/SNREquation.java:13-14",
+        "note": null
+      }
+    },
+    {
+      "id": "INT_SNR_m14_m12",
+      "from_element_id": "e18",
+      "to_element_id": "e15",
+      "upr_type": "parametric",
+      "operator": "affine",
+      "expression": "SNR_m14_m12 = 3.0894736842 - h",
+      "description": "link SNR = own equation at power 15 minus the shared interference h = max(0, g) (Link.java:122-137)",
+      "affine_coeff": [
+        -1.0
+      ],
+      "affine_offset": 3.0894736842095,
+      "provenance": {
+        "status": "sourced",
+        "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+        "location": "domain/Link.java:122-137; domain/SNREquation.java:13-14",
+        "note": null
+      }
+    },
+    {
+      "id": "INT_SNR_m15_m12",
+      "from_element_id": "e18",
+      "to_element_id": "e16",
+      "upr_type": "parametric",
+      "operator": "affine",
+      "expression": "SNR_m15_m12 = 1.9736842105 - h",
+      "description": "link SNR = own equation at power 15 minus the shared interference h = max(0, g) (Link.java:122-137)",
+      "affine_coeff": [
+        -1.0
+      ],
+      "affine_offset": 1.9736842105219998,
+      "provenance": {
+        "status": "sourced",
+        "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+        "location": "domain/Link.java:122-137; domain/SNREquation.java:13-14",
+        "note": null
+      }
+    },
+    {
+      "id": "INT_SNR_m13_m11",
+      "from_element_id": "e18",
+      "to_element_id": "e17",
+      "upr_type": "parametric",
+      "operator": "affine",
+      "expression": "SNR_m13_m11 = -3.1263157895 - h",
+      "description": "link SNR = own equation at power 15 minus the shared interference h = max(0, g) (Link.java:122-137)",
+      "affine_coeff": [
+        -1.0
+      ],
+      "affine_offset": -3.1263157894735,
+      "provenance": {
+        "status": "sourced",
+        "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+        "location": "domain/Link.java:122-137; domain/SNREquation.java:13-14",
+        "note": null
+      }
+    },
+    {
+      "id": "M12M3_P",
+      "from_element_id": "e19",
+      "to_element_id": "e11",
+      "upr_type": "parametric",
+      "operator": "=",
+      "expression": "SNR_m12_m3 = -4.0157894737 - max(I_m12_m3, h)",
+      "description": "simulator form max(p, 0, 0, g) = max(p, max(0, g)) = max(p, h) by associativity of max (Link.java:124-135)",
+      "affine_coeff": null,
+      "affine_offset": null,
+      "provenance": {
+        "status": "sourced",
+        "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+        "location": "domain/Link.java:122-137; domain/SNREquation.java:13-14",
+        "note": null
+      }
+    },
+    {
+      "id": "M12M3_H",
+      "from_element_id": "e18",
+      "to_element_id": "e11",
+      "upr_type": "parametric",
+      "operator": "=",
+      "expression": "SNR_m12_m3 = -4.0157894737 - max(I_m12_m3, h)",
+      "description": "simulator form max(p, 0, 0, g) = max(p, max(0, g)) = max(p, h) by associativity of max (Link.java:124-135)",
+      "affine_coeff": null,
+      "affine_offset": null,
+      "provenance": {
+        "status": "sourced",
+        "citation": "DeltaIoT simulator source, 72-artifact.tgz (sha256 47bb6d40...779a6a), DeltaIoT-source/Simulator/src",
+        "location": "domain/Link.java:122-137; domain/SNREquation.java:13-14",
+        "note": null
+      }
+    }
+  ],
+  "metadata": {
+    "source": "DeltaIoT exemplar (KU Leuven), extracted from DeltaIoTSimulator.createSimulatorForDeltaIoT()",
+    "propagation_space": "SNR (dB), affine model \u2014 avoids piecewise-linear packet-loss map",
+    "default_power": 15,
+    "global_interference_range": [
+      -5.0,
+      5.0
+    ],
+    "field_profiles": {
+      "SNR2.txt": {
+        "assigned_to": "link m12->m3 (element e11)",
+        "type": "link_interference",
+        "count": 96,
+        "robust_bound": {
+          "center_median": -0.693066543,
+          "G_p5_p95_half_width": 14.7837427247,
+          "p5": -20.0443580575,
+          "p95": 9.523127392
+        },
+        "raw_bound_replaced": {
+          "center_midpoint": -12.887085855,
+          "G_half_range": 29.305613885,
+          "min": -42.19269974,
+          "max": 16.41852803
+        }
+      }
+    },
+    "traffic_profiles_not_mapped": {
+      "PIR1.txt": {
+        "assigned_to": "mote 10 activation probability",
+        "reason_skipped": "Activation probability (0-1) affects packet generation rate, not SNR. Cannot be mapped to an SNR-space generator without introducing a nonlinear coupling."
+      },
+      "PIR2.txt": {
+        "assigned_to": "mote 13 activation probability",
+        "reason_skipped": "Same as PIR1.txt: activation probability does not map to an SNR generator."
+      }
+    },
+    "certified_element": {
+      "element_id": "e2",
+      "symbol": "SNR_m4_gw",
+      "fixed_value_dB": 0.2947368421,
+      "rationale": "Gateway-facing link on the deep spine (m4->GW). Marked fixed/protected so the pipeline preserves it during adaptation.",
+      "v2_1_note": "option A: SNR_m4_gw is derived, 0.2947368421 - h; the v2 fixed_value is removed because the simulator perturbs this link like every other (spec A.4)"
+    },
+    "multi_parent_wiring": {
+      "mote_7": {
+        "incoming": [
+          "e14 (m11->m7)",
+          "e10 (m12->m7)"
+        ],
+        "outgoing": [
+          "e8 (m7->m2)",
+          "e9 (m7->m3)"
+        ],
+        "total_edges": 4
+      },
+      "mote_12": {
+        "incoming": [
+          "e15 (m14->m12)",
+          "e16 (m15->m12)"
+        ],
+        "outgoing": [
+          "e10 (m12->m7)",
+          "e11 (m12->m3)"
+        ],
+        "total_edges": 4
+      },
+      "mote_4": {
+        "incoming": [
+          "e5 (m2->m4)",
+          "e7 (m6->m4)"
+        ],
+        "outgoing": [
+          "e2 (m4->GW, certified)"
+        ],
+        "total_edges": 2
+      },
+      "mote_3": {
+        "incoming": [
+          "e9 (m7->m3)",
+          "e11 (m12->m3)"
+        ],
+        "outgoing": [
+          "e1 (m3->GW)"
+        ],
+        "total_edges": 2
+      },
+      "v2_1_note": "routing topology only (incoming/outgoing links per relay mote); in v2.1 no relation links one SNR element to another (CR1-CR17 removed, spec A.3)"
+    },
+    "leaf_elements_no_incoming_cr": [
+      "e3 (SNR_m8_gw)",
+      "e12 (SNR_m10_m6)",
+      "e13 (SNR_m10_m5)",
+      "e15 (SNR_m14_m12)",
+      "e16 (SNR_m15_m12)",
+      "e17 (SNR_m13_m11)"
+    ],
+    "revision": "v2.1",
+    "spec": "paper/icsa2027/eval/CORPUS_V2_1_SPEC.md (branch rule-audit)"
+  }
+}

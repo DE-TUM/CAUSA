@@ -1,0 +1,286 @@
+{
+  "id": "F16_value_limit_defines_retained",
+  "covers": [
+    "OQ-12: a derived band never defines the retained reading; a value limit does",
+    "one-sided and two-sided limits",
+    "a limit whose bound is not a fixed value"
+  ],
+  "elements": [
+    {
+      "name": "s1",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "s2",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "a",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "b",
+      "band": false,
+      "value": null
+    },
+    {
+      "name": "c",
+      "band": false,
+      "value": null
+    },
+    {
+      "name": "d",
+      "band": false,
+      "value": null
+    },
+    {
+      "name": "b_max",
+      "band": false,
+      "value": 5.0
+    },
+    {
+      "name": "c_min",
+      "band": false,
+      "value": 1.0
+    },
+    {
+      "name": "c_max",
+      "band": false,
+      "value": 4.0
+    },
+    {
+      "name": "d_max",
+      "band": true,
+      "value": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "R1",
+      "kind": "physical",
+      "target": "a",
+      "inputs": [
+        "s1",
+        "s2"
+      ],
+      "form": "affine",
+      "coeffs": [
+        1,
+        1
+      ],
+      "offset": 0
+    },
+    {
+      "id": "R2",
+      "kind": "physical",
+      "target": "b",
+      "inputs": [
+        "s1",
+        "s2"
+      ],
+      "form": "affine",
+      "coeffs": [
+        1,
+        2
+      ],
+      "offset": 0
+    },
+    {
+      "id": "R3",
+      "kind": "physical",
+      "target": "c",
+      "inputs": [
+        "s1",
+        "s2"
+      ],
+      "form": "affine",
+      "coeffs": [
+        2,
+        1
+      ],
+      "offset": 0
+    },
+    {
+      "id": "R4",
+      "kind": "physical",
+      "target": "d",
+      "inputs": [
+        "s1",
+        "s2"
+      ],
+      "form": "affine",
+      "coeffs": [
+        1,
+        -1
+      ],
+      "offset": 0
+    },
+    {
+      "id": "CR1",
+      "kind": "rule_edge",
+      "bounded": "b",
+      "bound": "b_max",
+      "operator": "<="
+    },
+    {
+      "id": "CR2",
+      "kind": "rule_edge",
+      "bounded": "c",
+      "bound": "c_min",
+      "operator": ">="
+    },
+    {
+      "id": "CR3",
+      "kind": "rule_edge",
+      "bounded": "c",
+      "bound": "c_max",
+      "operator": "<="
+    },
+    {
+      "id": "CR4",
+      "kind": "rule_edge",
+      "bounded": "d",
+      "bound": "d_max",
+      "operator": "<="
+    }
+  ],
+  "rules": [
+    {
+      "id": "q1",
+      "element": "a",
+      "phi": {
+        "op": "mag",
+        "k": "ret",
+        "eps": 1
+      }
+    },
+    {
+      "id": "q2",
+      "element": "a",
+      "phi": {
+        "op": "mag",
+        "k": "arr",
+        "eps": 1
+      }
+    },
+    {
+      "id": "q3",
+      "element": "b",
+      "phi": {
+        "op": "nondeg",
+        "k": "ret"
+      }
+    },
+    {
+      "id": "q4",
+      "element": "c",
+      "phi": {
+        "op": "and",
+        "args": [
+          {
+            "op": "mag",
+            "k": "arr",
+            "eps": 0
+          },
+          {
+            "op": "nondeg",
+            "k": "ret"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "element": "d",
+      "phi": {
+        "op": "mag",
+        "k": "ret",
+        "eps": 1
+      }
+    }
+  ],
+  "expected": {
+    "rules": {
+      "q1": {
+        "status": "undefined",
+        "reasons": [
+          "ret_no_specification"
+        ],
+        "group": null,
+        "redundancy": null
+      },
+      "q2": {
+        "status": "defined",
+        "group": [
+          "a"
+        ],
+        "redundancy": "irredundant"
+      },
+      "q3": {
+        "status": "defined",
+        "group": [
+          "b"
+        ],
+        "redundancy": "irredundant"
+      },
+      "q4": {
+        "status": "defined",
+        "group": [
+          "c"
+        ],
+        "redundancy": "not_assessed"
+      },
+      "q5": {
+        "status": "undefined",
+        "reasons": [
+          "ret_limit_not_fixed"
+        ],
+        "group": null,
+        "redundancy": null
+      }
+    },
+    "groups": [
+      {
+        "base_elements": [
+          "a"
+        ],
+        "rules": [
+          "q2"
+        ],
+        "contradiction": false,
+        "mus": [],
+        "equivalence_classes": []
+      },
+      {
+        "base_elements": [
+          "b"
+        ],
+        "rules": [
+          "q3"
+        ],
+        "contradiction": false,
+        "mus": [],
+        "equivalence_classes": []
+      },
+      {
+        "base_elements": [
+          "c"
+        ],
+        "rules": [
+          "q4"
+        ],
+        "contradiction": true,
+        "mus": [
+          [
+            "q4"
+          ]
+        ],
+        "equivalence_classes": []
+      }
+    ]
+  },
+  "derivation": "Retained reading defined iff a defining relation AND >= 1 value limit whose bound is a fixed value (OQ-12). a: relation R1, declared (derived) band, NO value limit -> rho_a undefined (ret_no_specification); q1 is undefined although a has a band. q2 on a uses the arrival only: defined, sole rule of group a, irredundant (facts AND r>1 sat). b: relation R2, no band, one-sided limit b <= b_max (fixed 5.0) -> rho_b defined. q3 (rho_b > 0) is sat at rho = r = 1, a(s1) = 1, and irredundant (facts AND rho <= 0 sat at 0). c: relation R3, no band, two limits c >= c_min and c <= c_max (both fixed), intersected -> rho_c defined. q4 = r_c <= 0 AND rho_c > 0 contradicts rho <= r: the single-rule MUS {q4}. d: relation R4, limit d <= d_max, but d_max declares a set of its own (band true, no value), so the limit is not fixed -> rho_d undefined (ret_limit_not_fixed); q5 is undefined."
+}

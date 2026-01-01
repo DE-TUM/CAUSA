@@ -1,0 +1,230 @@
+{
+  "id": "F06_redundancy_through_or",
+  "covers": [
+    "redundancy through OR",
+    "equivalence through OR and the facts"
+  ],
+  "elements": [
+    {
+      "name": "s1",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "s2",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "x",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "y",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "x_lim",
+      "band": false,
+      "value": 100.0
+    },
+    {
+      "name": "y_lim",
+      "band": false,
+      "value": 100.0
+    }
+  ],
+  "relations": [
+    {
+      "id": "R1",
+      "kind": "physical",
+      "target": "x",
+      "inputs": [
+        "s1",
+        "s2"
+      ],
+      "form": "affine",
+      "coeffs": [
+        1,
+        1
+      ],
+      "offset": 0
+    },
+    {
+      "id": "R2",
+      "kind": "physical",
+      "target": "y",
+      "inputs": [
+        "s1",
+        "s2"
+      ],
+      "form": "affine",
+      "coeffs": [
+        1,
+        -1
+      ],
+      "offset": 0
+    },
+    {
+      "id": "L_x",
+      "kind": "rule_edge",
+      "bounded": "x",
+      "bound": "x_lim",
+      "operator": "<="
+    },
+    {
+      "id": "L_y",
+      "kind": "rule_edge",
+      "bounded": "y",
+      "bound": "y_lim",
+      "operator": "<="
+    }
+  ],
+  "rules": [
+    {
+      "id": "q1",
+      "element": "x",
+      "phi": {
+        "op": "src",
+        "eps": {
+          "s1": 1,
+          "s2": 1
+        }
+      }
+    },
+    {
+      "id": "q2",
+      "element": "x",
+      "phi": {
+        "op": "or",
+        "args": [
+          {
+            "op": "mag",
+            "k": "arr",
+            "eps": 2
+          },
+          {
+            "op": "nondeg",
+            "k": "ret"
+          }
+        ]
+      }
+    },
+    {
+      "id": "q3",
+      "element": "x",
+      "phi": {
+        "op": "mag",
+        "k": "arr",
+        "eps": 3
+      }
+    },
+    {
+      "id": "q4",
+      "element": "y",
+      "phi": {
+        "op": "or",
+        "args": [
+          {
+            "op": "mag",
+            "k": "ret",
+            "eps": 1
+          },
+          {
+            "op": "mag",
+            "k": "arr",
+            "eps": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "q5",
+      "element": "y",
+      "phi": {
+        "op": "mag",
+        "k": "ret",
+        "eps": 1
+      }
+    }
+  ],
+  "expected": {
+    "rules": {
+      "q1": {
+        "status": "defined",
+        "group": [
+          "x"
+        ],
+        "redundancy": "irredundant",
+        "conditional": false
+      },
+      "q2": {
+        "status": "defined",
+        "group": [
+          "x"
+        ],
+        "redundancy": "redundant",
+        "conditional": true
+      },
+      "q3": {
+        "status": "defined",
+        "group": [
+          "x"
+        ],
+        "redundancy": "redundant",
+        "conditional": false
+      },
+      "q4": {
+        "status": "defined",
+        "group": [
+          "y"
+        ],
+        "redundancy": "redundant",
+        "conditional": true
+      },
+      "q5": {
+        "status": "defined",
+        "group": [
+          "y"
+        ],
+        "redundancy": "redundant",
+        "conditional": true
+      }
+    },
+    "groups": [
+      {
+        "base_elements": [
+          "x"
+        ],
+        "rules": [
+          "q1",
+          "q2",
+          "q3"
+        ],
+        "contradiction": false,
+        "mus": [],
+        "equivalence_classes": []
+      },
+      {
+        "base_elements": [
+          "y"
+        ],
+        "rules": [
+          "q4",
+          "q5"
+        ],
+        "contradiction": false,
+        "mus": [],
+        "equivalence_classes": [
+          [
+            "q4",
+            "q5"
+          ]
+        ]
+      }
+    ]
+  },
+  "derivation": "Group x (a(lambda)=0). All three rules are sat at all zero. q1 gives r <= a(s1)+a(s2) <= 2. q2 redundant: NOT q2 = r>2 AND rho<=0, which contradicts r<=2. Not vacuous: facts alone allow r=3. q3 redundant: r>3 contradicts r<=2. q1 irredundant: q2, q3 AND a(s1)>1 is sat at a(s1)=2, r=1, rho=0. q2 and q3 are not equivalent: q3 AND NOT q2 is sat at r=2.5, rho=0, a(s1)=a(s2)=1.5. Group y: q4 = (rho<=1 OR r<=1). Each branch implies rho<=1, because rho<=r. So q4 implies q5. q5 implies q4 through its first branch. Hence q4 ~ q5 and both are redundant. Neither is vacuous: facts allow rho=r=2. [OQ-12 amendment 2026-10-01: retained readings need a declared value limit; limit added here so the tested facts are unchanged.] [P-A1 conditional_on_definedness: q2 contains nondeg_ret; q4 and q5 form a class with ret members; q3 (mag_arr) has no ret atom.]"
+}

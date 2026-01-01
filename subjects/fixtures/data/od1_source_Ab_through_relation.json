@@ -1,0 +1,95 @@
+[
+ {
+  "scenario_id": "fixture_od1_source_Ab_through_relation",
+  "name": "fixture_od1_source_Ab_through_relation",
+  "description": "OD1 fixture: a source with its own A,b row (xi1 + xi2 = 0, realised half-width 1.2) reaching e = 2 r. D_e = [17.6, 22.4].",
+  "models": [
+   {
+    "id": "M",
+    "name": "M",
+    "elements": [
+     {
+      "id": "e1",
+      "name": "r",
+      "symbol": "r",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "hand-written fixture",
+       "min": 7.2,
+       "max": 12.8,
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.0,
+        "G": [
+         2.0,
+         0.8
+        ],
+        "A": [
+         [
+          1,
+          1
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e2",
+      "name": "e",
+      "symbol": "e",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "hand-written fixture",
+       "min": 10.0,
+       "max": 30.0,
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 20.0,
+        "G": [
+         10.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "R1",
+    "from_element_id": "e1",
+    "to_element_id": "e2",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "e = 2*r",
+    "affine_coeff": [
+     2.0
+    ],
+    "affine_offset": 0.0,
+    "description": "fixture"
+   }
+  ],
+  "correlations": []
+ }
+]

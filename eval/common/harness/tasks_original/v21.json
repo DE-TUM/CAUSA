@@ -1,0 +1,92 @@
+[
+ {
+  "id": "v21/brake_caliper/R-BRAKE-1",
+  "file": "data/CPS-MMS-dataset/brake_caliper_clearance_mms.json",
+  "sid": "brake_mms_01_karacing_caliper_clearance",
+  "element": "g_bridge",
+  "kind": "mag",
+  "eps": 2.0,
+  "rule_element": "c_max",
+  "nondeg_part_not_addressed": false
+ },
+ {
+  "id": "v21/robot_welding/R-ROB-1",
+  "file": "data/CPS-MMS-dataset/robot_welding_cell_mms.json",
+  "sid": "robot_mms_01_robotic_welding_cell",
+  "element": "r_tcp",
+  "kind": "mag",
+  "eps": 0.5,
+  "rule_element": "tol_r",
+  "nondeg_part_not_addressed": false
+ },
+ {
+  "id": "v21/robot_welding/R-ROB-2",
+  "file": "data/CPS-MMS-dataset/robot_welding_cell_mms.json",
+  "sid": "robot_mms_01_robotic_welding_cell",
+  "element": "m_eff",
+  "kind": "mag",
+  "eps": 0.3,
+  "rule_element": "m_max",
+  "nondeg_part_not_addressed": true
+ },
+ {
+  "id": "v21/water_process/R-WATER-1",
+  "file": "data/CPS-MMS-dataset/water_dosing_thermal_mms.json",
+  "sid": "proc_mms_01_swat_tep_coupled_process",
+  "element": "AIT202",
+  "kind": "mag",
+  "eps": 0.3,
+  "rule_element": "pH_max",
+  "nondeg_part_not_addressed": false
+ },
+ {
+  "id": "v21/water_process/R-WATER-2",
+  "file": "data/CPS-MMS-dataset/water_dosing_thermal_mms.json",
+  "sid": "proc_mms_01_swat_tep_coupled_process",
+  "element": "Cl_res",
+  "kind": "mag",
+  "eps": 0.5,
+  "rule_element": "Cl_max",
+  "nondeg_part_not_addressed": true
+ },
+ {
+  "id": "v21/wind_turbine/R-WIND-1",
+  "file": "data/CPS-MMS-dataset/wind_turbine_fatigue_mms.json",
+  "sid": "wind_mms_01_full_turbine_system",
+  "element": "P_elec",
+  "kind": "mag",
+  "eps": 2000,
+  "rule_element": "P_elec_min",
+  "nondeg_part_not_addressed": false
+ },
+ {
+  "id": "v21/wind_turbine/R-WIND-2",
+  "file": "data/CPS-MMS-dataset/wind_turbine_fatigue_mms.json",
+  "sid": "wind_mms_01_full_turbine_system",
+  "element": "u_tower",
+  "kind": "mag",
+  "eps": 0.25,
+  "rule_element": "u_max",
+  "nondeg_part_not_addressed": true
+ },
+ {
+  "id": "v21/deltaiot/R-IOT-1",
+  "file": "data/DeltaIOT-data/deltaiot_mms.json",
+  "sid": "deltaiot_01_smart_campus_network",
+  "element": "SNR_m4_gw",
+  "kind": "mag",
+  "eps": 0.3,
+  "rule_element": "SNR_m4_gw",
+  "nondeg_part_not_addressed": false
+ },
+ {
+  "id": "v21/deltaiot/R-IOT-2",
+  "file": "data/DeltaIOT-data/deltaiot_mms.json",
+  "sid": "deltaiot_01_smart_campus_network",
+  "element": "SNR_m4_gw",
+  "kind": "mag",
+  "eps": 1.0,
+  "rule_element": "SNR_m4_gw",
+  "nondeg_part_not_addressed": true
+ }
+]

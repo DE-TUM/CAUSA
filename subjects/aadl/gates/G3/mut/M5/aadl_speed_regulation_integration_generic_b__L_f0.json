@@ -1,0 +1,1086 @@
+{
+ "id": "mut_v2_arr_M5_aadl_speed_regulation_integration_generic_b__L_f0",
+ "source_file": "subjects/aadl/speed_regulation/speed_regulation_mms_B.json",
+ "elements": [
+  {
+   "name": "Lp_obstacle_camera_f0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_warning_alert_f0",
+   "band": false,
+   "value": 210.0
+  },
+  {
+   "name": "Ls_brake_cmd",
+   "band": false,
+   "value": 1.0
+  },
+  {
+   "name": "Lp_brake_f0",
+   "band": false,
+   "value": 1.0
+  },
+  {
+   "name": "Ls_acceleration_cmd",
+   "band": false,
+   "value": 1.0
+  },
+  {
+   "name": "Lp_acceleration_f0",
+   "band": false,
+   "value": 1.0
+  },
+  {
+   "name": "Lp_wheel_sensor_f0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_laser_sensor_f0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_gps1_f0",
+   "band": false,
+   "value": 3.0
+  },
+  {
+   "name": "Ls_position_voter_thr_position1",
+   "band": false,
+   "value": 3.0
+  },
+  {
+   "name": "Lp_gps2_f0",
+   "band": false,
+   "value": 4.5
+  },
+  {
+   "name": "L_f0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f0_max",
+   "band": false,
+   "value": 900.0
+  },
+  {
+   "name": "L_f1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f2",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f3",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f4",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f5",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f6",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f7",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f8",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f9",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f10",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f11",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f12",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f13",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f14",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f15",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f16",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f17",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f18",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f19",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f20",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f21",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f22",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Ls_image_acquisition_thr_acq_picture",
+   "band": false,
+   "value": 25.0
+  },
+  {
+   "name": "Lp_image_acquisition_thr_acq_f0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Ls_obstacle_detection_thr_camera",
+   "band": false,
+   "value": 25.0
+  },
+  {
+   "name": "Lp_obstacle_detection_thr_f0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Ls_obstacle_distance_evaluation_thr_obstacle_detected",
+   "band": false,
+   "value": 5.0
+  },
+  {
+   "name": "Lp_obstacle_distance_evaluation_thr_f1",
+   "band": false,
+   "value": 5.0
+  },
+  {
+   "name": "Ls_emergency_detection_thr_obstacle_distance",
+   "band": false,
+   "value": 2.0
+  },
+  {
+   "name": "Lp_emergency_detection_thr_f1",
+   "band": false,
+   "value": 2.0
+  },
+  {
+   "name": "Ls_warning_activation_thr_emergency_detected",
+   "band": false,
+   "value": 1.0
+  },
+  {
+   "name": "Lp_warning_activation_thr_f0",
+   "band": false,
+   "value": 1.0
+  },
+  {
+   "name": "Ls_warning_alert_warning",
+   "band": false,
+   "value": 1.0
+  },
+  {
+   "name": "Ls_speed_controller_thr_emergency_detected",
+   "band": false,
+   "value": 2.5
+  },
+  {
+   "name": "Lp_speed_controller_thr_f3",
+   "band": false,
+   "value": 2.5
+  },
+  {
+   "name": "Ls_speed_estimate_thr_wheel_sensor",
+   "band": false,
+   "value": 4.0
+  },
+  {
+   "name": "Lp_speed_estimate_thr_f0",
+   "band": false,
+   "value": 4.0
+  },
+  {
+   "name": "Ls_speed_threshold_calculation_thr_current_speed",
+   "band": false,
+   "value": 2.0
+  },
+  {
+   "name": "Lp_speed_threshold_calculation_thr_f1",
+   "band": false,
+   "value": 2.0
+  },
+  {
+   "name": "Ls_speed_controller_thr_threshold",
+   "band": false,
+   "value": 2.5
+  },
+  {
+   "name": "Lp_speed_controller_thr_f2",
+   "band": false,
+   "value": 2.5
+  },
+  {
+   "name": "Ls_speed_controller_thr_current_speed",
+   "band": false,
+   "value": 2.5
+  },
+  {
+   "name": "Lp_speed_controller_thr_f1",
+   "band": false,
+   "value": 2.5
+  },
+  {
+   "name": "Ls_speed_estimate_thr_laser_sensor",
+   "band": false,
+   "value": 4.0
+  },
+  {
+   "name": "Lp_speed_estimate_thr_f1",
+   "band": false,
+   "value": 4.0
+  },
+  {
+   "name": "Lp_position_voter_thr_f0",
+   "band": false,
+   "value": 6.0
+  },
+  {
+   "name": "Ls_speed_threshold_calculation_thr_position",
+   "band": false,
+   "value": 2.0
+  },
+  {
+   "name": "Lp_speed_threshold_calculation_thr_f0",
+   "band": false,
+   "value": 2.0
+  },
+  {
+   "name": "Ls_speed_controller_thr_position",
+   "band": false,
+   "value": 2.5
+  },
+  {
+   "name": "Lp_speed_controller_thr_f0",
+   "band": false,
+   "value": 2.5
+  },
+  {
+   "name": "Ls_position_voter_thr_position2",
+   "band": false,
+   "value": 6.0
+  },
+  {
+   "name": "Lp_position_voter_thr_f1",
+   "band": false,
+   "value": 6.0
+  },
+  {
+   "name": "Ls_obstacle_distance_evaluation_thr_current_speed",
+   "band": false,
+   "value": 5.0
+  },
+  {
+   "name": "Lp_obstacle_distance_evaluation_thr_f0",
+   "band": false,
+   "value": 5.0
+  },
+  {
+   "name": "Ls_emergency_detection_thr_current_speed",
+   "band": false,
+   "value": 2.0
+  },
+  {
+   "name": "Lp_emergency_detection_thr_f0",
+   "band": false,
+   "value": 2.0
+  }
+ ],
+ "relations": [
+  {
+   "id": "B_f0",
+   "kind": "rule_edge",
+   "bounded": "L_f0",
+   "bound": "L_f0_max",
+   "operator": "<="
+  },
+  {
+   "id": "R_f0_1+R_f0_2+R_f0_3+R_f0_4+R_f0_5+R_f0_6+R_f0_7+R_f0_8+R_f0_9+R_f0_10+R_f0_11+R_f0_12+R_f0_13",
+   "kind": "physical",
+   "target": "L_f0",
+   "inputs": [
+    "Lp_emergency_detection_thr_f1",
+    "Lp_image_acquisition_thr_acq_f0",
+    "Lp_obstacle_camera_f0",
+    "Lp_obstacle_detection_thr_f0",
+    "Lp_obstacle_distance_evaluation_thr_f1",
+    "Lp_warning_activation_thr_f0",
+    "Lp_warning_alert_f0",
+    "Ls_emergency_detection_thr_obstacle_distance",
+    "Ls_image_acquisition_thr_acq_picture",
+    "Ls_obstacle_detection_thr_camera",
+    "Ls_obstacle_distance_evaluation_thr_obstacle_detected",
+    "Ls_warning_activation_thr_emergency_detected",
+    "Ls_warning_alert_warning"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_f1_1+R_f1_2+R_f1_3+R_f1_4+R_f1_5+R_f1_6+R_f1_7+R_f1_8+R_f1_9+R_f1_10+R_f1_11+R_f1_12+R_f1_13",
+   "kind": "physical",
+   "target": "L_f1",
+   "inputs": [
+    "Lp_brake_f0",
+    "Lp_emergency_detection_thr_f1",
+    "Lp_image_acquisition_thr_acq_f0",
+    "Lp_obstacle_camera_f0",
+    "Lp_obstacle_detection_thr_f0",
+    "Lp_obstacle_distance_evaluation_thr_f1",
+    "Lp_speed_controller_thr_f3",
+    "Ls_brake_cmd",
+    "Ls_emergency_detection_thr_obstacle_distance",
+    "Ls_image_acquisition_thr_acq_picture",
+    "Ls_obstacle_detection_thr_camera",
+    "Ls_obstacle_distance_evaluation_thr_obstacle_detected",
+    "Ls_speed_controller_thr_emergency_detected"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_f2_1+R_f2_2+R_f2_3+R_f2_4+R_f2_5+R_f2_6+R_f2_7+R_f2_8+R_f2_9+R_f2_10+R_f2_11+R_f2_12+R_f2_13",
+   "kind": "physical",
+   "target": "L_f2",
+   "inputs": [
+    "Lp_acceleration_f0",
+    "Lp_emergency_detection_thr_f1",
+    "Lp_image_acquisition_thr_acq_f0",
+    "Lp_obstacle_camera_f0",
+    "Lp_obstacle_detection_thr_f0",
+    "Lp_obstacle_distance_evaluation_thr_f1",
+    "Lp_speed_controller_thr_f3",
+    "Ls_acceleration_cmd",
+    "Ls_emergency_detection_thr_obstacle_distance",
+    "Ls_image_acquisition_thr_acq_picture",
+    "Ls_obstacle_detection_thr_camera",
+    "Ls_obstacle_distance_evaluation_thr_obstacle_detected",
+    "Ls_speed_controller_thr_emergency_detected"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_f3_1+R_f3_2+R_f3_3+R_f3_4+R_f3_5+R_f3_6+R_f3_7+R_f3_8+R_f3_9",
+   "kind": "physical",
+   "target": "L_f3",
+   "inputs": [
+    "Lp_brake_f0",
+    "Lp_speed_controller_thr_f2",
+    "Lp_speed_estimate_thr_f0",
+    "Lp_speed_threshold_calculation_thr_f1",
+    "Lp_wheel_sensor_f0",
+    "Ls_brake_cmd",
+    "Ls_speed_controller_thr_threshold",
+    "Ls_speed_estimate_thr_wheel_sensor",
+    "Ls_speed_threshold_calculation_thr_current_speed"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_f4_1+R_f4_2+R_f4_3+R_f4_4+R_f4_5+R_f4_6+R_f4_7",
+   "kind": "physical",
+   "target": "L_f4",
+   "inputs": [
+    "Lp_brake_f0",
+    "Lp_speed_controller_thr_f1",
+    "Lp_speed_estimate_thr_f0",
+    "Lp_wheel_sensor_f0",
+    "Ls_brake_cmd",
+    "Ls_speed_controller_thr_current_speed",
+    "Ls_speed_estimate_thr_wheel_sensor"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_f5_1+R_f5_2+R_f5_3+R_f5_4+R_f5_5+R_f5_6+R_f5_7+R_f5_8+R_f5_9",
+   "kind": "physical",
+   "target": "L_f5",
+   "inputs": [
+    "Lp_acceleration_f0",
+    "Lp_speed_controller_thr_f2",
+    "Lp_speed_estimate_thr_f0",
+    "Lp_speed_threshold_calculation_thr_f1",
+    "Lp_wheel_sensor_f0",
+    "Ls_acceleration_cmd",
+    "Ls_speed_controller_thr_threshold",
+    "Ls_speed_estimate_thr_wheel_sensor",
+    "Ls_speed_threshold_calculation_thr_current_speed"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_f6_1+R_f6_2+R_f6_3+R_f6_4+R_f6_5+R_f6_6+R_f6_7",
+   "kind": "physical",
+   "target": "L_f6",
+   "inputs": [
+    "Lp_acceleration_f0",
+    "Lp_speed_controller_thr_f1",
+    "Lp_speed_estimate_thr_f0",
+    "Lp_wheel_sensor_f0",
+    "Ls_acceleration_cmd",
+    "Ls_speed_controller_thr_current_speed",
+    "Ls_speed_estimate_thr_wheel_sensor"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_f7_1+R_f7_2+R_f7_3+R_f7_4+R_f7_5+R_f7_6+R_f7_7+R_f7_8+R_f7_9",
+   "kind": "physical",
+   "target": "L_f7",
+   "inputs": [
+    "Lp_brake_f0",
+    "Lp_laser_sensor_f0",
+    "Lp_speed_controller_thr_f2",
+    "Lp_speed_estimate_thr_f1",
+    "Lp_speed_threshold_calculation_thr_f1",
+    "Ls_brake_cmd",
+    "Ls_speed_controller_thr_threshold",
+    "Ls_speed_estimate_thr_laser_sensor",
+    "Ls_speed_threshold_calculation_thr_current_speed"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_f8_1+R_f8_2+R_f8_3+R_f8_4+R_f8_5+R_f8_6+R_f8_7",
+   "kind": "physical",
+   "target": "L_f8",
+   "inputs": [
+    "Lp_brake_f0",
+    "Lp_laser_sensor_f0",
+    "Lp_speed_controller_thr_f1",
+    "Lp_speed_estimate_thr_f1",
+    "Ls_brake_cmd",
+    "Ls_speed_controller_thr_current_speed",
+    "Ls_speed_estimate_thr_laser_sensor"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_f9_1+R_f9_2+R_f9_3+R_f9_4+R_f9_5+R_f9_6+R_f9_7+R_f9_8+R_f9_9",
+   "kind": "physical",
+   "target": "L_f9",
+   "inputs": [
+    "Lp_acceleration_f0",
+    "Lp_laser_sensor_f0",
+    "Lp_speed_controller_thr_f2",
+    "Lp_speed_estimate_thr_f1",
+    "Lp_speed_threshold_calculation_thr_f1",
+    "Ls_acceleration_cmd",
+    "Ls_speed_controller_thr_threshold",
+    "Ls_speed_estimate_thr_laser_sensor",
+    "Ls_speed_threshold_calculation_thr_current_speed"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_f10_1+R_f10_2+R_f10_3+R_f10_4+R_f10_5+R_f10_6+R_f10_7",
+   "kind": "physical",
+   "target": "L_f10",
+   "inputs": [
+    "Lp_acceleration_f0",
+    "Lp_laser_sensor_f0",
+    "Lp_speed_controller_thr_f1",
+    "Lp_speed_estimate_thr_f1",
+    "Ls_acceleration_cmd",
+    "Ls_speed_controller_thr_current_speed",
+    "Ls_speed_estimate_thr_laser_sensor"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_f11_1+R_f11_2+R_f11_3+R_f11_4+R_f11_5+R_f11_6+R_f11_7+R_f11_8+R_f11_9",
+   "kind": "physical",
+   "target": "L_f11",
+   "inputs": [
+    "Lp_brake_f0",
+    "Lp_gps1_f0",
+    "Lp_position_voter_thr_f0",
+    "Lp_speed_controller_thr_f2",
+    "Lp_speed_threshold_calculation_thr_f0",
+    "Ls_brake_cmd",
+    "Ls_position_voter_thr_position1",
+    "Ls_speed_controller_thr_threshold",
+    "Ls_speed_threshold_calculation_thr_position"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_f12_1+R_f12_2+R_f12_3+R_f12_4+R_f12_5+R_f12_6+R_f12_7",
+   "kind": "physical",
+   "target": "L_f12",
+   "inputs": [
+    "Lp_brake_f0",
+    "Lp_gps1_f0",
+    "Lp_position_voter_thr_f0",
+    "Lp_speed_controller_thr_f0",
+    "Ls_brake_cmd",
+    "Ls_position_voter_thr_position1",
+    "Ls_speed_controller_thr_position"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_f13_1+R_f13_2+R_f13_3+R_f13_4+R_f13_5+R_f13_6+R_f13_7+R_f13_8+R_f13_9",
+   "kind": "physical",
+   "target": "L_f13",
+   "inputs": [
+    "Lp_acceleration_f0",
+    "Lp_gps1_f0",
+    "Lp_position_voter_thr_f0",
+    "Lp_speed_controller_thr_f2",
+    "Lp_speed_threshold_calculation_thr_f0",
+    "Ls_acceleration_cmd",
+    "Ls_position_voter_thr_position1",
+    "Ls_speed_controller_thr_threshold",
+    "Ls_speed_threshold_calculation_thr_position"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_f14_1+R_f14_2+R_f14_3+R_f14_4+R_f14_5+R_f14_6+R_f14_7",
+   "kind": "physical",
+   "target": "L_f14",
+   "inputs": [
+    "Lp_acceleration_f0",
+    "Lp_gps1_f0",
+    "Lp_position_voter_thr_f0",
+    "Lp_speed_controller_thr_f0",
+    "Ls_acceleration_cmd",
+    "Ls_position_voter_thr_position1",
+    "Ls_speed_controller_thr_position"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_f15_1+R_f15_2+R_f15_3+R_f15_4+R_f15_5+R_f15_6+R_f15_7+R_f15_8+R_f15_9",
+   "kind": "physical",
+   "target": "L_f15",
+   "inputs": [
+    "Lp_brake_f0",
+    "Lp_gps2_f0",
+    "Lp_position_voter_thr_f1",
+    "Lp_speed_controller_thr_f2",
+    "Lp_speed_threshold_calculation_thr_f0",
+    "Ls_brake_cmd",
+    "Ls_position_voter_thr_position2",
+    "Ls_speed_controller_thr_threshold",
+    "Ls_speed_threshold_calculation_thr_position"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_f16_1+R_f16_2+R_f16_3+R_f16_4+R_f16_5+R_f16_6+R_f16_7",
+   "kind": "physical",
+   "target": "L_f16",
+   "inputs": [
+    "Lp_brake_f0",
+    "Lp_gps2_f0",
+    "Lp_position_voter_thr_f1",
+    "Lp_speed_controller_thr_f0",
+    "Ls_brake_cmd",
+    "Ls_position_voter_thr_position2",
+    "Ls_speed_controller_thr_position"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_f17_1+R_f17_2+R_f17_3+R_f17_4+R_f17_5+R_f17_6+R_f17_7+R_f17_8+R_f17_9",
+   "kind": "physical",
+   "target": "L_f17",
+   "inputs": [
+    "Lp_acceleration_f0",
+    "Lp_gps2_f0",
+    "Lp_position_voter_thr_f1",
+    "Lp_speed_controller_thr_f2",
+    "Lp_speed_threshold_calculation_thr_f0",
+    "Ls_acceleration_cmd",
+    "Ls_position_voter_thr_position2",
+    "Ls_speed_controller_thr_threshold",
+    "Ls_speed_threshold_calculation_thr_position"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_f18_1+R_f18_2+R_f18_3+R_f18_4+R_f18_5+R_f18_6+R_f18_7",
+   "kind": "physical",
+   "target": "L_f18",
+   "inputs": [
+    "Lp_acceleration_f0",
+    "Lp_gps2_f0",
+    "Lp_position_voter_thr_f1",
+    "Lp_speed_controller_thr_f0",
+    "Ls_acceleration_cmd",
+    "Ls_position_voter_thr_position2",
+    "Ls_speed_controller_thr_position"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_f19_1+R_f19_2+R_f19_3+R_f19_4+R_f19_5+R_f19_6+R_f19_7+R_f19_8+R_f19_9+R_f19_10+R_f19_11",
+   "kind": "physical",
+   "target": "L_f19",
+   "inputs": [
+    "Lp_emergency_detection_thr_f1",
+    "Lp_obstacle_distance_evaluation_thr_f0",
+    "Lp_speed_estimate_thr_f0",
+    "Lp_warning_activation_thr_f0",
+    "Lp_warning_alert_f0",
+    "Lp_wheel_sensor_f0",
+    "Ls_emergency_detection_thr_obstacle_distance",
+    "Ls_obstacle_distance_evaluation_thr_current_speed",
+    "Ls_speed_estimate_thr_wheel_sensor",
+    "Ls_warning_activation_thr_emergency_detected",
+    "Ls_warning_alert_warning"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_f20_1+R_f20_2+R_f20_3+R_f20_4+R_f20_5+R_f20_6+R_f20_7+R_f20_8+R_f20_9",
+   "kind": "physical",
+   "target": "L_f20",
+   "inputs": [
+    "Lp_emergency_detection_thr_f0",
+    "Lp_speed_estimate_thr_f0",
+    "Lp_warning_activation_thr_f0",
+    "Lp_warning_alert_f0",
+    "Lp_wheel_sensor_f0",
+    "Ls_emergency_detection_thr_current_speed",
+    "Ls_speed_estimate_thr_wheel_sensor",
+    "Ls_warning_activation_thr_emergency_detected",
+    "Ls_warning_alert_warning"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_f21_1+R_f21_2+R_f21_3+R_f21_4+R_f21_5+R_f21_6+R_f21_7+R_f21_8+R_f21_9+R_f21_10+R_f21_11",
+   "kind": "physical",
+   "target": "L_f21",
+   "inputs": [
+    "Lp_emergency_detection_thr_f1",
+    "Lp_laser_sensor_f0",
+    "Lp_obstacle_distance_evaluation_thr_f0",
+    "Lp_speed_estimate_thr_f1",
+    "Lp_warning_activation_thr_f0",
+    "Lp_warning_alert_f0",
+    "Ls_emergency_detection_thr_obstacle_distance",
+    "Ls_obstacle_distance_evaluation_thr_current_speed",
+    "Ls_speed_estimate_thr_laser_sensor",
+    "Ls_warning_activation_thr_emergency_detected",
+    "Ls_warning_alert_warning"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_f22_1+R_f22_2+R_f22_3+R_f22_4+R_f22_5+R_f22_6+R_f22_7+R_f22_8+R_f22_9",
+   "kind": "physical",
+   "target": "L_f22",
+   "inputs": [
+    "Lp_emergency_detection_thr_f0",
+    "Lp_laser_sensor_f0",
+    "Lp_speed_estimate_thr_f1",
+    "Lp_warning_activation_thr_f0",
+    "Lp_warning_alert_f0",
+    "Ls_emergency_detection_thr_current_speed",
+    "Ls_speed_estimate_thr_laser_sensor",
+    "Ls_warning_activation_thr_emergency_detected",
+    "Ls_warning_alert_warning"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  }
+ ],
+ "rules": [
+  {
+   "id": "aadl_speed_regulation_integration_generic_b/f0/mag_b",
+   "element": "L_f0",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 100.0
+   }
+  },
+  {
+   "id": "MUT-M5",
+   "element": "L_f0",
+   "phi": {
+    "op": "src",
+    "eps": [
+     {
+      "source": "Lp_laser_sensor_f0",
+      "eps": 0
+     }
+    ]
+   }
+  }
+ ],
+ "mutation": {
+  "op": "M5",
+  "class": "vacuous",
+  "reading": "arr",
+  "domain": "aadl_speed_regulation_integration_generic_b",
+  "site_element": "L_f0",
+  "base": "L_f0",
+  "target_rule": null,
+  "injected": [
+   "MUT-M5"
+  ],
+  "control": false,
+  "steps_closure": 13,
+  "steps_full": 208,
+  "subject": "speed_regulation",
+  "variant": "B"
+ },
+ "expected": {
+  "rules": {
+   "aadl_speed_regulation_integration_generic_b/f0/mag_b": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "MUT-M5": {
+    "status": "defined",
+    "decision": "vacuous"
+   }
+  },
+  "mutant_group": {
+   "base": "L_f0",
+   "mus": [],
+   "equivalence_classes_with_injected": []
+  },
+  "other_groups": "no MUS and no equivalence class (as at baseline)"
+ }
+}

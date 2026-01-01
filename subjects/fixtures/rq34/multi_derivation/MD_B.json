@@ -1,0 +1,243 @@
+[
+ {
+  "scenario_id": "MD_B",
+  "name": "MD_B",
+  "description": "v has two determining relations (v = s1 + s2, v = s3); centres differ by 1, joint row rhs != 0",
+  "models": [
+   {
+    "id": "M0",
+    "name": "Sources",
+    "elements": [
+     {
+      "id": "e_s1",
+      "symbol": "s1",
+      "name": "s1",
+      "unit": "-",
+      "model_id": "M0",
+      "uncertainty": {
+       "type": "interval",
+       "min": 3.0,
+       "max": 5.0,
+       "source": "fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 4.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "root"
+      }
+     },
+     {
+      "id": "e_s2",
+      "symbol": "s2",
+      "name": "s2",
+      "unit": "-",
+      "model_id": "M0",
+      "uncertainty": {
+       "type": "interval",
+       "min": 5.0,
+       "max": 7.0,
+       "source": "fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 6.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "root"
+      }
+     },
+     {
+      "id": "e_s3",
+      "symbol": "s3",
+      "name": "s3",
+      "unit": "-",
+      "model_id": "M0",
+      "uncertainty": {
+       "type": "interval",
+       "min": 9.0,
+       "max": 13.0,
+       "source": "fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 11.0,
+        "G": [
+         2.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "root"
+      }
+     },
+     {
+      "id": "e_s4",
+      "symbol": "s4",
+      "name": "s4",
+      "unit": "-",
+      "model_id": "M0",
+      "uncertainty": {
+       "type": "interval",
+       "min": 4.0,
+       "max": 6.0,
+       "source": "fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 5.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "root"
+      }
+     }
+    ]
+   },
+   {
+    "id": "M1",
+    "name": "Derived",
+    "elements": [
+     {
+      "id": "e_v",
+      "symbol": "v",
+      "name": "v",
+      "unit": "-",
+      "model_id": "M1",
+      "uncertainty": {
+       "type": "derived",
+       "min": 9.0,
+       "max": 12.0,
+       "source": "fixture: forward interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.5,
+        "G": [
+         1.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived"
+      }
+     }
+    ]
+   },
+   {
+    "id": "M2",
+    "name": "Target",
+    "elements": [
+     {
+      "id": "e_e",
+      "symbol": "e",
+      "name": "e",
+      "unit": "-",
+      "model_id": "M2",
+      "uncertainty": {
+       "type": "derived",
+       "min": 13.0,
+       "max": 18.0,
+       "source": "fixture: forward interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 15.5,
+        "G": [
+         2.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived"
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "R1a",
+    "from_element_id": "e_s1",
+    "to_element_id": "e_v",
+    "operator": "parametric",
+    "expression": "v = s1 + s2",
+    "upr_type": "parametric"
+   },
+   {
+    "id": "R1b",
+    "from_element_id": "e_s2",
+    "to_element_id": "e_v",
+    "operator": "parametric",
+    "expression": "v = s1 + s2",
+    "upr_type": "parametric"
+   },
+   {
+    "id": "R2",
+    "from_element_id": "e_s3",
+    "to_element_id": "e_v",
+    "operator": "parametric",
+    "expression": "v = s3",
+    "upr_type": "parametric"
+   },
+   {
+    "id": "R3a",
+    "from_element_id": "e_v",
+    "to_element_id": "e_e",
+    "operator": "parametric",
+    "expression": "e = v + s4",
+    "upr_type": "parametric"
+   },
+   {
+    "id": "R3b",
+    "from_element_id": "e_s4",
+    "to_element_id": "e_e",
+    "operator": "parametric",
+    "expression": "e = v + s4",
+    "upr_type": "parametric"
+   }
+  ]
+ }
+]

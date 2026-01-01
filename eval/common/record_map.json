@@ -1,0 +1,39 @@
+{
+ "records": [
+  [
+   "icsa2027-eval",
+   "results_v21/a5/",
+   "results/rq4_adjust/data/a5/"
+  ],
+  [
+   "icsa2027-eval-a12",
+   "results_v21/a5/",
+   "results/rq4_adjust/data/a5/"
+  ],
+  [
+   "4dfceb1",
+   "eval_fix/msl_eval/out_v021/",
+   "results/rq4_adjust/data/msl_partB/"
+  ],
+  [
+   "msl-eval",
+   "eval_fix/msl_eval/out_v021/",
+   "results/rq4_adjust/data/msl_partB/"
+  ],
+  [
+   "c8e8400",
+   "results_v21/a5/coupled_fixtures.md",
+   "results/rq4_adjust/data/a5_fixture_strategies/coupled_fixtures.md"
+  ]
+ ],
+ "refs": {
+  "icsa2027-eval": "01d3edfac55b9b5355fcac38b79a85b7e1c970b4",
+  "icsa2027-eval-a9": "e84ad8516285794334628144a62f65f2f6551767",
+  "icsa2027-eval-a12": "ffe23af48e31d1844e17f18504fb64531309a66b",
+  "msl-rules": "75574ff97628399ac0374007df310f2cf43a536a",
+  "msl-eval": "4dfceb134f4f58c27187deefed8255fe962d332f",
+  "fig-restyle": "22cb363d7d2818370d15f420fc4b28d859b2bb74",
+  "ut-fixed-clean": "154574cea6539eca427f5d222b599f2630394ffa",
+  "c8e8400": "c8e84002772f39619f5ea82fe270f069d687aae7"
+ }
+}

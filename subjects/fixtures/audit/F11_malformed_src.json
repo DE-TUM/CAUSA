@@ -1,0 +1,34 @@
+{
+  "id": "F11_malformed_src",
+  "covers": ["src naming a non-source: malformed rule-set defect, undefined"],
+  "elements": [
+    {"name": "s1", "band": true,  "value": null},
+    {"name": "s2", "band": true,  "value": null},
+    {"name": "s3", "band": true,  "value": null},
+    {"name": "k",  "band": false, "value": 2.0},
+    {"name": "d",  "band": true,  "value": null},
+    {"name": "x",  "band": true,  "value": null}
+  ],
+  "relations": [
+    {"id": "R1", "kind": "physical", "target": "d", "inputs": ["s2", "s3"], "form": "affine", "coeffs": [1, 1], "offset": 0},
+    {"id": "R2", "kind": "physical", "target": "x", "inputs": ["s1", "d", "k"], "form": "affine", "coeffs": [1, 1, 1], "offset": 0}
+  ],
+  "rules": [
+    {"id": "q1", "element": "x", "phi": {"op": "src", "eps": {"s1": 1, "d": 1}}},
+    {"id": "q2", "element": "x", "phi": {"op": "src", "eps": {"k": 0}}},
+    {"id": "q3", "element": "x", "phi": {"op": "src", "eps": {"zz": 1}}},
+    {"id": "q4", "element": "x", "phi": {"op": "src", "eps": {"s1": 1}}}
+  ],
+  "expected": {
+    "rules": {
+      "q1": {"status": "undefined", "reasons": ["malformed_src"], "group": null, "redundancy": null},
+      "q2": {"status": "undefined", "reasons": ["malformed_src"], "group": null, "redundancy": null},
+      "q3": {"status": "undefined", "reasons": ["malformed_src"], "group": null, "redundancy": null},
+      "q4": {"status": "defined", "group": ["x"], "redundancy": "irredundant"}
+    },
+    "groups": [
+      {"base_elements": ["x"], "rules": ["q4"], "contradiction": false, "mus": [], "equivalence_classes": []}
+    ]
+  },
+  "derivation": "q1 names d, an intermediate that is the target of R1, not a root. So q1 is malformed and undefined, never vacuously true and never a(d)=0. q2 names k, a root with only a fixed value, which is not a source [C]. q3 names zz, which is not an element. q4 is well formed: a(s1)<=1. Facts AND a(s1)>1 is sat, so q4 is irredundant. The malformed rules are not premises."
+}

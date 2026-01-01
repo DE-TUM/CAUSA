@@ -1,0 +1,7 @@
+# provenance analysis=bad61fcbfbdd core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-03T01:08:37
+element,D_status,reasons,flags
+x,ok,no_specification,""
+z,undefined,affine_coeff_contradicts_expression,""
+q,ok,no_specification,"affine_declared_over_nonlinear:q||q = x^2"
+u,ok,no_specification,""
+y,ok,no_specification,""

@@ -1,0 +1,373 @@
+{
+ "provenance": "analysis=10badb49e60a core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-22T13:59:29 generator=eval_fix/phase3_build/p3_plan.py from=aadl_zero_source_info.jsonl",
+ "tasks": [
+  {
+   "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_generic_b/etef0/valhi",
+   "element": "L_etef0",
+   "kind": "limit_hi",
+   "R_e": [],
+   "path": [],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 0,
+   "causa_joint": {
+    "status": "unrealizable",
+    "lps": 0,
+    "zero_source_certificate": {
+     "reason": "no source reaches the element: every revision leaves D_e = {nominal}",
+     "nominal": 38.0,
+     "delivered_under_every_revision": 38.0,
+     "bound": 10.0,
+     "exceeds_bound": true
+    }
+   },
+   "coef_joint": {
+    "status": "unrealizable",
+    "lps": 0,
+    "zero_source_certificate": {
+     "reason": "no source reaches the element: every revision leaves D_e = {nominal}",
+     "nominal": 38.0,
+     "delivered_under_every_revision": 38.0,
+     "bound": 10.0,
+     "exceeds_bound": true
+    }
+   },
+   "causa": [],
+   "affine": [],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "no_sources"
+   },
+   "largest_band_evaldefs": {
+    "status": "no_sources"
+   },
+   "greedy_order": [],
+   "rel_band": {},
+   "contrib_order": [],
+   "causa_secondary": [],
+   "models": {}
+  },
+  {
+   "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_distributed_b/etef0/valhi",
+   "element": "L_etef0",
+   "kind": "limit_hi",
+   "R_e": [],
+   "path": [],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 0,
+   "causa_joint": {
+    "status": "unrealizable",
+    "lps": 0,
+    "zero_source_certificate": {
+     "reason": "no source reaches the element: every revision leaves D_e = {nominal}",
+     "nominal": 38.0,
+     "delivered_under_every_revision": 38.0,
+     "bound": 10.0,
+     "exceeds_bound": true
+    }
+   },
+   "coef_joint": {
+    "status": "unrealizable",
+    "lps": 0,
+    "zero_source_certificate": {
+     "reason": "no source reaches the element: every revision leaves D_e = {nominal}",
+     "nominal": 38.0,
+     "delivered_under_every_revision": 38.0,
+     "bound": 10.0,
+     "exceeds_bound": true
+    }
+   },
+   "causa": [],
+   "affine": [],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "no_sources"
+   },
+   "largest_band_evaldefs": {
+    "status": "no_sources"
+   },
+   "greedy_order": [],
+   "rel_band": {},
+   "contrib_order": [],
+   "causa_secondary": [],
+   "models": {}
+  },
+  {
+   "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_nobus_b/etef0/valhi",
+   "element": "L_etef0",
+   "kind": "limit_hi",
+   "R_e": [],
+   "path": [],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 0,
+   "causa_joint": {
+    "status": "unrealizable",
+    "lps": 0,
+    "zero_source_certificate": {
+     "reason": "no source reaches the element: every revision leaves D_e = {nominal}",
+     "nominal": 38.0,
+     "delivered_under_every_revision": 38.0,
+     "bound": 10.0,
+     "exceeds_bound": true
+    }
+   },
+   "coef_joint": {
+    "status": "unrealizable",
+    "lps": 0,
+    "zero_source_certificate": {
+     "reason": "no source reaches the element: every revision leaves D_e = {nominal}",
+     "nominal": 38.0,
+     "delivered_under_every_revision": 38.0,
+     "bound": 10.0,
+     "exceeds_bound": true
+    }
+   },
+   "causa": [],
+   "affine": [],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "no_sources"
+   },
+   "largest_band_evaldefs": {
+    "status": "no_sources"
+   },
+   "greedy_order": [],
+   "rel_band": {},
+   "contrib_order": [],
+   "causa_secondary": [],
+   "models": {}
+  },
+  {
+   "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_unbound_b/etef0/valhi",
+   "element": "L_etef0",
+   "kind": "limit_hi",
+   "R_e": [],
+   "path": [],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 0,
+   "causa_joint": {
+    "status": "unrealizable",
+    "lps": 0,
+    "zero_source_certificate": {
+     "reason": "no source reaches the element: every revision leaves D_e = {nominal}",
+     "nominal": 38.0,
+     "delivered_under_every_revision": 38.0,
+     "bound": 10.0,
+     "exceeds_bound": true
+    }
+   },
+   "coef_joint": {
+    "status": "unrealizable",
+    "lps": 0,
+    "zero_source_certificate": {
+     "reason": "no source reaches the element: every revision leaves D_e = {nominal}",
+     "nominal": 38.0,
+     "delivered_under_every_revision": 38.0,
+     "bound": 10.0,
+     "exceeds_bound": true
+    }
+   },
+   "causa": [],
+   "affine": [],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "no_sources"
+   },
+   "largest_band_evaldefs": {
+    "status": "no_sources"
+   },
+   "greedy_order": [],
+   "rel_band": {},
+   "contrib_order": [],
+   "causa_secondary": [],
+   "models": {}
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional_b/etef0/valhi",
+   "element": "L_etef0",
+   "kind": "limit_hi",
+   "R_e": [],
+   "path": [],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 0,
+   "causa_joint": {
+    "status": "unrealizable",
+    "lps": 0,
+    "zero_source_certificate": {
+     "reason": "no source reaches the element: every revision leaves D_e = {nominal}",
+     "nominal": 45500.0,
+     "delivered_under_every_revision": 45500.0,
+     "bound": 10000.0,
+     "exceeds_bound": true
+    }
+   },
+   "coef_joint": {
+    "status": "unrealizable",
+    "lps": 0,
+    "zero_source_certificate": {
+     "reason": "no source reaches the element: every revision leaves D_e = {nominal}",
+     "nominal": 45500.0,
+     "delivered_under_every_revision": 45500.0,
+     "bound": 10000.0,
+     "exceeds_bound": true
+    }
+   },
+   "causa": [],
+   "affine": [],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "no_sources"
+   },
+   "largest_band_evaldefs": {
+    "status": "no_sources"
+   },
+   "greedy_order": [],
+   "rel_band": {},
+   "contrib_order": [],
+   "causa_secondary": [],
+   "models": {}
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional_b/etef1/valhi",
+   "element": "L_etef1",
+   "kind": "limit_hi",
+   "R_e": [],
+   "path": [],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 0,
+   "causa_joint": {
+    "status": "unrealizable",
+    "lps": 0,
+    "zero_source_certificate": {
+     "reason": "no source reaches the element: every revision leaves D_e = {nominal}",
+     "nominal": 45500.0,
+     "delivered_under_every_revision": 45500.0,
+     "bound": 10000.0,
+     "exceeds_bound": true
+    }
+   },
+   "coef_joint": {
+    "status": "unrealizable",
+    "lps": 0,
+    "zero_source_certificate": {
+     "reason": "no source reaches the element: every revision leaves D_e = {nominal}",
+     "nominal": 45500.0,
+     "delivered_under_every_revision": 45500.0,
+     "bound": 10000.0,
+     "exceeds_bound": true
+    }
+   },
+   "causa": [],
+   "affine": [],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "no_sources"
+   },
+   "largest_band_evaldefs": {
+    "status": "no_sources"
+   },
+   "greedy_order": [],
+   "rel_band": {},
+   "contrib_order": [],
+   "causa_secondary": [],
+   "models": {}
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional_b/etef2/valhi",
+   "element": "L_etef2",
+   "kind": "limit_hi",
+   "R_e": [],
+   "path": [],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 0,
+   "causa_joint": {
+    "status": "unrealizable",
+    "lps": 0,
+    "zero_source_certificate": {
+     "reason": "no source reaches the element: every revision leaves D_e = {nominal}",
+     "nominal": 45500.0,
+     "delivered_under_every_revision": 45500.0,
+     "bound": 10000.0,
+     "exceeds_bound": true
+    }
+   },
+   "coef_joint": {
+    "status": "unrealizable",
+    "lps": 0,
+    "zero_source_certificate": {
+     "reason": "no source reaches the element: every revision leaves D_e = {nominal}",
+     "nominal": 45500.0,
+     "delivered_under_every_revision": 45500.0,
+     "bound": 10000.0,
+     "exceeds_bound": true
+    }
+   },
+   "causa": [],
+   "affine": [],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "no_sources"
+   },
+   "largest_band_evaldefs": {
+    "status": "no_sources"
+   },
+   "greedy_order": [],
+   "rel_band": {},
+   "contrib_order": [],
+   "causa_secondary": [],
+   "models": {}
+  },
+  {
+   "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional_b/etef3/valhi",
+   "element": "L_etef3",
+   "kind": "limit_hi",
+   "R_e": [],
+   "path": [],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 0,
+   "causa_joint": {
+    "status": "unrealizable",
+    "lps": 0,
+    "zero_source_certificate": {
+     "reason": "no source reaches the element: every revision leaves D_e = {nominal}",
+     "nominal": 45500.0,
+     "delivered_under_every_revision": 45500.0,
+     "bound": 10000.0,
+     "exceeds_bound": true
+    }
+   },
+   "coef_joint": {
+    "status": "unrealizable",
+    "lps": 0,
+    "zero_source_certificate": {
+     "reason": "no source reaches the element: every revision leaves D_e = {nominal}",
+     "nominal": 45500.0,
+     "delivered_under_every_revision": 45500.0,
+     "bound": 10000.0,
+     "exceeds_bound": true
+    }
+   },
+   "causa": [],
+   "affine": [],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "no_sources"
+   },
+   "largest_band_evaldefs": {
+    "status": "no_sources"
+   },
+   "greedy_order": [],
+   "rel_band": {},
+   "contrib_order": [],
+   "causa_secondary": [],
+   "models": {}
+  }
+ ]
+}

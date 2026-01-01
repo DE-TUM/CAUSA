@@ -1,0 +1,42 @@
+# provenance analysis=beeefa8f8ebb core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-07T20:01:14 generator=eval_fix/a5/accounting.py from=fixtures_runs.jsonl;cocome_RT_runs.jsonl;v2_automotive_R_AUTO_1_runs.jsonl;v2_building_hvac_R_HVAC_1_runs.jsonl;v2_building_hvac_R_HVAC_2_runs.jsonl;v2_medical_R_MED_1_runs.jsonl;v2_medical_R_MED_2_runs.jsonl;v2_railway_R_RAIL_1_runs.jsonl;v2_railway_R_RAIL_2_runs.jsonl;v2_satellite_R_SAT_2_runs.jsonl;v2_smart_grid_R_GRID_1_runs.jsonl;ut_ov_runs.jsonl;v21_runs.jsonl;prop1_verdicts.csv
+section,item,value,detail
+RQ1,violated corpus pairs,18,R-AUTO-1 R-HVAC-1 R-HVAC-2 R-MED-1 R-MED-2 R-RAIL-1 R-RAIL-2 R-SAT-2 R-GRID-1 R-BRAKE-1 R-IOT-1 R-IOT-2 R-ROB-1 R-ROB-2 R-WATER-1 R-WATER-2 R-WIND-1 R-WIND-2
+RQ1,dropped: single reachable source,2,"R-IOT-1 (|R_e| = 1, source h); R-IOT-2 (|R_e| = 1, source h)"
+RQ1,compared (multi-source),16,R-AUTO-1 R-HVAC-1 R-HVAC-2 R-MED-1 R-MED-2 R-RAIL-1 R-RAIL-2 R-SAT-2 R-GRID-1 R-BRAKE-1 R-ROB-1 R-ROB-2 R-WATER-1 R-WATER-2 R-WIND-1 R-WIND-2
+RQ2,decided by CAUSA-joint,15,not decided: R-WIND-1 (undecided_architecture)
+RQ2,decided by coefficient-joint (ablation),15,not decided: R-WIND-1 (undecided_architecture)
+RQ2,decided by tighten-all,16,not decided: -
+RQ2,decided by greedy largest band,14,not decided: R-RAIL-1 (inapplicable_zero_centre); R-ROB-1 (inapplicable_zero_centre)
+RQ2,decided by greedy by contribution,16,not decided: -
+RQ2,decided by exhaustive search,16,not decided: -
+RQ2,"common set (CAUSA-joint, ablation, tighten-all, greedy largest band)",13,R-AUTO-1 R-BRAKE-1 R-GRID-1 R-HVAC-1 R-HVAC-2 R-MED-1 R-MED-2 R-RAIL-2 R-ROB-2 R-SAT-2 R-WATER-1 R-WATER-2 R-WIND-2
+RQ2,decided by CAUSA-joint but outside the common set,2,R-RAIL-1 R-ROB-1
+revisions,"causa_joint, UncertainTree",2,both Prop. 1 conditions: 2; row condition (i) only: 0
+revisions,"causa_joint, corpus v2.1",8,both Prop. 1 conditions: 8; row condition (i) only: 0
+revisions,"causa_secondary, UncertainTree",1,both Prop. 1 conditions: 1; row condition (i) only: 0
+revisions,"causa_secondary, corpus v2.1",5,both Prop. 1 conditions: 5; row condition (i) only: 0
+revisions,"coef_joint, UncertainTree",2,both Prop. 1 conditions: 2; row condition (i) only: 0
+revisions,"coef_joint, corpus v2.1",8,both Prop. 1 conditions: 8; row condition (i) only: 0
+revisions,"exhaustive, CoCoME",2,both Prop. 1 conditions: 0; row condition (i) only: 2 (RT: remainder held)
+revisions,"exhaustive, UncertainTree",2,both Prop. 1 conditions: 2; row condition (i) only: 0
+revisions,"exhaustive, corpus v2.1",12,both Prop. 1 conditions: 11; row condition (i) only: 1 (R-WIND-1: remainder held)
+revisions,"greedy_largest_band, CoCoME",1,both Prop. 1 conditions: 0; row condition (i) only: 1 (RT: remainder held)
+revisions,"greedy_largest_band, UncertainTree",2,both Prop. 1 conditions: 2; row condition (i) only: 0
+revisions,"greedy_largest_band, corpus v2.1",8,both Prop. 1 conditions: 7; row condition (i) only: 1 (R-WIND-1: remainder held)
+revisions,"removal, CoCoME",4,both Prop. 1 conditions: 0; row condition (i) only: 4 (RT: remainder held)
+revisions,"removal, UncertainTree",4,both Prop. 1 conditions: 4; row condition (i) only: 0
+revisions,"removal, corpus v2.1",29,both Prop. 1 conditions: 25; row condition (i) only: 4 (R-WIND-1: remainder held)
+revisions,"tighten_all, CoCoME",1,both Prop. 1 conditions: 0; row condition (i) only: 1 (RT: remainder held)
+revisions,"tighten_all, UncertainTree",2,both Prop. 1 conditions: 2; row condition (i) only: 0
+revisions,"tighten_all, corpus v2.1",9,both Prop. 1 conditions: 8; row condition (i) only: 1 (R-WIND-1: remainder held)
+revisions,total corpus v2.1 + CoCoME,87,"both conditions 72, row condition (i) only 15 (CoCoME RT, R-WIND-1)"
+revisions,total UncertainTree (rules declared by us),15,both conditions 15
+certification,delivered widths r_e (D_e programs),exact,"exact rational dual bound, outward-rounded, per exported program (2,284 programs incl. contributions; v2.1 export 328); width-0 programs by directed counterexample search"
+certification,"contributions a_e(s), a_e(lambda)",exact,same check as the delivered widths (attribution programs)
+certification,linearisation remainders (nonlinear relations),128-bit interval,"Arb ball/interval arithmetic at 128 bits, remainder inflated by 1e-12 relative (96 of 96; v2.1 2 of 2)"
+certification,CAUSA-joint and coefficient-joint revisions,exact,"certified r_hat(k*) <= eps in rationals (interior point, A3 retry, or boundary); dual upper bound on the optimum (gap delta); Proposition 1 (A4b-A4d); re-propagated r' compared"
+certification,CAUSA single-source secondary,exact,as CAUSA-joint for one source; gated by Proposition 1 (A4d)
+certification,unrealizability verdicts,exact,"Farkas/Motzkin certificate in rationals, generic = reduced form; CoCoME 6 further checks"
+certification,"single removals (what-if), tighten-all, greedy (band, contribution), exhaustive search",floating point,"resolved = re-propagated r' <= eps in doubles, no tolerance; not certified"
+certification,"rule-set audit (contradiction, redundancy)",exact,"certificate verified in exact arithmetic, unverified -> undecided (rule-audit / audit-v21 implementation; taken from that branch, not re-checked here)"
+re-propagation,"decided CAUSA-joint revisions on the corpus, each re-propagated and compared with r_hat",17,"15 multi-source + 2 single-source (R-IOT-1 R-IOT-2); max |r' - r_hat| = 5.7e-14 (R-RAIL-1), all read-back equal: True"

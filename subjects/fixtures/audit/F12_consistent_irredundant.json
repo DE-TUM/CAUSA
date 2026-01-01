@@ -1,0 +1,150 @@
+{
+  "id": "F12_consistent_irredundant",
+  "covers": [
+    "consistent, irredundant set"
+  ],
+  "elements": [
+    {
+      "name": "s1",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "s2",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "x",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "x_lim",
+      "band": false,
+      "value": 100.0
+    }
+  ],
+  "relations": [
+    {
+      "id": "R1",
+      "kind": "physical",
+      "target": "x",
+      "inputs": [
+        "s1",
+        "s2"
+      ],
+      "form": "affine",
+      "coeffs": [
+        1,
+        1
+      ],
+      "offset": 0
+    },
+    {
+      "id": "L_x",
+      "kind": "rule_edge",
+      "bounded": "x",
+      "bound": "x_lim",
+      "operator": "<="
+    }
+  ],
+  "rules": [
+    {
+      "id": "q1",
+      "element": "x",
+      "phi": {
+        "op": "mag",
+        "k": "arr",
+        "eps": 2
+      }
+    },
+    {
+      "id": "q2",
+      "element": "x",
+      "phi": {
+        "op": "nondeg",
+        "k": "ret"
+      }
+    },
+    {
+      "id": "q3",
+      "element": "x",
+      "phi": {
+        "op": "src",
+        "eps": {
+          "s1": 1.5
+        }
+      }
+    },
+    {
+      "id": "q4",
+      "element": "x",
+      "phi": {
+        "op": "or",
+        "args": [
+          {
+            "op": "mag",
+            "k": "ret",
+            "eps": 1
+          },
+          {
+            "op": "src",
+            "eps": {
+              "s2": 0.5
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "expected": {
+    "rules": {
+      "q1": {
+        "status": "defined",
+        "group": [
+          "x"
+        ],
+        "redundancy": "irredundant"
+      },
+      "q2": {
+        "status": "defined",
+        "group": [
+          "x"
+        ],
+        "redundancy": "irredundant"
+      },
+      "q3": {
+        "status": "defined",
+        "group": [
+          "x"
+        ],
+        "redundancy": "irredundant"
+      },
+      "q4": {
+        "status": "defined",
+        "group": [
+          "x"
+        ],
+        "redundancy": "irredundant"
+      }
+    },
+    "groups": [
+      {
+        "base_elements": [
+          "x"
+        ],
+        "rules": [
+          "q1",
+          "q2",
+          "q3",
+          "q4"
+        ],
+        "contradiction": false,
+        "mus": [],
+        "equivalence_classes": []
+      }
+    ]
+  },
+  "derivation": "Sat at r=1, rho=0.5, a(s1)=1, a(s2)=0. Each rule is shown irredundant by a witness of the other rules AND the rule's negation. NOT q1: r=3, rho=0.5, a(s1)=1.5, a(s2)=2 (r<=3.5; q4 holds via rho<=1). NOT q2: rho=0, r=1, a(s1)=1, a(s2)=0. NOT q3: a(s1)=2, r=1, rho=0.5, a(s2)=0. NOT q4 = rho>1 AND a(s2)>0.5: rho=1.5, r=1.5, a(s1)=1.5, a(s2)=1 (r<=2, rho<=r<=2.5). No rule is redundant, so no two are equivalent. [OQ-12 amendment 2026-10-01: retained readings need a declared value limit; limit added here so the tested facts are unchanged.]"
+}

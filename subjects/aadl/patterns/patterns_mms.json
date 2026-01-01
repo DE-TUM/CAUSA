@@ -1,0 +1,2077 @@
+[
+ {
+  "scenario_id": "aadl_patterns_producer_consumer_example_i",
+  "name": "core-examples/patterns (producer-consumer, sense_actuate, voter): producer_consumer_example.i",
+  "variant": "A",
+  "description": "Extracted by tools/aadl/extract.py from osate/examples@8db5647 under the OSATE flow latency semantics of osate2@d1aa7f7 (AS-MF-DL-EQ). Mapping: subjects/aadl/MAPPING.md.",
+  "nl_description": "End-to-end latency of each flow = sum of OSATE latency contributors; requirements from the flows' Latency properties (valhi(hi), mag_arr((hi-lo)/2)); functional flow budgets as rules on the realised flow-spec latency.",
+  "models": [
+   {
+    "id": "integration",
+    "name": "Integration/deployment view (bindings, end-to-end flows, requirements)",
+    "type": "AADL integration view",
+    "elements": [
+     {
+      "id": "e_Lbq_eth_producer_prs_thr_dataout_consumer_prs_th_8397e3",
+      "name": "queuing on eth for producer_prs.thr.dataout->consumer_prs.thr.datain[producer_prs.c0/producer_to_consumer/consumer_prs.c0] (others: none)",
+      "symbol": "Lbq_eth_producer_prs_thr_dataout_consumer_prs_th_8397e3",
+      "unit": "ms",
+      "fixed_value": 0.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "QUEUED",
+       "instance": "producer_prs.thr.dataout->consumer_prs.thr.datain[producer_prs.c0/producer_to_consumer/consumer_prs.c0]",
+       "key": "busqueue:eth:producer_prs.thr.dataout->consumer_prs.thr.datain[producer_prs.c0/producer_to_consumer/consumer_prs.c0]",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "waiting for the other connections bound to the same asynchronous bus; k=0: no contention (a dedicated bus or a time-triggered bus schedule), intermediate k: fewer or shorter competing transmissions"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/producer-consumer.aadl",
+        "line": 193,
+        "property": "Actual_Connection_Binding",
+        "note": ""
+       }
+      ]
+     },
+     {
+      "id": "e_L_f0",
+      "name": "end-to-end latency of f0",
+      "symbol": "L_f0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 10.002,
+       "max": 90.02,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 50.011,
+        "G": [
+         40.009
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:f0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/producer-consumer.aadl",
+        "line": 186,
+        "property": "end to end flow",
+        "note": "producer_prs.f0 -> producer_to_consumer -> consumer_prs.f0"
+       }
+      ]
+     },
+     {
+      "id": "e_L_f0_max",
+      "name": "required maximum latency of f0",
+      "symbol": "L_f0_max",
+      "unit": "ms",
+      "fixed_value": 50.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:f0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/producer-consumer.aadl",
+        "line": 187,
+        "property": "Latency (end to end flow)",
+        "note": "20.0 .. 50.0 ms"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Execution-platform view (processors, buses, devices, protocols)",
+    "type": "AADL platform view",
+    "elements": [
+     {
+      "id": "e_TTf_eth",
+      "name": "transmission time, fixed part, of eth",
+      "symbol": "TTf_eth",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 10.0,
+       "max": 30.0,
+       "source": "authored range: Transmission_Time.Fixed @ core-examples/patterns/producer-consumer.aadl:56",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 20.0,
+        "G": [
+         10.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "TRANSMISSION_TIME",
+       "instance": "eth",
+       "key": "ttfixed:eth",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Transmission_Time.Fixed"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/producer-consumer.aadl",
+        "line": 56,
+        "property": "Transmission_Time.Fixed",
+        "note": "",
+        "value": [
+         10.0,
+         30.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_TTb_eth",
+      "name": "transmission time per byte of eth (ms/Byte)",
+      "symbol": "TTb_eth",
+      "unit": "ms/Byte",
+      "uncertainty": {
+       "min": 0.001,
+       "max": 0.01,
+       "source": "authored range: Transmission_Time.PerByte @ core-examples/patterns/producer-consumer.aadl:56; Data_Size @ osate2:core/org.osate.contribution.sei/resources/packages/Base_Types.aadl:27",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0055,
+        "G": [
+         0.0045
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "TRANSMISSION_TIME",
+       "instance": "eth",
+       "key": "ttperbyte:eth",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Data_Size, Transmission_Time.PerByte"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/producer-consumer.aadl",
+        "line": 56,
+        "property": "Transmission_Time.PerByte",
+        "note": "",
+        "value": [
+         0.001,
+         0.01
+        ],
+        "unit": "ms/Byte"
+       },
+       {
+        "file": "osate2:core/org.osate.contribution.sei/resources/packages/Base_Types.aadl",
+        "line": 27,
+        "property": "Data_Size",
+        "note": "",
+        "value": [
+         2.0,
+         2.0
+        ],
+        "unit": "Bytes"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "software",
+    "name": "Software view (processes, threads, timing)",
+    "type": "AADL software view",
+    "elements": [
+     {
+      "id": "e_Lp_producer_prs_thr_f0",
+      "name": "processing latency of producer_prs.thr (f0): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_producer_prs_thr_f0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 20.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ core-examples/patterns/producer-consumer.aadl:90",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.0,
+        "G": [
+         10.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "producer_prs.thr",
+       "key": "proc:producer_prs.thr:f0",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/producer-consumer.aadl",
+        "line": 90,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         20.0,
+         20.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Ls_consumer_prs_thr_datain",
+      "name": "sampling delay at consumer_prs.thr.datain (period 20 ms), asynchronous",
+      "symbol": "Ls_consumer_prs_thr_datain",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 20.0,
+       "source": "semantics-derived (OSATE SAMPLED): Period @ core-examples/patterns/producer-consumer.aadl:90",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.0,
+        "G": [
+         10.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SAMPLED",
+       "instance": "consumer_prs.thr.datain",
+       "key": "sampling:consumer_prs.thr.datain",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "sampling delay band [0, 20.0] ms of the periodic receiver, scaled about its centre 10.0 ms. k=0: fix the dispatch offset (time-triggered phasing): the receiver reads at a fixed, known phase after the sender. OSATE has no setting that gives this: under its synchronous-system setting the maximum becomes roundUpDiff(cumulative latency, P), in [0, P], only after an earlier sampling point; otherwise it stays P (LatencyReportEntry.getActualLatency). 0<k<1: phase jitter k*P. A shorter receiver period P'=k*P gives [0, k*P] instead (same width, centre moved): CAUSA's revision is the fixed-offset reading, not a period change."
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/producer-consumer.aadl",
+        "line": 90,
+        "property": "Period",
+        "note": "",
+        "value": [
+         20.0,
+         20.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_consumer_prs_thr_f0",
+      "name": "processing latency of consumer_prs.thr (f0): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_consumer_prs_thr_f0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 20.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ core-examples/patterns/producer-consumer.aadl:149",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.0,
+        "G": [
+         10.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "consumer_prs.thr",
+       "key": "proc:consumer_prs.thr:f0",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/producer-consumer.aadl",
+        "line": 149,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         20.0,
+         20.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "R_f0_1",
+    "from_element_id": "e_Lbq_eth_producer_prs_thr_dataout_consumer_prs_th_8397e3",
+    "to_element_id": "e_L_f0",
+    "operator": "affine",
+    "expression": "L_f0 = 1.0*Lbq_eth_producer_prs_thr_dataout_consumer_prs_th_8397e3 + 1.0*Lp_consumer_prs_thr_f0 + 1.0*Lp_producer_prs_thr_f0 + 1.0*Ls_consumer_prs_thr_datain + 1.0*TTf_eth + 2.0*TTb_eth",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_f0_2",
+    "from_element_id": "e_Lp_consumer_prs_thr_f0",
+    "to_element_id": "e_L_f0",
+    "operator": "affine",
+    "expression": "L_f0 = 1.0*Lbq_eth_producer_prs_thr_dataout_consumer_prs_th_8397e3 + 1.0*Lp_consumer_prs_thr_f0 + 1.0*Lp_producer_prs_thr_f0 + 1.0*Ls_consumer_prs_thr_datain + 1.0*TTf_eth + 2.0*TTb_eth",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_f0_3",
+    "from_element_id": "e_Lp_producer_prs_thr_f0",
+    "to_element_id": "e_L_f0",
+    "operator": "affine",
+    "expression": "L_f0 = 1.0*Lbq_eth_producer_prs_thr_dataout_consumer_prs_th_8397e3 + 1.0*Lp_consumer_prs_thr_f0 + 1.0*Lp_producer_prs_thr_f0 + 1.0*Ls_consumer_prs_thr_datain + 1.0*TTf_eth + 2.0*TTb_eth",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_f0_4",
+    "from_element_id": "e_Ls_consumer_prs_thr_datain",
+    "to_element_id": "e_L_f0",
+    "operator": "affine",
+    "expression": "L_f0 = 1.0*Lbq_eth_producer_prs_thr_dataout_consumer_prs_th_8397e3 + 1.0*Lp_consumer_prs_thr_f0 + 1.0*Lp_producer_prs_thr_f0 + 1.0*Ls_consumer_prs_thr_datain + 1.0*TTf_eth + 2.0*TTb_eth",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_f0_5",
+    "from_element_id": "e_TTf_eth",
+    "to_element_id": "e_L_f0",
+    "operator": "affine",
+    "expression": "L_f0 = 1.0*Lbq_eth_producer_prs_thr_dataout_consumer_prs_th_8397e3 + 1.0*Lp_consumer_prs_thr_f0 + 1.0*Lp_producer_prs_thr_f0 + 1.0*Ls_consumer_prs_thr_datain + 1.0*TTf_eth + 2.0*TTb_eth",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_f0_6",
+    "from_element_id": "e_TTb_eth",
+    "to_element_id": "e_L_f0",
+    "operator": "affine",
+    "expression": "L_f0 = 1.0*Lbq_eth_producer_prs_thr_dataout_consumer_prs_th_8397e3 + 1.0*Lp_consumer_prs_thr_f0 + 1.0*Lp_producer_prs_thr_f0 + 1.0*Ls_consumer_prs_thr_datain + 1.0*TTf_eth + 2.0*TTb_eth",
+    "upr_type": "parametric",
+    "affine_coeff": 2.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_f0",
+    "from_element_id": "e_L_f0",
+    "to_element_id": "e_L_f0_max",
+    "operator": "<=",
+    "expression": "L_f0 <= L_f0_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_f0 <= L_f0_max",
+    "description": "valhi(50.0 ms) from Latency => 20.0 .. 50.0 ms",
+    "provenance": "core-examples/patterns/producer-consumer.aadl:187"
+   }
+  ],
+  "provenance": {
+   "author": "osate/examples (SEI), extracted by tools/aadl",
+   "source": "osate/examples@8db5647c7d9d",
+   "semantics": "osate/osate2@d1aa7f7fbca3",
+   "root": "producer_consumer_example.i",
+   "scoped_parts": [
+    "L_f0",
+    "L_f0_max"
+   ],
+   "variant": "A"
+  }
+ },
+ {
+  "scenario_id": "aadl_patterns_sense_actuate_example_i",
+  "name": "core-examples/patterns (producer-consumer, sense_actuate, voter): sense_actuate_example.i",
+  "variant": "A",
+  "description": "Extracted by tools/aadl/extract.py from osate/examples@8db5647 under the OSATE flow latency semantics of osate2@d1aa7f7 (AS-MF-DL-EQ). Mapping: subjects/aadl/MAPPING.md.",
+  "nl_description": "End-to-end latency of each flow = sum of OSATE latency contributors; requirements from the flows' Latency properties (valhi(hi), mag_arr((hi-lo)/2)); functional flow budgets as rules on the realised flow-spec latency.",
+  "models": [
+   {
+    "id": "integration",
+    "name": "Integration/deployment view (bindings, end-to-end flows, requirements)",
+    "type": "AADL integration view",
+    "elements": [
+     {
+      "id": "e_Lbq_eth0_sensor_sensing_val_processing_sensing_value_c0",
+      "name": "queuing on eth0 for sensor.sensing_val->processing.sensing_value[c0] (others: processing.command_value->actuate.command_val[c1])",
+      "symbol": "Lbq_eth0_sensor_sensing_val_processing_sensing_value_c0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 30.0,
+       "source": "semantics-derived (OSATE QUEUED): Actual_Connection_Binding @ core-examples/patterns/sense_actuate.aadl:219",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 15.0,
+        "G": [
+         15.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "QUEUED",
+       "instance": "sensor.sensing_val->processing.sensing_value[c0]",
+       "key": "busqueue:eth0:sensor.sensing_val->processing.sensing_value[c0]",
+       "flags": {
+        "semantics_derived": true,
+        "endpoint_coupled": true,
+        "coupled_to": [
+         "ttfixed:eth0",
+         "ttperbyte:eth0"
+        ]
+       },
+       "revision_meaning": "waiting for the other connections bound to the same asynchronous bus; k=0: no contention (a dedicated bus or a time-triggered bus schedule), intermediate k: fewer or shorter competing transmissions"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/sense_actuate.aadl",
+        "line": 219,
+        "property": "Actual_Connection_Binding",
+        "note": ""
+       }
+      ]
+     },
+     {
+      "id": "e_Lbq_eth0_processing_command_value_actuate_command_val_c1",
+      "name": "queuing on eth0 for processing.command_value->actuate.command_val[c1] (others: sensor.sensing_val->processing.sensing_value[c0])",
+      "symbol": "Lbq_eth0_processing_command_value_actuate_command_val_c1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 30.02,
+       "source": "semantics-derived (OSATE QUEUED): Actual_Connection_Binding @ core-examples/patterns/sense_actuate.aadl:219",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 15.01,
+        "G": [
+         15.01
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "QUEUED",
+       "instance": "processing.command_value->actuate.command_val[c1]",
+       "key": "busqueue:eth0:processing.command_value->actuate.command_val[c1]",
+       "flags": {
+        "semantics_derived": true,
+        "endpoint_coupled": true,
+        "coupled_to": [
+         "ttfixed:eth0",
+         "ttperbyte:eth0"
+        ]
+       },
+       "revision_meaning": "waiting for the other connections bound to the same asynchronous bus; k=0: no contention (a dedicated bus or a time-triggered bus schedule), intermediate k: fewer or shorter competing transmissions"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/sense_actuate.aadl",
+        "line": 219,
+        "property": "Actual_Connection_Binding",
+        "note": ""
+       }
+      ]
+     },
+     {
+      "id": "e_L_f0",
+      "name": "end-to-end latency of f0",
+      "symbol": "L_f0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 20.002,
+       "max": 120.04,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 70.021,
+        "G": [
+         50.019
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:f0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/sense_actuate.aadl",
+        "line": 214,
+        "property": "end to end flow",
+        "note": "sensor.f0 -> c0 -> processing.f0 -> c1 -> actuate.f0"
+       }
+      ]
+     },
+     {
+      "id": "e_L_f0_max",
+      "name": "required maximum latency of f0",
+      "symbol": "L_f0_max",
+      "unit": "ms",
+      "fixed_value": 50.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:f0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/sense_actuate.aadl",
+        "line": 215,
+        "property": "Latency (end to end flow)",
+        "note": "20.0 .. 50.0 ms"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Execution-platform view (processors, buses, devices, protocols)",
+    "type": "AADL platform view",
+    "elements": [
+     {
+      "id": "e_Lp_sensor_f0",
+      "name": "processing latency of sensor (f0): min UNKNOWN, max UNKNOWN (no value: OSATE contributes 0)",
+      "symbol": "Lp_sensor_f0",
+      "unit": "ms",
+      "fixed_value": 0.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/UNKNOWN",
+       "instance": "sensor",
+       "key": "proc:sensor:f0",
+       "flags": {},
+       "revision_meaning": ""
+      },
+      "provenance": []
+     },
+     {
+      "id": "e_TTf_eth0",
+      "name": "transmission time, fixed part, of eth0",
+      "symbol": "TTf_eth0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 10.0,
+       "max": 30.0,
+       "source": "authored range: Transmission_Time.Fixed @ core-examples/patterns/sense_actuate.aadl:65",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 20.0,
+        "G": [
+         10.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "TRANSMISSION_TIME",
+       "instance": "eth0",
+       "key": "ttfixed:eth0",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Transmission_Time.Fixed"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/sense_actuate.aadl",
+        "line": 65,
+        "property": "Transmission_Time.Fixed",
+        "note": "",
+        "value": [
+         10.0,
+         30.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_TTb_eth0",
+      "name": "transmission time per byte of eth0 (ms/Byte)",
+      "symbol": "TTb_eth0",
+      "unit": "ms/Byte",
+      "uncertainty": {
+       "min": 0.001,
+       "max": 0.01,
+       "source": "authored range: Transmission_Time.PerByte @ core-examples/patterns/sense_actuate.aadl:65; Data_Size @ osate2:core/org.osate.contribution.sei/resources/packages/Base_Types.aadl:27",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0055,
+        "G": [
+         0.0045
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "TRANSMISSION_TIME",
+       "instance": "eth0",
+       "key": "ttperbyte:eth0",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Data_Size, Transmission_Time.PerByte"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/sense_actuate.aadl",
+        "line": 65,
+        "property": "Transmission_Time.PerByte",
+        "note": "",
+        "value": [
+         0.001,
+         0.01
+        ],
+        "unit": "ms/Byte"
+       },
+       {
+        "file": "osate2:core/org.osate.contribution.sei/resources/packages/Base_Types.aadl",
+        "line": 27,
+        "property": "Data_Size",
+        "note": "",
+        "value": [
+         2.0,
+         2.0
+        ],
+        "unit": "Bytes"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_actuate_f0",
+      "name": "processing latency of actuate (f0): min UNKNOWN, max UNKNOWN (no value: OSATE contributes 0)",
+      "symbol": "Lp_actuate_f0",
+      "unit": "ms",
+      "fixed_value": 0.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/UNKNOWN",
+       "instance": "actuate",
+       "key": "proc:actuate:f0",
+       "flags": {},
+       "revision_meaning": ""
+      },
+      "provenance": []
+     }
+    ]
+   },
+   {
+    "id": "software",
+    "name": "Software view (processes, threads, timing)",
+    "type": "AADL software view",
+    "elements": [
+     {
+      "id": "e_Lp_processing_f0",
+      "name": "processing latency of processing (f0): min UNKNOWN, max UNKNOWN (no value: OSATE contributes 0)",
+      "symbol": "Lp_processing_f0",
+      "unit": "ms",
+      "fixed_value": 0.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/UNKNOWN",
+       "instance": "processing",
+       "key": "proc:processing:f0",
+       "flags": {},
+       "revision_meaning": ""
+      },
+      "provenance": []
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "R_f0_1",
+    "from_element_id": "e_Lbq_eth0_processing_command_value_actuate_command_val_c1",
+    "to_element_id": "e_L_f0",
+    "operator": "affine",
+    "expression": "L_f0 = 1.0*Lbq_eth0_processing_command_value_actuate_command_val_c1 + 1.0*Lbq_eth0_sensor_sensing_val_processing_sensing_value_c0 + 1.0*Lp_actuate_f0 + 1.0*Lp_processing_f0 + 1.0*Lp_sensor_f0 + 2.0*TTf_eth0 + 2.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_f0_2",
+    "from_element_id": "e_Lbq_eth0_sensor_sensing_val_processing_sensing_value_c0",
+    "to_element_id": "e_L_f0",
+    "operator": "affine",
+    "expression": "L_f0 = 1.0*Lbq_eth0_processing_command_value_actuate_command_val_c1 + 1.0*Lbq_eth0_sensor_sensing_val_processing_sensing_value_c0 + 1.0*Lp_actuate_f0 + 1.0*Lp_processing_f0 + 1.0*Lp_sensor_f0 + 2.0*TTf_eth0 + 2.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_f0_3",
+    "from_element_id": "e_Lp_actuate_f0",
+    "to_element_id": "e_L_f0",
+    "operator": "affine",
+    "expression": "L_f0 = 1.0*Lbq_eth0_processing_command_value_actuate_command_val_c1 + 1.0*Lbq_eth0_sensor_sensing_val_processing_sensing_value_c0 + 1.0*Lp_actuate_f0 + 1.0*Lp_processing_f0 + 1.0*Lp_sensor_f0 + 2.0*TTf_eth0 + 2.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_f0_4",
+    "from_element_id": "e_Lp_processing_f0",
+    "to_element_id": "e_L_f0",
+    "operator": "affine",
+    "expression": "L_f0 = 1.0*Lbq_eth0_processing_command_value_actuate_command_val_c1 + 1.0*Lbq_eth0_sensor_sensing_val_processing_sensing_value_c0 + 1.0*Lp_actuate_f0 + 1.0*Lp_processing_f0 + 1.0*Lp_sensor_f0 + 2.0*TTf_eth0 + 2.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_f0_5",
+    "from_element_id": "e_Lp_sensor_f0",
+    "to_element_id": "e_L_f0",
+    "operator": "affine",
+    "expression": "L_f0 = 1.0*Lbq_eth0_processing_command_value_actuate_command_val_c1 + 1.0*Lbq_eth0_sensor_sensing_val_processing_sensing_value_c0 + 1.0*Lp_actuate_f0 + 1.0*Lp_processing_f0 + 1.0*Lp_sensor_f0 + 2.0*TTf_eth0 + 2.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_f0_6",
+    "from_element_id": "e_TTf_eth0",
+    "to_element_id": "e_L_f0",
+    "operator": "affine",
+    "expression": "L_f0 = 1.0*Lbq_eth0_processing_command_value_actuate_command_val_c1 + 1.0*Lbq_eth0_sensor_sensing_val_processing_sensing_value_c0 + 1.0*Lp_actuate_f0 + 1.0*Lp_processing_f0 + 1.0*Lp_sensor_f0 + 2.0*TTf_eth0 + 2.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 2.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_f0_7",
+    "from_element_id": "e_TTb_eth0",
+    "to_element_id": "e_L_f0",
+    "operator": "affine",
+    "expression": "L_f0 = 1.0*Lbq_eth0_processing_command_value_actuate_command_val_c1 + 1.0*Lbq_eth0_sensor_sensing_val_processing_sensing_value_c0 + 1.0*Lp_actuate_f0 + 1.0*Lp_processing_f0 + 1.0*Lp_sensor_f0 + 2.0*TTf_eth0 + 2.0*TTb_eth0",
+    "upr_type": "parametric",
+    "affine_coeff": 2.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_f0",
+    "from_element_id": "e_L_f0",
+    "to_element_id": "e_L_f0_max",
+    "operator": "<=",
+    "expression": "L_f0 <= L_f0_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_f0 <= L_f0_max",
+    "description": "valhi(50.0 ms) from Latency => 20.0 .. 50.0 ms",
+    "provenance": "core-examples/patterns/sense_actuate.aadl:215"
+   }
+  ],
+  "provenance": {
+   "author": "osate/examples (SEI), extracted by tools/aadl",
+   "source": "osate/examples@8db5647c7d9d",
+   "semantics": "osate/osate2@d1aa7f7fbca3",
+   "root": "sense_actuate_example.i",
+   "scoped_parts": [
+    "L_f0",
+    "L_f0_max"
+   ],
+   "variant": "A"
+  }
+ },
+ {
+  "scenario_id": "aadl_patterns_voter_example_i",
+  "name": "core-examples/patterns (producer-consumer, sense_actuate, voter): voter_example.i",
+  "variant": "A",
+  "description": "Extracted by tools/aadl/extract.py from osate/examples@8db5647 under the OSATE flow latency semantics of osate2@d1aa7f7 (AS-MF-DL-EQ). Mapping: subjects/aadl/MAPPING.md.",
+  "nl_description": "End-to-end latency of each flow = sum of OSATE latency contributors; requirements from the flows' Latency properties (valhi(hi), mag_arr((hi-lo)/2)); functional flow budgets as rules on the realised flow-spec latency.",
+  "models": [
+   {
+    "id": "integration",
+    "name": "Integration/deployment view (bindings, end-to-end flows, requirements)",
+    "type": "AADL integration view",
+    "elements": [
+     {
+      "id": "e_Lbq_eth_producer0_prs_producer_thr_dataout_voter_aab958",
+      "name": "queuing on eth for producer0_prs.producer_thr.dataout->voter_prs.voter_thr.datain0[producer0_prs.c0/producer0_to_voter/voter_prs.c0] (others: producer1_prs.producer_thr.dataout->voter_prs.voter_thr.datain1[producer1_prs.c0/producer1_to_voter/voter_prs.c1], producer2_prs.producer_thr.dataout->voter_prs.voter_thr.datain2[producer2_prs.c0/producer2_to_voter/voter_prs.c2])",
+      "symbol": "Lbq_eth_producer0_prs_producer_thr_dataout_voter_aab958",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 60.04,
+       "source": "semantics-derived (OSATE QUEUED): Actual_Connection_Binding @ core-examples/patterns/voter.aadl:281",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 30.02,
+        "G": [
+         30.02
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "QUEUED",
+       "instance": "producer0_prs.producer_thr.dataout->voter_prs.voter_thr.datain0[producer0_prs.c0/producer0_to_voter/voter_prs.c0]",
+       "key": "busqueue:eth:producer0_prs.producer_thr.dataout->voter_prs.voter_thr.datain0[producer0_prs.c0/producer0_to_voter/voter_prs.c0]",
+       "flags": {
+        "semantics_derived": true,
+        "endpoint_coupled": true,
+        "coupled_to": [
+         "ttfixed:eth",
+         "ttperbyte:eth"
+        ]
+       },
+       "revision_meaning": "waiting for the other connections bound to the same asynchronous bus; k=0: no contention (a dedicated bus or a time-triggered bus schedule), intermediate k: fewer or shorter competing transmissions"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/voter.aadl",
+        "line": 281,
+        "property": "Actual_Connection_Binding",
+        "note": ""
+       }
+      ]
+     },
+     {
+      "id": "e_L_f0",
+      "name": "end-to-end latency of f0",
+      "symbol": "L_f0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 10.002,
+       "max": 150.06,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 80.031,
+        "G": [
+         70.029
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:f0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/voter.aadl",
+        "line": 266,
+        "property": "end to end flow",
+        "note": "producer0_prs.f0 -> producer0_to_voter -> voter_prs.f0"
+       }
+      ]
+     },
+     {
+      "id": "e_L_f0_max",
+      "name": "required maximum latency of f0",
+      "symbol": "L_f0_max",
+      "unit": "ms",
+      "fixed_value": 50.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:f0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/voter.aadl",
+        "line": 267,
+        "property": "Latency (end to end flow)",
+        "note": "20.0 .. 50.0 ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lbq_eth_producer1_prs_producer_thr_dataout_voter_136cad",
+      "name": "queuing on eth for producer1_prs.producer_thr.dataout->voter_prs.voter_thr.datain1[producer1_prs.c0/producer1_to_voter/voter_prs.c1] (others: producer0_prs.producer_thr.dataout->voter_prs.voter_thr.datain0[producer0_prs.c0/producer0_to_voter/voter_prs.c0], producer2_prs.producer_thr.dataout->voter_prs.voter_thr.datain2[producer2_prs.c0/producer2_to_voter/voter_prs.c2])",
+      "symbol": "Lbq_eth_producer1_prs_producer_thr_dataout_voter_136cad",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 60.04,
+       "source": "semantics-derived (OSATE QUEUED): Actual_Connection_Binding @ core-examples/patterns/voter.aadl:281",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 30.02,
+        "G": [
+         30.02
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "QUEUED",
+       "instance": "producer1_prs.producer_thr.dataout->voter_prs.voter_thr.datain1[producer1_prs.c0/producer1_to_voter/voter_prs.c1]",
+       "key": "busqueue:eth:producer1_prs.producer_thr.dataout->voter_prs.voter_thr.datain1[producer1_prs.c0/producer1_to_voter/voter_prs.c1]",
+       "flags": {
+        "semantics_derived": true,
+        "endpoint_coupled": true,
+        "coupled_to": [
+         "ttfixed:eth",
+         "ttperbyte:eth"
+        ]
+       },
+       "revision_meaning": "waiting for the other connections bound to the same asynchronous bus; k=0: no contention (a dedicated bus or a time-triggered bus schedule), intermediate k: fewer or shorter competing transmissions"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/voter.aadl",
+        "line": 281,
+        "property": "Actual_Connection_Binding",
+        "note": ""
+       }
+      ]
+     },
+     {
+      "id": "e_L_f1",
+      "name": "end-to-end latency of f1",
+      "symbol": "L_f1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 10.002,
+       "max": 150.06,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 80.031,
+        "G": [
+         70.029
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:f1",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/voter.aadl",
+        "line": 268,
+        "property": "end to end flow",
+        "note": "producer1_prs.f0 -> producer1_to_voter -> voter_prs.f1"
+       }
+      ]
+     },
+     {
+      "id": "e_L_f1_max",
+      "name": "required maximum latency of f1",
+      "symbol": "L_f1_max",
+      "unit": "ms",
+      "fixed_value": 50.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:f1",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/voter.aadl",
+        "line": 269,
+        "property": "Latency (end to end flow)",
+        "note": "20.0 .. 50.0 ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lbq_eth_producer2_prs_producer_thr_dataout_voter_26f581",
+      "name": "queuing on eth for producer2_prs.producer_thr.dataout->voter_prs.voter_thr.datain2[producer2_prs.c0/producer2_to_voter/voter_prs.c2] (others: producer0_prs.producer_thr.dataout->voter_prs.voter_thr.datain0[producer0_prs.c0/producer0_to_voter/voter_prs.c0], producer1_prs.producer_thr.dataout->voter_prs.voter_thr.datain1[producer1_prs.c0/producer1_to_voter/voter_prs.c1])",
+      "symbol": "Lbq_eth_producer2_prs_producer_thr_dataout_voter_26f581",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 60.04,
+       "source": "semantics-derived (OSATE QUEUED): Actual_Connection_Binding @ core-examples/patterns/voter.aadl:281",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 30.02,
+        "G": [
+         30.02
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "QUEUED",
+       "instance": "producer2_prs.producer_thr.dataout->voter_prs.voter_thr.datain2[producer2_prs.c0/producer2_to_voter/voter_prs.c2]",
+       "key": "busqueue:eth:producer2_prs.producer_thr.dataout->voter_prs.voter_thr.datain2[producer2_prs.c0/producer2_to_voter/voter_prs.c2]",
+       "flags": {
+        "semantics_derived": true,
+        "endpoint_coupled": true,
+        "coupled_to": [
+         "ttfixed:eth",
+         "ttperbyte:eth"
+        ]
+       },
+       "revision_meaning": "waiting for the other connections bound to the same asynchronous bus; k=0: no contention (a dedicated bus or a time-triggered bus schedule), intermediate k: fewer or shorter competing transmissions"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/voter.aadl",
+        "line": 281,
+        "property": "Actual_Connection_Binding",
+        "note": ""
+       }
+      ]
+     },
+     {
+      "id": "e_L_f2",
+      "name": "end-to-end latency of f2",
+      "symbol": "L_f2",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 10.002,
+       "max": 150.06,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 80.031,
+        "G": [
+         70.029
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:f2",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/voter.aadl",
+        "line": 270,
+        "property": "end to end flow",
+        "note": "producer2_prs.f0 -> producer2_to_voter -> voter_prs.f2"
+       }
+      ]
+     },
+     {
+      "id": "e_L_f2_max",
+      "name": "required maximum latency of f2",
+      "symbol": "L_f2_max",
+      "unit": "ms",
+      "fixed_value": 50.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:f2",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/voter.aadl",
+        "line": 271,
+        "property": "Latency (end to end flow)",
+        "note": "20.0 .. 50.0 ms"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Execution-platform view (processors, buses, devices, protocols)",
+    "type": "AADL platform view",
+    "elements": [
+     {
+      "id": "e_TTf_eth",
+      "name": "transmission time, fixed part, of eth",
+      "symbol": "TTf_eth",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 10.0,
+       "max": 30.0,
+       "source": "authored range: Transmission_Time.Fixed @ core-examples/patterns/voter.aadl:56",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 20.0,
+        "G": [
+         10.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "TRANSMISSION_TIME",
+       "instance": "eth",
+       "key": "ttfixed:eth",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Transmission_Time.Fixed"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/voter.aadl",
+        "line": 56,
+        "property": "Transmission_Time.Fixed",
+        "note": "",
+        "value": [
+         10.0,
+         30.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_TTb_eth",
+      "name": "transmission time per byte of eth (ms/Byte)",
+      "symbol": "TTb_eth",
+      "unit": "ms/Byte",
+      "uncertainty": {
+       "min": 0.001,
+       "max": 0.01,
+       "source": "authored range: Transmission_Time.PerByte @ core-examples/patterns/voter.aadl:56; Data_Size @ osate2:core/org.osate.contribution.sei/resources/packages/Base_Types.aadl:27",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0055,
+        "G": [
+         0.0045
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "TRANSMISSION_TIME",
+       "instance": "eth",
+       "key": "ttperbyte:eth",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Data_Size, Transmission_Time.PerByte"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/voter.aadl",
+        "line": 56,
+        "property": "Transmission_Time.PerByte",
+        "note": "",
+        "value": [
+         0.001,
+         0.01
+        ],
+        "unit": "ms/Byte"
+       },
+       {
+        "file": "osate2:core/org.osate.contribution.sei/resources/packages/Base_Types.aadl",
+        "line": 27,
+        "property": "Data_Size",
+        "note": "",
+        "value": [
+         2.0,
+         2.0
+        ],
+        "unit": "Bytes"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "software",
+    "name": "Software view (processes, threads, timing)",
+    "type": "AADL software view",
+    "elements": [
+     {
+      "id": "e_Lp_producer0_prs_producer_thr_f0",
+      "name": "processing latency of producer0_prs.producer_thr (f0): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_producer0_prs_producer_thr_f0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 20.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ core-examples/patterns/voter.aadl:98",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.0,
+        "G": [
+         10.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "producer0_prs.producer_thr",
+       "key": "proc:producer0_prs.producer_thr:f0",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/voter.aadl",
+        "line": 98,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         20.0,
+         20.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Ls_voter_prs_voter_thr_datain0",
+      "name": "sampling delay at voter_prs.voter_thr.datain0 (period 20 ms), asynchronous",
+      "symbol": "Ls_voter_prs_voter_thr_datain0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 20.0,
+       "source": "semantics-derived (OSATE SAMPLED): Period @ core-examples/patterns/voter.aadl:98",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.0,
+        "G": [
+         10.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SAMPLED",
+       "instance": "voter_prs.voter_thr.datain0",
+       "key": "sampling:voter_prs.voter_thr.datain0",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "sampling delay band [0, 20.0] ms of the periodic receiver, scaled about its centre 10.0 ms. k=0: fix the dispatch offset (time-triggered phasing): the receiver reads at a fixed, known phase after the sender. OSATE has no setting that gives this: under its synchronous-system setting the maximum becomes roundUpDiff(cumulative latency, P), in [0, P], only after an earlier sampling point; otherwise it stays P (LatencyReportEntry.getActualLatency). 0<k<1: phase jitter k*P. A shorter receiver period P'=k*P gives [0, k*P] instead (same width, centre moved): CAUSA's revision is the fixed-offset reading, not a period change."
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/voter.aadl",
+        "line": 98,
+        "property": "Period",
+        "note": "",
+        "value": [
+         20.0,
+         20.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_voter_prs_voter_thr_f0",
+      "name": "processing latency of voter_prs.voter_thr (f0): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_voter_prs_voter_thr_f0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 20.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ core-examples/patterns/voter.aadl:195",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.0,
+        "G": [
+         10.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "voter_prs.voter_thr",
+       "key": "proc:voter_prs.voter_thr:f0",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/voter.aadl",
+        "line": 195,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         20.0,
+         20.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_producer1_prs_producer_thr_f0",
+      "name": "processing latency of producer1_prs.producer_thr (f0): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_producer1_prs_producer_thr_f0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 20.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ core-examples/patterns/voter.aadl:98",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.0,
+        "G": [
+         10.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "producer1_prs.producer_thr",
+       "key": "proc:producer1_prs.producer_thr:f0",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/voter.aadl",
+        "line": 98,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         20.0,
+         20.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Ls_voter_prs_voter_thr_datain1",
+      "name": "sampling delay at voter_prs.voter_thr.datain1 (period 20 ms), asynchronous",
+      "symbol": "Ls_voter_prs_voter_thr_datain1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 20.0,
+       "source": "semantics-derived (OSATE SAMPLED): Period @ core-examples/patterns/voter.aadl:98",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.0,
+        "G": [
+         10.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SAMPLED",
+       "instance": "voter_prs.voter_thr.datain1",
+       "key": "sampling:voter_prs.voter_thr.datain1",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "sampling delay band [0, 20.0] ms of the periodic receiver, scaled about its centre 10.0 ms. k=0: fix the dispatch offset (time-triggered phasing): the receiver reads at a fixed, known phase after the sender. OSATE has no setting that gives this: under its synchronous-system setting the maximum becomes roundUpDiff(cumulative latency, P), in [0, P], only after an earlier sampling point; otherwise it stays P (LatencyReportEntry.getActualLatency). 0<k<1: phase jitter k*P. A shorter receiver period P'=k*P gives [0, k*P] instead (same width, centre moved): CAUSA's revision is the fixed-offset reading, not a period change."
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/voter.aadl",
+        "line": 98,
+        "property": "Period",
+        "note": "",
+        "value": [
+         20.0,
+         20.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_voter_prs_voter_thr_f1",
+      "name": "processing latency of voter_prs.voter_thr (f1): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_voter_prs_voter_thr_f1",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 20.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ core-examples/patterns/voter.aadl:195",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.0,
+        "G": [
+         10.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "voter_prs.voter_thr",
+       "key": "proc:voter_prs.voter_thr:f1",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/voter.aadl",
+        "line": 195,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         20.0,
+         20.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_producer2_prs_producer_thr_f0",
+      "name": "processing latency of producer2_prs.producer_thr (f0): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_producer2_prs_producer_thr_f0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 20.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ core-examples/patterns/voter.aadl:98",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.0,
+        "G": [
+         10.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "producer2_prs.producer_thr",
+       "key": "proc:producer2_prs.producer_thr:f0",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/voter.aadl",
+        "line": 98,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         20.0,
+         20.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Ls_voter_prs_voter_thr_datain2",
+      "name": "sampling delay at voter_prs.voter_thr.datain2 (period 20 ms), asynchronous",
+      "symbol": "Ls_voter_prs_voter_thr_datain2",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 20.0,
+       "source": "semantics-derived (OSATE SAMPLED): Period @ core-examples/patterns/voter.aadl:98",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.0,
+        "G": [
+         10.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SAMPLED",
+       "instance": "voter_prs.voter_thr.datain2",
+       "key": "sampling:voter_prs.voter_thr.datain2",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "sampling delay band [0, 20.0] ms of the periodic receiver, scaled about its centre 10.0 ms. k=0: fix the dispatch offset (time-triggered phasing): the receiver reads at a fixed, known phase after the sender. OSATE has no setting that gives this: under its synchronous-system setting the maximum becomes roundUpDiff(cumulative latency, P), in [0, P], only after an earlier sampling point; otherwise it stays P (LatencyReportEntry.getActualLatency). 0<k<1: phase jitter k*P. A shorter receiver period P'=k*P gives [0, k*P] instead (same width, centre moved): CAUSA's revision is the fixed-offset reading, not a period change."
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/voter.aadl",
+        "line": 98,
+        "property": "Period",
+        "note": "",
+        "value": [
+         20.0,
+         20.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_voter_prs_voter_thr_f2",
+      "name": "processing latency of voter_prs.voter_thr (f2): min UNKNOWN, max DEADLINE",
+      "symbol": "Lp_voter_prs_voter_thr_f2",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 20.0,
+       "source": "semantics-derived (OSATE UNKNOWN/DEADLINE): Period (as default Deadline) @ core-examples/patterns/voter.aadl:195",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.0,
+        "G": [
+         10.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/DEADLINE",
+       "instance": "voter_prs.voter_thr",
+       "key": "proc:voter_prs.voter_thr:f2",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/patterns/voter.aadl",
+        "line": 195,
+        "property": "Period (as default Deadline)",
+        "note": "worst case (max)",
+        "value": [
+         20.0,
+         20.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "R_f0_1",
+    "from_element_id": "e_Lbq_eth_producer0_prs_producer_thr_dataout_voter_aab958",
+    "to_element_id": "e_L_f0",
+    "operator": "affine",
+    "expression": "L_f0 = 1.0*Lbq_eth_producer0_prs_producer_thr_dataout_voter_aab958 + 1.0*Lp_producer0_prs_producer_thr_f0 + 1.0*Lp_voter_prs_voter_thr_f0 + 1.0*Ls_voter_prs_voter_thr_datain0 + 1.0*TTf_eth + 2.0*TTb_eth",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_f0_2",
+    "from_element_id": "e_Lp_producer0_prs_producer_thr_f0",
+    "to_element_id": "e_L_f0",
+    "operator": "affine",
+    "expression": "L_f0 = 1.0*Lbq_eth_producer0_prs_producer_thr_dataout_voter_aab958 + 1.0*Lp_producer0_prs_producer_thr_f0 + 1.0*Lp_voter_prs_voter_thr_f0 + 1.0*Ls_voter_prs_voter_thr_datain0 + 1.0*TTf_eth + 2.0*TTb_eth",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_f0_3",
+    "from_element_id": "e_Lp_voter_prs_voter_thr_f0",
+    "to_element_id": "e_L_f0",
+    "operator": "affine",
+    "expression": "L_f0 = 1.0*Lbq_eth_producer0_prs_producer_thr_dataout_voter_aab958 + 1.0*Lp_producer0_prs_producer_thr_f0 + 1.0*Lp_voter_prs_voter_thr_f0 + 1.0*Ls_voter_prs_voter_thr_datain0 + 1.0*TTf_eth + 2.0*TTb_eth",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_f0_4",
+    "from_element_id": "e_Ls_voter_prs_voter_thr_datain0",
+    "to_element_id": "e_L_f0",
+    "operator": "affine",
+    "expression": "L_f0 = 1.0*Lbq_eth_producer0_prs_producer_thr_dataout_voter_aab958 + 1.0*Lp_producer0_prs_producer_thr_f0 + 1.0*Lp_voter_prs_voter_thr_f0 + 1.0*Ls_voter_prs_voter_thr_datain0 + 1.0*TTf_eth + 2.0*TTb_eth",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_f0_5",
+    "from_element_id": "e_TTf_eth",
+    "to_element_id": "e_L_f0",
+    "operator": "affine",
+    "expression": "L_f0 = 1.0*Lbq_eth_producer0_prs_producer_thr_dataout_voter_aab958 + 1.0*Lp_producer0_prs_producer_thr_f0 + 1.0*Lp_voter_prs_voter_thr_f0 + 1.0*Ls_voter_prs_voter_thr_datain0 + 1.0*TTf_eth + 2.0*TTb_eth",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_f0_6",
+    "from_element_id": "e_TTb_eth",
+    "to_element_id": "e_L_f0",
+    "operator": "affine",
+    "expression": "L_f0 = 1.0*Lbq_eth_producer0_prs_producer_thr_dataout_voter_aab958 + 1.0*Lp_producer0_prs_producer_thr_f0 + 1.0*Lp_voter_prs_voter_thr_f0 + 1.0*Ls_voter_prs_voter_thr_datain0 + 1.0*TTf_eth + 2.0*TTb_eth",
+    "upr_type": "parametric",
+    "affine_coeff": 2.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_f0",
+    "from_element_id": "e_L_f0",
+    "to_element_id": "e_L_f0_max",
+    "operator": "<=",
+    "expression": "L_f0 <= L_f0_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_f0 <= L_f0_max",
+    "description": "valhi(50.0 ms) from Latency => 20.0 .. 50.0 ms",
+    "provenance": "core-examples/patterns/voter.aadl:267"
+   },
+   {
+    "id": "R_f1_1",
+    "from_element_id": "e_Lbq_eth_producer1_prs_producer_thr_dataout_voter_136cad",
+    "to_element_id": "e_L_f1",
+    "operator": "affine",
+    "expression": "L_f1 = 1.0*Lbq_eth_producer1_prs_producer_thr_dataout_voter_136cad + 1.0*Lp_producer1_prs_producer_thr_f0 + 1.0*Lp_voter_prs_voter_thr_f1 + 1.0*Ls_voter_prs_voter_thr_datain1 + 1.0*TTf_eth + 2.0*TTb_eth",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_f1_2",
+    "from_element_id": "e_Lp_producer1_prs_producer_thr_f0",
+    "to_element_id": "e_L_f1",
+    "operator": "affine",
+    "expression": "L_f1 = 1.0*Lbq_eth_producer1_prs_producer_thr_dataout_voter_136cad + 1.0*Lp_producer1_prs_producer_thr_f0 + 1.0*Lp_voter_prs_voter_thr_f1 + 1.0*Ls_voter_prs_voter_thr_datain1 + 1.0*TTf_eth + 2.0*TTb_eth",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_f1_3",
+    "from_element_id": "e_Lp_voter_prs_voter_thr_f1",
+    "to_element_id": "e_L_f1",
+    "operator": "affine",
+    "expression": "L_f1 = 1.0*Lbq_eth_producer1_prs_producer_thr_dataout_voter_136cad + 1.0*Lp_producer1_prs_producer_thr_f0 + 1.0*Lp_voter_prs_voter_thr_f1 + 1.0*Ls_voter_prs_voter_thr_datain1 + 1.0*TTf_eth + 2.0*TTb_eth",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_f1_4",
+    "from_element_id": "e_Ls_voter_prs_voter_thr_datain1",
+    "to_element_id": "e_L_f1",
+    "operator": "affine",
+    "expression": "L_f1 = 1.0*Lbq_eth_producer1_prs_producer_thr_dataout_voter_136cad + 1.0*Lp_producer1_prs_producer_thr_f0 + 1.0*Lp_voter_prs_voter_thr_f1 + 1.0*Ls_voter_prs_voter_thr_datain1 + 1.0*TTf_eth + 2.0*TTb_eth",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_f1_5",
+    "from_element_id": "e_TTf_eth",
+    "to_element_id": "e_L_f1",
+    "operator": "affine",
+    "expression": "L_f1 = 1.0*Lbq_eth_producer1_prs_producer_thr_dataout_voter_136cad + 1.0*Lp_producer1_prs_producer_thr_f0 + 1.0*Lp_voter_prs_voter_thr_f1 + 1.0*Ls_voter_prs_voter_thr_datain1 + 1.0*TTf_eth + 2.0*TTb_eth",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_f1_6",
+    "from_element_id": "e_TTb_eth",
+    "to_element_id": "e_L_f1",
+    "operator": "affine",
+    "expression": "L_f1 = 1.0*Lbq_eth_producer1_prs_producer_thr_dataout_voter_136cad + 1.0*Lp_producer1_prs_producer_thr_f0 + 1.0*Lp_voter_prs_voter_thr_f1 + 1.0*Ls_voter_prs_voter_thr_datain1 + 1.0*TTf_eth + 2.0*TTb_eth",
+    "upr_type": "parametric",
+    "affine_coeff": 2.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f1: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_f1",
+    "from_element_id": "e_L_f1",
+    "to_element_id": "e_L_f1_max",
+    "operator": "<=",
+    "expression": "L_f1 <= L_f1_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_f1 <= L_f1_max",
+    "description": "valhi(50.0 ms) from Latency => 20.0 .. 50.0 ms",
+    "provenance": "core-examples/patterns/voter.aadl:269"
+   },
+   {
+    "id": "R_f2_1",
+    "from_element_id": "e_Lbq_eth_producer2_prs_producer_thr_dataout_voter_26f581",
+    "to_element_id": "e_L_f2",
+    "operator": "affine",
+    "expression": "L_f2 = 1.0*Lbq_eth_producer2_prs_producer_thr_dataout_voter_26f581 + 1.0*Lp_producer2_prs_producer_thr_f0 + 1.0*Lp_voter_prs_voter_thr_f2 + 1.0*Ls_voter_prs_voter_thr_datain2 + 1.0*TTf_eth + 2.0*TTb_eth",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_f2_2",
+    "from_element_id": "e_Lp_producer2_prs_producer_thr_f0",
+    "to_element_id": "e_L_f2",
+    "operator": "affine",
+    "expression": "L_f2 = 1.0*Lbq_eth_producer2_prs_producer_thr_dataout_voter_26f581 + 1.0*Lp_producer2_prs_producer_thr_f0 + 1.0*Lp_voter_prs_voter_thr_f2 + 1.0*Ls_voter_prs_voter_thr_datain2 + 1.0*TTf_eth + 2.0*TTb_eth",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_f2_3",
+    "from_element_id": "e_Lp_voter_prs_voter_thr_f2",
+    "to_element_id": "e_L_f2",
+    "operator": "affine",
+    "expression": "L_f2 = 1.0*Lbq_eth_producer2_prs_producer_thr_dataout_voter_26f581 + 1.0*Lp_producer2_prs_producer_thr_f0 + 1.0*Lp_voter_prs_voter_thr_f2 + 1.0*Ls_voter_prs_voter_thr_datain2 + 1.0*TTf_eth + 2.0*TTb_eth",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_f2_4",
+    "from_element_id": "e_Ls_voter_prs_voter_thr_datain2",
+    "to_element_id": "e_L_f2",
+    "operator": "affine",
+    "expression": "L_f2 = 1.0*Lbq_eth_producer2_prs_producer_thr_dataout_voter_26f581 + 1.0*Lp_producer2_prs_producer_thr_f0 + 1.0*Lp_voter_prs_voter_thr_f2 + 1.0*Ls_voter_prs_voter_thr_datain2 + 1.0*TTf_eth + 2.0*TTb_eth",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_f2_5",
+    "from_element_id": "e_TTf_eth",
+    "to_element_id": "e_L_f2",
+    "operator": "affine",
+    "expression": "L_f2 = 1.0*Lbq_eth_producer2_prs_producer_thr_dataout_voter_26f581 + 1.0*Lp_producer2_prs_producer_thr_f0 + 1.0*Lp_voter_prs_voter_thr_f2 + 1.0*Ls_voter_prs_voter_thr_datain2 + 1.0*TTf_eth + 2.0*TTb_eth",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_f2_6",
+    "from_element_id": "e_TTb_eth",
+    "to_element_id": "e_L_f2",
+    "operator": "affine",
+    "expression": "L_f2 = 1.0*Lbq_eth_producer2_prs_producer_thr_dataout_voter_26f581 + 1.0*Lp_producer2_prs_producer_thr_f0 + 1.0*Lp_voter_prs_voter_thr_f2 + 1.0*Ls_voter_prs_voter_thr_datain2 + 1.0*TTf_eth + 2.0*TTb_eth",
+    "upr_type": "parametric",
+    "affine_coeff": 2.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of f2: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_f2",
+    "from_element_id": "e_L_f2",
+    "to_element_id": "e_L_f2_max",
+    "operator": "<=",
+    "expression": "L_f2 <= L_f2_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_f2 <= L_f2_max",
+    "description": "valhi(50.0 ms) from Latency => 20.0 .. 50.0 ms",
+    "provenance": "core-examples/patterns/voter.aadl:271"
+   }
+  ],
+  "provenance": {
+   "author": "osate/examples (SEI), extracted by tools/aadl",
+   "source": "osate/examples@8db5647c7d9d",
+   "semantics": "osate/osate2@d1aa7f7fbca3",
+   "root": "voter_example.i",
+   "scoped_parts": [
+    "L_f0",
+    "L_f0_max",
+    "L_f1",
+    "L_f1_max",
+    "L_f2",
+    "L_f2_max"
+   ],
+   "variant": "A"
+  }
+ }
+]

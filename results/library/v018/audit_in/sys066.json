@@ -1,0 +1,127 @@
+{
+ "id": "MSL/Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Characteristics",
+ "elements": [
+  {
+   "name": "imsData_Jr",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "imsData_Rs",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q__imsData_Js",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__imsQS_Jr",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__imsQS_Js",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__imsQS_Rs",
+   "band": false,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "kind": "physical",
+   "target": "q__imsData_Js",
+   "inputs": [
+    "imsData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R2",
+   "kind": "physical",
+   "target": "q__imsQS_Jr",
+   "inputs": [
+    "imsData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R3",
+   "kind": "physical",
+   "target": "q__imsQS_Js",
+   "inputs": [
+    "imsData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R4",
+   "kind": "physical",
+   "target": "q__imsQS_Rs",
+   "inputs": [
+    "imsData_Rs"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  }
+ ],
+ "rules": [
+  {
+   "id": "B4__imsData_Js",
+   "element": "q__imsData_Js",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B4__imsQS_Jr",
+   "element": "q__imsQS_Jr",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B4__imsQS_Js",
+   "element": "q__imsQS_Js",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B1__imsQS_Rs",
+   "element": "q__imsQS_Rs",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0015
+   }
+  }
+ ]
+}

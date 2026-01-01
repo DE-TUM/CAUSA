@@ -1,0 +1,62 @@
+{
+ "causa": {
+  "name": "CAUSA (reference)",
+  "applicable": 28,
+  "groups": 28,
+  "total": 23.055330384027165,
+  "ratio_to_causa": 1.0,
+  "more_than_causa": 0,
+  "max_ratio": 1.0,
+  "failing": 0
+ },
+ "coef": {
+  "name": "CAUSA w/o constraints",
+  "applicable": 28,
+  "groups": 28,
+  "total": 23.254024175281533,
+  "ratio_to_causa": 1.0086181281267617,
+  "more_than_causa": 6,
+  "max_ratio": 1.1530534672642472,
+  "failing": 0
+ },
+ "greedy": {
+  "name": "greedy by contribution",
+  "applicable": 28,
+  "groups": 28,
+  "total": 23.925794504710105,
+  "ratio_to_causa": 1.0377554390322683,
+  "more_than_causa": 1,
+  "max_ratio": 1.4300411134088078,
+  "failing": 0
+ },
+ "tight": {
+  "name": "tighten all uniformly",
+  "applicable": 28,
+  "groups": 28,
+  "total": 23.79169561559127,
+  "ratio_to_causa": 1.0319390448672234,
+  "more_than_causa": 8,
+  "max_ratio": 1.330495387212609,
+  "failing": 0
+ },
+ "band": {
+  "name": "greedy largest band",
+  "applicable": 28,
+  "groups": 28,
+  "total": 24.362574028947456,
+  "ratio_to_causa": 1.05670027811989,
+  "more_than_causa": 2,
+  "max_ratio": 1.4821097241417884,
+  "failing": 0
+ },
+ "exhaustive": {
+  "name": "exhaustive search",
+  "applicable": 28,
+  "groups": 28,
+  "total": 30.0,
+  "ratio_to_causa": 1.3012175275867717,
+  "more_than_causa": 27,
+  "max_ratio": 36.41645142401275,
+  "failing": 0
+ }
+}

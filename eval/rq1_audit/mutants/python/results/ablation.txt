@@ -1,0 +1,6 @@
+no a(s)=0 for unreachable s      caught by: ['F04_contradiction_via_unreachable_source', 'F08_eps_zero_edges', 'F09_undefined_retained', 'F13_nonlinear_lambda', 'F14_unknown_gain']
+no a(lambda)=0                   caught by: ['F02_contradiction_via_sum_fact', 'F04_contradiction_via_unreachable_source', 'F06_redundancy_through_or', 'F08_eps_zero_edges', 'F09_undefined_retained', 'F13_nonlinear_lambda']
+no rho<=r                        caught by: ['F03_contradiction_via_chain_fact', 'F05_redundancy_ret_by_arr', 'F06_redundancy_through_or', 'F07_equivalence_group', 'M06_spec_bound_retained']
+no affine mapping                caught by: ['M02_affine_translation', 'M03_chain_contradiction_after_mapping', 'M04_zero_gain']
+signed m (no abs)                caught by: ['M02_affine_translation']
+unknown gain treated linear      caught by: ['F15_unknown_gain_lambda']

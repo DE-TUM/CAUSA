@@ -1,0 +1,1932 @@
+[
+  {
+    "scenario_id": "proc_mms_01_swat_tep_coupled_process",
+    "name": "SWaT-TEP Coupled Process",
+    "description": "Water treatment (tank mass-balance, pump/flow, chlorine dosing/pH) coupled to a Tennessee-Eastman reactor energy balance, with the shared cooling-water link, affine-only. Each certified quantity is a chain endpoint and every propagating relation is an operating-point linearization (affine).",
+    "nl_description": "Water treatment (tank mass-balance, pump/flow, chlorine dosing/pH) coupled to a Tennessee-Eastman reactor energy balance, with the shared cooling-water link, affine-only. Each certified quantity is a chain endpoint and every propagating relation is an operating-point linearization (affine).",
+    "models": [
+      {
+        "id": "M1",
+        "name": "Tank Level Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e2",
+            "name": "Raw Water Inflow",
+            "symbol": "FIT101",
+            "unit": "m3/h",
+            "uncertainty": {
+              "min": 2.2,
+              "max": 2.8,
+              "source": "ROOT: T101 inflow (SWaT P1)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2.5,
+                "G": [
+                  0.3
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "sourced",
+              "citation": "minicps examples/swat-s1 (SWaT P1 tutorial)",
+              "location": "utils.py:31 (2.55)",
+              "note": null
+            }
+          },
+          {
+            "id": "e20",
+            "name": "Previous Level",
+            "symbol": "L_prev",
+            "unit": "mm",
+            "uncertainty": {
+              "min": 470.0,
+              "max": 510.0,
+              "source": "ROOT: tank level at window start (integrator IC)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 490.0,
+                "G": [
+                  20.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e21",
+            "name": "P101 Rated Outflow",
+            "symbol": "Q_p1_rated",
+            "unit": "m3/h",
+            "uncertainty": {
+              "min": 2.1,
+              "max": 2.6,
+              "source": "ROOT: constant-flow pump rating (minicps)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2.35,
+                "G": [
+                  0.25
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "sourced",
+              "citation": "minicps examples/swat-s1 (SWaT P1 tutorial)",
+              "location": "utils.py:32 (2.45)",
+              "note": null
+            }
+          },
+          {
+            "id": "e22",
+            "name": "P101 Outflow",
+            "symbol": "Q_p1out",
+            "unit": "m3/h",
+            "uncertainty": {
+              "min": 2.1,
+              "max": 2.6,
+              "source": "DERIVED: Q_p1out",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2.35,
+                "G": [
+                  0.25
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "sourced",
+              "citation": "minicps examples/swat-s1 (SWaT P1 tutorial)",
+              "location": "utils.py:32 (2.45)",
+              "note": null
+            }
+          },
+          {
+            "id": "e23",
+            "name": "Net Tank Flow",
+            "symbol": "Q_net",
+            "unit": "m3/h",
+            "uncertainty": {
+              "min": -0.25,
+              "max": 0.55,
+              "source": "DERIVED: Q_net",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.1499999999999999,
+                "G": [
+                  0.4
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "sourced",
+              "citation": "minicps examples/swat-s1 (SWaT P1 tutorial)",
+              "location": "utils.py:31-32 (2.55 - 2.45)",
+              "note": null
+            }
+          },
+          {
+            "id": "e1",
+            "name": "Raw Tank Level",
+            "symbol": "LIT101",
+            "unit": "mm",
+            "uncertainty": {
+              "min": 470.005,
+              "max": 530.005,
+              "source": "DERIVED: LIT101",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 500.005,
+                "G": [
+                  30.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "M2",
+        "name": "Pump and Flow Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e3",
+            "name": "P101 Pump State",
+            "symbol": "PMP101",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.85,
+              "max": 1.15,
+              "source": "ROOT: pump speed/state",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1.0,
+                "G": [
+                  0.15
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": "v2 named a source that does not state this value; citation removed"
+            }
+          },
+          {
+            "id": "e24",
+            "name": "Static Discharge Head",
+            "symbol": "P_static",
+            "unit": "bar",
+            "uncertainty": {
+              "min": 0.3,
+              "max": 0.7,
+              "source": "ROOT: static head",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.5,
+                "G": [
+                  0.2
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e25",
+            "name": "MV201 Valve Opening",
+            "symbol": "valve_open",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.7,
+              "max": 1.3,
+              "source": "ROOT: valve position",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1.0,
+                "G": [
+                  0.3
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e4",
+            "name": "Pump Discharge Pressure",
+            "symbol": "P_pump",
+            "unit": "bar",
+            "uncertainty": {
+              "min": 2.1,
+              "max": 2.9,
+              "source": "DERIVED: P_pump",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2.5,
+                "G": [
+                  0.4
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e5",
+            "name": "Total Flow",
+            "symbol": "Q_total",
+            "unit": "m3/h",
+            "uncertainty": {
+              "min": 3.1,
+              "max": 3.9,
+              "source": "DERIVED: Q_total",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 3.5,
+                "G": [
+                  0.4
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "M3",
+        "name": "Chemical Dosing Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e8",
+            "name": "NaOCl Dose Rate",
+            "symbol": "R_dose",
+            "unit": "mL/h",
+            "uncertainty": {
+              "min": 4.2,
+              "max": 5.8,
+              "source": "ROOT: dosing pump rate (SWaT P2/P3)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 5.0,
+                "G": [
+                  0.8
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "SWaT dataset documentation (iTrust)",
+              "location": null,
+              "note": "not verified in the audit (SWaT documentation request-gated; TE relation forms not re-audited against Downs & Vogel 1993 / teprob.f)"
+            }
+          },
+          {
+            "id": "e26",
+            "name": "Chlorine Demand",
+            "symbol": "Cl_demand",
+            "unit": "mg/L",
+            "uncertainty": {
+              "min": 0.1,
+              "max": 0.9,
+              "source": "ROOT: organics/ammonia demand",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.5,
+                "G": [
+                  0.4
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "SWaT dataset documentation (iTrust)",
+              "location": null,
+              "note": "not verified in the audit (SWaT documentation request-gated; TE relation forms not re-audited against Downs & Vogel 1993 / teprob.f)"
+            }
+          },
+          {
+            "id": "e27",
+            "name": "Raw Water pH",
+            "symbol": "pH_raw",
+            "unit": "pH",
+            "uncertainty": {
+              "min": 6.3,
+              "max": 7.3,
+              "source": "ROOT: incoming pH",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 6.8,
+                "G": [
+                  0.5
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "SWaT dataset documentation (iTrust)",
+              "location": null,
+              "note": "not verified in the audit (SWaT documentation request-gated; TE relation forms not re-audited against Downs & Vogel 1993 / teprob.f)"
+            }
+          },
+          {
+            "id": "e28",
+            "name": "Applied Chlorine",
+            "symbol": "Cl_applied",
+            "unit": "mg/L",
+            "uncertainty": {
+              "min": 1.5,
+              "max": 2.5,
+              "source": "DERIVED: Cl_applied",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2.0,
+                "G": [
+                  0.5
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "SWaT dataset documentation (iTrust)",
+              "location": null,
+              "note": "not verified in the audit (SWaT documentation request-gated; TE relation forms not re-audited against Downs & Vogel 1993 / teprob.f)"
+            }
+          },
+          {
+            "id": "e7",
+            "name": "Chlorine Residual",
+            "symbol": "Cl_res",
+            "unit": "mg/L",
+            "uncertainty": {
+              "min": 1.2,
+              "max": 1.8,
+              "source": "DERIVED: Cl_res",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1.5,
+                "G": [
+                  0.3
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "SWaT dataset documentation (iTrust)",
+              "location": null,
+              "note": "not verified in the audit (SWaT documentation request-gated; TE relation forms not re-audited against Downs & Vogel 1993 / teprob.f)"
+            }
+          },
+          {
+            "id": "e6",
+            "name": "pH Analyzer",
+            "symbol": "AIT202",
+            "unit": "pH",
+            "uncertainty": {
+              "min": 6.7,
+              "max": 7.3,
+              "source": "DERIVED: AIT202",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 7.0,
+                "G": [
+                  0.3
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "SWaT dataset documentation (iTrust)",
+              "location": null,
+              "note": "not verified in the audit (SWaT documentation request-gated; TE relation forms not re-audited against Downs & Vogel 1993 / teprob.f)"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M4",
+        "name": "Thermal and Quality Model (TEP)",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e10",
+            "name": "Coolant Valve",
+            "symbol": "XMEAS21",
+            "unit": "frac",
+            "uncertainty": {
+              "min": 0.3611,
+              "max": 0.4611,
+              "source": "ROOT: reactor cooling water flow, TEP XMV(10), base 41.106 % (Downs & Vogel 1993 Table 3); key XMEAS21 kept from v2 (in D&V numbering XMEAS(21) is the reactor cooling water outlet temperature)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.41106,
+                "G": [
+                  0.05
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "sourced",
+              "citation": "Downs & Vogel, A plant-wide industrial process control problem, Comput. Chem. Eng. 17(3):245-255, 1993",
+              "location": "Table 3 p.248 (XMV(10) 41.106 %); teprob.f:1107, :1111",
+              "note": "key XMEAS21 is a v2 misnomer for XMV(10); see CITATIONS_ERRATA.md"
+            }
+          },
+          {
+            "id": "e29",
+            "name": "Reactor Feed Temperature",
+            "symbol": "T_feed",
+            "unit": "degC",
+            "uncertainty": {
+              "min": 35.0,
+              "max": 55.0,
+              "source": "ROOT (correlated, A!=[]): TEP feed temperature with correlated sensor/process tolerance -> LP attribution.",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 45.0,
+                "G": [
+                  10.0,
+                  4.0
+                ],
+                "A": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "sourced",
+              "citation": "Jamsa, MPC for the Tennessee Eastman Process (Aalto MSc thesis), reproducing Downs & Vogel 1993",
+              "location": "Table A1: A feed and A+C feed temperature 45 degC",
+              "note": null
+            }
+          },
+          {
+            "id": "e30",
+            "name": "A-Feed Rate",
+            "symbol": "F_A",
+            "unit": "kscmh",
+            "uncertainty": {
+              "min": 0.1837,
+              "max": 0.3173,
+              "source": "ROOT: TEP A feed (stream 1); Downs & Vogel 1993 Table 4 XMEAS(1) base 0.25052 kscmh, Table 3 XMV(3) range 0-1.017 kscmh",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.25052,
+                "G": [
+                  0.06680533333333334
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "sourced",
+              "citation": "Downs & Vogel, A plant-wide industrial process control problem, Comput. Chem. Eng. 17(3):245-255, 1993",
+              "location": "Table 4 p.249 (XMEAS(1) 0.25052 kscmh); Table 3 p.248 (XMV(3) 0-1.017 kscmh)",
+              "note": "relative v2 width (absolute width would cross 0)"
+            }
+          },
+          {
+            "id": "e31",
+            "name": "A and C Feed Rate",
+            "symbol": "F_C",
+            "unit": "kscmh",
+            "uncertainty": {
+              "min": 6.855,
+              "max": 11.8404,
+              "source": "ROOT: TEP A and C feed (stream 4); Downs & Vogel 1993 Table 4 XMEAS(4) base 9.3477 kscmh, Table 3 XMV(4) range 0-15.25 kscmh",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 9.3477,
+                "G": [
+                  2.49272
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "sourced",
+              "citation": "Downs & Vogel, A plant-wide industrial process control problem, Comput. Chem. Eng. 17(3):245-255, 1993",
+              "location": "Table 4 p.249 (XMEAS(4) 9.3477 kscmh); Table 3 p.248 (XMV(4) 0-15.25 kscmh)",
+              "note": "relative v2 width (absolute width would exceed 15.25)"
+            }
+          },
+          {
+            "id": "e32",
+            "name": "Reaction Exothermicity",
+            "symbol": "k_rxn",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.8,
+              "max": 1.2,
+              "source": "ROOT: reaction heat coefficient",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1.0,
+                "G": [
+                  0.2
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Tennessee Eastman process model (Downs & Vogel)",
+              "location": null,
+              "note": "not verified in the audit (SWaT documentation request-gated; TE relation forms not re-audited against Downs & Vogel 1993 / teprob.f)"
+            }
+          },
+          {
+            "id": "e33",
+            "name": "Total Reactant Feed",
+            "symbol": "F_AC",
+            "unit": "kscmh",
+            "uncertainty": {
+              "min": 7.0387,
+              "max": 12.1577,
+              "source": "DERIVED: F_AC",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 9.59822,
+                "G": [
+                  2.559525333333333
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "sourced",
+              "citation": "Downs & Vogel, A plant-wide industrial process control problem, Comput. Chem. Eng. 17(3):245-255, 1993",
+              "location": "Table 4 p.249 (stream 1 + stream 4 = 9.59822 kscmh)",
+              "note": "relative v2 width"
+            }
+          },
+          {
+            "id": "e34",
+            "name": "Reaction Heat",
+            "symbol": "Q_rxn",
+            "unit": "degC-eq",
+            "uncertainty": {
+              "min": -3.2009,
+              "max": 12.7991,
+              "source": "DERIVED: Q_rxn",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 4.79911,
+                "G": [
+                  8.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Tennessee Eastman process model (Downs & Vogel)",
+              "location": null,
+              "note": "not verified in the audit (SWaT documentation request-gated; TE relation forms not re-audited against Downs & Vogel 1993 / teprob.f)"
+            }
+          },
+          {
+            "id": "e35",
+            "name": "Coolant Heat Removal",
+            "symbol": "Q_cool",
+            "unit": "degC-eq",
+            "uncertainty": {
+              "min": 9.6883,
+              "max": 17.6883,
+              "source": "DERIVED: Q_cool",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 13.688297999999998,
+                "G": [
+                  4.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "Tennessee Eastman process model (Downs & Vogel)",
+              "location": null,
+              "note": "not verified in the audit (SWaT documentation request-gated; TE relation forms not re-audited against Downs & Vogel 1993 / teprob.f)"
+            }
+          },
+          {
+            "id": "e9",
+            "name": "Reactor Temperature",
+            "symbol": "XMEAS11",
+            "unit": "degC",
+            "uncertainty": {
+              "min": 32.1108,
+              "max": 40.1108,
+              "source": "DERIVED: XMEAS11 = T_feed + Q_rxn - Q_cool (corpus construct; it does not reproduce the TE reactor: Downs & Vogel 1993 Table 4 gives reactor temperature XMEAS(9) 120.40 degC); key XMEAS11 kept from v2 (in D&V numbering XMEAS(11) is the product separator temperature)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 36.110812,
+                "G": [
+                  4.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": "derived by the corpus chain T_feed + Q_rxn - Q_cool, which does not reproduce the TE reactor (D&V 1993 Table 4: reactor temperature XMEAS(9) 120.40 degC); key XMEAS11 is a v2 misnomer; see CITATIONS_ERRATA.md"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M5",
+        "name": "Safety and Quality Requirements",
+        "type": "RequirementModel",
+        "elements": [
+          {
+            "id": "f11",
+            "name": "Max Tank Level",
+            "symbol": "LIT_max",
+            "unit": "mm",
+            "fixed_value": 800.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "overflow limit"
+            },
+            "provenance": {
+              "status": "sourced",
+              "citation": "minicps examples/swat-s1 (SWaT P1 tutorial)",
+              "location": "utils.py:52 ('H': 800.0)",
+              "note": null
+            }
+          },
+          {
+            "id": "f12",
+            "name": "Max pH",
+            "symbol": "pH_max",
+            "unit": "pH",
+            "fixed_value": 8.5,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "water quality"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "SWaT dataset documentation (iTrust)",
+              "location": null,
+              "note": "not verified in the audit (SWaT documentation request-gated; TE relation forms not re-audited against Downs & Vogel 1993 / teprob.f)"
+            }
+          },
+          {
+            "id": "f13",
+            "name": "Max Reactor Temp",
+            "symbol": "T_max",
+            "unit": "degC",
+            "fixed_value": 150.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "TEP reactor temperature normal operating high limit 150 degC (Downs & Vogel 1993 Table 6); shutdown limit 175 degC"
+            },
+            "provenance": {
+              "status": "sourced",
+              "citation": "Downs & Vogel, A plant-wide industrial process control problem, Comput. Chem. Eng. 17(3):245-255, 1993",
+              "location": "Table 6 p.249 (reactor temperature normal operating high limit 150 degC)",
+              "note": "shutdown limit 175 degC (Table 6; teprob.f:701)"
+            }
+          },
+          {
+            "id": "f14",
+            "name": "Max Chlorine",
+            "symbol": "Cl_max",
+            "unit": "mg/L",
+            "fixed_value": 4.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "disinfection limit"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "SWaT dataset documentation (iTrust)",
+              "location": null,
+              "note": "not verified in the audit (SWaT documentation request-gated; TE relation forms not re-audited against Downs & Vogel 1993 / teprob.f)"
+            }
+          },
+          {
+            "id": "f15",
+            "name": "Max Flow",
+            "symbol": "Q_max",
+            "unit": "m3/h",
+            "fixed_value": 5.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "hydraulic limit"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "SWaT dataset documentation (iTrust)",
+              "location": null,
+              "note": "not verified in the audit (SWaT documentation request-gated; TE relation forms not re-audited against Downs & Vogel 1993 / teprob.f)"
+            }
+          }
+        ]
+      }
+    ],
+    "consistency_relations": [
+      {
+        "id": "QP11",
+        "from_element_id": "e21",
+        "to_element_id": "e22",
+        "operator": "affine",
+        "expression": "e22 = 1*e21 + 2.35*e3 + -2.35",
+        "description": "affine de22/de21 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999999697012
+        ],
+        "affine_offset": -2.349999999857596,
+        "upr_sigma": "sigma(e21) affine: coeff=1 offset=-2.35",
+        "upr_description": "affine de22/de21 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "minicps examples/swat-s1 (SWaT P1 tutorial)",
+          "location": "physical_process.py:76-78 (rated flow x pump state)",
+          "note": null
+        }
+      },
+      {
+        "id": "QP12",
+        "from_element_id": "e3",
+        "to_element_id": "e22",
+        "operator": "affine",
+        "expression": "e22 = 1*e21 + 2.35*e3 + -2.35",
+        "description": "affine de22/de3 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          2.349999999928798
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e3) affine: coeff=2.35 offset=0",
+        "upr_description": "affine de22/de3 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "minicps examples/swat-s1 (SWaT P1 tutorial)",
+          "location": "physical_process.py:76-78 (rated flow x pump state)",
+          "note": null
+        }
+      },
+      {
+        "id": "QNET1",
+        "from_element_id": "e2",
+        "to_element_id": "e23",
+        "operator": "affine",
+        "expression": "e23 = 1*e2 + -1*e22 + 2.34417e-11",
+        "description": "affine de23/de2 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999999621424
+        ],
+        "affine_offset": 2.3441693031145405e-11,
+        "upr_sigma": "sigma(e2) affine: coeff=1 offset=2.34417e-11",
+        "upr_description": "affine de23/de2 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "minicps examples/swat-s1 (SWaT P1 tutorial)",
+          "location": "physical_process.py:66-80 (inflow minus outflow)",
+          "note": null
+        }
+      },
+      {
+        "id": "QNET2",
+        "from_element_id": "e22",
+        "to_element_id": "e23",
+        "operator": "affine",
+        "expression": "e23 = 1*e2 + -1*e22 + 2.34417e-11",
+        "description": "affine de23/de22 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -0.9999999999697012
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e22) affine: coeff=-1 offset=0",
+        "upr_description": "affine de23/de22 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "minicps examples/swat-s1 (SWaT P1 tutorial)",
+          "location": "physical_process.py:66-80 (inflow minus outflow)",
+          "note": null
+        }
+      },
+      {
+        "id": "LIT1",
+        "from_element_id": "e20",
+        "to_element_id": "e1",
+        "operator": "affine",
+        "expression": "e1 = 1*e20 + 66.7*e23 + 7.85695e-09",
+        "description": "affine de1/de20 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.0000000000273963
+        ],
+        "affine_offset": 7.856954198359745e-09,
+        "upr_sigma": "sigma(e20) affine: coeff=1 offset=7.85695e-09",
+        "upr_description": "affine de1/de20 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "minicps examples/swat-s1 (SWaT P1 tutorial)",
+          "location": "physical_process.py:62, :87; utils.py:30 (TANK_SECTION 1.5)",
+          "note": null
+        }
+      },
+      {
+        "id": "LIT2",
+        "from_element_id": "e23",
+        "to_element_id": "e1",
+        "operator": "affine",
+        "expression": "e1 = 1*e20 + 66.7*e23 + 7.85695e-09",
+        "description": "affine de1/de23 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          66.69999985812565
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e23) affine: coeff=66.7 offset=0",
+        "upr_description": "affine de1/de23 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "minicps examples/swat-s1 (SWaT P1 tutorial)",
+          "location": "physical_process.py:62, :87; utils.py:30 (TANK_SECTION 1.5)",
+          "note": null
+        }
+      },
+      {
+        "id": "PPMP1",
+        "from_element_id": "e24",
+        "to_element_id": "e4",
+        "operator": "affine",
+        "expression": "e4 = 1*e24 + 2*e3 + -1.274e-10",
+        "description": "affine de4/de24 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.000000000139778
+        ],
+        "affine_offset": -1.2740031252178596e-10,
+        "upr_sigma": "sigma(e24) affine: coeff=1 offset=-1.274e-10",
+        "upr_description": "affine de4/de24 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PPMP2",
+        "from_element_id": "e3",
+        "to_element_id": "e4",
+        "operator": "affine",
+        "expression": "e4 = 1*e24 + 2*e3 + -1.274e-10",
+        "description": "affine de4/de3 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          2.0000000000575113
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e3) affine: coeff=2 offset=0",
+        "upr_description": "affine de4/de3 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "QTOT1",
+        "from_element_id": "e4",
+        "to_element_id": "e5",
+        "operator": "affine",
+        "expression": "e5 = 1.4*e4 + 3.5*e25 + -3.5",
+        "description": "affine de5/de4 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.3999999999292358
+        ],
+        "affine_offset": -3.499999999646178,
+        "upr_sigma": "sigma(e4) affine: coeff=1.4 offset=-3.5",
+        "upr_description": "affine de5/de4 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "QTOT2",
+        "from_element_id": "e25",
+        "to_element_id": "e5",
+        "operator": "affine",
+        "expression": "e5 = 1.4*e4 + 3.5*e25 + -3.5",
+        "description": "affine de5/de25 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          3.499999999823089
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e25) affine: coeff=3.5 offset=0",
+        "upr_description": "affine de5/de25 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "CLAP1",
+        "from_element_id": "e8",
+        "to_element_id": "e28",
+        "operator": "affine",
+        "expression": "e28 = 0.4*e8 + -0.8*e2 + 2",
+        "description": "affine de28/de8 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.3999999999670934
+        ],
+        "affine_offset": 2.0000000001110223,
+        "upr_sigma": "sigma(e8) affine: coeff=0.4 offset=2",
+        "upr_description": "affine de28/de8 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "CLAP2",
+        "from_element_id": "e2",
+        "to_element_id": "e28",
+        "operator": "affine",
+        "expression": "e28 = 0.4*e8 + -0.8*e2 + 2",
+        "description": "affine de28/de2 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -0.7999999999785957
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e2) affine: coeff=-0.8 offset=0",
+        "upr_description": "affine de28/de2 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "CLRES1",
+        "from_element_id": "e28",
+        "to_element_id": "e7",
+        "operator": "affine",
+        "expression": "e7 = 1*e28 + -1*e26 + 1.234e-10",
+        "description": "affine de7/de28 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999999732445
+        ],
+        "affine_offset": 1.233999569194566e-10,
+        "upr_sigma": "sigma(e28) affine: coeff=1 offset=1.234e-10",
+        "upr_description": "affine de7/de28 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "CLRES2",
+        "from_element_id": "e26",
+        "to_element_id": "e7",
+        "operator": "affine",
+        "expression": "e7 = 1*e28 + -1*e26 + 1.234e-10",
+        "description": "affine de7/de26 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -1.000000000139778
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e26) affine: coeff=-1 offset=0",
+        "upr_description": "affine de7/de26 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "AIT1",
+        "from_element_id": "e27",
+        "to_element_id": "e6",
+        "operator": "affine",
+        "expression": "e6 = 1*e27 + 0.1*e28 + -5.34357e-10",
+        "description": "affine de6/de27 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.0000000000614093
+        ],
+        "affine_offset": -5.343565590010257e-10,
+        "upr_sigma": "sigma(e27) affine: coeff=1 offset=-5.34357e-10",
+        "upr_description": "affine de6/de27 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "AIT2",
+        "from_element_id": "e28",
+        "to_element_id": "e6",
+        "operator": "affine",
+        "expression": "e6 = 1*e27 + 0.1*e28 + -5.34357e-10",
+        "description": "affine de6/de28 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.10000000005838672
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e28) affine: coeff=0.1 offset=0",
+        "upr_description": "affine de6/de28 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "FAC1",
+        "from_element_id": "e30",
+        "to_element_id": "e33",
+        "operator": "affine",
+        "expression": "e33 = 1*e30 + 1*e31 + 9.37688e-09",
+        "description": "affine de33/de30 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999998437186
+        ],
+        "affine_offset": 9.376883269851533e-09,
+        "upr_sigma": "sigma(e30) affine: coeff=1 offset=9.37688e-09",
+        "upr_description": "affine de33/de30 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Tennessee Eastman process model (Downs & Vogel)",
+          "location": null,
+          "note": "not verified in the audit (SWaT documentation request-gated; TE relation forms not re-audited against Downs & Vogel 1993 / teprob.f)"
+        }
+      },
+      {
+        "id": "FAC2",
+        "from_element_id": "e31",
+        "to_element_id": "e33",
+        "operator": "affine",
+        "expression": "e33 = 1*e30 + 1*e31 + 9.37688e-09",
+        "description": "affine de33/de31 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999998437186
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e31) affine: coeff=1 offset=0",
+        "upr_description": "affine de33/de31 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Tennessee Eastman process model (Downs & Vogel)",
+          "location": null,
+          "note": "not verified in the audit (SWaT documentation request-gated; TE relation forms not re-audited against Downs & Vogel 1993 / teprob.f)"
+        }
+      },
+      {
+        "id": "QRXN1",
+        "from_element_id": "e33",
+        "to_element_id": "e34",
+        "operator": "affine",
+        "expression": "e34 = 0.5*e33 + 4.79911*e32 + -4.79911",
+        "description": "affine de34/de33 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.5000000000067084
+        ],
+        "affine_offset": -4.7991099996846875,
+        "upr_sigma": "sigma(e33) affine: coeff=0.5 offset=-4.79911",
+        "upr_description": "affine de34/de33 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Tennessee Eastman process model (Downs & Vogel)",
+          "location": null,
+          "note": "not verified in the audit (SWaT documentation request-gated; TE relation forms not re-audited against Downs & Vogel 1993 / teprob.f)"
+        }
+      },
+      {
+        "id": "QRXN2",
+        "from_element_id": "e32",
+        "to_element_id": "e34",
+        "operator": "affine",
+        "expression": "e34 = 0.5*e33 + 4.79911*e32 + -4.79911",
+        "description": "affine de34/de32 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          4.799109999620299
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e32) affine: coeff=4.79911 offset=0",
+        "upr_description": "affine de34/de32 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Tennessee Eastman process model (Downs & Vogel)",
+          "location": null,
+          "note": "not verified in the audit (SWaT documentation request-gated; TE relation forms not re-audited against Downs & Vogel 1993 / teprob.f)"
+        }
+      },
+      {
+        "id": "QCOOL1",
+        "from_element_id": "e10",
+        "to_element_id": "e35",
+        "operator": "affine",
+        "expression": "e35 = 33.3*e10 + 3.91094*e5 + -13.6883",
+        "description": "affine de35/de10 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          33.29999999776567
+        ],
+        "affine_offset": -13.688297999051292,
+        "upr_sigma": "sigma(e10) affine: coeff=33.3 offset=-13.6883",
+        "upr_description": "affine de35/de10 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Tennessee Eastman process model (Downs & Vogel)",
+          "location": null,
+          "note": "not verified in the audit (SWaT documentation request-gated; TE relation forms not re-audited against Downs & Vogel 1993 / teprob.f)"
+        }
+      },
+      {
+        "id": "QCOOL2",
+        "from_element_id": "e5",
+        "to_element_id": "e35",
+        "operator": "affine",
+        "expression": "e35 = 33.3*e10 + 3.91094*e5 + -13.6883",
+        "description": "affine de35/de5 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          3.910942285705638
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e5) affine: coeff=3.91094 offset=0",
+        "upr_description": "affine de35/de5 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Tennessee Eastman process model (Downs & Vogel)",
+          "location": null,
+          "note": "not verified in the audit (SWaT documentation request-gated; TE relation forms not re-audited against Downs & Vogel 1993 / teprob.f)"
+        }
+      },
+      {
+        "id": "XMEAS1",
+        "from_element_id": "e29",
+        "to_element_id": "e9",
+        "operator": "affine",
+        "expression": "e9 = 1*e29 + 1*e34 + -1*e35 + 6.96242e-09",
+        "description": "affine de9/de29 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.000000000001617
+        ],
+        "affine_offset": 6.962423526601924e-09,
+        "upr_sigma": "sigma(e29) affine: coeff=1 offset=6.96242e-09",
+        "upr_description": "affine de9/de29 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Tennessee Eastman process model (Downs & Vogel)",
+          "location": null,
+          "note": "not verified in the audit (SWaT documentation request-gated; TE relation forms not re-audited against Downs & Vogel 1993 / teprob.f)"
+        }
+      },
+      {
+        "id": "XMEAS2",
+        "from_element_id": "e34",
+        "to_element_id": "e9",
+        "operator": "affine",
+        "expression": "e9 = 1*e29 + 1*e34 + -1*e35 + 6.96242e-09",
+        "description": "affine de9/de34 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999998437186
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e34) affine: coeff=1 offset=0",
+        "upr_description": "affine de9/de34 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Tennessee Eastman process model (Downs & Vogel)",
+          "location": null,
+          "note": "not verified in the audit (SWaT documentation request-gated; TE relation forms not re-audited against Downs & Vogel 1993 / teprob.f)"
+        }
+      },
+      {
+        "id": "XMEAS3",
+        "from_element_id": "e35",
+        "to_element_id": "e9",
+        "operator": "affine",
+        "expression": "e9 = 1*e29 + 1*e34 + -1*e35 + 6.96242e-09",
+        "description": "affine de9/de35 @ operating point",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -1.0000000002349085
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e35) affine: coeff=-1 offset=0",
+        "upr_description": "affine de9/de35 @ operating point",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "Tennessee Eastman process model (Downs & Vogel)",
+          "location": null,
+          "note": "not verified in the audit (SWaT documentation request-gated; TE relation forms not re-audited against Downs & Vogel 1993 / teprob.f)"
+        }
+      },
+      {
+        "id": "CR1",
+        "from_element_id": "e1",
+        "to_element_id": "f11",
+        "operator": "<=",
+        "expression": "LIT101 <= LIT_max",
+        "description": "tank overflow",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: LIT101 <= LIT_max",
+        "upr_description": "tank overflow",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 500.0,
+          "margin": 300.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "minicps examples/swat-s1 (SWaT P1 tutorial)",
+          "location": "utils.py:52 ('H': 800.0)",
+          "note": "rule edge; provenance of its threshold LIT_max"
+        }
+      },
+      {
+        "id": "CR2",
+        "from_element_id": "e6",
+        "to_element_id": "f12",
+        "operator": "<=",
+        "expression": "AIT202 <= pH_max",
+        "description": "pH limit",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: AIT202 <= pH_max",
+        "upr_description": "pH limit",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 7.0,
+          "margin": 1.5,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "SWaT dataset documentation (iTrust)",
+          "location": null,
+          "note": "rule edge; provenance of its threshold pH_max; not verified in the audit (SWaT documentation request-gated; TE relation forms not re-audited against Downs & Vogel 1993 / teprob.f)"
+        }
+      },
+      {
+        "id": "CR3",
+        "from_element_id": "e9",
+        "to_element_id": "f13",
+        "operator": "<=",
+        "expression": "XMEAS11 <= T_max",
+        "description": "reactor temp limit",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: XMEAS11 <= T_max",
+        "upr_description": "reactor temp limit",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 36.1108,
+          "margin": 113.8892,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "Downs & Vogel, A plant-wide industrial process control problem, Comput. Chem. Eng. 17(3):245-255, 1993",
+          "location": "Table 6 p.249 (reactor temperature normal operating high limit 150 degC)",
+          "note": "rule edge; provenance of its threshold T_max; shutdown limit 175 degC (Table 6; teprob.f:701)"
+        }
+      },
+      {
+        "id": "CR4",
+        "from_element_id": "e7",
+        "to_element_id": "f14",
+        "operator": "<=",
+        "expression": "Cl_res <= Cl_max",
+        "description": "chlorine limit",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: Cl_res <= Cl_max",
+        "upr_description": "chlorine limit",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 1.5,
+          "margin": 2.5,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "SWaT dataset documentation (iTrust)",
+          "location": null,
+          "note": "rule edge; provenance of its threshold Cl_max; not verified in the audit (SWaT documentation request-gated; TE relation forms not re-audited against Downs & Vogel 1993 / teprob.f)"
+        }
+      },
+      {
+        "id": "CR5",
+        "from_element_id": "e5",
+        "to_element_id": "f15",
+        "operator": "<=",
+        "expression": "Q_total <= Q_max",
+        "description": "flow limit",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: Q_total <= Q_max",
+        "upr_description": "flow limit",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 3.5,
+          "margin": 1.5,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "SWaT dataset documentation (iTrust)",
+          "location": null,
+          "note": "rule edge; provenance of its threshold Q_max; not verified in the audit (SWaT documentation request-gated; TE relation forms not re-audited against Downs & Vogel 1993 / teprob.f)"
+        }
+      }
+    ],
+    "provenance": {
+      "created_by": "corpus propagation-depth rebuild (MMSCORE phase2-gate)",
+      "date": "2026-08-19",
+      "references": [
+        "https://itrust.sutd.edu.sg/itrust-labs_datasets/dataset_info/",
+        "SWaT minicps P1/P2/P3 tutorial",
+        "https://doi.org/10.5281/zenodo.5185953",
+        "Tennessee Eastman process model (Downs & Vogel)"
+      ],
+      "purpose": "Affine-only rebuild: restore SWaT/TEP process chains; every propagating relation carries affine_coeff/affine_offset (operating-point linearization); LP-attribution root preserved on T_feed (A!=[])."
+    }
+  }
+]

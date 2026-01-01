@@ -1,0 +1,63 @@
+{
+  "provenance": {
+    "analysis_commit": "8c6e0c5fb4fe",
+    "analysis_dirty": false,
+    "core_path": "<HOME>/AppData/Local/Temp/claude/ANON-WORK-MATLAB-source-workspace-MMSCORE/acd8169f-197d-42d7-99b9-1bd898f74985/scratchpad/core_84262bf",
+    "core_commit": "84262bf68497",
+    "core_declared": "84262bf68497",
+    "pin_ok": true,
+    "matlab": "25.1.0.2973910 (R2025a) Update 1",
+    "timestamp": "2026-10-13T15:48:15"
+  },
+  "element": "overlap",
+  "r_e": "8",
+  "B_status": "ok",
+  "reasons": [],
+  "a_lambda": "0",
+  "sum_a": "8",
+  "sources": [
+    {
+      "source": "d_disc",
+      "a": "3",
+      "share": "0.375"
+    },
+    {
+      "source": "d_centering",
+      "a": "0",
+      "share": "0"
+    },
+    {
+      "source": "t_disc",
+      "a": "0",
+      "share": "0"
+    },
+    {
+      "source": "t_min",
+      "a": "0",
+      "share": "0"
+    },
+    {
+      "source": "r_disc",
+      "a": "0",
+      "share": "0"
+    },
+    {
+      "source": "p_diameter",
+      "a": "0",
+      "share": "0"
+    },
+    {
+      "source": "caliper_x",
+      "a": "5",
+      "share": "0.625"
+    },
+    {
+      "source": "overlap",
+      "a": "0",
+      "share": "0"
+    }
+  ],
+  "B_lo": "-7.5",
+  "B_hi": "0",
+  "rho_e": "3.75"
+}

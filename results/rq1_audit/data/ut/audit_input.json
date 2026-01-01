@@ -1,0 +1,159 @@
+{
+ "id": "a11_utree_cps4",
+ "source_file": "data/external/uncertaintree/utree_cps4DiscreteAndContinousUncertaintyTest_mms.json",
+ "elements": [
+  {
+   "name": "d_disc",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "d_centering",
+   "band": false,
+   "value": 166.0
+  },
+  {
+   "name": "t_disc",
+   "band": false,
+   "value": 23.0
+  },
+  {
+   "name": "t_min",
+   "band": false,
+   "value": 21.0
+  },
+  {
+   "name": "r_disc",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "p_diameter",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "caliper_x",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "overlap",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "overlap_max",
+   "band": false,
+   "value": 0.0
+  },
+  {
+   "name": "d_disc_max",
+   "band": false,
+   "value": 336.0
+  }
+ ],
+ "relations": [
+  {
+   "id": "UT_B1",
+   "kind": "rule_edge",
+   "bounded": "overlap",
+   "bound": "overlap_max",
+   "operator": "<="
+  },
+  {
+   "id": "UT_B2",
+   "kind": "rule_edge",
+   "bounded": "d_disc",
+   "bound": "d_disc_max",
+   "operator": "<="
+  },
+  {
+   "id": "UT_R1",
+   "kind": "physical",
+   "target": "r_disc",
+   "inputs": [
+    "d_disc"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.5
+   ],
+   "offset": 0
+  },
+  {
+   "id": "UT_R2",
+   "kind": "physical",
+   "target": "p_diameter",
+   "inputs": [
+    "d_disc"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "UT_OV1+UT_OV2",
+   "kind": "physical",
+   "target": "overlap",
+   "inputs": [
+    "r_disc",
+    "caliper_x"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    -1.0
+   ],
+   "offset": 0
+  }
+ ],
+ "rules": [
+  {
+   "id": "UT-A-mag2",
+   "element": "overlap",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 2.0
+   }
+  },
+  {
+   "id": "UT-A-mag4",
+   "element": "overlap",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 4.0
+   }
+  },
+  {
+   "id": "UT-A-mag10",
+   "element": "overlap",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 10.0
+   }
+  },
+  {
+   "id": "UT-A-nondeg",
+   "element": "overlap",
+   "phi": {
+    "op": "nondeg",
+    "k": "arr"
+   }
+  },
+  {
+   "id": "UT-A-mag0",
+   "element": "overlap",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0
+   }
+  }
+ ]
+}

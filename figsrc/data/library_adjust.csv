@@ -1,0 +1,10 @@
+# LibraryCorpus library (commit 3e5ed1facaca955ea3a71e1395ebfc459c6ea866), 78 realizable groups of violated rules sharing sources.
+# ratio = total tightening sum(1 - k_s) of the strategy / CAUSA's proposal (Eq. 8; with nonlinear rules the confirmed lesser of the
+# shrinking-remainder Eq. 8 and the ordered revision), summed over the groups where the strategy applies (groups_applicable of 78);
+# greedy largest band: ties in the relative band broken by source name, as the corpus arm
+strategy,ratio_to_causa,groups_applicable,groups_total
+coef_joint,1.0025651407767073,77,78
+greedy_contrib,1.0058582832503378,78,78
+tighten_all,1.00935223705841,78,78
+greedy_largest_band,1.0105624433183515,78,78
+exhaustive,1.651136498778871,78,78

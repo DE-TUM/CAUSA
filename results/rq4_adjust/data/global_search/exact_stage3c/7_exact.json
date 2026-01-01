@@ -1,0 +1,34 @@
+{
+ "task": "L03_square",
+ "kind": "mag",
+ "eps": 0.4,
+ "sources": [
+  "x"
+ ],
+ "status": "gap_reached",
+ "boxes": 16,
+ "gap": 0.009390898706896467,
+ "lower_bound": 0.7998046875,
+ "unresolved_lower_bound": null,
+ "incumbent_objective": 0.8091955862068965,
+ "k": {
+  "x": 0.19080441379310348
+ },
+ "incumbent_from": "seed",
+ "rule_i_used": false,
+ "wall_s": 0.006199799943715334,
+ "replays": 7,
+ "true_evals": 3232,
+ "pruned_i": 0,
+ "pruned_ii": 6,
+ "solved": 0,
+ "split": 10,
+ "dive": 0,
+ "unresolved": 0,
+ "replay_value_at_incumbent": 0.39981198974908994,
+ "true_inner_at_incumbent": 0.381608827586207,
+ "cora_hw_at_incumbent": 0.39981198974908994,
+ "true_inner_hw_at_incumbent": 0.381608827586207,
+ "tape_stamp": "# provenance analysis=2cfa809ef56c core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-08T15:53:01",
+ "code": "5d0d0c74166a"
+}

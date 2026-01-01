@@ -1,0 +1,301 @@
+[
+  {
+    "scenario_id": "afdemo_01_instrumentation_measurement_chain",
+    "name": "Instrumentation Measurement Chain (affine demonstrator)",
+    "description": "Sensor signal conditioning chain: piezoresistive transducer -> instrumentation amplifier -> anti-alias buffer -> ADC. Each stage is an exact affine gain (fixed gain/attenuation/quantization scale), so the whole chain is affine by construction.",
+    "nl_description": "Sensor signal conditioning chain: piezoresistive transducer -> instrumentation amplifier -> anti-alias buffer -> ADC. Each stage is an exact affine gain (fixed gain/attenuation/quantization scale), so the whole chain is affine by construction.",
+    "models": [
+      {
+        "id": "M1",
+        "name": "Transducer Stage",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e1",
+            "name": "V_sensor",
+            "symbol": "V_sensor",
+            "unit": "V",
+            "uncertainty": {
+              "min": 0.47,
+              "max": 0.53,
+              "source": "Piezoresistive pressure transducer output 0-1V full scale; +/-0.03V drift",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.5,
+                "G": [
+                  0.03
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M2",
+        "name": "Amplifier Stage",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e2",
+            "name": "V_amp",
+            "symbol": "V_amp",
+            "unit": "V",
+            "uncertainty": {
+              "min": 4.5,
+              "max": 5.5,
+              "source": "Instrumentation amplifier gain G=10 (fixed by gain-set resistor); native rail uncertainty +/-0.5V",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 5.0,
+                "G": [
+                  0.5
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M3",
+        "name": "Buffer Stage",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e3",
+            "name": "V_filt",
+            "symbol": "V_filt",
+            "unit": "V",
+            "uncertainty": {
+              "min": 4.2,
+              "max": 5.6000000000000005,
+              "source": "Anti-alias buffer, DC attenuation 0.98 (fixed divider); native +/-0.7V",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 4.9,
+                "G": [
+                  0.7
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M4",
+        "name": "ADC Stage",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e4",
+            "name": "code_adc",
+            "symbol": "code_adc",
+            "unit": "LSB",
+            "uncertainty": {
+              "min": 3894.08,
+              "max": 4134.08,
+              "source": "12-bit ADC, V_ref=5.0V -> scale 4096/5.0 = 819.2 LSB/V (fixed)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 4014.08,
+                "G": [
+                  120.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M5",
+        "name": "Range Requirements",
+        "type": "RequirementModel",
+        "elements": [
+          {
+            "id": "f5",
+            "name": "ADC Full Scale",
+            "symbol": "code_max",
+            "unit": "LSB",
+            "fixed_value": 4096.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement"
+            }
+          },
+          {
+            "id": "f6",
+            "name": "Amplifier Rail Limit",
+            "symbol": "V_amp_max",
+            "unit": "V",
+            "fixed_value": 10.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement"
+            }
+          }
+        ]
+      }
+    ],
+    "consistency_relations": [
+      {
+        "id": "CR1",
+        "from_element_id": "e1",
+        "to_element_id": "e2",
+        "operator": "parametric",
+        "expression": "V_amp = 10.0 * V_sensor",
+        "description": "Instrumentation amplifier fixed gain G=10.",
+        "upr_type": "affine",
+        "upr_sigma": "sigma(V_sensor) = 10.0*V_sensor + 0.0 (exact constant-coefficient linear map)",
+        "upr_description": "",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine UPR - exact constant-coefficient linear map",
+          "witness": 0,
+          "margin": 0,
+          "note": ""
+        },
+        "affine_coeff": 10.0,
+        "affine_offset": 0.0
+      },
+      {
+        "id": "CR2",
+        "from_element_id": "e2",
+        "to_element_id": "e3",
+        "operator": "parametric",
+        "expression": "V_filt = 0.98 * V_amp",
+        "description": "Anti-alias buffer fixed DC attenuation 0.98.",
+        "upr_type": "affine",
+        "upr_sigma": "sigma(V_amp) = 0.98*V_amp + 0.0 (exact constant-coefficient linear map)",
+        "upr_description": "",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine UPR - exact constant-coefficient linear map",
+          "witness": 0,
+          "margin": 0,
+          "note": ""
+        },
+        "affine_coeff": 0.98,
+        "affine_offset": 0.0
+      },
+      {
+        "id": "CR3",
+        "from_element_id": "e3",
+        "to_element_id": "e4",
+        "operator": "parametric",
+        "expression": "code_adc = 819.2 * V_filt",
+        "description": "12-bit ADC fixed quantization scale 4096/5.0 LSB/V.",
+        "upr_type": "affine",
+        "upr_sigma": "sigma(V_filt) = 819.2*V_filt + 0.0 (exact constant-coefficient linear map)",
+        "upr_description": "",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine UPR - exact constant-coefficient linear map",
+          "witness": 0,
+          "margin": 0,
+          "note": ""
+        },
+        "affine_coeff": 819.2,
+        "affine_offset": 0.0
+      },
+      {
+        "id": "CR4",
+        "from_element_id": "e4",
+        "to_element_id": "f5",
+        "operator": "<=",
+        "expression": "code_adc <= code_max",
+        "description": "",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: code_adc <= code_max",
+        "upr_description": "",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "parametric_propagation",
+          "witness": 0,
+          "margin": 0,
+          "note": "threshold=4096"
+        },
+        "affine_coeff": null,
+        "affine_offset": null
+      },
+      {
+        "id": "CR5",
+        "from_element_id": "e2",
+        "to_element_id": "f6",
+        "operator": "<=",
+        "expression": "V_amp <= V_amp_max",
+        "description": "",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: V_amp <= V_amp_max",
+        "upr_description": "",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "parametric_propagation",
+          "witness": 0,
+          "margin": 0,
+          "note": "threshold=10.0"
+        },
+        "affine_coeff": null,
+        "affine_offset": null
+      }
+    ],
+    "provenance": {
+      "created_by": "SEAMS evaluation scenario generator",
+      "date": "2026-07-09",
+      "references": [
+        "Analog Devices instrumentation-amplifier design notes; textbook affine signal chain."
+      ],
+      "purpose": "Realistic MMS scenario with non-identity propagation and domain-grounded parameters."
+    }
+  }
+]

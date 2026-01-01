@@ -1,0 +1,7 @@
+{
+ "tasks": "eval/common/harness/tasks_original/v2_building_hvac_R_HVAC_1.json",
+ "tag": "v2_building_hvac_R_HVAC_1",
+ "out": "results/rq3_score/rerun/single_source/v2_building_hvac_R_HVAC_1",
+ "remainderMode": "fixed",
+ "note": "The A5 batch (records results/rq4_adjust/data/a5) ran before amendment A6, i.e. with the fixed remainder: remainderMode = fixed reproduces it. One p3_batch run yields arm 1 (single source, RQ3), arm 2 (joint, RQ4) and greedy_contrib (ordered revision, RQ4)."
+}

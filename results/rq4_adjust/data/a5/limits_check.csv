@@ -1,0 +1,129 @@
+# provenance analysis=beeefa8f8ebb core=n/a declared=n/a python=3.14.3 at=2026-10-07T20:01:09 generator=eval_fix/a5/limits_check.py from=brake_caliper_clearance_mms.json;cocome_mms.json;utree_brakeDiscDiameterSingleUncertaintyTest_mms.json
+subject,file,relation,operator,element,bound,bound_scalar,unit_form,expression
+corpus v2,brake_caliper_clearance_mms.json,CR5,<=,g_bridge,c_max,1,1,g_bridge <= c_max
+corpus v2,cubesat_power_budget_mms.json,CR1,<=,theta_err,theta_max,1,1,theta_err <= theta_max
+corpus v2,cubesat_power_budget_mms.json,CR2,>=,SOC_post,SOC_min,1,1,SOC_post >= SOC_min
+corpus v2,cubesat_power_budget_mms.json,CR3,<=,T_panel,T_max,1,1,T_panel <= T_max
+corpus v2,cubesat_power_budget_mms.json,CR4,>=,P_solar,P_min,1,1,P_solar >= P_min
+corpus v2,cubesat_power_budget_mms.json,CR5,>=,R_dl,R_min,1,1,R_dl >= R_min
+corpus v2,cubesat_power_budget_mms.json,CR6,<=,mem_used,mem_max,1,1,mem_used <= mem_max
+corpus v2,cubesat_power_budget_mms.json,CR7,>=,f_struct,f_min,1,1,f_struct >= f_min
+corpus v2,ev_powertrain_mms.json,CR1,<=,T_motor,T_motor_max,1,1,T_motor <= T_motor_max
+corpus v2,ev_powertrain_mms.json,CR2,<=,T_batt,T_batt_max,1,1,T_batt <= T_batt_max
+corpus v2,ev_powertrain_mms.json,CR3,<=,C_D,C_D_max,1,1,C_D <= C_D_max
+corpus v2,ev_powertrain_mms.json,CR4,>=,C_L,C_L_min,1,1,C_L >= C_L_min
+corpus v2,ev_powertrain_mms.json,CR5,>=,eta_motor,eta_min,1,1,eta_motor >= eta_min
+corpus v2,ev_powertrain_mms.json,CR6,>=,K_chassis,K_min,1,1,K_chassis >= K_min
+corpus v2,ev_powertrain_mms.json,CR7,>=,P_useful,P_min,1,1,P_useful >= P_min
+corpus v2,grid_frequency_response_mms.json,CR1,>=,f_nadir,f_min,1,1,f_nadir >= f_min
+corpus v2,grid_frequency_response_mms.json,CR2,>=,V_bus,V_min,1,1,V_bus >= V_min
+corpus v2,grid_frequency_response_mms.json,CR3,>=,P_bess,P_min,1,1,P_bess >= P_min
+corpus v2,grid_frequency_response_mms.json,CR4,<=,S_load,S_max,1,1,S_load <= S_max
+corpus v2,icu_hemodynamics_mms.json,CR1,<=,P_sys,P_max,1,1,P_sys <= P_max
+corpus v2,icu_hemodynamics_mms.json,CR2,<=,P_occ,P_occ_max,1,1,P_occ <= P_occ_max
+corpus v2,icu_hemodynamics_mms.json,CR3,<=,C_drug,C_max,1,1,C_drug <= C_max
+corpus v2,icu_hemodynamics_mms.json,CR4,>=,V_T,V_T_min,1,1,V_T >= V_T_min
+corpus v2,icu_hemodynamics_mms.json,CR5,>=,SpO2,SpO2_min,1,1,SpO2 >= SpO2_min
+corpus v2,icu_hemodynamics_mms.json,CR6,>=,CO,CO_min,1,1,CO >= CO_min
+corpus v2,office_thermal_balance_mms.json,CR1,<=,T_room,T_max,1,1,T_room <= T_max
+corpus v2,office_thermal_balance_mms.json,CR2,<=,C_CO2,C_max,1,1,C_CO2 <= C_max
+corpus v2,office_thermal_balance_mms.json,CR3,>=,COP_chiller,COP_min,1,1,COP_chiller >= COP_min
+corpus v2,office_thermal_balance_mms.json,CR4,<=,U_facade,U_max,1,1,U_facade <= U_max
+corpus v2,office_thermal_balance_mms.json,CR5,<=,delta_P,delta_P_max,1,1,delta_P <= delta_P_max
+corpus v2,office_thermal_balance_mms.json,CR6,>=,Q_fire,Q_fire_min,1,1,Q_fire >= Q_fire_min
+corpus v2,office_thermal_balance_mms.json,CR7,<=,t_bms,t_max,1,1,t_bms <= t_max
+corpus v2,railway_etcs_braking_mms.json,CR1,<=,d_safe,d_brake_max,1,1,d_safe <= d_brake_max
+corpus v2,railway_etcs_braking_mms.json,CR2,<=,v_train,v_max,1,1,v_train <= v_max
+corpus v2,railway_etcs_braking_mms.json,CR3,<=,delta_cant,cant_max,1,1,delta_cant <= cant_max
+corpus v2,railway_etcs_braking_mms.json,CR4,<=,P_heat,P_heat_max,1,1,P_heat <= P_heat_max
+corpus v2,robot_welding_cell_mms.json,CR1,<=,r_tcp,tol_r,1,0,sqrt(err_x^2+err_y^2) <= tol_r
+corpus v2,robot_welding_cell_mms.json,CR2,<=,tau_1,tau_max,1,1,tau_1 <= tau_max
+corpus v2,robot_welding_cell_mms.json,CR3,<=,F_weld,F_max,1,1,F_weld <= F_max
+corpus v2,robot_welding_cell_mms.json,CR4,<=,H_weld,H_max,1,1,H_weld <= H_max
+corpus v2,robot_welding_cell_mms.json,CR5,<=,m_eff,m_max,1,1,m_eff <= m_max
+corpus v2,robot_welding_cell_mms.json,CR6,<=,delta_t,t_cycle_max,1,1,delta_t <= t_cycle_max
+corpus v2,water_dosing_thermal_mms.json,CR1,<=,LIT101,LIT_max,1,1,LIT101 <= LIT_max
+corpus v2,water_dosing_thermal_mms.json,CR2,<=,AIT202,pH_max,1,1,AIT202 <= pH_max
+corpus v2,water_dosing_thermal_mms.json,CR3,<=,XMEAS11,T_max,1,1,XMEAS11 <= T_max
+corpus v2,water_dosing_thermal_mms.json,CR4,<=,Cl_res,Cl_max,1,1,Cl_res <= Cl_max
+corpus v2,water_dosing_thermal_mms.json,CR5,<=,Q_total,Q_max,1,1,Q_total <= Q_max
+corpus v2,wind_turbine_fatigue_mms.json,CR1,>=,N_fatigue,N_min,1,1,N_fatigue >= N_min
+corpus v2,wind_turbine_fatigue_mms.json,CR2,<=,u_tower,u_max,1,1,u_tower <= u_max
+corpus v2,wind_turbine_fatigue_mms.json,CR3,<=,M_blade,M_blade_max,1,1,M_blade <= M_blade_max
+corpus v2,wind_turbine_fatigue_mms.json,CR4,<=,a_nac,a_nac_max,1,1,a_nac <= a_nac_max
+corpus v2,wind_turbine_fatigue_mms.json,CR5,>=,P_elec,P_elec_min,1,1,P_elec >= P_elec_min
+corpus v2.1,brake_caliper_clearance_mms.json,CR5,<=,g_bridge,c_max,1,1,g_bridge <= c_max
+corpus v2.1,cubesat_power_budget_mms.json,CR1,<=,theta_err,theta_max,1,1,theta_err <= theta_max
+corpus v2.1,cubesat_power_budget_mms.json,CR2,>=,SOC_post,SOC_min,1,1,SOC_post >= SOC_min
+corpus v2.1,cubesat_power_budget_mms.json,CR3,<=,T_panel,T_max,1,1,T_panel <= T_max
+corpus v2.1,cubesat_power_budget_mms.json,CR4,>=,P_solar,P_min,1,1,P_solar >= P_min
+corpus v2.1,cubesat_power_budget_mms.json,CR5,>=,R_dl,R_min,1,1,R_dl >= R_min
+corpus v2.1,cubesat_power_budget_mms.json,CR6,<=,mem_used,mem_max,1,1,mem_used <= mem_max
+corpus v2.1,cubesat_power_budget_mms.json,CR7,>=,f_struct,f_min,1,1,f_struct >= f_min
+corpus v2.1,ev_powertrain_mms.json,CR1,<=,T_motor,T_motor_max,1,1,T_motor <= T_motor_max
+corpus v2.1,ev_powertrain_mms.json,CR2,<=,T_batt,T_batt_max,1,1,T_batt <= T_batt_max
+corpus v2.1,ev_powertrain_mms.json,CR3,<=,C_D,C_D_max,1,1,C_D <= C_D_max
+corpus v2.1,ev_powertrain_mms.json,CR4,>=,C_L,C_L_min,1,1,C_L >= C_L_min
+corpus v2.1,ev_powertrain_mms.json,CR5,>=,eta_motor,eta_min,1,1,eta_motor >= eta_min
+corpus v2.1,ev_powertrain_mms.json,CR6,>=,K_chassis,K_min,1,1,K_chassis >= K_min
+corpus v2.1,ev_powertrain_mms.json,CR7,>=,P_useful,P_min,1,1,P_useful >= P_min
+corpus v2.1,grid_frequency_response_mms.json,CR1,>=,f_nadir,f_min,1,1,f_nadir >= f_min
+corpus v2.1,grid_frequency_response_mms.json,CR2,>=,V_bus,V_min,1,1,V_bus >= V_min
+corpus v2.1,grid_frequency_response_mms.json,CR3,>=,P_bess,P_min,1,1,P_bess >= P_min
+corpus v2.1,grid_frequency_response_mms.json,CR4,<=,S_load,S_max,1,1,S_load <= S_max
+corpus v2.1,icu_hemodynamics_mms.json,CR1,<=,P_sys,P_max,1,1,P_sys <= P_max
+corpus v2.1,icu_hemodynamics_mms.json,CR2,<=,P_occ,P_occ_max,1,1,P_occ <= P_occ_max
+corpus v2.1,icu_hemodynamics_mms.json,CR3,<=,C_drug,C_max,1,1,C_drug <= C_max
+corpus v2.1,icu_hemodynamics_mms.json,CR4,>=,V_T,V_T_min,1,1,V_T >= V_T_min
+corpus v2.1,icu_hemodynamics_mms.json,CR5,>=,SpO2,SpO2_min,1,1,SpO2 >= SpO2_min
+corpus v2.1,icu_hemodynamics_mms.json,CR6,>=,CO,CO_min,1,1,CO >= CO_min
+corpus v2.1,office_thermal_balance_mms.json,CR1,<=,T_room,T_max,1,1,T_room <= T_max
+corpus v2.1,office_thermal_balance_mms.json,CR2,<=,C_CO2,C_max,1,1,C_CO2 <= C_max
+corpus v2.1,office_thermal_balance_mms.json,CR3,>=,COP_chiller,COP_min,1,1,COP_chiller >= COP_min
+corpus v2.1,office_thermal_balance_mms.json,CR4,<=,U_facade,U_max,1,1,U_facade <= U_max
+corpus v2.1,office_thermal_balance_mms.json,CR5,<=,delta_P,delta_P_max,1,1,delta_P <= delta_P_max
+corpus v2.1,office_thermal_balance_mms.json,CR6,>=,Q_fire,Q_fire_min,1,1,Q_fire >= Q_fire_min
+corpus v2.1,office_thermal_balance_mms.json,CR7,<=,t_bms,t_max,1,1,t_bms <= t_max
+corpus v2.1,railway_etcs_braking_mms.json,CR1,<=,d_safe,d_brake_max,1,1,d_safe <= d_brake_max
+corpus v2.1,railway_etcs_braking_mms.json,CR2,<=,v_train,v_max,1,1,v_train <= v_max
+corpus v2.1,railway_etcs_braking_mms.json,CR3,<=,delta_cant,cant_max,1,1,delta_cant <= cant_max
+corpus v2.1,railway_etcs_braking_mms.json,CR4,<=,P_heat,P_heat_max,1,1,P_heat <= P_heat_max
+corpus v2.1,robot_welding_cell_mms.json,CR1,<=,r_tcp,tol_r,1,0,sqrt(err_x^2+err_y^2) <= tol_r
+corpus v2.1,robot_welding_cell_mms.json,CR2,<=,tau_1,tau_max,1,1,tau_1 <= tau_max
+corpus v2.1,robot_welding_cell_mms.json,CR3,<=,F_weld,F_max,1,1,F_weld <= F_max
+corpus v2.1,robot_welding_cell_mms.json,CR4,<=,H_weld,H_max,1,1,H_weld <= H_max
+corpus v2.1,robot_welding_cell_mms.json,CR5,<=,m_eff,m_max,1,1,m_eff <= m_max
+corpus v2.1,robot_welding_cell_mms.json,CR6,<=,delta_t,t_cycle_max,1,1,delta_t <= t_cycle_max
+corpus v2.1,water_dosing_thermal_mms.json,CR1,<=,LIT101,LIT_max,1,1,LIT101 <= LIT_max
+corpus v2.1,water_dosing_thermal_mms.json,CR2,<=,AIT202,pH_max,1,1,AIT202 <= pH_max
+corpus v2.1,water_dosing_thermal_mms.json,CR3,<=,XMEAS11,T_max,1,1,XMEAS11 <= T_max
+corpus v2.1,water_dosing_thermal_mms.json,CR4,<=,Cl_res,Cl_max,1,1,Cl_res <= Cl_max
+corpus v2.1,water_dosing_thermal_mms.json,CR5,<=,Q_total,Q_max,1,1,Q_total <= Q_max
+corpus v2.1,wind_turbine_fatigue_mms.json,CR1,>=,N_fatigue,N_min,1,1,N_fatigue >= N_min
+corpus v2.1,wind_turbine_fatigue_mms.json,CR2,<=,u_tower,u_max,1,1,u_tower <= u_max
+corpus v2.1,wind_turbine_fatigue_mms.json,CR3,<=,M_blade,M_blade_max,1,1,M_blade <= M_blade_max
+corpus v2.1,wind_turbine_fatigue_mms.json,CR4,<=,a_nac,a_nac_max,1,1,a_nac <= a_nac_max
+corpus v2.1,wind_turbine_fatigue_mms.json,CR5,>=,P_elec,P_elec_min,1,1,P_elec >= P_elec_min
+CoCoME,cocome_mms.json,CR8,<=,RT,RT_max,1,1,RT <= RT_max
+UncertainTree,utree_brakeDiscDiameterSingleUncertaintyTest_mms.json,UT_B2,<=,d_disc,d_disc_max,1,1,d_disc <= d_disc_max
+UncertainTree,utree_brakeDiscDiameterSingleUncertaintyVsumStateExplorationTest_mms.json,UT_B2,<=,d_disc,d_disc_max,1,1,d_disc <= d_disc_max
+UncertainTree,utree_brakeDiscDiameterTwoUncertaintiesVsumStateExplorationTest_mms.json,UT_B2,<=,d_disc,d_disc_max,1,1,d_disc <= d_disc_max
+UncertainTree,utree_brakeDiscTwoUncertaintiesTest_mms.json,UT_B2,<=,d_disc,d_disc_max,1,1,d_disc <= d_disc_max
+UncertainTree,utree_caliperBridgeBlockContCoordinateUncertaintyWithDiameterUIAndBooleanTest_mms.json,UT_B2,<=,d_disc,d_disc_max,1,1,d_disc <= d_disc_max
+UncertainTree,utree_caliperBridgeBlockCoordinateUncertaintyWithDiameterUIVsumStExpTest_mms.json,UT_B2,<=,d_disc,d_disc_max,1,1,d_disc <= d_disc_max
+UncertainTree,utree_caliperBridgeBlockGroupedCoordinateUncertaintyVsumStateExplorationTest_mms.json,UT_B2,<=,d_disc,d_disc_max,1,1,d_disc <= d_disc_max
+UncertainTree,utree_cps1DiameterUncertaintyTest_mms.json,UT_B1,<=,overlap,overlap_max,1,1,overlap <= overlap_max
+UncertainTree,utree_cps1DiameterUncertaintyTest_mms.json,UT_B2,<=,d_disc,d_disc_max,1,1,d_disc <= d_disc_max
+UncertainTree,utree_cps2DiscreteUncertaintiesNoInteractionTest_mms.json,UT_B1,<=,overlap,overlap_max,1,1,overlap <= overlap_max
+UncertainTree,utree_cps2DiscreteUncertaintiesNoInteractionTest_mms.json,UT_B2,<=,d_disc,d_disc_max,1,1,d_disc <= d_disc_max
+UncertainTree,utree_cps3ContUncertaintyInteractingWithSeveralObjectsUncertaintyTest_mms.json,UT_B2,<=,d_disc,d_disc_max,1,1,d_disc <= d_disc_max
+UncertainTree,utree_cps4DiscreteAndContinousUncertaintyTest_mms.json,UT_B1,<=,overlap,overlap_max,1,1,overlap <= overlap_max
+UncertainTree,utree_cps4DiscreteAndContinousUncertaintyTest_mms.json,UT_B2,<=,d_disc,d_disc_max,1,1,d_disc <= d_disc_max
+UncertainTree,utree_cps5ExistenceUncertaintyTest_mms.json,UT_B1,<=,overlap,overlap_max,1,1,overlap <= overlap_max
+UncertainTree,utree_cps5ExistenceUncertaintyTest_mms.json,UT_B2,<=,d_disc,d_disc_max,1,1,d_disc <= d_disc_max
+UncertainTree,utree_cps6ContinuousUncertaintyTest_mms.json,UT_B1,<=,overlap,overlap_max,1,1,overlap <= overlap_max
+UncertainTree,utree_cps6ContinuousUncertaintyTest_mms.json,UT_B2,<=,d_disc,d_disc_max,1,1,d_disc <= d_disc_max
+UncertainTree,utree_cps7StringUncertaintyTest_mms.json,UT_B1,<=,overlap,overlap_max,1,1,overlap <= overlap_max
+UncertainTree,utree_cps7StringUncertaintyTest_mms.json,UT_B2,<=,d_disc,d_disc_max,1,1,d_disc <= d_disc_max
+UncertainTree,utree_cps8CombinedUncertaintyExplorationTest_mms.json,UT_B1,<=,overlap,overlap_max,1,1,overlap <= overlap_max
+UncertainTree,utree_cps8CombinedUncertaintyExplorationTest_mms.json,UT_B2,<=,d_disc,d_disc_max,1,1,d_disc <= d_disc_max

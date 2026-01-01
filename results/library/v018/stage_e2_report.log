@@ -1,0 +1,7 @@
+reference from: {'Eq. 8': 70, 'ordered revision': 8}
+CAUSA (reference)        applicable 78/78  total  49.0571  ratio 1.0000  more than CAUSA  0  max ratio        1  failing 0
+CAUSA w/o constraints    applicable 77/78  total  46.3483  ratio 1.0026  more than CAUSA  8  max ratio    1.153  failing 0
+greedy by contribution   applicable 78/78  total  49.3445  ratio 1.0059  more than CAUSA  1  max ratio    1.102  failing 0
+tighten all uniformly    applicable 78/78  total  49.5159  ratio 1.0094  more than CAUSA 11  max ratio    1.138  failing 0
+greedy largest band      applicable 78/78  total  49.5620  ratio 1.0103  more than CAUSA  2  max ratio      1.4  failing 0
+exhaustive search        applicable 78/78  total  81.0000  ratio 1.6511  more than CAUSA 78  max ratio    16.81  failing 0

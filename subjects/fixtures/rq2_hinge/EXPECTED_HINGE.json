@@ -1,0 +1,42 @@
+{
+ "H1a_exact_tight": {
+  "verdict": "verified",
+  "why": "the true remainder [-0.5, 0], no slack: the rewrite gives err = -|x-1|/2 exactly"
+ },
+ "H1b_no_remainder": {
+  "verdict": "violated",
+  "why": "remainder omitted (the suspected main-session case): err(0) = -0.5"
+ },
+ "H1c_slightly_short": {
+  "verdict": "violated",
+  "why": "lower end -0.4999 > -0.5 = err(0) or err(2)"
+ },
+ "H1d_naive_interval": {
+  "verdict": "verified",
+  "why": "naive interval arithmetic over the hull: min([0,2],1) - 1 - 0.5([0,2]-1) = [-1.5, 0.5]; loose but sound"
+ },
+ "H1e_left_slope_short": {
+  "verdict": "violated",
+  "why": "one-sided (left) slope 1: err = -(x-1) on x >= 1, 0 below: [-1, 0]; factor 0.4 too small"
+ },
+ "H1f_left_slope_ok": {
+  "verdict": "verified",
+  "why": "left slope, [-1, 0] exactly"
+ },
+ "H2a_exact_tight": {
+  "verdict": "verified",
+  "why": "err = -|p-h|/2 in [-0.75, 0]"
+ },
+ "H2b_no_remainder": {
+  "verdict": "violated",
+  "why": "remainder omitted: err(p=0, h=1.5) = -0.75"
+ },
+ "H3a_noisy_slopes_inflated": {
+  "verdict": "verified",
+  "why": "slopes off by 1e-11: residual linear terms <= 2e-11 << 1e-9 slack"
+ },
+ "H3b_noisy_slopes_tight": {
+  "verdict": "violated",
+  "why": "no slack: err = -|p-h|/2 - 1e-11 p + 1e-11 h; at the corner p = 2, h = 0.5 it is -0.75 - 1.5e-11 < -0.75"
+ }
+}

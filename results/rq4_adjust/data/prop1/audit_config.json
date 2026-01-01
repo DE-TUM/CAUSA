@@ -1,0 +1,110 @@
+{
+ "sys_new": [
+  "<WORK>/MATLAB/source-workspace/wt-phase2/results/prop1/subjects_sys.jsonl",
+  "<WORK>/MATLAB/source-workspace/wt-phase2/results/prop1/v21_sys.jsonl",
+  "<WORK>/MATLAB/source-workspace/wt-phase2/results/prop1/fixtures_sys.jsonl"
+ ],
+ "sys_old": [
+  "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase2/unreal/out/subjects_sys.jsonl",
+  "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/results_v21/v21/v21_sys.jsonl"
+ ],
+ "info_old": [
+  "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\cocome_RT_info.jsonl",
+  "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\v2_automotive_R_AUTO_1_info.jsonl",
+  "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\v2_building_hvac_R_HVAC_1_info.jsonl",
+  "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\v2_building_hvac_R_HVAC_2_info.jsonl",
+  "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\v2_medical_R_MED_1_info.jsonl",
+  "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\v2_medical_R_MED_2_info.jsonl",
+  "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\v2_railway_R_RAIL_1_info.jsonl",
+  "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\v2_railway_R_RAIL_2_info.jsonl",
+  "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\v2_satellite_R_SAT_2_info.jsonl",
+  "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\v2_smart_grid_R_GRID_1_info.jsonl",
+  "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/results_v21/v21/rq3/v21_info.jsonl",
+  "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/results_v21/v21/rq3_a3/rob2_info.jsonl",
+  "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/fixtures_info.jsonl"
+ ],
+ "rq3": [
+  [
+   "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\cocome_RT_plan.json",
+   "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\cocome_RT_runs.jsonl"
+  ],
+  [
+   "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\v2_automotive_R_AUTO_1_plan.json",
+   "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\v2_automotive_R_AUTO_1_runs.jsonl"
+  ],
+  [
+   "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\v2_building_hvac_R_HVAC_1_plan.json",
+   "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\v2_building_hvac_R_HVAC_1_runs.jsonl"
+  ],
+  [
+   "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\v2_building_hvac_R_HVAC_2_plan.json",
+   "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\v2_building_hvac_R_HVAC_2_runs.jsonl"
+  ],
+  [
+   "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\v2_medical_R_MED_1_plan.json",
+   "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\v2_medical_R_MED_1_runs.jsonl"
+  ],
+  [
+   "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\v2_medical_R_MED_2_plan.json",
+   "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\v2_medical_R_MED_2_runs.jsonl"
+  ],
+  [
+   "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\v2_railway_R_RAIL_1_plan.json",
+   "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\v2_railway_R_RAIL_1_runs.jsonl"
+  ],
+  [
+   "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\v2_railway_R_RAIL_2_plan.json",
+   "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\v2_railway_R_RAIL_2_runs.jsonl"
+  ],
+  [
+   "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\v2_satellite_R_SAT_2_plan.json",
+   "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\v2_satellite_R_SAT_2_runs.jsonl"
+  ],
+  [
+   "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\v2_smart_grid_R_GRID_1_plan.json",
+   "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/subjects\\v2_smart_grid_R_GRID_1_runs.jsonl"
+  ],
+  [
+   "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/results_v21/v21/rq3/v21_plan.json",
+   "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/results_v21/v21/rq3/v21_runs.jsonl"
+  ],
+  [
+   "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/results_v21/v21/rq3_a3/rob2_plan.json",
+   "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/results_v21/v21/rq3_a3/rob2_runs.jsonl"
+  ],
+  [
+   "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/fixtures_plan.json",
+   "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase3_build/out/fixtures_runs.jsonl"
+  ]
+ ],
+ "unreal": [
+  {
+   "rules": "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase2/unreal/out/v2_kmin0_rules.csv",
+   "joint": "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase2/unreal/out/v2_kmin0_joint.csv",
+   "kmin": 0.0
+  },
+  {
+   "rules": "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase2/unreal/out/v2_kmin0.5_rules.csv",
+   "joint": "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase2/unreal/out/v2_kmin0.5_joint.csv",
+   "kmin": 0.5
+  },
+  {
+   "rules": "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase2/unreal/out/cocome_kmin0_rules.csv",
+   "joint": "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase2/unreal/out/cocome_kmin0_joint.csv",
+   "kmin": 0.0
+  },
+  {
+   "rules": "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase2/unreal/out/cocome_kmin0.5_rules.csv",
+   "joint": "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase2/unreal/out/cocome_kmin0.5_joint.csv",
+   "kmin": 0.5
+  }
+ ],
+ "um_fixtures": {
+  "rules": "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase2/unreal/out/fixtures_rules.csv",
+  "joint": "<WORK>/MATLAB/source-workspace/wt-phase2/../wt-phase2-results/eval_fix/phase2/unreal/out/fixtures_joint.csv",
+  "dir": [
+   "<WORK>/MATLAB/source-workspace/wt-phase2/eval_fix/phase2/unreal/fixtures/U",
+   "<WORK>/MATLAB/source-workspace/wt-phase2/eval_fix/phase2/unreal/fixtures/M"
+  ]
+ }
+}

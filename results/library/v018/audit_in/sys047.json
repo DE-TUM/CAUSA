@@ -1,0 +1,267 @@
+{
+ "id": "MSL/Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMS_Start_Polyphase",
+ "elements": [
+  {
+   "name": "aimsData3_Jr",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "aimsData3_Rs",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "J_Load",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q__aims3_Jr",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__aims3_Js",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__aims3_Rs",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__aimsData3_Js",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__aimsM_Jr",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__aimsM_Js",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__aimsM_Rs",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__loadInertia3_J",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__loadInertiaM_J",
+   "band": false,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "kind": "physical",
+   "target": "q__aims3_Jr",
+   "inputs": [
+    "aimsData3_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R2",
+   "kind": "physical",
+   "target": "q__aims3_Js",
+   "inputs": [
+    "aimsData3_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R3",
+   "kind": "physical",
+   "target": "q__aims3_Rs",
+   "inputs": [
+    "aimsData3_Rs"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R4",
+   "kind": "physical",
+   "target": "q__aimsData3_Js",
+   "inputs": [
+    "aimsData3_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R5",
+   "kind": "physical",
+   "target": "q__aimsM_Jr",
+   "inputs": [
+    "aimsData3_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R6",
+   "kind": "physical",
+   "target": "q__aimsM_Js",
+   "inputs": [
+    "aimsData3_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R7",
+   "kind": "physical",
+   "target": "q__aimsM_Rs",
+   "inputs": [
+    "aimsData3_Rs"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.66666666666667
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R8",
+   "kind": "physical",
+   "target": "q__loadInertia3_J",
+   "inputs": [
+    "J_Load"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R9",
+   "kind": "physical",
+   "target": "q__loadInertiaM_J",
+   "inputs": [
+    "J_Load"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  }
+ ],
+ "rules": [
+  {
+   "id": "B4__aims3_Jr",
+   "element": "q__aims3_Jr",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B4__aims3_Js",
+   "element": "q__aims3_Js",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B1__aims3_Rs",
+   "element": "q__aims3_Rs",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0015
+   }
+  },
+  {
+   "id": "B4__aimsData3_Js",
+   "element": "q__aimsData3_Js",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B4__aimsM_Jr",
+   "element": "q__aimsM_Jr",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B4__aimsM_Js",
+   "element": "q__aimsM_Js",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B1__aimsM_Rs",
+   "element": "q__aimsM_Rs",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0025
+   }
+  },
+  {
+   "id": "B4__loadInertia3_J",
+   "element": "q__loadInertia3_J",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B4__loadInertiaM_J",
+   "element": "q__loadInertiaM_J",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  }
+ ]
+}

@@ -1,0 +1,260 @@
+library,system_key,owner,owner_kind,name,consumers,rtier,rrule,elem_index,kind,tier,rule,rule_basis,reference,rel_tol,lower,upper,value
+AixLib,AixLib.Airflow.WindowVentilation.Examples.OpeningArea,,system,sWinSas,3,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.076,0.084,0.08
+AixLib,AixLib.Airflow.WindowVentilation.Examples.OpeningArea,,system,winClrHeight,30,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,1.425,1.575,1.5
+AixLib,AixLib.Airflow.WindowVentilation.Examples.OpeningArea,,system,winClrWidth,30,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.95,1.05,1.0
+AixLib,AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSashOpening,,system,winClrHeight,15,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,1.71,1.8900000000000001,1.8
+AixLib,AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSashOpening,,system,winClrWidth,15,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.95,1.05,1.0
+AixLib,AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSimpleOpening,,system,winClrHeight,12,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,1.71,1.8900000000000001,1.8
+AixLib,AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSimpleOpening,,system,winClrWidth,12,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.95,1.05,1.0
+Buildings,Buildings.Electrical.AC.ThreePhasesUnbalanced.Lines.Examples.ACLine_RLC,,system,CBase,6,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.0007559859796865031,0.0008355634512324507,0.0007957747154594769
+Buildings,Buildings.Electrical.AC.ThreePhasesUnbalanced.Lines.Examples.ACLine_RLC,,system,RBase,12,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,28.5,31.5,30.0
+Buildings,Buildings.Electrical.AC.ThreePhasesUnbalanced.Lines.Examples.ACLine_RLC_N,,system,CBase,12,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.0007559859796865031,0.0008355634512324507,0.0007957747154594769
+Buildings,Buildings.Electrical.AC.ThreePhasesUnbalanced.Lines.Examples.ACLine_RLC_N,,system,RBase,24,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,28.5,31.5,30.0
+Buildings,Buildings.Fluid.FixedResistances.BuriedPipes.Examples.DiscretizedBuriedPipe,,system,dIns,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.19,0.21000000000000002,0.2
+Buildings,Buildings.Fluid.FixedResistances.BuriedPipes.Examples.DiscretizedBuriedPipe,soiDat,record,k,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,1.5010000000000001,1.659,1.58
+Buildings,Buildings.Fluid.FixedResistances.BuriedPipes.Examples.PipeGroundCoupling,,system,Tin,4,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,270.41749999999996,298.8825,284.65
+Buildings,Buildings.Fluid.FixedResistances.BuriedPipes.Examples.PipeGroundCoupling,,system,length,3,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,95.0,105.0,100.0
+Buildings,Buildings.Fluid.FixedResistances.BuriedPipes.Examples.TwoBuriedPipes,,system,TChW,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,268.99249999999995,297.3075,283.15
+Buildings,Buildings.Fluid.FixedResistances.BuriedPipes.Examples.TwoBuriedPipes,,system,THotW,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,335.49249999999995,370.8075,353.15
+Buildings,Buildings.Fluid.FixedResistances.BuriedPipes.Examples.TwoPipesConduit,,system,dCon,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.285,0.315,0.3
+Buildings,Buildings.Fluid.FixedResistances.BuriedPipes.Examples.TwoPipesConduit,,system,len,3,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,950.0,1050.0,1000.0
+Buildings,Buildings.Fluid.SolarCollectors.Examples.FlatPlateWithTank,,system,azi,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.285,0.315,0.3
+Buildings,Buildings.Fluid.SolarCollectors.Examples.FlatPlateWithTank,,system,til,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.7461282552275775,0.8246680715673226,0.78539816339745
+Buildings,Buildings.HeatTransfer.Windows.Examples.Window,,system,A,5,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.95,1.05,1.0
+Buildings,Buildings.HeatTransfer.Windows.Examples.Window,,system,til,3,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,1.492256510455155,1.6493361431346452,1.5707963267949
+Buildings,Buildings.ThermalZones.Detailed.Constructions.Examples.ExteriorWallWithWindow,,system,hWin,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,1.9,2.1,2.0
+Buildings,Buildings.ThermalZones.Detailed.Constructions.Examples.ExteriorWallWithWindow,,system,wWin,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,2.85,3.15,3.0
+Buildings,Buildings.Utilities.IO.BCVTB.Examples.TwoRooms,,system,Q_flow_nom,4,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,95.0,105.0,100.0
+Buildings,Buildings.Utilities.IO.BCVTB.Examples.TwoRooms,,system,tau,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,6840.0,7560.0,7200.0
+IDEAS,IDEAS.Buildings.Examples.ZoneExample,,system,h,4,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,2.5650000000000004,2.835,2.7
+IDEAS,IDEAS.Buildings.Examples.ZoneExample,,system,l,7,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,3.8,4.2,4.0
+IDEAS,IDEAS.Buildings.Examples.ZoneExample,,system,w,7,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,3.8,4.2,4.0
+IDEAS,IDEAS.Examples.PPD12.Structure,,system,hFloor0,9,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,2.755,3.045,2.9
+IDEAS,IDEAS.Examples.PPD12.Structure,,system,hFloor1,5,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,2.5650000000000004,2.835,2.7
+IDEAS,IDEAS.Examples.PPD12.Structure,,system,hFloor2,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,2.375,2.625,2.5
+IDEAS,IDEAS.Examples.PPD12.Structure,,system,lBuilding,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,7.6,8.4,8.0
+IDEAS,IDEAS.Examples.PPD12.Structure,,system,lHalfBuilding,7,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,3.5625,3.9375,3.75
+IDEAS,IDEAS.Examples.PPD12.Structure,,system,lHallway,3,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,7.6,8.4,8.0
+IDEAS,IDEAS.Examples.PPD12.Structure,,system,lPorch,3,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,1.9,2.1,2.0
+IDEAS,IDEAS.Examples.PPD12.Structure,,system,wBathroom,3,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,2.7075,2.9925,2.85
+IDEAS,IDEAS.Examples.PPD12.Structure,,system,wBedroom,6,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,4.180000000000001,4.62,4.4
+IDEAS,IDEAS.Examples.PPD12.Structure,,system,wBuilding,3,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,4.369999999999999,4.83,4.6
+IDEAS,IDEAS.Examples.PPD12.Structure,,system,wHallway1,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,1.0450000000000002,1.155,1.1
+IDEAS,IDEAS.Examples.PPD12.Structure,,system,wHallway2,3,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,1.3299999999999998,1.47,1.4
+IDEAS,IDEAS.Examples.PPD12.Structure,,system,wKitchen,4,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,1.3299999999999998,1.47,1.4
+IDEAS,IDEAS.Examples.PPD12.Structure,,system,wZonStr,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,3.04,3.3600000000000003,3.2
+IDEAS,IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse1,,system,l,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,7.6,8.4,8.0
+IDEAS,IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse1,,system,w,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,3.8,4.2,4.0
+IDEAS,IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse5,,system,h,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,2.6599999999999997,2.94,2.8
+IDEAS,IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse5,,system,l,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,7.6,8.4,8.0
+IDEAS,IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse5,,system,w,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,3.8,4.2,4.0
+MSL,Modelica.Blocks.Examples.Noise.Utilities.Parts.MotorWithCurrentControl,smpmData,record,Jr,2,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Blocks.Examples.Noise.Utilities.Parts.MotorWithCurrentControl,smpmData,record,Rrd,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.038,0.042,0.04
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassAnalog,,system,l1,2,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,1.2388000000000001,1.3692,1.304
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassAnalog,,system,l2,2,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,0.81567,0.90153,0.8586
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassOPV,,system,l1,5,standard,R3,,rel_tol,standard,R3,consumers-agree,IEC 60063 (E12 series),0.1,1.1736,1.4344,1.304
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassOPV,,system,l2,5,standard,R3,,rel_tol,standard,R3,consumers-agree,IEC 60063 (E12 series),0.1,0.77274,0.94446,0.8586
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassSC,,system,l1,5,standard,R3,,rel_tol,standard,R3,consumers-agree,IEC 60063 (E12 series),0.1,1.1736,1.4344,1.304
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassSC,,system,l2,5,standard,R3,,rel_tol,standard,R3,consumers-agree,IEC 60063 (E12 series),0.1,0.77274,0.94446,0.8586
+MSL,Modelica.Electrical.Analog.Examples.Lines.CompareLineTrunks,,system,Rload,2,standard,R1,,rel_tol,standard,R1,consumers-agree,IEC 60063 (E24 series),0.05,950.0,1050.0,1000.0
+MSL,Modelica.Electrical.Analog.Examples.Lines.CompareLineTrunks,,system,len,8,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,95000.0,105000.0,100000.0
+MSL,Modelica.Electrical.Analog.Examples.Lines.SmoothStep,,system,Rload,4,standard,R1,,rel_tol,standard,R1,consumers-agree,IEC 60063 (E24 series),0.05,950.0,1050.0,1000.0
+MSL,Modelica.Electrical.Analog.Examples.Lines.SmoothStep,,system,len,4,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,95000.0,105000.0,100000.0
+MSL,Modelica.Electrical.Analog.Examples.OpAmps.LCOscillator,,system,L,2,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,0.00095,0.00105,0.001
+MSL,Modelica.Electrical.Analog.Examples.OpAmps.LCOscillator,,system,R1,2,standard,R1,,rel_tol,standard,R1,consumers-agree,IEC 60063 (E24 series),0.05,9500.0,10500.0,10000.0
+MSL,Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator,,system,R,2,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,950.0,1050.0,1000.0
+MSL,Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator,,system,R1,2,standard,R1,,rel_tol,standard,R1,consumers-agree,IEC 60063 (E24 series),0.05,950.0,1050.0,1000.0
+MSL,Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator,,system,VAmp,2,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,9.5,10.5,10.0
+MSL,Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator,,system,Vps,2,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,14.25,15.75,15.0
+MSL,Modelica.Electrical.Analog.Examples.Rectifier,,system,CDC,2,standard,R3,,rel_tol,standard,R3,consumers-agree,IEC 60063 (E12 series),0.1,0.0135,0.0165,0.015
+MSL,Modelica.Electrical.Analog.Examples.Rectifier,,system,LAC,3,standard,R4,,rel_tol,standard,R4,consumers-agree,IEC 60063 (E6 series),0.2,4.8e-05,7.2e-05,6e-05
+MSL,Modelica.Electrical.Analog.Examples.ResonanceCircuits,,system,C,2,standard,R3,,rel_tol,standard,R3,consumers-agree,IEC 60063 (E12 series),0.1,0.009,0.011,0.01
+MSL,Modelica.Electrical.Analog.Examples.ResonanceCircuits,,system,L,2,standard,R4,,rel_tol,standard,R4,consumers-agree,IEC 60063 (E6 series),0.2,0.008,0.012,0.01
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DCPM_Drive,dcpmData,record,Jr,4,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.1425,0.1575,0.15
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DCPM_Drive,dcpmData,record,La,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.001425,0.001575,0.0015
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DCPM_Drive,dcpmData,record,Ra,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.0475,0.052500000000000005,0.05
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DCPM_QuasiStatic,,system,JLoad,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.1425,0.1575,0.15
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DCPM_QuasiStatic,dcpmData,record,Jr,4,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.1425,0.1575,0.15
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DCPM_QuasiStatic,dcpmData,record,La,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.001425,0.001575,0.0015
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DCPM_QuasiStatic,dcpmData,record,Ra,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.0475,0.052500000000000005,0.05
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DCPM_withLosses,,system,JLoad,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.1425,0.1575,0.15
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DCPM_withLosses,dcpmData1,record,Jr,2,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.1425,0.1575,0.15
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DCPM_withLosses,dcpmData2,record,Jr,2,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.1425,0.1575,0.15
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DC_CompareCharacteristics,,system,JLoad,3,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.1425,0.1575,0.15
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DC_CompareCharacteristics,dceeData,record,Jr,2,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.1425,0.1575,0.15
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DC_CompareCharacteristics,dcpmData,record,Jr,2,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.1425,0.1575,0.15
+MSL,Modelica.Electrical.Machines.Examples.DCMachines.DC_CompareCharacteristics,dcseData,record,Jr,2,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.1425,0.1575,0.15
+MSL,Modelica.Electrical.Machines.Examples.InductionMachines.IMC_Steinmetz,,system,Cr,2,standard,R3,,rel_tol,standard,R3,consumers-agree,IEC 60063 (E12 series),0.1,0.00315,0.00385,0.0035
+MSL,Modelica.Electrical.Machines.Examples.InductionMachines.IMC_Steinmetz,aimcData,record,Jr,2,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Electrical.Machines.Examples.InductionMachines.IMS_Start,aimsData,record,Jr,2,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Electrical.Machines.Examples.InductionMachines.IMS_Start,aimsData,record,Rs,6,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.028499999999999998,0.0315,0.03
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_Braking,smpmData,record,Jr,2,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_Braking,smpmData,record,Rrd,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.038,0.042,0.04
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_CurrentSource,smpmData,record,Jr,2,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_CurrentSource,smpmData,record,Rrd,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.038,0.042,0.04
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_Inverter,smpmData,record,Jr,2,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_Inverter,smpmData,record,Rrd,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.038,0.042,0.04
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_ResistiveBraking,smpmData,record,Jr,3,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_ResistiveBraking,smpmData,record,Rrd,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.038,0.042,0.04
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_VoltageSource,smpmData,record,Jr,2,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_VoltageSource,smpmData,record,Rrd,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.038,0.042,0.04
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMR_DOL,smrData,record,Jr,2,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMR_DOL,smrData,record,Rrd,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.038,0.042,0.04
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMR_Inverter,smrData,record,Jr,2,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Electrical.Machines.Examples.SynchronousMachines.SMR_Inverter,smrData,record,Rrd,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.038,0.042,0.04
+MSL,Modelica.Electrical.Polyphase.Examples.PolyphaseRectifier,data,record,LDC,2,standard,R4,,rel_tol,standard,R4,consumers-agree,IEC 60063 (E6 series),0.2,0.0024,0.0036,0.003
+MSL,Modelica.Electrical.Polyphase.Examples.PolyphaseRectifier,data,record,RDC,2,standard,R1,,rel_tol,standard,R1,consumers-agree,IEC 60063 (E24 series),0.05,0.00095,0.00105,0.001
+MSL,Modelica.Electrical.Polyphase.Examples.PolyphaseRectifier,data,record,RGnd,2,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,95000.0,105000.0,100000.0
+MSL,Modelica.Electrical.Polyphase.Examples.PolyphaseRectifier,data,record,f,3,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,47.5,52.5,50.0
+MSL,Modelica.Electrical.PowerConverters.Examples.ACDC.RectifierBridge2Pulse.ThyristorBridge2Pulse_DC_Drive,,system,SMains,2,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,237500.0,262500.0,250000.0
+MSL,Modelica.Electrical.PowerConverters.Examples.ACDC.RectifierBridge2Pulse.ThyristorBridge2Pulse_DC_Drive,dcpmData,record,Jr,2,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.1425,0.1575,0.15
+MSL,Modelica.Electrical.PowerConverters.Examples.ACDC.RectifierBridge2Pulse.ThyristorBridge2Pulse_DC_Drive,dcpmData,record,La,2,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,0.001425,0.001575,0.0015
+MSL,Modelica.Electrical.PowerConverters.Examples.ACDC.RectifierBridge2mPulse.ThyristorBridge2mPulse_DC_Drive,dcpmData,record,Jr,2,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.1425,0.1575,0.15
+MSL,Modelica.Electrical.PowerConverters.Examples.ACDC.RectifierBridge2mPulse.ThyristorBridge2mPulse_DC_Drive,dcpmData,record,La,2,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,0.001425,0.001575,0.0015
+MSL,Modelica.Electrical.PowerConverters.Examples.DCDC.HBridge.HBridge_DC_Drive,dcpmData,record,Jr,2,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.1425,0.1575,0.15
+MSL,Modelica.Electrical.PowerConverters.Examples.DCDC.HBridge.HBridge_DC_Drive,dcpmData,record,La,2,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,0.001425,0.001575,0.0015
+MSL,Modelica.Electrical.QuasiStatic.SinglePhase.Examples.MultipleResonance,,system,L1,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,2.85e-05,3.15e-05,3e-05
+MSL,Modelica.Electrical.QuasiStatic.SinglePhase.Examples.MultipleResonance,,system,L2,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,9.5e-07,1.05e-06,1e-06
+MSL,Modelica.Magnetic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap,,system,a,14,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.0098,0.0102,0.01
+MSL,Modelica.Magnetic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap,,system,delta,2,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.0009,0.0011,0.001
+MSL,Modelica.Magnetic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap,,system,l,4,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.0997,0.1003,0.1
+MSL,Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap,,system,d,2,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.0098,0.0102,0.01
+MSL,Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap,,system,delta,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.00095,0.00105,0.001
+MSL,Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap,,system,r,4,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,0.0475,0.052500000000000005,0.05
+MSL,Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection,,system,delta,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.00095,0.00105,0.001
+MSL,Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection,,system,l,2,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.0098,0.0102,0.01
+MSL,Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection,,system,r_i,4,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,0.042749999999999996,0.04725,0.045
+MSL,Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection,,system,r_o,4,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,0.05225,0.05775,0.055
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer1PhaseWithHysteresis,,system,a,3,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,0.014249999999999999,0.01575,0.015
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer1PhaseWithHysteresis,,system,b,3,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,0.0095,0.0105,0.01
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer1PhaseWithHysteresis,,system,d1,2,standard,R1,,rel_tol,standard,R1,consumers-agree,IEC 60063 (E24 series),0.05,0.000475,0.000525,0.0005
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer1PhaseWithHysteresis,,system,rho1,2,standard,R1,,rel_tol,standard,R1,consumers-agree,IEC 60063 (E24 series),0.05,1.5941e-08,1.7619e-08,1.678e-08
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,,system,A_l1,3,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,9.5e-06,1.0500000000000001e-05,1e-05
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,,system,A_l2,3,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,9.5e-06,1.0500000000000001e-05,1e-05
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,,system,L_l1,3,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.0095,0.0105,0.01
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,,system,L_l2,3,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.0095,0.0105,0.01
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,,system,a,10,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,0.014249999999999999,0.01575,0.015
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,,system,b,10,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,0.0095,0.0105,0.01
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,,system,d1,6,standard,R1,,rel_tol,standard,R1,consumers-agree,IEC 60063 (E24 series),0.05,0.000475,0.000525,0.0005
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,,system,l1,2,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.0397,0.0403,0.04
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,,system,l2,4,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.0597,0.0603,0.06
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,,system,rho1,6,standard,R1,,rel_tol,standard,R1,consumers-agree,IEC 60063 (E24 series),0.05,1.5941e-08,1.7619e-08,1.678e-08
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,,system,t,3,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.0004,0.0006,0.0005
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,mat,record,sigma,3,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.95,1.05,1.0
+MSL,Modelica.Magnetic.FluxTubes.Examples.MovingCoilActuator.Components.PermeanceActuator,,system,l_PM,5,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.0034,0.0036,0.0035
+MSL,Modelica.Magnetic.FluxTubes.Examples.MovingCoilActuator.Components.PermeanceActuator,,system,l_air,5,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.0029,0.0031,0.003
+MSL,Modelica.Magnetic.FluxTubes.Examples.MovingCoilActuator.Components.PermeanceActuator,,system,r_core,8,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.0123,0.0127,0.0125
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid,,system,C_par,2,standard,R3,,rel_tol,standard,R3,consumers-agree,IEC 60063 (E12 series),0.1,9e-10,1.1e-09,1e-09
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid,,system,R,2,standard,R1,,rel_tol,standard,R1,consumers-agree,IEC 60063 (E24 series),0.05,4.75,5.25,5.0
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid,,system,R_par,2,standard,R1,,rel_tol,standard,R1,consumers-agree,IEC 60063 (E24 series),0.05,95000.0,105000.0,100000.0
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid,,system,l_pole,2,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.0063,0.0067,0.0065
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid,,system,l_yoke,4,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.0347,0.0353,0.035
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid,,system,r_arm,13,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,0.00475,0.00525,0.005
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid,,system,r_yokeIn,5,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.0133,0.0137,0.0135
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid,,system,r_yokeOut,2,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.0148,0.0152,0.015
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid,,system,t_airPar,4,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.00055,0.00075,0.00065
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid,,system,t_poleBot,3,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.0034,0.0036,0.0035
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid,,system,t_yokeBot,4,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.0034,0.0036,0.0035
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid,,system,x_max,2,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,0.00475,0.00525,0.005
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid,,system,x_min,2,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,0.0002375,0.0002625,0.00025
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid,,system,l_pole,2,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.0063,0.0067,0.0065
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid,,system,l_yoke,2,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.0347,0.0353,0.035
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid,,system,r_arm,11,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,0.00475,0.00525,0.005
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid,,system,r_yokeIn,3,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.0133,0.0137,0.0135
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid,,system,t_airPar,3,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.00055,0.00075,0.00065
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid,,system,t_poleBot,3,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.0034,0.0036,0.0035
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid,,system,t_yokeBot,4,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.0034,0.0036,0.0035
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid,,system,x_max,2,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,0.00475,0.00525,0.005
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid,,system,x_min,2,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,0.0002375,0.0002625,0.00025
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMC_DOL_CommonLeakage,,system,J_Load,3,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMC_DOL_CommonLeakage,aimcData,record,Jr,6,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMC_DOL_CommonLeakage,aimcData,record,Rr,3,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.038,0.042,0.04
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMC_DOL_CommonLeakage,aimcData,record,Rs,3,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.028499999999999998,0.0315,0.03
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMC_DOL_Polyphase,,system,J_Load,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMC_DOL_Polyphase,aimcData3,record,Jr,3,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMS_Start_Polyphase,,system,J_Load,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMS_Start_Polyphase,,system,tRheostat,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.95,1.05,1.0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMS_Start_Polyphase,aimsData3,record,Jr,4,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMS_Start_Polyphase,aimsData3,record,Rs,11,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.028499999999999998,0.0315,0.03
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL,,system,J_Load,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL,aimcData,record,Jr,4,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL,aimcData,record,Rr,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.038,0.042,0.04
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL,aimcData,record,Rs,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.028499999999999998,0.0315,0.03
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Steinmetz,,system,Cr,2,standard,R3,,rel_tol,standard,R3,consumers-agree,IEC 60063 (E12 series),0.1,0.00315,0.00385,0.0035
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Steinmetz,aimcData,record,Jr,2,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start,,system,J_Load,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start,,system,tRheostat,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.95,1.05,1.0
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start,aimsData,record,Jr,4,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start,aimsData,record,Rs,12,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.028499999999999998,0.0315,0.03
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMPM_Inverter_Polyphase,,system,J_Load,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMPM_Inverter_Polyphase,smpmData3,record,Jr,3,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMPM_Inverter_Polyphase,smpmData3,record,Rrd,4,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.038,0.042,0.04
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMR_Inverter_Polyphase,,system,J_Load,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMR_Inverter_Polyphase,smrData,record,Jr,4,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMR_Inverter_Polyphase,smrData,record,Rrd,4,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.038,0.042,0.04
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMR_Inverter_Polyphase,smrData,record,Rs,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.028499999999999998,0.0315,0.03
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Braking,smpmData,record,Jr,2,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Braking,smpmData,record,Rrd,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.038,0.042,0.04
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_CurrentSource,smpmData,record,Jr,2,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_CurrentSource,smpmData,record,Rrd,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.038,0.042,0.04
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Inverter,,system,J_Load,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Inverter,smpmData,record,Jr,4,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Inverter,smpmData,record,Rrd,4,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.038,0.042,0.04
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Inverter,smpmData,record,Rs,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.028499999999999998,0.0315,0.03
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_VoltageSource,smpmData,record,Jr,2,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_VoltageSource,smpmData,record,Rrd,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.038,0.042,0.04
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_Inverter,,system,J_Load,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_Inverter,smrData,record,Jr,4,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_Inverter,smrData,record,Rrd,4,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.038,0.042,0.04
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_Inverter,smrData,record,Rs,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.028499999999999998,0.0315,0.03
+MSL,Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap,,system,a,14,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.0098,0.0102,0.01
+MSL,Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap,,system,delta,2,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.0009,0.0011,0.001
+MSL,Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap,,system,l,4,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.0997,0.1003,0.1
+MSL,Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap,,system,d,2,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.0098,0.0102,0.01
+MSL,Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap,,system,delta,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.00095,0.00105,0.001
+MSL,Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap,,system,r,4,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,0.0475,0.052500000000000005,0.05
+MSL,Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection,,system,delta,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.00095,0.00105,0.001
+MSL,Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection,,system,l,2,standard,R5,,interval,standard,R5,consumers-agree,"ISO 2768-1, class m",,0.0098,0.0102,0.01
+MSL,Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection,,system,r_i,4,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,0.042749999999999996,0.04725,0.045
+MSL,Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection,,system,r_o,4,default,D1,,rel_tol,default,D1,consumers-disagree,,0.05,0.05225,0.05775,0.055
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Conveyor,,system,JLoad,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Conveyor,,system,r,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.0475,0.052500000000000005,0.05
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Conveyor,imcData,record,Jr,4,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Conveyor,imcData,record,Rr,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.038,0.042,0.04
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Conveyor,imcData,record,Rs,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.028499999999999998,0.0315,0.03
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL,,system,J_Load,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.475,0.525,0.5
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL,imcData,record,Jr,4,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL,imcData,record,Rr,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.038,0.042,0.04
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL,imcData,record,Rs,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.028499999999999998,0.0315,0.03
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Initialize,,system,JLoad,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Initialize,imcData,record,Jr,4,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Initialize,imcData,record,Rr,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.038,0.042,0.04
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Initialize,imcData,record,Rs,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.028499999999999998,0.0315,0.03
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Transformer,,system,JLoad,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Transformer,imcData,record,Jr,4,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_YD,,system,JLoad,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_YD,imcData,record,Jr,4,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Characteristics,imsData,record,Jr,2,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Characteristics,imsData,record,Rs,4,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.028499999999999998,0.0315,0.03
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start,,system,J_Load,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start,,system,tRheostat,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.95,1.05,1.0
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start,imsData,record,Jr,4,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start,imsData,record,Rs,11,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.028499999999999998,0.0315,0.03
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_CurrentSource,smpmData,record,Jr,4,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_CurrentSource,smpmData,record,Rrd,4,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.038,0.042,0.04
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_CurrentSource,smpmData,record,Rs,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.028499999999999998,0.0315,0.03
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_MTPA,smpmData,record,Jr,2,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_MTPA,smpmData,record,Rrd,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.038,0.042,0.04
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Mains,,system,J_Load,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Mains,smpmData,record,Jr,4,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Mains,smpmData,record,Rrd,4,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.038,0.042,0.04
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Mains,smpmData,record,Rs,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.028499999999999998,0.0315,0.03
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_OpenCircuit,smpmData,record,Jr,4,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_OpenCircuit,smpmData,record,Rrd,4,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.038,0.042,0.04
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_OpenCircuit,smpmData,record,Rs,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.028499999999999998,0.0315,0.03
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_CurrentSource,smrData,record,Jr,4,default,R6,,rel_tol,default,R6,consumers-agree,,0.05,0.27549999999999997,0.3045,0.29
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_CurrentSource,smrData,record,Rrd,4,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.038,0.042,0.04
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_CurrentSource,smrData,record,Rs,2,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.028499999999999998,0.0315,0.03
+MSL,Modelica.Mechanics.Translational.Examples.Vehicle,,system,A,3,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.95,1.05,1.0
+MSL,Modelica.Mechanics.Translational.Examples.Vehicle,,system,R,3,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,0.2375,0.2625,0.25
+MSL,Modelica.Mechanics.Translational.Examples.Vehicle,,system,m,3,default,D1,,rel_tol,default,D1,consumers-agree,,0.05,95.0,105.0,100.0

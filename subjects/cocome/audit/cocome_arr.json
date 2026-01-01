@@ -1,0 +1,106 @@
+{
+ "provenance": "# provenance analysis=69f61a9e15fc core=n/a declared=n/a python=3.14.3 at=2026-10-22T16:57:20 generator=subjects/cocome/build_audit_input.py from=subjects/cocome/cocome_mms.json",
+ "id": "cocome_arr",
+ "source_file": "subjects/cocome/cocome_mms.json",
+ "elements": [
+  {
+   "name": "D_db",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "D_sess",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "D_logic",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "lambda",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "D_tot",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "U",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "RT",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "RT_max",
+   "band": false,
+   "value": 13.2
+  }
+ ],
+ "relations": [
+  {
+   "id": "CR8",
+   "kind": "rule_edge",
+   "bounded": "RT",
+   "bound": "RT_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR1+CR2+CR3",
+   "kind": "physical",
+   "target": "D_tot",
+   "inputs": [
+    "D_db",
+    "D_sess",
+    "D_logic"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "CR4+CR5",
+   "kind": "physical",
+   "target": "U",
+   "inputs": [
+    "lambda",
+    "D_tot"
+   ],
+   "form": "nonlinear",
+   "expr": "U = lambda * D_tot"
+  },
+  {
+   "id": "CR6+CR7",
+   "kind": "physical",
+   "target": "RT",
+   "inputs": [
+    "D_tot",
+    "U"
+   ],
+   "form": "nonlinear",
+   "expr": "RT = D_tot / (1 - U)"
+  }
+ ],
+ "rules": [
+  {
+   "id": "R-COCOME-RT",
+   "element": "RT",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 1.74
+   }
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+# ref icsa2027-eval (commit 01d3edf); records:
+#   results_v21/a5/subjects/rq3_arm1.csv  provenance analysis=beeefa8f8ebb core=n/a declared=n/a python=3.14.3 at=2026-10-07T20:01:05 generator=eval_fix/phase3_build/p3_report.py
+#   results_v21/a5/subjects/rq3_arm2.csv  provenance analysis=beeefa8f8ebb core=n/a declared=n/a python=3.14.3 at=2026-10-07T20:01:06 generator=eval_fix/phase3_build/p3_report.py
+#   results_v21/a5/subjects/cocome_RT_plan.json  analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T14:07:22 generator=eval_fix/phase3_build/p3_plan.py from=cocome_RT_info.jsonl
+#   results_v21/a5/subjects/v2_automotive_R_AUTO_1_plan.json  analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T14:11:13 generator=eval_fix/phase3_build/p3_plan.py from=v2_automotive_R_AUTO_1_info.jsonl
+#   results_v21/a5/subjects/v2_building_hvac_R_HVAC_1_plan.json  analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-07T09:26:03 generator=eval_fix/phase3_build/p3_plan.py from=v2_building_hvac_R_HVAC_1_info.jsonl
+#   results_v21/a5/subjects/v2_building_hvac_R_HVAC_2_plan.json  analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T14:18:42 generator=eval_fix/phase3_build/p3_plan.py from=v2_building_hvac_R_HVAC_2_info.jsonl
+#   results_v21/a5/subjects/v2_medical_R_MED_1_plan.json  analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T14:31:10 generator=eval_fix/phase3_build/p3_plan.py from=v2_medical_R_MED_1_info.jsonl
+#   results_v21/a5/subjects/v2_medical_R_MED_2_plan.json  analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T14:44:41 generator=eval_fix/phase3_build/p3_plan.py from=v2_medical_R_MED_2_info.jsonl
+#   results_v21/a5/subjects/v2_railway_R_RAIL_1_plan.json  analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T19:36:38 generator=eval_fix/phase3_build/p3_plan.py from=v2_railway_R_RAIL_1_info.jsonl
+#   results_v21/a5/subjects/v2_railway_R_RAIL_2_plan.json  analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T23:53:02 generator=eval_fix/phase3_build/p3_plan.py from=v2_railway_R_RAIL_2_info.jsonl
+#   results_v21/a5/subjects/v2_satellite_R_SAT_2_plan.json  analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T23:59:56 generator=eval_fix/phase3_build/p3_plan.py from=v2_satellite_R_SAT_2_info.jsonl
+#   results_v21/a5/subjects/v2_smart_grid_R_GRID_1_plan.json  analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-07T00:04:45 generator=eval_fix/phase3_build/p3_plan.py from=v2_smart_grid_R_GRID_1_info.jsonl
+#   results_v21/a5/v21/rq3_arm1.csv  provenance analysis=beeefa8f8ebb core=n/a declared=n/a python=3.14.3 at=2026-10-07T20:01:03 generator=eval_fix/phase3_build/p3_report.py
+#   results_v21/a5/v21/rq3_arm2.csv  provenance analysis=beeefa8f8ebb core=n/a declared=n/a python=3.14.3 at=2026-10-07T20:01:04 generator=eval_fix/phase3_build/p3_report.py
+#   results_v21/a5/v21/v21_plan.json  analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T13:01:33 generator=eval_fix/phase3_build/p3_plan.py from=v21_info.jsonl
+#   results_v21/a5/greedy_contrib.csv  provenance analysis=beeefa8f8ebb core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-07T20:01:12 generator=eval_fix/a5/greedy_table.py from=cocome_RT_runs.jsonl;v2_automotive_R_AUTO_1_runs.jsonl;v2_building_hvac_R_HVAC_1_runs.jsonl;v2_building_hvac_R_HVAC_2_runs.jsonl;v2_medical_R_MED_1_runs.jsonl;v2_medical_R_MED_2_runs.jsonl;v2_railway_R_RAIL_1_runs.jsonl;v2_railway_R_RAIL_2_runs.jsonl;v2_satellite_R_SAT_2_runs.jsonl;v2_smart_grid_R_GRID_1_runs.jsonl;v21_runs.jsonl;ut_ov_runs.jsonl
+y pair impact causa affine band
+1 RAIL-1 0.07711255106497578 0.18002376323495384 0.14632847325014833 nan
+2 HVAC-1 0.07666978934924829 0.20453566826765024 0.20453566826765024 0.136406218404345
+3 RAIL-2 0.12306041418007914 0.23067729857997804 0.23067729857997804 0.16082584744115827
+4 MED-1 0.1992469459874433 0.392675937839524 0.392675937839524 0.05212844692458541
+5 MED-2 0.49893188930030513 0.6520443141554402 0.6520443141554402 0.4471161011914857
+6 SAT-2 0.11215144139539034 0.694910401994084 0.694910401994084 0.00488900866902261
+7 WIND-1 0.2796505604860266 0.7791406533144312 0.7791406533144312 0.28812372806452763
+8 HVAC-2 0.33454098139810107 0.8285844740808358 0.8285844740808358 0.8285844740808358
+9 WATER-2 0.6956521739065993 0.8695652174973846 0.8695652174973846 0.8695652174973846
+10 ROB-1 0.20424437779498383 0.9898376298223103 0.9898376298223103 nan
+11 GRID-1 0.181040873132458 0.9920625378719187 0.9920625378719187 0.9920625378719187
+12 ROB-2 0.6666666666447739 0.9999999999918323 0.9999999999918323 0.9999999999918323
+13 WIND-2 0.49405567384624177 1.061932458673301 1.061932458673301 1.061932458673301
+14 BRAKE-1 0.5932356928553044 1.1832756924000827 1.1832756924000827 0.29492676889781083
+15 WATER-1 0.723958333241589 1.953124999661209 1.953124999661209 0.1250000000333445
+16 AUTO-1 0.8715240240464472 2.3780008736730993 2.3780008736730993 0.5036430180224812

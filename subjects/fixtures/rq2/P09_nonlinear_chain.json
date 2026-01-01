@@ -1,0 +1,215 @@
+[
+ {
+  "scenario_id": "P09_nonlinear_chain",
+  "name": "P09_nonlinear_chain",
+  "description": "u = x*y then v = u^2: two lambda factors; v's input hull includes lambda_u (topological order).",
+  "models": [
+   {
+    "id": "M",
+    "name": "M",
+    "elements": [
+     {
+      "id": "e_x",
+      "name": "x",
+      "symbol": "x",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 2,
+        "G": [
+         0.5
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_y",
+      "name": "y",
+      "symbol": "y",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 3,
+        "G": [
+         1
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_u",
+      "name": "u",
+      "symbol": "u",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 6,
+        "G": [
+         5
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_v",
+      "name": "v",
+      "symbol": "v",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 40,
+        "G": [
+         80
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_w",
+      "name": "w",
+      "symbol": "w",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": -28,
+        "G": [
+         20
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "N1",
+    "from_element_id": "e_x",
+    "to_element_id": "e_u",
+    "operator": "parametric",
+    "upr_type": "parametric",
+    "expression": "u = x * y",
+    "description": "Phase-2 fixture"
+   },
+   {
+    "id": "N2",
+    "from_element_id": "e_y",
+    "to_element_id": "e_u",
+    "operator": "parametric",
+    "upr_type": "parametric",
+    "expression": "u = x * y",
+    "description": "Phase-2 fixture"
+   },
+   {
+    "id": "M1",
+    "from_element_id": "e_u",
+    "to_element_id": "e_v",
+    "operator": "parametric",
+    "upr_type": "parametric",
+    "expression": "v = u^2",
+    "description": "Phase-2 fixture"
+   },
+   {
+    "id": "A1",
+    "from_element_id": "e_v",
+    "to_element_id": "e_w",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "w = v - 12*u",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-2 fixture"
+   },
+   {
+    "id": "A2",
+    "from_element_id": "e_u",
+    "to_element_id": "e_w",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "w = v - 12*u",
+    "affine_coeff": [
+     -12
+    ],
+    "affine_offset": 0,
+    "description": "Phase-2 fixture"
+   }
+  ]
+ }
+]

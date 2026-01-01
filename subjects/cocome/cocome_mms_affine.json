@@ -1,0 +1,389 @@
+[
+ {
+  "scenario_id": "cocome_qos_01_affine_variant",
+  "name": "CoCoME sale response-time QoS",
+  "description": "AFFINE (optimistic) linearization of the CoCoME QoS model for the Gate-B remainder comparison.",
+  "nl_description": "Certified: sale response time RT <= 13.2 ms. Demands measured from Kieker traces; arrival rate from the CoCoME usage model.",
+  "models": [
+   {
+    "id": "m_dem",
+    "name": "Service demands (measured, Kieker)",
+    "type": "resource_demand",
+    "elements": [
+     {
+      "id": "d_db",
+      "name": "DB query service demand",
+      "symbol": "D_db",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 1.8289313248470576,
+       "max": 2.742173858251534,
+       "source": "measured Kieker self-time (mean +/- std/sqrt(n), normal-operation sales)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 2.285552591549296,
+        "G": [
+         0.45662126670223824
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_qos"
+      }
+     },
+     {
+      "id": "d_sess",
+      "name": "Session/context service demand",
+      "symbol": "D_sess",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.12251179753074781,
+       "max": 0.2575264419058719,
+       "source": "measured Kieker self-time (mean +/- std/sqrt(n), normal-operation sales)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.19001911971830984,
+        "G": [
+         0.06750732218756203
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_qos"
+      }
+     },
+     {
+      "id": "d_logic",
+      "name": "Application logic service demand",
+      "symbol": "D_logic",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 3.5565670688801445,
+       "max": 5.246994945204363,
+       "source": "measured Kieker self-time (mean +/- std/sqrt(n), normal-operation sales)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 4.401781007042254,
+        "G": [
+         0.8452139381621089
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_qos"
+      }
+     }
+    ]
+   },
+   {
+    "id": "m_wl",
+    "name": "Workload (usage model)",
+    "type": "workload",
+    "elements": [
+     {
+      "id": "lam",
+      "name": "Arrival rate",
+      "symbol": "lambda",
+      "unit": "1/ms",
+      "uncertainty": {
+       "min": 0.049437627227523755,
+       "max": 0.06688620154312037,
+       "source": "design peak load (chosen, U_nom~0.55); +/-15% workload tolerance",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.05816191438532206,
+        "G": [
+         0.008724287157798308
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_qos"
+      }
+     }
+    ]
+   },
+   {
+    "id": "m_dtot",
+    "name": "Total service demand",
+    "type": "derived",
+    "elements": [
+     {
+      "id": "d_tot",
+      "name": "Total service demand",
+      "symbol": "D_tot",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 5.50801019125795,
+       "max": 8.246695245361769,
+       "source": "derived: nominal + forward-linearized native width",
+       "type": "derived",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 6.87735271830986,
+        "G": [
+         1.3693425270519093
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_qos"
+      }
+     }
+    ]
+   },
+   {
+    "id": "m_u",
+    "name": "Utilization",
+    "type": "derived",
+    "elements": [
+     {
+      "id": "u",
+      "name": "Resource utilization",
+      "symbol": "U",
+      "unit": "1",
+      "uncertainty": {
+       "min": 0.2603564171774263,
+       "max": 0.5396435828225737,
+       "source": "derived: nominal + forward-linearized native width",
+       "type": "derived",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.4,
+        "G": [
+         0.13964358282257372
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_qos"
+      }
+     }
+    ]
+   },
+   {
+    "id": "m_rt",
+    "name": "Response time",
+    "type": "derived",
+    "elements": [
+     {
+      "id": "rt",
+      "name": "Sale response time",
+      "symbol": "RT",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 3.5423270187364277,
+       "max": 19.382182042296442,
+       "source": "derived: nominal + forward-linearized native width",
+       "type": "derived",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 11.462254530516434,
+        "G": [
+         7.919927511780006
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_qos"
+      }
+     }
+    ]
+   },
+   {
+    "id": "m_spec",
+    "name": "QoS spec bound",
+    "type": "spec",
+    "elements": [
+     {
+      "id": "f1",
+      "name": "Response-time bound",
+      "symbol": "RT_max",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 13.2,
+       "max": 13.2,
+       "source": "chosen design limit (see PROVENANCE)",
+       "type": "bound",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 13.2,
+        "G": [
+         0.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "spec_bound",
+       "source_domain": "software_qos"
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "CR1",
+    "from_element_id": "d_db",
+    "to_element_id": "d_tot",
+    "operator": "parametric",
+    "expression": "D_tot = D_db + D_sess + D_logic",
+    "upr_type": "parametric",
+    "upr_sigma": "sigma(D_db)=D_tot-D_sess-D_logic",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parametric_propagation",
+     "witness": "",
+     "margin": 0.0,
+     "note": "D_tot = D_db + D_sess + D_logic"
+    }
+   },
+   {
+    "id": "CR2",
+    "from_element_id": "d_sess",
+    "to_element_id": "d_tot",
+    "operator": "parametric",
+    "expression": "D_tot = D_db + D_sess + D_logic",
+    "upr_type": "parametric",
+    "upr_sigma": "sigma(D_sess)=D_tot-D_db-D_logic",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parametric_propagation",
+     "witness": "",
+     "margin": 0.0,
+     "note": "D_tot = D_db + D_sess + D_logic"
+    }
+   },
+   {
+    "id": "CR3",
+    "from_element_id": "d_logic",
+    "to_element_id": "d_tot",
+    "operator": "parametric",
+    "expression": "D_tot = D_db + D_sess + D_logic",
+    "upr_type": "parametric",
+    "upr_sigma": "sigma(D_logic)=D_tot-D_db-D_sess",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parametric_propagation",
+     "witness": "",
+     "margin": 0.0,
+     "note": "D_tot = D_db + D_sess + D_logic"
+    }
+   },
+   {
+    "id": "CR4",
+    "from_element_id": "lam",
+    "to_element_id": "u",
+    "operator": "parametric",
+    "expression": "U = 6.877352718*lambda + 0.05816191439*D_tot + -0.4",
+    "upr_type": "parametric",
+    "upr_sigma": "sigma(lambda)=U/D_tot",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parametric_propagation",
+     "witness": "",
+     "margin": 0.0,
+     "note": "U = lambda * D_tot"
+    }
+   },
+   {
+    "id": "CR5",
+    "from_element_id": "d_tot",
+    "to_element_id": "u",
+    "operator": "parametric",
+    "expression": "U = 6.877352718*lambda + 0.05816191439*D_tot + -0.4",
+    "upr_type": "parametric",
+    "upr_sigma": "sigma(D_tot)=U/lambda",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parametric_propagation",
+     "witness": "",
+     "margin": 0.0,
+     "note": "U = lambda * D_tot"
+    }
+   },
+   {
+    "id": "CR6",
+    "from_element_id": "d_tot",
+    "to_element_id": "rt",
+    "operator": "parametric",
+    "expression": "RT = 1.666666667*D_tot + 19.10375755*U + -7.64150302",
+    "upr_type": "parametric",
+    "upr_sigma": "sigma(D_tot)=RT*(1-U)",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parametric_propagation",
+     "witness": "",
+     "margin": 0.0,
+     "note": "RT = D_tot / (1 - U)"
+    }
+   },
+   {
+    "id": "CR7",
+    "from_element_id": "u",
+    "to_element_id": "rt",
+    "operator": "parametric",
+    "expression": "RT = 1.666666667*D_tot + 19.10375755*U + -7.64150302",
+    "upr_type": "parametric",
+    "upr_sigma": "sigma(U)=1-D_tot/RT",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parametric_propagation",
+     "witness": "",
+     "margin": 0.0,
+     "note": "RT = D_tot / (1 - U)"
+    }
+   },
+   {
+    "id": "CR8",
+    "from_element_id": "rt",
+    "to_element_id": "f1",
+    "operator": "<=",
+    "expression": "RT <= RT_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "sigma(RT)=RT if RT<=RT_max else empty",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parametric_propagation",
+     "witness": "nominal RT 11.462 <= T",
+     "margin": 1.738,
+     "note": "Sale response time within QoS bound. threshold=13.2, upper margin=1.738"
+    }
+   }
+  ],
+  "provenance": {
+   "created_by": "build_cocome_scenario.py",
+   "source": "cocome-community-case-study/models @ 2fba147",
+   "T_ms": 13.2,
+   "RT_nominal_ms": 11.4623,
+   "purpose": "Gate A/B/C external QoS exemplar"
+  }
+ }
+]

@@ -1,0 +1,133 @@
+{"subject": "UncertainTree", "id": "utree/cps4/UT-OV-1", "status": "ok", "eq8_s": 0.007596899988129735, "certification_s": 0.004118500044569373}
+{"subject": "UncertainTree", "id": "utree/cps4/UT-OV-2", "status": "ok", "eq8_s": 0.006399999983841553, "certification_s": 0.004110200039576739}
+{"subject": "corpus", "id": "v2/automotive/R-AUTO-1", "status": "ok", "eq8_s": 0.008397199999308214, "certification_s": 0.005300100019667298}
+{"subject": "corpus", "id": "v2/building_hvac/R-HVAC-1", "status": "ok", "eq8_s": 0.010163099999772385, "certification_s": 0.006697300006635487}
+{"subject": "corpus", "id": "v2/building_hvac/R-HVAC-2", "status": "ok", "eq8_s": 0.009098400041693822, "certification_s": 0.0056059999915305525}
+{"subject": "corpus", "id": "v2/medical/R-MED-1", "status": "ok", "eq8_s": 0.008201399992685765, "certification_s": 0.004751200001919642}
+{"subject": "corpus", "id": "v2/medical/R-MED-2", "status": "ok", "eq8_s": 0.006700900004943833, "certification_s": 0.0036090999783482403}
+{"subject": "corpus", "id": "v2/railway/R-RAIL-1", "status": "ok", "eq8_s": 0.011301799968350679, "certification_s": 0.018363500013947487}
+{"subject": "corpus", "id": "v2/railway/R-RAIL-2", "status": "ok", "eq8_s": 0.009960199968190864, "certification_s": 0.008029599965084344}
+{"subject": "corpus", "id": "v2/satellite/R-SAT-2", "status": "ok", "eq8_s": 0.009899199998471886, "certification_s": 0.007257399964146316}
+{"subject": "corpus", "id": "v2/smart_grid/R-GRID-1", "status": "ok", "eq8_s": 0.01055790000827983, "certification_s": 0.007504000008339062}
+{"subject": "corpus", "id": "v21/brake_caliper/R-BRAKE-1", "status": "ok", "eq8_s": 0.011519099993165582, "certification_s": 0.020108599972445518}
+{"subject": "corpus", "id": "v21/deltaiot/R-IOT-1", "status": "ok", "eq8_s": 0.017162399977678433, "certification_s": 0.009265700005926192}
+{"subject": "corpus", "id": "v21/deltaiot/R-IOT-2", "status": "ok", "eq8_s": 0.014811400033067912, "certification_s": 0.009811800002353266}
+{"subject": "corpus", "id": "v21/robot_welding/R-ROB-1", "status": "ok", "eq8_s": 0.018549100001109764, "certification_s": 0.011975999979767948}
+{"subject": "corpus", "id": "v21/robot_welding/R-ROB-2", "status": "ok", "eq8_s": 0.026078699971549213, "certification_s": 0.010973400028888136}
+{"subject": "corpus", "id": "v21/water_process/R-WATER-1", "status": "ok", "eq8_s": 0.021380300022428855, "certification_s": 0.011440999951446429}
+{"subject": "corpus", "id": "v21/water_process/R-WATER-2", "status": "ok", "eq8_s": 0.018338699999731034, "certification_s": 0.010246199992252514}
+{"subject": "corpus", "id": "v21/wind_turbine/R-WIND-1", "status": "undecided_architecture", "eq8_s": 0.005467400013003498, "certification_s": 0.04122569996980019}
+{"subject": "corpus", "id": "v21/wind_turbine/R-WIND-2", "status": "ok", "eq8_s": 0.015282499982276931, "certification_s": 0.02470600002561696}
+{"subject": "CoCoME", "id": "cocome/RT", "status": "undecided_architecture", "eq8_s": 0.007834199990611523, "certification_s": 0.012030000012600794}
+{"subject": "CoCoME", "id": "cocome/RT-arr174", "status": "undecided_architecture", "eq8_s": 0.006392399984179065, "certification_s": 0.012542499986011535}
+{"subject": "AADL A", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef0/mag", "status": "ok", "eq8_s": 0.013028199988184497, "certification_s": 0.008846399985486642}
+{"subject": "AADL A", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef0/valhi", "status": "unrealizable", "eq8_s": 0.004983199993148446, "certification_s": 0.01033129999996163}
+{"subject": "AADL A", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef1/mag", "status": "ok", "eq8_s": 0.01391670000157319, "certification_s": 0.008914600010029972}
+{"subject": "AADL A", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef1/valhi", "status": "unrealizable", "eq8_s": 0.0029612999933306128, "certification_s": 0.006470899999840185}
+{"subject": "AADL A", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef2/mag", "status": "ok", "eq8_s": 0.009671299980254844, "certification_s": 0.006087500019930303}
+{"subject": "AADL A", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef2/valhi", "status": "unrealizable", "eq8_s": 0.002330699993763119, "certification_s": 0.005494400014868006}
+{"subject": "AADL A", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef3/mag", "status": "ok", "eq8_s": 0.00994300001184456, "certification_s": 0.007829099980881438}
+{"subject": "AADL A", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef3/valhi", "status": "unrealizable", "eq8_s": 0.003413500002352521, "certification_s": 0.0059920999919995666}
+{"subject": "AADL B", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed_b/etef0/valhi", "status": "unrealizable", "eq8_s": 0.004369600006612018, "certification_s": 0.004439500014996156}
+{"subject": "AADL B", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed_b/etef1/valhi", "status": "unrealizable", "eq8_s": 0.0025513000146020204, "certification_s": 0.004732800007332116}
+{"subject": "AADL B", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed_b/etef2/valhi", "status": "unrealizable", "eq8_s": 0.002984399994602427, "certification_s": 0.007866200001444668}
+{"subject": "AADL B", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed_b/etef3/valhi", "status": "unrealizable", "eq8_s": 0.007474799989722669, "certification_s": 0.01164250000147149}
+{"subject": "AADL A", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef0/mag", "status": "ok", "eq8_s": 0.01248550004675053, "certification_s": 0.010800800024298951}
+{"subject": "AADL A", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef0/valhi", "status": "unrealizable", "eq8_s": 0.003208499983884394, "certification_s": 0.004106800013687462}
+{"subject": "AADL A", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef1/mag", "status": "ok", "eq8_s": 0.013509099982911721, "certification_s": 0.00739330003852956}
+{"subject": "AADL A", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef1/valhi", "status": "unrealizable", "eq8_s": 0.006472299981396645, "certification_s": 0.007580200006486848}
+{"subject": "AADL A", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef2/mag", "status": "ok", "eq8_s": 0.016273399989586323, "certification_s": 0.01180830001248978}
+{"subject": "AADL A", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef2/valhi", "status": "unrealizable", "eq8_s": 0.006935100012924522, "certification_s": 0.011989799997536466}
+{"subject": "AADL A", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef3/mag", "status": "ok", "eq8_s": 0.014356999978190288, "certification_s": 0.009792400029255077}
+{"subject": "AADL A", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef3/valhi", "status": "unrealizable", "eq8_s": 0.005782399995950982, "certification_s": 0.011455200030468404}
+{"subject": "AADL B", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional_b/etef0/valhi", "status": "zero_source", "eq8_s": 0.0, "certification_s": 2.370000584051013e-05}
+{"subject": "AADL B", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional_b/etef1/valhi", "status": "zero_source", "eq8_s": 0.0, "certification_s": 1.610000617802143e-05}
+{"subject": "AADL B", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional_b/etef2/valhi", "status": "zero_source", "eq8_s": 0.0, "certification_s": 1.650000922381878e-05}
+{"subject": "AADL B", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_functional_b/etef3/valhi", "status": "zero_source", "eq8_s": 0.0, "certification_s": 1.5900004655122757e-05}
+{"subject": "AADL A", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef0/mag", "status": "ok", "eq8_s": 0.018414000020129606, "certification_s": 0.014022199989994988}
+{"subject": "AADL A", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef0/valhi", "status": "unrealizable", "eq8_s": 0.007015700015472248, "certification_s": 0.013857999991159886}
+{"subject": "AADL A", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef1/mag", "status": "ok", "eq8_s": 0.020667300006607547, "certification_s": 0.015166199969826266}
+{"subject": "AADL A", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef1/valhi", "status": "unrealizable", "eq8_s": 0.005197699996642768, "certification_s": 0.004439600015757605}
+{"subject": "AADL A", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef2/mag", "status": "ok", "eq8_s": 0.018618200003402308, "certification_s": 0.013950199994724244}
+{"subject": "AADL A", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef2/valhi", "status": "unrealizable", "eq8_s": 0.009566499997163191, "certification_s": 0.013170799997169524}
+{"subject": "AADL A", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef3/mag", "status": "ok", "eq8_s": 0.02309059997787699, "certification_s": 0.018455500015988946}
+{"subject": "AADL A", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef3/valhi", "status": "unrealizable", "eq8_s": 0.002929399983258918, "certification_s": 0.005548800021642819}
+{"subject": "AADL B", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local_b/etef0/valhi", "status": "unrealizable", "eq8_s": 0.003121999994618818, "certification_s": 0.005022899975301698}
+{"subject": "AADL B", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local_b/etef1/valhi", "status": "unrealizable", "eq8_s": 0.003027500002644956, "certification_s": 0.004913999990094453}
+{"subject": "AADL B", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local_b/etef2/valhi", "status": "unrealizable", "eq8_s": 0.004155000002356246, "certification_s": 0.007771399978082627}
+{"subject": "AADL B", "id": "aadl/esweek_ex3/aadl_esweek_ex3_integration_local_b/etef3/valhi", "status": "unrealizable", "eq8_s": 0.006253100000321865, "certification_s": 0.007384099997580051}
+{"subject": "AADL A", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/a.actuating_sink/mag", "status": "ok", "eq8_s": 0.014764899999136105, "certification_s": 0.008153900009347126}
+{"subject": "AADL A", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/a.actuating_sink/valhi", "status": "unrealizable", "eq8_s": 0.006130699999630451, "certification_s": 0.008504499972332269}
+{"subject": "AADL A", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/etef0/mag", "status": "ok", "eq8_s": 0.01684020002721809, "certification_s": 0.014002000010805205}
+{"subject": "AADL A", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/etef0/valhi", "status": "unrealizable", "eq8_s": 0.005073999986052513, "certification_s": 0.013633399998070672}
+{"subject": "AADL A", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/etef1/mag", "status": "ok", "eq8_s": 0.019313099997816607, "certification_s": 0.014112100005149841}
+{"subject": "AADL A", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/etef1/valhi", "status": "unrealizable", "eq8_s": 0.00516040000366047, "certification_s": 0.008677199977682903}
+{"subject": "AADL A", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/p.processing_path0/mag", "status": "ok", "eq8_s": 0.019386199972359464, "certification_s": 0.008358400024008006}
+{"subject": "AADL A", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/p.processing_path0/valhi", "status": "unrealizable", "eq8_s": 0.0036447999882511795, "certification_s": 0.005572500027483329}
+{"subject": "AADL A", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/p.processing_path1/mag", "status": "ok", "eq8_s": 0.008981700026197359, "certification_s": 0.004360799997812137}
+{"subject": "AADL A", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/p.processing_path1/valhi", "status": "unrealizable", "eq8_s": 0.006374199991114438, "certification_s": 0.008129199995892122}
+{"subject": "AADL B", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed_b/a.actuating_sink/mag", "status": "ok", "eq8_s": 0.008166299958247691, "certification_s": 0.004131600057007745}
+{"subject": "AADL B", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed_b/a.actuating_sink/valhi", "status": "unrealizable", "eq8_s": 0.0036999000003561378, "certification_s": 0.005235199991147965}
+{"subject": "AADL B", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed_b/etef0/valhi", "status": "unrealizable", "eq8_s": 0.003173800010699779, "certification_s": 0.005561799975112081}
+{"subject": "AADL B", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed_b/etef1/valhi", "status": "unrealizable", "eq8_s": 0.0028714000072795898, "certification_s": 0.005259800003841519}
+{"subject": "AADL B", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed_b/p.processing_path0/valhi", "status": "unrealizable", "eq8_s": 0.002878900006180629, "certification_s": 0.0034619999933056533}
+{"subject": "AADL B", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed_b/p.processing_path1/valhi", "status": "unrealizable", "eq8_s": 0.0024468000046908855, "certification_s": 0.0031430999806616455}
+{"subject": "AADL A", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/a.actuating_sink/mag", "status": "ok", "eq8_s": 0.00648499999078922, "certification_s": 0.004489200015086681}
+{"subject": "AADL A", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/a.actuating_sink/valhi", "status": "unrealizable", "eq8_s": 0.0019086000102106482, "certification_s": 0.0037534999719355255}
+{"subject": "AADL A", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/etef0/mag", "status": "ok", "eq8_s": 0.009435599989956245, "certification_s": 0.004265399998985231}
+{"subject": "AADL A", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/etef0/valhi", "status": "ok", "eq8_s": 0.008931499993195757, "certification_s": 0.005973200022708625}
+{"subject": "AADL A", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/etef1/mag", "status": "ok", "eq8_s": 0.007403799972962588, "certification_s": 0.005697400018107146}
+{"subject": "AADL A", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/etef1/valhi", "status": "ok", "eq8_s": 0.009061300021130592, "certification_s": 0.005337100010365248}
+{"subject": "AADL A", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/p.processing_path0/mag", "status": "ok", "eq8_s": 0.013176500011468306, "certification_s": 0.00657090000458993}
+{"subject": "AADL A", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/p.processing_path0/valhi", "status": "unrealizable", "eq8_s": 0.0036733000015374273, "certification_s": 0.005480100022396073}
+{"subject": "AADL A", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/p.processing_path1/mag", "status": "ok", "eq8_s": 0.008634999976493418, "certification_s": 0.005342100019333884}
+{"subject": "AADL A", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/p.processing_path1/valhi", "status": "unrealizable", "eq8_s": 0.0031684999994467944, "certification_s": 0.003652599989436567}
+{"subject": "AADL B", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic_b/a.actuating_sink/mag", "status": "ok", "eq8_s": 0.005434999970020726, "certification_s": 0.00465230000554584}
+{"subject": "AADL B", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic_b/a.actuating_sink/valhi", "status": "unrealizable", "eq8_s": 0.003493199998047203, "certification_s": 0.005622799973934889}
+{"subject": "AADL B", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic_b/p.processing_path0/valhi", "status": "unrealizable", "eq8_s": 0.004368399997474626, "certification_s": 0.004228800011333078}
+{"subject": "AADL B", "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic_b/p.processing_path1/valhi", "status": "unrealizable", "eq8_s": 0.0034499000175856054, "certification_s": 0.006944200024008751}
+{"subject": "AADL A", "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_distributed/etef0/mag", "status": "ok", "eq8_s": 0.010024300019722432, "certification_s": 0.0061085999768693}
+{"subject": "AADL A", "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_distributed/etef0/valhi", "status": "unrealizable", "eq8_s": 0.0032063999969977885, "certification_s": 0.006535999971674755}
+{"subject": "AADL B", "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_distributed_b/etef0/valhi", "status": "zero_source", "eq8_s": 0.0, "certification_s": 1.3699987903237343e-05}
+{"subject": "AADL A", "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_generic/etef0/mag", "status": "ok", "eq8_s": 0.008490600012009963, "certification_s": 0.004052399977808818}
+{"subject": "AADL A", "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_generic/etef0/valhi", "status": "unrealizable", "eq8_s": 0.0022363000025507063, "certification_s": 0.006048499984899536}
+{"subject": "AADL B", "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_generic_b/etef0/valhi", "status": "zero_source", "eq8_s": 0.0, "certification_s": 6.799993570894003e-06}
+{"subject": "AADL A", "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_nobus/etef0/mag", "status": "ok", "eq8_s": 0.005700299981981516, "certification_s": 0.0035283000324852765}
+{"subject": "AADL A", "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_nobus/etef0/valhi", "status": "unrealizable", "eq8_s": 0.0026348000101279467, "certification_s": 0.0037456999998539686}
+{"subject": "AADL B", "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_nobus_b/etef0/valhi", "status": "zero_source", "eq8_s": 0.0, "certification_s": 1.0299991117790341e-05}
+{"subject": "AADL A", "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_normal/etef0/mag", "status": "ok", "eq8_s": 0.009890400018775836, "certification_s": 0.007268799963640049}
+{"subject": "AADL A", "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_normal/etef0/valhi", "status": "unrealizable", "eq8_s": 0.0035527000145521015, "certification_s": 0.007327100000111386}
+{"subject": "AADL B", "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_normal_b/etef0/mag", "status": "ok", "eq8_s": 0.011021899990737438, "certification_s": 0.008131699985824525}
+{"subject": "AADL B", "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_normal_b/etef0/valhi", "status": "unrealizable", "eq8_s": 0.003207899979315698, "certification_s": 0.005278800002997741}
+{"subject": "AADL A", "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_unbound/etef0/mag", "status": "ok", "eq8_s": 0.00848950000363402, "certification_s": 0.005056099995272234}
+{"subject": "AADL A", "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_unbound/etef0/valhi", "status": "unrealizable", "eq8_s": 0.0036020999832544476, "certification_s": 0.005200000014156103}
+{"subject": "AADL B", "id": "aadl/latency_distributed/aadl_latency_distributed_latencytest_unbound_b/etef0/valhi", "status": "zero_source", "eq8_s": 0.0, "certification_s": 9.499985026195645e-06}
+{"subject": "AADL A", "id": "aadl/patterns/aadl_patterns_producer_consumer_example_i/f0/mag", "status": "ok", "eq8_s": 0.007524299988290295, "certification_s": 0.006275899999309331}
+{"subject": "AADL A", "id": "aadl/patterns/aadl_patterns_producer_consumer_example_i/f0/valhi", "status": "unrealizable", "eq8_s": 0.003124600014416501, "certification_s": 0.0053918999910820276}
+{"subject": "AADL B", "id": "aadl/patterns/aadl_patterns_producer_consumer_example_i_b/f0/valhi", "status": "unrealizable", "eq8_s": 0.002619599981699139, "certification_s": 0.0033429999893996865}
+{"subject": "AADL A", "id": "aadl/patterns/aadl_patterns_sense_actuate_example_i/f0/mag", "status": "ok", "eq8_s": 0.009930800006259233, "certification_s": 0.00456930001382716}
+{"subject": "AADL A", "id": "aadl/patterns/aadl_patterns_sense_actuate_example_i/f0/valhi", "status": "unrealizable", "eq8_s": 0.002837000007275492, "certification_s": 0.004012799996417016}
+{"subject": "AADL B", "id": "aadl/patterns/aadl_patterns_sense_actuate_example_i_b/f0/mag", "status": "ok", "eq8_s": 0.009058700001332909, "certification_s": 0.004991199995856732}
+{"subject": "AADL B", "id": "aadl/patterns/aadl_patterns_sense_actuate_example_i_b/f0/valhi", "status": "unrealizable", "eq8_s": 0.003127899981336668, "certification_s": 0.005855499999597669}
+{"subject": "AADL A", "id": "aadl/patterns/aadl_patterns_voter_example_i/f0/mag", "status": "ok", "eq8_s": 0.008327299990924075, "certification_s": 0.004974899988155812}
+{"subject": "AADL A", "id": "aadl/patterns/aadl_patterns_voter_example_i/f0/valhi", "status": "unrealizable", "eq8_s": 0.004230899998219684, "certification_s": 0.006468200037488714}
+{"subject": "AADL A", "id": "aadl/patterns/aadl_patterns_voter_example_i/f1/mag", "status": "ok", "eq8_s": 0.00984230000176467, "certification_s": 0.005373599997255951}
+{"subject": "AADL A", "id": "aadl/patterns/aadl_patterns_voter_example_i/f1/valhi", "status": "unrealizable", "eq8_s": 0.0027532999811228365, "certification_s": 0.00732800000696443}
+{"subject": "AADL A", "id": "aadl/patterns/aadl_patterns_voter_example_i/f2/mag", "status": "ok", "eq8_s": 0.008014499995624647, "certification_s": 0.006916900019859895}
+{"subject": "AADL A", "id": "aadl/patterns/aadl_patterns_voter_example_i/f2/valhi", "status": "unrealizable", "eq8_s": 0.003831300011370331, "certification_s": 0.006114999967394397}
+{"subject": "AADL B", "id": "aadl/patterns/aadl_patterns_voter_example_i_b/f0/valhi", "status": "unrealizable", "eq8_s": 0.004172599990852177, "certification_s": 0.00534120001248084}
+{"subject": "AADL B", "id": "aadl/patterns/aadl_patterns_voter_example_i_b/f1/valhi", "status": "unrealizable", "eq8_s": 0.004204900003969669, "certification_s": 0.0053023000073153526}
+{"subject": "AADL B", "id": "aadl/patterns/aadl_patterns_voter_example_i_b/f2/valhi", "status": "unrealizable", "eq8_s": 0.0033546999911777675, "certification_s": 0.005513500014785677}
+{"subject": "AADL A", "id": "aadl/samplework/aadl_samplework_sensorprocessing_impl/processingflow/mag", "status": "ok", "eq8_s": 0.01068969999323599, "certification_s": 0.006882400019094348}
+{"subject": "AADL A", "id": "aadl/speed_regulation/aadl_speed_regulation_integration_generic/f0/mag", "status": "ok", "eq8_s": 0.011110400024335831, "certification_s": 0.00758429997949861}
+{"subject": "AADL A", "id": "aadl/speed_regulation/aadl_speed_regulation_integration_implementation1/f0/mag", "status": "ok", "eq8_s": 0.011646500031929463, "certification_s": 0.008897399995476007}
+{"subject": "AADL A", "id": "aadl/speed_regulation/aadl_speed_regulation_integration_implementation2/f0/mag", "status": "ok", "eq8_s": 0.007327600003918633, "certification_s": 0.006755999987944961}
+{"subject": "AADL A", "id": "aadl/speed_regulation/aadl_speed_regulation_integration_implementation2/f0/valhi", "status": "ok", "eq8_s": 0.007661099982215092, "certification_s": 0.0047908000415191054}
+{"subject": "AADL B", "id": "aadl/speed_regulation/aadl_speed_regulation_integration_implementation2_b/f0/mag", "status": "ok", "eq8_s": 0.00651159998960793, "certification_s": 0.003659099980723113}
+{"subject": "AADL B", "id": "aadl/speed_regulation/aadl_speed_regulation_integration_implementation2_b/f0/valhi", "status": "ok", "eq8_s": 0.006104499974753708, "certification_s": 0.003743500041309744}
+{"subject": "AADL A", "id": "aadl/stabilator/aadl_stabilator_aircraftstabilator_i/critical1/mag", "status": "ok", "eq8_s": 0.005686199991032481, "certification_s": 0.004493999993428588}
+{"subject": "AADL A", "id": "aadl/stabilator/aadl_stabilator_aircraftstabilator_i/critical1/valhi", "status": "unrealizable", "eq8_s": 0.002371200011111796, "certification_s": 0.0036773000028915703}
+{"subject": "AADL A", "id": "aadl/stabilator/aadl_stabilator_aircraftstabilator_i/critical2/mag", "status": "ok", "eq8_s": 0.007886300008976832, "certification_s": 0.005524599982891232}
+{"subject": "AADL A", "id": "aadl/stabilator/aadl_stabilator_aircraftstabilator_i/critical2/valhi", "status": "unrealizable", "eq8_s": 0.0026584000152070075, "certification_s": 0.004626200010534376}
+{"subject": "AADL B", "id": "aadl/stabilator/aadl_stabilator_aircraftstabilator_i_b/critical1/valhi", "status": "unrealizable", "eq8_s": 0.0019472000130917877, "certification_s": 0.002642399980686605}
+{"subject": "AADL B", "id": "aadl/stabilator/aadl_stabilator_aircraftstabilator_i_b/critical2/valhi", "status": "unrealizable", "eq8_s": 0.0017404999816790223, "certification_s": 0.002649400004884228}

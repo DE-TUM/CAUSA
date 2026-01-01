@@ -1,0 +1,146 @@
+{
+ "provenance": "analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T23:53:02 generator=eval_fix/phase3_build/p3_plan.py from=v2_railway_R_RAIL_2_info.jsonl",
+ "tasks": [
+  {
+   "id": "v2/railway/R-RAIL-2",
+   "element": "delta_cant",
+   "kind": "mag",
+   "R_e": [
+    "C_aero",
+    "E_applied",
+    "P_panto",
+    "R_curve",
+    "a_roll",
+    "eta_drive",
+    "m_car",
+    "m_loco",
+    "n_cars"
+   ],
+   "path": [
+    "n_cars",
+    "m_car",
+    "m_loco",
+    "P_panto",
+    "eta_drive",
+    "a_roll",
+    "C_aero",
+    "R_curve",
+    "E_applied"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 205.97086452625513,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "C_aero": 0.0,
+     "E_applied": 1.0,
+     "P_panto": 0.0,
+     "R_curve": 0.0,
+     "a_roll": 0.0,
+     "eta_drive": 0.0,
+     "m_car": 0.2931892576413246,
+     "m_loco": 1.0,
+     "n_cars": 0.0
+    },
+    "rhat_cert": 19.99999999998,
+    "sum_k": 2.2931892576413246,
+    "sum_k_upper_bound": 2.2931892576425783,
+    "gap": 1.2536517220658042e-12,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "C_aero": 0.0,
+     "E_applied": 1.0,
+     "P_panto": 0.0,
+     "R_curve": 0.0,
+     "a_roll": 0.0,
+     "eta_drive": 0.0,
+     "m_car": 0.2931892576413244,
+     "m_loco": 1.0,
+     "n_cars": 0.0
+    },
+    "sum_k": 2.293189257641324,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 2.2931892576425783,
+    "gap": 1.253814438861487e-12,
+    "rounding_loss": 7.961350512085098e-18,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "P_panto"
+   ],
+   "affine": [
+    "P_panto"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "n_cars"
+   },
+   "largest_band_evaldefs": {
+    "choice": "n_cars",
+    "flagged": []
+   },
+   "greedy_order": [
+    "n_cars",
+    "R_curve",
+    "C_aero",
+    "a_roll",
+    "E_applied",
+    "P_panto",
+    "m_car",
+    "m_loco",
+    "eta_drive"
+   ],
+   "rel_band": {
+    "C_aero": 0.11999999999999993,
+    "E_applied": 0.09836065573770492,
+    "P_panto": 0.08869179600886919,
+    "R_curve": 0.12,
+    "a_roll": 0.11248593925759279,
+    "eta_drive": 0.03529411764705886,
+    "m_car": 0.06666666666666667,
+    "m_loco": 0.05555555555555555,
+    "n_cars": 0.125
+   },
+   "contrib_order": [
+    "P_panto",
+    "a_roll",
+    "n_cars",
+    "R_curve",
+    "C_aero",
+    "eta_drive",
+    "m_car",
+    "E_applied",
+    "m_loco"
+   ],
+   "causa_secondary": [
+    {
+     "source": "P_panto",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "C_aero": "M3",
+    "E_applied": "M3",
+    "P_panto": "M3",
+    "R_curve": "M3",
+    "a_roll": "M3",
+    "eta_drive": "M3",
+    "m_car": "M1",
+    "m_loco": "M1",
+    "n_cars": "M1"
+   }
+  }
+ ]
+}

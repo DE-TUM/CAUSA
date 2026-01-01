@@ -1,0 +1,787 @@
+[
+ {
+  "scenario_id": "corr_F1_sum_rho0",
+  "name": "Correlation fixture corr_F1_sum_rho0",
+  "description": "F1: independence. rho = 0 must reproduce the uncorrelated result exactly.",
+  "nl_description": "Two declared sources x and y, half-width 1 each, feeding one equation z = x + y. The two relations carry the SAME expression, so they are argument slots of one equation and combine by SUM, not by intersection. z carries a deliberately LOOSE native band (G = 10), as the corpus diamond does, so the equation rather than the native bound determines the marginal. A zero native band would instead turn the multi-term identity row into a spurious constraint among the sources themselves.",
+  "models": [
+   {
+    "id": "M1",
+    "name": "Source X",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e1",
+      "name": "x",
+      "symbol": "x",
+      "unit": "-",
+      "uncertainty": {
+       "min": -1.0,
+       "max": 1.0,
+       "source": "hand-specified fixture source",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   },
+   {
+    "id": "M2",
+    "name": "Source Y",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e2",
+      "name": "y",
+      "symbol": "y",
+      "unit": "-",
+      "uncertainty": {
+       "min": -1.0,
+       "max": 1.0,
+       "source": "hand-specified fixture source",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   },
+   {
+    "id": "M3",
+    "name": "Target",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e3",
+      "name": "z",
+      "symbol": "z",
+      "unit": "-",
+      "uncertainty": {
+       "min": -10.0,
+       "max": 10.0,
+       "source": "deliberately loose native band; the equation, not this band, determines the marginal",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         10.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "CR1",
+    "from_element_id": "e1",
+    "to_element_id": "e3",
+    "operator": "parametric",
+    "expression": "z = x + y",
+    "description": "Argument slot 1 of the one equation z = x + y.",
+    "upr_type": "identity"
+   },
+   {
+    "id": "CR2",
+    "from_element_id": "e2",
+    "to_element_id": "e3",
+    "operator": "parametric",
+    "expression": "z = x + y",
+    "description": "Argument slot 2 of the one equation z = x + y.",
+    "upr_type": "identity"
+   }
+  ],
+  "correlations": [
+   {
+    "id": "C1",
+    "sources": [
+     "x",
+     "y"
+    ],
+    "rho": 0.0,
+    "sign": 1
+   }
+  ],
+  "provenance": {
+   "origin": "hand-derived Stream A fixture",
+   "expected_values": "docs/SEMANTICS.md section 12"
+  }
+ },
+ {
+  "scenario_id": "corr_F2_sum_rho1_pos",
+  "name": "Correlation fixture corr_F2_sum_rho1_pos",
+  "description": "F2: full positive dependence on a SUM. Extents add, as in the independent case.",
+  "nl_description": "Two declared sources x and y, half-width 1 each, feeding one equation z = x + y. The two relations carry the SAME expression, so they are argument slots of one equation and combine by SUM, not by intersection. z carries a deliberately LOOSE native band (G = 10), as the corpus diamond does, so the equation rather than the native bound determines the marginal. A zero native band would instead turn the multi-term identity row into a spurious constraint among the sources themselves.",
+  "models": [
+   {
+    "id": "M1",
+    "name": "Source X",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e1",
+      "name": "x",
+      "symbol": "x",
+      "unit": "-",
+      "uncertainty": {
+       "min": -1.0,
+       "max": 1.0,
+       "source": "hand-specified fixture source",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   },
+   {
+    "id": "M2",
+    "name": "Source Y",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e2",
+      "name": "y",
+      "symbol": "y",
+      "unit": "-",
+      "uncertainty": {
+       "min": -1.0,
+       "max": 1.0,
+       "source": "hand-specified fixture source",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   },
+   {
+    "id": "M3",
+    "name": "Target",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e3",
+      "name": "z",
+      "symbol": "z",
+      "unit": "-",
+      "uncertainty": {
+       "min": -10.0,
+       "max": 10.0,
+       "source": "deliberately loose native band; the equation, not this band, determines the marginal",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         10.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "CR1",
+    "from_element_id": "e1",
+    "to_element_id": "e3",
+    "operator": "parametric",
+    "expression": "z = x + y",
+    "description": "Argument slot 1 of the one equation z = x + y.",
+    "upr_type": "identity"
+   },
+   {
+    "id": "CR2",
+    "from_element_id": "e2",
+    "to_element_id": "e3",
+    "operator": "parametric",
+    "expression": "z = x + y",
+    "description": "Argument slot 2 of the one equation z = x + y.",
+    "upr_type": "identity"
+   }
+  ],
+  "correlations": [
+   {
+    "id": "C1",
+    "sources": [
+     "x",
+     "y"
+    ],
+    "rho": 1.0,
+    "sign": 1
+   }
+  ],
+  "provenance": {
+   "origin": "hand-derived Stream A fixture",
+   "expected_values": "docs/SEMANTICS.md section 12"
+  }
+ },
+ {
+  "scenario_id": "corr_F3_sum_rho1_neg",
+  "name": "Correlation fixture corr_F3_sum_rho1_neg",
+  "description": "F3: full ANTI-correlation on a sum. The two contributions cancel: r_e = 0, and removing either source RAISES r_e to 1.",
+  "nl_description": "Two declared sources x and y, half-width 1 each, feeding one equation z = x + y. The two relations carry the SAME expression, so they are argument slots of one equation and combine by SUM, not by intersection. z carries a deliberately LOOSE native band (G = 10), as the corpus diamond does, so the equation rather than the native bound determines the marginal. A zero native band would instead turn the multi-term identity row into a spurious constraint among the sources themselves.",
+  "models": [
+   {
+    "id": "M1",
+    "name": "Source X",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e1",
+      "name": "x",
+      "symbol": "x",
+      "unit": "-",
+      "uncertainty": {
+       "min": -1.0,
+       "max": 1.0,
+       "source": "hand-specified fixture source",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   },
+   {
+    "id": "M2",
+    "name": "Source Y",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e2",
+      "name": "y",
+      "symbol": "y",
+      "unit": "-",
+      "uncertainty": {
+       "min": -1.0,
+       "max": 1.0,
+       "source": "hand-specified fixture source",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   },
+   {
+    "id": "M3",
+    "name": "Target",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e3",
+      "name": "z",
+      "symbol": "z",
+      "unit": "-",
+      "uncertainty": {
+       "min": -10.0,
+       "max": 10.0,
+       "source": "deliberately loose native band; the equation, not this band, determines the marginal",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         10.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "CR1",
+    "from_element_id": "e1",
+    "to_element_id": "e3",
+    "operator": "parametric",
+    "expression": "z = x + y",
+    "description": "Argument slot 1 of the one equation z = x + y.",
+    "upr_type": "identity"
+   },
+   {
+    "id": "CR2",
+    "from_element_id": "e2",
+    "to_element_id": "e3",
+    "operator": "parametric",
+    "expression": "z = x + y",
+    "description": "Argument slot 2 of the one equation z = x + y.",
+    "upr_type": "identity"
+   }
+  ],
+  "correlations": [
+   {
+    "id": "C1",
+    "sources": [
+     "x",
+     "y"
+    ],
+    "rho": 1.0,
+    "sign": -1
+   }
+  ],
+  "provenance": {
+   "origin": "hand-derived Stream A fixture",
+   "expected_values": "docs/SEMANTICS.md section 12"
+  }
+ },
+ {
+  "scenario_id": "corr_F4_diff_rho05",
+  "name": "Correlation fixture corr_F4_diff_rho05",
+  "description": "F4: half positive dependence on a DIFFERENCE. The shared halves cancel, leaving only the private halves.",
+  "nl_description": "Two declared sources x and y, half-width 1 each, feeding one equation z = x - y. The two relations carry the SAME expression, so they are argument slots of one equation and combine by SUM, not by intersection. z carries a deliberately LOOSE native band (G = 10), as the corpus diamond does, so the equation rather than the native bound determines the marginal. A zero native band would instead turn the multi-term identity row into a spurious constraint among the sources themselves.",
+  "models": [
+   {
+    "id": "M1",
+    "name": "Source X",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e1",
+      "name": "x",
+      "symbol": "x",
+      "unit": "-",
+      "uncertainty": {
+       "min": -1.0,
+       "max": 1.0,
+       "source": "hand-specified fixture source",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   },
+   {
+    "id": "M2",
+    "name": "Source Y",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e2",
+      "name": "y",
+      "symbol": "y",
+      "unit": "-",
+      "uncertainty": {
+       "min": -1.0,
+       "max": 1.0,
+       "source": "hand-specified fixture source",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   },
+   {
+    "id": "M3",
+    "name": "Target",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e3",
+      "name": "z",
+      "symbol": "z",
+      "unit": "-",
+      "uncertainty": {
+       "min": -10.0,
+       "max": 10.0,
+       "source": "deliberately loose native band; the equation, not this band, determines the marginal",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         10.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "CR1",
+    "from_element_id": "e1",
+    "to_element_id": "e3",
+    "operator": "parametric",
+    "expression": "z = x - y",
+    "description": "Argument slot 1 of the one equation z = x - y.",
+    "upr_type": "identity"
+   },
+   {
+    "id": "CR2",
+    "from_element_id": "e2",
+    "to_element_id": "e3",
+    "operator": "parametric",
+    "expression": "z = x - y",
+    "description": "Argument slot 2 of the one equation z = x - y.",
+    "upr_type": "identity"
+   }
+  ],
+  "correlations": [
+   {
+    "id": "C1",
+    "sources": [
+     "x",
+     "y"
+    ],
+    "rho": 0.5,
+    "sign": 1
+   }
+  ],
+  "provenance": {
+   "origin": "hand-derived Stream A fixture",
+   "expected_values": "docs/SEMANTICS.md section 12"
+  }
+ },
+ {
+  "scenario_id": "corr_F5_diff_rho1_pos",
+  "name": "Correlation fixture corr_F5_diff_rho1_pos",
+  "description": "F5: full positive dependence on a difference. Complete cancellation, r_e = 0.",
+  "nl_description": "Two declared sources x and y, half-width 1 each, feeding one equation z = x - y. The two relations carry the SAME expression, so they are argument slots of one equation and combine by SUM, not by intersection. z carries a deliberately LOOSE native band (G = 10), as the corpus diamond does, so the equation rather than the native bound determines the marginal. A zero native band would instead turn the multi-term identity row into a spurious constraint among the sources themselves.",
+  "models": [
+   {
+    "id": "M1",
+    "name": "Source X",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e1",
+      "name": "x",
+      "symbol": "x",
+      "unit": "-",
+      "uncertainty": {
+       "min": -1.0,
+       "max": 1.0,
+       "source": "hand-specified fixture source",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   },
+   {
+    "id": "M2",
+    "name": "Source Y",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e2",
+      "name": "y",
+      "symbol": "y",
+      "unit": "-",
+      "uncertainty": {
+       "min": -1.0,
+       "max": 1.0,
+       "source": "hand-specified fixture source",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   },
+   {
+    "id": "M3",
+    "name": "Target",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e3",
+      "name": "z",
+      "symbol": "z",
+      "unit": "-",
+      "uncertainty": {
+       "min": -10.0,
+       "max": 10.0,
+       "source": "deliberately loose native band; the equation, not this band, determines the marginal",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         10.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "CR1",
+    "from_element_id": "e1",
+    "to_element_id": "e3",
+    "operator": "parametric",
+    "expression": "z = x - y",
+    "description": "Argument slot 1 of the one equation z = x - y.",
+    "upr_type": "identity"
+   },
+   {
+    "id": "CR2",
+    "from_element_id": "e2",
+    "to_element_id": "e3",
+    "operator": "parametric",
+    "expression": "z = x - y",
+    "description": "Argument slot 2 of the one equation z = x - y.",
+    "upr_type": "identity"
+   }
+  ],
+  "correlations": [
+   {
+    "id": "C1",
+    "sources": [
+     "x",
+     "y"
+    ],
+    "rho": 1.0,
+    "sign": 1
+   }
+  ],
+  "provenance": {
+   "origin": "hand-derived Stream A fixture",
+   "expected_values": "docs/SEMANTICS.md section 12"
+  }
+ }
+]

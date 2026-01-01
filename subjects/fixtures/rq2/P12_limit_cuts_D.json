@@ -1,0 +1,150 @@
+[
+ {
+  "scenario_id": "P12_limit_cuts_D",
+  "name": "P12_limit_cuts_D",
+  "description": "e <= e_max = 5 cuts D_e = [0,6]: B = [0,5].",
+  "models": [
+   {
+    "id": "M",
+    "name": "M",
+    "elements": [
+     {
+      "id": "e_x",
+      "name": "x",
+      "symbol": "x",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 2,
+        "G": [
+         2
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_y",
+      "name": "y",
+      "symbol": "y",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1,
+        "G": [
+         1
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_e",
+      "name": "e",
+      "symbol": "e",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 3,
+        "G": [
+         0.5
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_e_max",
+      "name": "e_max",
+      "symbol": "e_max",
+      "unit": "-",
+      "fixed_value": 5,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "fixture"
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "A1",
+    "from_element_id": "e_x",
+    "to_element_id": "e_e",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "e = x + y",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-2 fixture"
+   },
+   {
+    "id": "A2",
+    "from_element_id": "e_y",
+    "to_element_id": "e_e",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "e = x + y",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-2 fixture"
+   },
+   {
+    "id": "CR1",
+    "from_element_id": "e_e",
+    "to_element_id": "e_e_max",
+    "operator": "<=",
+    "upr_type": "constraint_based",
+    "expression": "e <= e_max",
+    "description": "Phase-2 fixture rule edge"
+   }
+  ]
+ }
+]

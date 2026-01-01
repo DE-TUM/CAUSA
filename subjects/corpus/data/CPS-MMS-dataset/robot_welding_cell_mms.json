@@ -1,0 +1,2723 @@
+[
+  {
+    "scenario_id": "robot_mms_01_robotic_welding_cell",
+    "name": "Robotic Welding Cell",
+    "description": "Welding cell with restored chains, affine-only: serial-arm kinematic error stack-up -> radial TCP error; EN 1011 arc heat-input and electrode force from shared weld current; rigid-body joint torque from payload; control-cycle timing. Each certified quantity is a chain endpoint and every propagating relation is an operating-point linearization (affine).",
+    "nl_description": "Welding cell with restored chains, affine-only: serial-arm kinematic error stack-up -> radial TCP error; EN 1011 arc heat-input and electrode force from shared weld current; rigid-body joint torque from payload; control-cycle timing. Each certified quantity is a chain endpoint and every propagating relation is an operating-point linearization (affine).",
+    "models": [
+      {
+        "id": "M1",
+        "name": "Robot Kinematic Error Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e3",
+            "name": "Joint-1 Angle Error",
+            "symbol": "theta_1",
+            "unit": "rad",
+            "uncertainty": {
+              "min": -0.02,
+              "max": 0.02,
+              "source": "ROOT: joint angle error (shared x/y)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.0,
+                "G": [
+                  0.02
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e20",
+            "name": "Arm Reach",
+            "symbol": "L_reach",
+            "unit": "m",
+            "uncertainty": {
+              "min": 0.8,
+              "max": 0.9,
+              "source": "ROOT: UR5-class reach / error lever (ros-industrial URDF)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.85,
+                "G": [
+                  0.05
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "sourced",
+              "citation": "ros-industrial/universal_robot, branch noetic-devel, ur_description/config",
+              "location": "ur5/default_kinematics.yaml (forearm x -0.425, wrist_1 x -0.39225; sum 0.817 m)",
+              "note": null
+            }
+          },
+          {
+            "id": "e21",
+            "name": "Kinematic Residual X",
+            "symbol": "theta_kin_x",
+            "unit": "rad",
+            "uncertainty": {
+              "min": -0.0001,
+              "max": 0.0011,
+              "source": "ROOT: calibration residual x",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.000471,
+                "G": [
+                  0.0006
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e22",
+            "name": "Kinematic Residual Y",
+            "symbol": "theta_kin_y",
+            "unit": "rad",
+            "uncertainty": {
+              "min": -0.0002,
+              "max": 0.0008,
+              "source": "ROOT: calibration residual y",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.000294,
+                "G": [
+                  0.0005
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e1",
+            "name": "TCP Error X",
+            "symbol": "err_x",
+            "unit": "mm",
+            "uncertainty": {
+              "min": 0.3503,
+              "max": 0.6503,
+              "source": "err_x = 1000*L_reach*(theta_kin_x+theta_1)+epsilon_vis (linearized)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.50035,
+                "G": [
+                  0.15
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e2",
+            "name": "TCP Error Y",
+            "symbol": "err_y",
+            "unit": "mm",
+            "uncertainty": {
+              "min": 0.1799,
+              "max": 0.4199,
+              "source": "err_y = 1000*L_reach*(theta_kin_y+theta_1)+0.5*epsilon_vis (linearized)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.2999,
+                "G": [
+                  0.12
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e23",
+            "name": "Radial TCP Error",
+            "symbol": "r_tcp",
+            "unit": "mm",
+            "uncertainty": {
+              "min": 0.3833,
+              "max": 0.7833,
+              "source": "r_tcp = sqrt(err_x^2+err_y^2) (linearized)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.5833439229991172,
+                "G": [
+                  0.2
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "M2",
+        "name": "Joint Dynamics Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e5",
+            "name": "Joint-1 Torque Limit",
+            "symbol": "tau_max_j1",
+            "unit": "Nm",
+            "uncertainty": {
+              "min": 53.0,
+              "max": 59.0,
+              "source": "ROOT: actuator torque capacity",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 56.0,
+                "G": [
+                  3.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": "v2 value [53, 59] (centre 56) equals the UR3 shoulder_pan max_effort 56.0 (ur3/joint_limits.yaml:17; UR3e 54.0 also inside), not the UR5 150.0 used for tau_max and by the UR5 kinematics/masses of this domain; kept unchanged; feeds no relation"
+            }
+          },
+          {
+            "id": "e24",
+            "name": "Reflected Arm Mass",
+            "symbol": "m_arm",
+            "unit": "kg",
+            "uncertainty": {
+              "min": 17.0,
+              "max": 23.0,
+              "source": "ROOT: moving-link mass at joint 1",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 20.0,
+                "G": [
+                  3.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "sourced",
+              "citation": "ros-industrial/universal_robot, branch noetic-devel, ur_description/config",
+              "location": "ur5/physical_parameters.yaml (moving-link masses, sum 17.05 kg)",
+              "note": null
+            }
+          },
+          {
+            "id": "e25",
+            "name": "CG Lever Arm",
+            "symbol": "L_cg",
+            "unit": "m",
+            "uncertainty": {
+              "min": 0.5,
+              "max": 0.7,
+              "source": "ROOT: center-of-gravity lever",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.6,
+                "G": [
+                  0.1
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e26",
+            "name": "Joint Acceleration",
+            "symbol": "alpha",
+            "unit": "rad/s2",
+            "uncertainty": {
+              "min": 0.17,
+              "max": 4.17,
+              "source": "ROOT: joint-1 angular acceleration",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2.17,
+                "G": [
+                  2.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e27",
+            "name": "Joint Inertia",
+            "symbol": "I_arm",
+            "unit": "kg.m2",
+            "uncertainty": {
+              "min": 6.6,
+              "max": 9.6,
+              "source": "I_arm = (m_eff+m_arm)*L_cg^2 (linearized)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 8.1,
+                "G": [
+                  1.5
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e28",
+            "name": "Gravity Torque",
+            "symbol": "tau_grav",
+            "unit": "Nm",
+            "uncertainty": {
+              "min": 117.435,
+              "max": 147.435,
+              "source": "tau_grav = (m_eff+m_arm)*g*L_cg (linearized)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 132.435,
+                "G": [
+                  15.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e29",
+            "name": "Inertial Torque",
+            "symbol": "tau_dyn",
+            "unit": "Nm",
+            "uncertainty": {
+              "min": 12.577,
+              "max": 22.577,
+              "source": "tau_dyn = I_arm*alpha (linearized)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 17.576999999999998,
+                "G": [
+                  5.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e4",
+            "name": "Joint-1 Torque",
+            "symbol": "tau_1",
+            "unit": "Nm",
+            "uncertainty": {
+              "min": 138.012,
+              "max": 162.012,
+              "source": "tau_1 = tau_grav + tau_dyn",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 150.012,
+                "G": [
+                  12.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": "finding of the v2.1 correction tau_max 180 -> 150 (UR5): the declared centre of tau_1, 150.012 Nm, exceeds tau_max by 0.012 Nm (stored check CR2: witness 150.012, margin -0.012); tau_1 not adjusted"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M3",
+        "name": "Welding Process Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e7",
+            "name": "Weld Travel Speed",
+            "symbol": "v_weld",
+            "unit": "mm/s",
+            "uncertainty": {
+              "min": 4.5,
+              "max": 5.5,
+              "source": "ROOT: travel speed",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 5.0,
+                "G": [
+                  0.5
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e8",
+            "name": "Weld Current",
+            "symbol": "I_weld",
+            "unit": "A",
+            "uncertainty": {
+              "min": 185.0,
+              "max": 215.0,
+              "source": "ROOT (correlated, A!=[]): weld current with correlated set/measured tolerance -> LP attribution. Drives both heat input and electrode force.",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 200.0,
+                "G": [
+                  15.0,
+                  6.0
+                ],
+                "A": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e30",
+            "name": "Arc Efficiency",
+            "symbol": "eta_arc",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.75,
+              "max": 0.95,
+              "source": "ROOT: EN 1011 arc thermal efficiency",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.85,
+                "G": [
+                  0.1
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "EN 1011 arc heat-input",
+              "location": null,
+              "note": "EN 1011 paywalled"
+            }
+          },
+          {
+            "id": "e31",
+            "name": "Arc Voltage",
+            "symbol": "V_arc",
+            "unit": "V",
+            "uncertainty": {
+              "min": 11.7,
+              "max": 17.7,
+              "source": "ROOT: arc voltage",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 14.7,
+                "G": [
+                  3.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e32",
+            "name": "Force-per-Current Gain",
+            "symbol": "k_F",
+            "unit": "daN/A",
+            "uncertainty": {
+              "min": 0.14,
+              "max": 0.26,
+              "source": "ROOT: RSW force-current gain",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.2,
+                "G": [
+                  0.06
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e33",
+            "name": "Electrode Preload",
+            "symbol": "F_preload",
+            "unit": "daN",
+            "uncertainty": {
+              "min": 5.0,
+              "max": 15.0,
+              "source": "ROOT: spring preload",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 10.0,
+                "G": [
+                  5.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e34",
+            "name": "Arc Power",
+            "symbol": "P_arc",
+            "unit": "W",
+            "uncertainty": {
+              "min": 2199.0,
+              "max": 2799.0,
+              "source": "P_arc = eta_arc*V_arc*I_weld (linearized)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2499.0,
+                "G": [
+                  300.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "EN 1011 arc heat-input",
+              "location": null,
+              "note": "EN 1011 paywalled"
+            }
+          },
+          {
+            "id": "e6",
+            "name": "Weld Heat Input",
+            "symbol": "H_weld",
+            "unit": "J/mm",
+            "uncertainty": {
+              "min": 449.8,
+              "max": 549.8,
+              "source": "H_weld = P_arc/v_weld (linearized)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 499.8,
+                "G": [
+                  50.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "EN 1011 arc heat-input",
+              "location": null,
+              "note": "EN 1011 paywalled"
+            }
+          },
+          {
+            "id": "e9",
+            "name": "Electrode Force",
+            "symbol": "F_weld",
+            "unit": "daN",
+            "uncertainty": {
+              "min": 42.0,
+              "max": 58.0,
+              "source": "F_weld = F_preload + k_F*I_weld (linearized)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 50.0,
+                "G": [
+                  8.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "M4",
+        "name": "Vision and Control Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e10",
+            "name": "Vision Error",
+            "symbol": "epsilon_vis",
+            "unit": "mm",
+            "uncertainty": {
+              "min": 0.05,
+              "max": 0.15,
+              "source": "ROOT: vision correction residual (shared x/y)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.1,
+                "G": [
+                  0.05
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e11",
+            "name": "Control Cycle Time",
+            "symbol": "t_ctrl",
+            "unit": "ms",
+            "uncertainty": {
+              "min": 7.0,
+              "max": 9.0,
+              "source": "ROOT: control-loop period",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 8.0,
+                "G": [
+                  1.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e35",
+            "name": "Path Execution Time",
+            "symbol": "t_path",
+            "unit": "s",
+            "uncertainty": {
+              "min": 0.31,
+              "max": 0.61,
+              "source": "ROOT: nominal segment path time",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.46,
+                "G": [
+                  0.15
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e36",
+            "name": "Time-Critical Cycles",
+            "symbol": "n_cycles",
+            "unit": "-",
+            "uncertainty": {
+              "min": 3.0,
+              "max": 7.0,
+              "source": "ROOT: cycles on critical segment",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 5.0,
+                "G": [
+                  2.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e37",
+            "name": "Control Latency",
+            "symbol": "t_ctrl_total",
+            "unit": "s",
+            "uncertainty": {
+              "min": 0.03,
+              "max": 0.05,
+              "source": "t_ctrl_total = n_cycles*t_ctrl/1000 (linearized)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.04,
+                "G": [
+                  0.01
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e12",
+            "name": "Cycle Time Slack",
+            "symbol": "delta_t",
+            "unit": "s",
+            "uncertainty": {
+              "min": 0.4,
+              "max": 0.6,
+              "source": "delta_t = t_path + t_ctrl_total",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.5,
+                "G": [
+                  0.1
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "M5",
+        "name": "End Effector Configuration Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e14",
+            "name": "Gripper Config",
+            "symbol": "b_grip",
+            "unit": "-",
+            "uncertainty": {
+              "min": 45.0,
+              "max": 55.0,
+              "source": "ROOT: gripper configuration scale",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 50.0,
+                "G": [
+                  5.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e15",
+            "name": "Tool Selection",
+            "symbol": "b_tool",
+            "unit": "-",
+            "uncertainty": {
+              "min": 1.0,
+              "max": 1.0,
+              "source": "ROOT: welding-torch selection flag (fixed at nominal 1.0 -> nominal-config affine edge)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1.0,
+                "G": [
+                  0.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e38",
+            "name": "Base Tool Mass",
+            "symbol": "m_tool_base",
+            "unit": "kg",
+            "uncertainty": {
+              "min": 0.95,
+              "max": 1.45,
+              "source": "ROOT: tool-flange mass",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1.2,
+                "G": [
+                  0.25
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e39",
+            "name": "Torch Mass",
+            "symbol": "m_tool_extra",
+            "unit": "kg",
+            "uncertainty": {
+              "min": 0.5,
+              "max": 1.1,
+              "source": "ROOT: add-on torch mass (nominal config: torch mounted)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.8,
+                "G": [
+                  0.3
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e41",
+            "name": "Gripper Mass",
+            "symbol": "m_grip",
+            "unit": "kg",
+            "uncertainty": {
+              "min": 0.35,
+              "max": 0.65,
+              "source": "m_grip = 0.01*b_grip",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.5,
+                "G": [
+                  0.15
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e42",
+            "name": "Tool Mass",
+            "symbol": "m_tool",
+            "unit": "kg",
+            "uncertainty": {
+              "min": 1.7,
+              "max": 2.3,
+              "source": "m_tool = m_tool_base + b_tool*m_tool_extra (b_tool fixed at nominal 1.0)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2.0,
+                "G": [
+                  0.3
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e13",
+            "name": "Effective Mass",
+            "symbol": "m_eff",
+            "unit": "kg",
+            "uncertainty": {
+              "min": 2.3,
+              "max": 2.7,
+              "source": "m_eff = m_tool + m_grip",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2.5,
+                "G": [
+                  0.2
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "M6",
+        "name": "Safety and Performance Requirements",
+        "type": "RequirementModel",
+        "elements": [
+          {
+            "id": "f16",
+            "name": "Radial Tolerance",
+            "symbol": "tol_r",
+            "unit": "mm",
+            "fixed_value": 1.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "weld-seam accuracy"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "f17",
+            "name": "Max Joint Torque",
+            "symbol": "tau_max",
+            "unit": "Nm",
+            "fixed_value": 150.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "actuator limit: UR5 shoulder_pan max_effort 150.0 Nm (universal_robot ur5/joint_limits.yaml:17)"
+            },
+            "provenance": {
+              "status": "sourced",
+              "citation": "ros-industrial/universal_robot, branch noetic-devel, ur_description/config",
+              "location": "ur5/joint_limits.yaml:17 (shoulder_pan max_effort: 150.0)",
+              "note": null
+            }
+          },
+          {
+            "id": "f18",
+            "name": "Max Electrode Force",
+            "symbol": "F_max",
+            "unit": "daN",
+            "fixed_value": 80.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "process limit"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "f19",
+            "name": "Max Heat Input",
+            "symbol": "H_max",
+            "unit": "J/mm",
+            "fixed_value": 700.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "metallurgical limit"
+            },
+            "provenance": {
+              "status": "unverified",
+              "citation": "EN 1011 arc heat-input",
+              "location": null,
+              "note": "EN 1011 paywalled"
+            }
+          },
+          {
+            "id": "f20",
+            "name": "Max Effective Mass",
+            "symbol": "m_max",
+            "unit": "kg",
+            "fixed_value": 5.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "payload limit"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "f21",
+            "name": "Max Cycle Time",
+            "symbol": "t_cycle_max",
+            "unit": "s",
+            "fixed_value": 1.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "throughput"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      }
+    ],
+    "consistency_relations": [
+      {
+        "id": "MGRIP1",
+        "from_element_id": "e14",
+        "to_element_id": "e41",
+        "operator": "affine",
+        "expression": "e41 = 0.01*e14 + -4.21335e-11",
+        "description": "m_grip = 0.01*b_grip",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.01000000000084267
+        ],
+        "affine_offset": -4.2133518896037003e-11,
+        "upr_sigma": "sigma(e14) affine: coeff=0.01 offset=-4.21335e-11",
+        "upr_description": "m_grip = 0.01*b_grip",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "MTOOL1",
+        "from_element_id": "e38",
+        "to_element_id": "e42",
+        "operator": "affine",
+        "expression": "e42 = 1*e38 + 1*e39 + 5.3511e-11",
+        "description": "m_tool = m_tool_base + b_tool*m_tool_extra (b_tool fixed at nominal 1.0)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999999362371
+        ],
+        "affine_offset": 5.3510973430093145e-11,
+        "upr_sigma": "sigma(e38) affine: coeff=1 offset=5.3511e-11",
+        "upr_description": "m_tool = m_tool_base + b_tool*m_tool_extra (b_tool fixed at nominal 1.0)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "MTOOL2",
+        "from_element_id": "e39",
+        "to_element_id": "e42",
+        "operator": "affine",
+        "expression": "e42 = 1*e38 + 1*e39 + 5.3511e-11",
+        "description": "m_tool = m_tool_base + b_tool*m_tool_extra (b_tool fixed at nominal 1.0)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.0000000000287557
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e39) affine: coeff=1 offset=0",
+        "upr_description": "m_tool = m_tool_base + b_tool*m_tool_extra (b_tool fixed at nominal 1.0)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "MEFF1",
+        "from_element_id": "e42",
+        "to_element_id": "e13",
+        "operator": "affine",
+        "expression": "e13 = 1*e42 + 1*e41 + -1.274e-10",
+        "description": "m_eff = m_tool + m_grip",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.0000000000287557
+        ],
+        "affine_offset": -1.2740031252178596e-10,
+        "upr_sigma": "sigma(e42) affine: coeff=1 offset=-1.274e-10",
+        "upr_description": "m_eff = m_tool + m_grip",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "MEFF2",
+        "from_element_id": "e41",
+        "to_element_id": "e13",
+        "operator": "affine",
+        "expression": "e13 = 1*e42 + 1*e41 + -1.274e-10",
+        "description": "m_eff = m_tool + m_grip",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.000000000139778
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e41) affine: coeff=1 offset=0",
+        "upr_description": "m_eff = m_tool + m_grip",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "IARM1",
+        "from_element_id": "e13",
+        "to_element_id": "e27",
+        "operator": "affine",
+        "expression": "e27 = 0.36*e13 + 0.36*e24 + 27*e25 + -16.2",
+        "description": "I_arm = (m_eff+m_arm)*L_cg^2 (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.3599999999437387
+        ],
+        "affine_offset": -16.19999999975507,
+        "upr_sigma": "sigma(e13) affine: coeff=0.36 offset=-16.2",
+        "upr_description": "I_arm = (m_eff+m_arm)*L_cg^2 (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "IARM2",
+        "from_element_id": "e24",
+        "to_element_id": "e27",
+        "operator": "affine",
+        "expression": "e27 = 0.36*e13 + 0.36*e24 + 27*e25 + -16.2",
+        "description": "I_arm = (m_eff+m_arm)*L_cg^2 (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.35999999998814763
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e24) affine: coeff=0.36 offset=0",
+        "upr_description": "I_arm = (m_eff+m_arm)*L_cg^2 (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "IARM3",
+        "from_element_id": "e25",
+        "to_element_id": "e27",
+        "operator": "affine",
+        "expression": "e27 = 0.36*e13 + 0.36*e24 + 27*e25 + -16.2",
+        "description": "I_arm = (m_eff+m_arm)*L_cg^2 (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          27.00000000022129
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e25) affine: coeff=27 offset=0",
+        "upr_description": "I_arm = (m_eff+m_arm)*L_cg^2 (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "TGRAV1",
+        "from_element_id": "e13",
+        "to_element_id": "e28",
+        "operator": "affine",
+        "expression": "e28 = 5.886*e13 + 5.886*e24 + 220.725*e25 + -132.435",
+        "description": "tau_grav = (m_eff+m_arm)*g*L_cg (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          5.885999996735337
+        ],
+        "affine_offset": -132.4349999809878,
+        "upr_sigma": "sigma(e13) affine: coeff=5.886 offset=-132.435",
+        "upr_description": "tau_grav = (m_eff+m_arm)*g*L_cg (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "TGRAV2",
+        "from_element_id": "e24",
+        "to_element_id": "e28",
+        "operator": "affine",
+        "expression": "e28 = 5.886*e13 + 5.886*e24 + 220.725*e25 + -132.435",
+        "description": "tau_grav = (m_eff+m_arm)*g*L_cg (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          5.885999999577508
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e24) affine: coeff=5.886 offset=0",
+        "upr_description": "tau_grav = (m_eff+m_arm)*g*L_cg (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "TGRAV3",
+        "from_element_id": "e25",
+        "to_element_id": "e28",
+        "operator": "affine",
+        "expression": "e28 = 5.886*e13 + 5.886*e24 + 220.725*e25 + -132.435",
+        "description": "tau_grav = (m_eff+m_arm)*g*L_cg (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          220.7249999959989
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e25) affine: coeff=220.725 offset=0",
+        "upr_description": "tau_grav = (m_eff+m_arm)*g*L_cg (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "TDYN1",
+        "from_element_id": "e27",
+        "to_element_id": "e29",
+        "operator": "affine",
+        "expression": "e29 = 2.17*e27 + 8.1*e26 + -17.577",
+        "description": "tau_dyn = I_arm*alpha (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          2.170000000156495
+        ],
+        "affine_offset": -17.577000002535215,
+        "upr_sigma": "sigma(e27) affine: coeff=2.17 offset=-17.577",
+        "upr_description": "tau_dyn = I_arm*alpha (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "TDYN2",
+        "from_element_id": "e26",
+        "to_element_id": "e29",
+        "operator": "affine",
+        "expression": "e29 = 2.17*e27 + 8.1*e26 + -17.577",
+        "description": "tau_dyn = I_arm*alpha (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          8.100000000584151
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e26) affine: coeff=8.1 offset=0",
+        "upr_description": "tau_dyn = I_arm*alpha (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "TAU11",
+        "from_element_id": "e28",
+        "to_element_id": "e4",
+        "operator": "affine",
+        "expression": "e4 = 1*e28 + 1*e29 + -5.97237e-09",
+        "description": "tau_1 = tau_grav + tau_dyn",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.0000000000891773
+        ],
+        "affine_offset": -5.972367489448516e-09,
+        "upr_sigma": "sigma(e28) affine: coeff=1 offset=-5.97237e-09",
+        "upr_description": "tau_1 = tau_grav + tau_dyn",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "TAU12",
+        "from_element_id": "e29",
+        "to_element_id": "e4",
+        "operator": "affine",
+        "expression": "e4 = 1*e28 + 1*e29 + -5.97237e-09",
+        "description": "tau_1 = tau_grav + tau_dyn",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999996678717
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e29) affine: coeff=1 offset=0",
+        "upr_description": "tau_1 = tau_grav + tau_dyn",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "ERRX1",
+        "from_element_id": "e20",
+        "to_element_id": "e1",
+        "operator": "affine",
+        "expression": "e1 = 0.471*e20 + 850*e21 + 850*e3 + 1*e10 + -0.40035",
+        "description": "err_x = 1000*L_reach*(theta_kin_x+theta_1)+epsilon_vis (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.4710000000476017
+        ],
+        "affine_offset": -0.4003500000433452,
+        "upr_sigma": "sigma(e20) affine: coeff=0.471 offset=-0.40035",
+        "upr_description": "err_x = 1000*L_reach*(theta_kin_x+theta_1)+epsilon_vis (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "ERRX2",
+        "from_element_id": "e21",
+        "to_element_id": "e1",
+        "operator": "affine",
+        "expression": "e1 = 0.471*e20 + 850*e21 + 850*e3 + 1*e10 + -0.40035",
+        "description": "err_x = 1000*L_reach*(theta_kin_x+theta_1)+epsilon_vis (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          850.0000000000174
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e21) affine: coeff=850 offset=0",
+        "upr_description": "err_x = 1000*L_reach*(theta_kin_x+theta_1)+epsilon_vis (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "ERRX3",
+        "from_element_id": "e3",
+        "to_element_id": "e1",
+        "operator": "affine",
+        "expression": "e1 = 0.471*e20 + 850*e21 + 850*e3 + 1*e10 + -0.40035",
+        "description": "err_x = 1000*L_reach*(theta_kin_x+theta_1)+epsilon_vis (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          850.0000000000174
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e3) affine: coeff=850 offset=0",
+        "upr_description": "err_x = 1000*L_reach*(theta_kin_x+theta_1)+epsilon_vis (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "ERRX4",
+        "from_element_id": "e10",
+        "to_element_id": "e1",
+        "operator": "affine",
+        "expression": "e1 = 0.471*e20 + 850*e21 + 850*e3 + 1*e10 + -0.40035",
+        "description": "err_x = 1000*L_reach*(theta_kin_x+theta_1)+epsilon_vis (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.0000000000287557
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e10) affine: coeff=1 offset=0",
+        "upr_description": "err_x = 1000*L_reach*(theta_kin_x+theta_1)+epsilon_vis (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "ERRY1",
+        "from_element_id": "e20",
+        "to_element_id": "e2",
+        "operator": "affine",
+        "expression": "e2 = 0.294*e20 + 850*e22 + 850*e3 + 0.5*e10 + -0.2499",
+        "description": "err_y = 1000*L_reach*(theta_kin_y+theta_1)+0.5*epsilon_vis (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.2939999999987234
+        ],
+        "affine_offset": -0.24990000000035778,
+        "upr_sigma": "sigma(e20) affine: coeff=0.294 offset=-0.2499",
+        "upr_description": "err_y = 1000*L_reach*(theta_kin_y+theta_1)+0.5*epsilon_vis (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "ERRY2",
+        "from_element_id": "e22",
+        "to_element_id": "e2",
+        "operator": "affine",
+        "expression": "e2 = 0.294*e20 + 850*e22 + 850*e3 + 0.5*e10 + -0.2499",
+        "description": "err_y = 1000*L_reach*(theta_kin_y+theta_1)+0.5*epsilon_vis (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          850.0000000000174
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e22) affine: coeff=850 offset=0",
+        "upr_description": "err_y = 1000*L_reach*(theta_kin_y+theta_1)+0.5*epsilon_vis (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "ERRY3",
+        "from_element_id": "e3",
+        "to_element_id": "e2",
+        "operator": "affine",
+        "expression": "e2 = 0.294*e20 + 850*e22 + 850*e3 + 0.5*e10 + -0.2499",
+        "description": "err_y = 1000*L_reach*(theta_kin_y+theta_1)+0.5*epsilon_vis (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          850.0000000000174
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e3) affine: coeff=850 offset=0",
+        "upr_description": "err_y = 1000*L_reach*(theta_kin_y+theta_1)+0.5*epsilon_vis (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "ERRY4",
+        "from_element_id": "e10",
+        "to_element_id": "e2",
+        "operator": "affine",
+        "expression": "e2 = 0.294*e20 + 850*e22 + 850*e3 + 0.5*e10 + -0.2499",
+        "description": "err_y = 1000*L_reach*(theta_kin_y+theta_1)+0.5*epsilon_vis (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.5000000000143778
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e10) affine: coeff=0.5 offset=0",
+        "upr_description": "err_y = 1000*L_reach*(theta_kin_y+theta_1)+0.5*epsilon_vis (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "RTCP1",
+        "from_element_id": "e1",
+        "to_element_id": "e23",
+        "operator": "affine",
+        "expression": "e23 = 0.857727*e1 + 0.514105*e2 + 5.49931e-11",
+        "description": "r_tcp = sqrt(err_x^2+err_y^2) (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.857727286151986
+        ],
+        "affine_offset": 5.499312116796773e-11,
+        "upr_sigma": "sigma(e1) affine: coeff=0.857727 offset=5.49931e-11",
+        "upr_description": "r_tcp = sqrt(err_x^2+err_y^2) (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "RTCP2",
+        "from_element_id": "e2",
+        "to_element_id": "e23",
+        "operator": "affine",
+        "expression": "e23 = 0.857727*e1 + 0.514105*e2 + 5.49931e-11",
+        "description": "r_tcp = sqrt(err_x^2+err_y^2) (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.5141049527108298
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e2) affine: coeff=0.514105 offset=0",
+        "upr_description": "r_tcp = sqrt(err_x^2+err_y^2) (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PARC1",
+        "from_element_id": "e30",
+        "to_element_id": "e34",
+        "operator": "affine",
+        "expression": "e34 = 2940*e30 + 170*e31 + 12.495*e8 + -4998",
+        "description": "P_arc = eta_arc*V_arc*I_weld (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          2940.0000002009197
+        ],
+        "affine_offset": -4998.000000057597,
+        "upr_sigma": "sigma(e30) affine: coeff=2940 offset=-4998",
+        "upr_description": "P_arc = eta_arc*V_arc*I_weld (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "EN 1011 arc heat-input",
+          "location": null,
+          "note": "EN 1011 paywalled"
+        }
+      },
+      {
+        "id": "PARC2",
+        "from_element_id": "e31",
+        "to_element_id": "e34",
+        "operator": "affine",
+        "expression": "e34 = 2940*e30 + 170*e31 + 12.495*e8 + -4998",
+        "description": "P_arc = eta_arc*V_arc*I_weld (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          169.9999999961502
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e31) affine: coeff=170 offset=0",
+        "upr_description": "P_arc = eta_arc*V_arc*I_weld (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "EN 1011 arc heat-input",
+          "location": null,
+          "note": "EN 1011 paywalled"
+        }
+      },
+      {
+        "id": "PARC3",
+        "from_element_id": "e8",
+        "to_element_id": "e34",
+        "operator": "affine",
+        "expression": "e34 = 2940*e30 + 170*e31 + 12.495*e8 + -4998",
+        "description": "P_arc = eta_arc*V_arc*I_weld (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          12.49499999971704
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e8) affine: coeff=12.495 offset=0",
+        "upr_description": "P_arc = eta_arc*V_arc*I_weld (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "EN 1011 arc heat-input",
+          "location": null,
+          "note": "EN 1011 paywalled"
+        }
+      },
+      {
+        "id": "HWELD1",
+        "from_element_id": "e34",
+        "to_element_id": "e6",
+        "operator": "affine",
+        "expression": "e6 = 0.2*e34 + -99.96*e7 + 499.8",
+        "description": "H_weld = P_arc/v_weld (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.20000000001139334
+        ],
+        "affine_offset": 499.7999999431566,
+        "upr_sigma": "sigma(e34) affine: coeff=0.2 offset=499.8",
+        "upr_description": "H_weld = P_arc/v_weld (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "EN 1011 arc heat-input",
+          "location": null,
+          "note": "EN 1011 paywalled"
+        }
+      },
+      {
+        "id": "HWELD2",
+        "from_element_id": "e7",
+        "to_element_id": "e6",
+        "operator": "affine",
+        "expression": "e6 = 0.2*e34 + -99.96*e7 + 499.8",
+        "description": "H_weld = P_arc/v_weld (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -99.95999999432571
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e7) affine: coeff=-99.96 offset=0",
+        "upr_description": "H_weld = P_arc/v_weld (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "EN 1011 arc heat-input",
+          "location": null,
+          "note": "EN 1011 paywalled"
+        }
+      },
+      {
+        "id": "FWELD1",
+        "from_element_id": "e33",
+        "to_element_id": "e9",
+        "operator": "affine",
+        "expression": "e9 = 1*e33 + 200*e32 + 0.2*e8 + -40",
+        "description": "F_weld = F_preload + k_F*I_weld (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.0000000003174137
+        ],
+        "affine_offset": -40.00000000725095,
+        "upr_sigma": "sigma(e33) affine: coeff=1 offset=-40",
+        "upr_description": "F_weld = F_preload + k_F*I_weld (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "FWELD2",
+        "from_element_id": "e32",
+        "to_element_id": "e9",
+        "operator": "affine",
+        "expression": "e9 = 1*e33 + 200*e32 + 0.2*e8 + -40",
+        "description": "F_weld = F_preload + k_F*I_weld (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          200.00000001019203
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e32) affine: coeff=200 offset=0",
+        "upr_description": "F_weld = F_preload + k_F*I_weld (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "FWELD3",
+        "from_element_id": "e8",
+        "to_element_id": "e9",
+        "operator": "affine",
+        "expression": "e9 = 1*e33 + 200*e32 + 0.2*e8 + -40",
+        "description": "F_weld = F_preload + k_F*I_weld (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.20000000001019205
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e8) affine: coeff=0.2 offset=0",
+        "upr_description": "F_weld = F_preload + k_F*I_weld (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "TCTRL1",
+        "from_element_id": "e36",
+        "to_element_id": "e37",
+        "operator": "affine",
+        "expression": "e37 = 0.008*e36 + 0.005*e11 + -0.04",
+        "description": "t_ctrl_total = n_cycles*t_ctrl/1000 (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.00799999999995249
+        ],
+        "affine_offset": -0.039999999999524895,
+        "upr_sigma": "sigma(e36) affine: coeff=0.008 offset=-0.04",
+        "upr_description": "t_ctrl_total = n_cycles*t_ctrl/1000 (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "TCTRL2",
+        "from_element_id": "e11",
+        "to_element_id": "e37",
+        "operator": "affine",
+        "expression": "e37 = 0.008*e36 + 0.005*e11 + -0.04",
+        "description": "t_ctrl_total = n_cycles*t_ctrl/1000 (linearized)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.004999999999970306
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e11) affine: coeff=0.005 offset=0",
+        "upr_description": "t_ctrl_total = n_cycles*t_ctrl/1000 (linearized)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DELT1",
+        "from_element_id": "e35",
+        "to_element_id": "e12",
+        "operator": "affine",
+        "expression": "e12 = 1*e35 + 1*e37 + 7.82663e-12",
+        "description": "delta_t = t_path + t_ctrl_total",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999999563498
+        ],
+        "affine_offset": 7.826628234397504e-12,
+        "upr_sigma": "sigma(e35) affine: coeff=1 offset=7.82663e-12",
+        "upr_description": "delta_t = t_path + t_ctrl_total",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DELT2",
+        "from_element_id": "e37",
+        "to_element_id": "e12",
+        "operator": "affine",
+        "expression": "e12 = 1*e35 + 1*e37 + 7.82663e-12",
+        "description": "delta_t = t_path + t_ctrl_total",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.0000000003063114
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e37) affine: coeff=1 offset=0",
+        "upr_description": "delta_t = t_path + t_ctrl_total",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "CR1",
+        "from_element_id": "e23",
+        "to_element_id": "f16",
+        "operator": "<=",
+        "expression": "sqrt(err_x^2+err_y^2) <= tol_r",
+        "description": "seam accuracy",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: sqrt(err_x^2+err_y^2) <= tol_r",
+        "upr_description": "seam accuracy",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 0.583,
+          "margin": 0.417,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "rule edge; provenance of its threshold tol_r"
+        }
+      },
+      {
+        "id": "CR2",
+        "from_element_id": "e4",
+        "to_element_id": "f17",
+        "operator": "<=",
+        "expression": "tau_1 <= tau_max",
+        "description": "actuator limit",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: tau_1 <= tau_max",
+        "upr_description": "actuator limit",
+        "consistency_check_result": {
+          "is_consistent": false,
+          "method": "CZ interval check",
+          "witness": 150.012,
+          "margin": -0.012,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "ros-industrial/universal_robot, branch noetic-devel, ur_description/config",
+          "location": "ur5/joint_limits.yaml:17 (shoulder_pan max_effort: 150.0)",
+          "note": "rule edge; provenance of its threshold tau_max"
+        }
+      },
+      {
+        "id": "CR3",
+        "from_element_id": "e9",
+        "to_element_id": "f18",
+        "operator": "<=",
+        "expression": "F_weld <= F_max",
+        "description": "force limit",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: F_weld <= F_max",
+        "upr_description": "force limit",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 50.0,
+          "margin": 30.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "rule edge; provenance of its threshold F_max"
+        }
+      },
+      {
+        "id": "CR4",
+        "from_element_id": "e6",
+        "to_element_id": "f19",
+        "operator": "<=",
+        "expression": "H_weld <= H_max",
+        "description": "heat input limit",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: H_weld <= H_max",
+        "upr_description": "heat input limit",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 500.0,
+          "margin": 200.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "unverified",
+          "citation": "EN 1011 arc heat-input",
+          "location": null,
+          "note": "rule edge; provenance of its threshold H_max; EN 1011 paywalled"
+        }
+      },
+      {
+        "id": "CR5",
+        "from_element_id": "e13",
+        "to_element_id": "f20",
+        "operator": "<=",
+        "expression": "m_eff <= m_max",
+        "description": "payload limit",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: m_eff <= m_max",
+        "upr_description": "payload limit",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 2.5,
+          "margin": 2.5,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "rule edge; provenance of its threshold m_max"
+        }
+      },
+      {
+        "id": "CR6",
+        "from_element_id": "e12",
+        "to_element_id": "f21",
+        "operator": "<=",
+        "expression": "delta_t <= t_cycle_max",
+        "description": "throughput",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: delta_t <= t_cycle_max",
+        "upr_description": "throughput",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 0.5,
+          "margin": 0.5,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "rule edge; provenance of its threshold t_cycle_max"
+        }
+      }
+    ],
+    "provenance": {
+      "created_by": "corpus propagation-depth rebuild (MMSCORE phase2-gate)",
+      "date": "2026-08-19",
+      "references": [
+        "https://github.com/ros-industrial/universal_robot",
+        "EN 1011 arc heat-input",
+        "https://archive.ics.uci.edu/dataset/159/robot+execution+failures"
+      ],
+      "purpose": "Affine-only rebuild: restore robot/welding chains; every propagating relation carries affine_coeff/affine_offset (operating-point linearization); tool-mass selection collapsed to nominal config; LP-attribution root preserved on I_weld (A!=[])."
+    }
+  }
+]

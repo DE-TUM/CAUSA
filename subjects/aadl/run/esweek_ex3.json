@@ -1,0 +1,7 @@
+{
+ "tasks": "subjects/aadl/esweek_ex3/tasks_violated.json",
+ "tag": "aadl_esweek_ex3",
+ "out": "results/rq3_score/rerun/aadl/esweek_ex3",
+ "remainderMode": "fixed",
+ "note": "New AADL subject (subjects/aadl/REPORT.md). Violated rules only; tasks_all.json has every rule."
+}

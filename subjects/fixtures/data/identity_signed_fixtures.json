@@ -1,0 +1,292 @@
+[
+ {
+  "scenario_id": "ident_minus_unit",
+  "name": "Signed identity slot fixture ident_minus_unit",
+  "description": "A2b: subtractive slot, unit magnitude. r_e = |+1| + |-1| = 2.",
+  "nl_description": "Two sources x and y, half-width 1 each, one equation z = x - y. NO correlations are declared: this fixture isolates the signed argument slot from the correlation construct entirely. z carries a deliberately loose native band so the equation, not the band, determines the marginal.",
+  "models": [
+   {
+    "id": "M1",
+    "name": "Source X",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e1",
+      "name": "x",
+      "symbol": "x",
+      "unit": "-",
+      "uncertainty": {
+       "min": -1.0,
+       "max": 1.0,
+       "source": "hand-specified fixture source",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   },
+   {
+    "id": "M2",
+    "name": "Source Y",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e2",
+      "name": "y",
+      "symbol": "y",
+      "unit": "-",
+      "uncertainty": {
+       "min": -1.0,
+       "max": 1.0,
+       "source": "hand-specified fixture source",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   },
+   {
+    "id": "M3",
+    "name": "Target",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e3",
+      "name": "z",
+      "symbol": "z",
+      "unit": "-",
+      "uncertainty": {
+       "min": -10.0,
+       "max": 10.0,
+       "source": "hand-specified fixture source",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         10.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "CR1",
+    "from_element_id": "e1",
+    "to_element_id": "e3",
+    "operator": "parametric",
+    "expression": "z = x - y",
+    "description": "Argument slot of the one equation z = x - y.",
+    "upr_type": "identity"
+   },
+   {
+    "id": "CR2",
+    "from_element_id": "e2",
+    "to_element_id": "e3",
+    "operator": "parametric",
+    "expression": "z = x - y",
+    "description": "Argument slot of the one equation z = x - y.",
+    "upr_type": "identity"
+   }
+  ],
+  "provenance": {
+   "origin": "hand-derived Stream A A2b fixture"
+  }
+ },
+ {
+  "scenario_id": "ident_minus_two",
+  "name": "Signed identity slot fixture ident_minus_two",
+  "description": "A2b: subtractive slot, magnitude 2. r_e = |+1| + |-2| = 3.",
+  "nl_description": "Two sources x and y, half-width 1 each, one equation z = x - 2*y. NO correlations are declared: this fixture isolates the signed argument slot from the correlation construct entirely. z carries a deliberately loose native band so the equation, not the band, determines the marginal.",
+  "models": [
+   {
+    "id": "M1",
+    "name": "Source X",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e1",
+      "name": "x",
+      "symbol": "x",
+      "unit": "-",
+      "uncertainty": {
+       "min": -1.0,
+       "max": 1.0,
+       "source": "hand-specified fixture source",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   },
+   {
+    "id": "M2",
+    "name": "Source Y",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e2",
+      "name": "y",
+      "symbol": "y",
+      "unit": "-",
+      "uncertainty": {
+       "min": -1.0,
+       "max": 1.0,
+       "source": "hand-specified fixture source",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   },
+   {
+    "id": "M3",
+    "name": "Target",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e3",
+      "name": "z",
+      "symbol": "z",
+      "unit": "-",
+      "uncertainty": {
+       "min": -10.0,
+       "max": 10.0,
+       "source": "hand-specified fixture source",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         10.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "CR1",
+    "from_element_id": "e1",
+    "to_element_id": "e3",
+    "operator": "parametric",
+    "expression": "z = x - 2*y",
+    "description": "Argument slot of the one equation z = x - 2*y.",
+    "upr_type": "identity"
+   },
+   {
+    "id": "CR2",
+    "from_element_id": "e2",
+    "to_element_id": "e3",
+    "operator": "parametric",
+    "expression": "z = x - 2*y",
+    "description": "Argument slot of the one equation z = x - 2*y.",
+    "upr_type": "identity"
+   }
+  ],
+  "provenance": {
+   "origin": "hand-derived Stream A A2b fixture"
+  }
+ }
+]

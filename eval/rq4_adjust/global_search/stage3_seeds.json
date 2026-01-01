@@ -1,0 +1,57 @@
+{
+ "cocome/RT": [
+  {
+   "source": "A8 shaped",
+   "D_db": 0.23405796920712607,
+   "D_logic": 0.0,
+   "D_sess": 1.0,
+   "lambda": 0.14830849389793144
+  }
+ ],
+ "R-MSL-SignalGenerator-r2__i__start-eps10": [
+  {
+   "source": "A8 shaped",
+   "R1": 0.8999999999999999,
+   "VAmp": 0.07870020530213183,
+   "Vps": 0.42542374940573363
+  }
+ ],
+ "R-MSL-SignalGenerator-r2__i__start-eps5": [
+  {
+   "source": "A8 shaped",
+   "R1": 0.5729097269543784,
+   "VAmp": 0.0,
+   "Vps": 0.29999999999999993
+  }
+ ],
+ "R-MSL-SignalGenerator-C-eps10": [
+  {
+   "source": "A8 shaped",
+   "R": 0.3009815283549457,
+   "VAmp": 0.3009815283549457,
+   "Vps": 0.3009815283549457
+  }
+ ],
+ "R-MSL-DCPM_CurrentControlled-k-eps10": [
+  {
+   "source": "A8 shaped",
+   "Ts": 0.09703319989147204,
+   "dcpmData__La": 0.5999999999999996,
+   "dcpmData__Ra": 0.6000000000000001
+  }
+ ],
+ "R-MSL-SignalGenerator-r2__i__start-eps2": [
+  {
+   "source": "A8 shaped",
+   "R1": 0.24999999999999986,
+   "VAmp": 0.0,
+   "Vps": 0.20474899192184173
+  }
+ ],
+ "L03_square": [
+  {
+   "source": "A8 shaped",
+   "x": 0.19080441379310348
+  }
+ ]
+}

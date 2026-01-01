@@ -1,0 +1,207 @@
+[
+ {
+  "scenario_id": "fixture_lp_joint_tiny",
+  "name": "fixture_lp_joint_tiny",
+  "description": "LP-scaling fixture (a): the unknown m has TWO equations with coefficients 1e-10: m = 1e-10*x + 1e-10*y and m = 1e-10*x - 1e-10*y. Imposed jointly they force 2e-10*y = 0, i.e. y = 0, so m = 1e-10*x and e = m has D_e = [-1e-10, 1e-10], half-width 1e-10 (NOT 2e-10, the first equation alone). The joint row 2e-10*xi_y = 0 is below a 1e-7 feasibility tolerance unless it is scaled. a_e(x) = 1e-10, a_e(y) = 0 on Xi_e (xi_y = 0).",
+  "models": [
+   {
+    "id": "M",
+    "name": "M",
+    "elements": [
+     {
+      "id": "e1",
+      "name": "x",
+      "symbol": "x",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "hand-written fixture",
+       "min": -1.0,
+       "max": 1.0,
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e2",
+      "name": "y",
+      "symbol": "y",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "hand-written fixture",
+       "min": -1.0,
+       "max": 1.0,
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e3",
+      "name": "m",
+      "symbol": "m",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "hand-written fixture",
+       "min": -1e-09,
+       "max": 1e-09,
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         1e-09
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e4",
+      "name": "e",
+      "symbol": "e",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "hand-written fixture",
+       "min": -1e-09,
+       "max": 1e-09,
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         1e-09
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "A1",
+    "from_element_id": "e1",
+    "to_element_id": "e3",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "m = 1e-10*x + 1e-10*y",
+    "affine_coeff": [
+     1e-10
+    ],
+    "affine_offset": 0.0,
+    "description": "fixture"
+   },
+   {
+    "id": "A2",
+    "from_element_id": "e2",
+    "to_element_id": "e3",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "m = 1e-10*x + 1e-10*y",
+    "affine_coeff": [
+     1e-10
+    ],
+    "affine_offset": 0.0,
+    "description": "fixture"
+   },
+   {
+    "id": "B1",
+    "from_element_id": "e1",
+    "to_element_id": "e3",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "m = 1e-10*x - 1e-10*y",
+    "affine_coeff": [
+     1e-10
+    ],
+    "affine_offset": 0.0,
+    "description": "fixture"
+   },
+   {
+    "id": "B2",
+    "from_element_id": "e2",
+    "to_element_id": "e3",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "m = 1e-10*x - 1e-10*y",
+    "affine_coeff": [
+     -1e-10
+    ],
+    "affine_offset": 0.0,
+    "description": "fixture"
+   },
+   {
+    "id": "E1",
+    "from_element_id": "e3",
+    "to_element_id": "e4",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "e = m",
+    "affine_coeff": [
+     1.0
+    ],
+    "affine_offset": 0.0,
+    "description": "fixture"
+   }
+  ],
+  "correlations": []
+ }
+]

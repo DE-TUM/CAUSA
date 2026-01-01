@@ -1,0 +1,75 @@
+# provenance analysis=beeefa8f8ebb core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-07T20:01:11 generator=eval_fix/a5/a5_diff.py from=fixtures_runs.jsonl;cocome_RT_runs.jsonl;v2_automotive_R_AUTO_1_runs.jsonl;v2_building_hvac_R_HVAC_1_runs.jsonl;v2_building_hvac_R_HVAC_2_runs.jsonl;v2_medical_R_MED_1_runs.jsonl;v2_medical_R_MED_2_runs.jsonl;v2_railway_R_RAIL_1_runs.jsonl;v2_railway_R_RAIL_2_runs.jsonl;v2_satellite_R_SAT_2_runs.jsonl;v2_smart_grid_R_GRID_1_runs.jsonl;ut_ov_runs.jsonl;v21_runs.jsonl
+set,task,kind,path,recorded,new
+fixtures_runs.jsonl,Q01_basic,compared,,0,
+fixtures_runs.jsonl,Q02_coupling_reversal,compared,,0,
+fixtures_runs.jsonl,Q03_coupling_only_source,compared,,0,
+fixtures_runs.jsonl,Q04_zero_centre,compared,,0,
+fixtures_runs.jsonl,Q05_nonlinear_readback,compared,,0,
+fixtures_runs.jsonl,Q08_exhaustive_cap,compared,,0,
+fixtures_runs.jsonl,Q09_unrepresentable_k,compared,,0,
+fixtures_runs.jsonl,Q10_codeviating_rounding,compared,,0,
+fixtures_runs.jsonl,Q11_running_example,new task (no record),,,
+fixtures_runs.jsonl,Q06_cocome,compared,,0,
+cocome_RT_runs.jsonl,cocome/RT,compared,,0,
+v2_automotive_R_AUTO_1_runs.jsonl,v2/automotive/R-AUTO-1,known: prop1_ii field added by A4-A4d after the recorded plan,plan.causa_joint.prop1_ii,"""<absent>""","""pass"""
+v2_automotive_R_AUTO_1_runs.jsonl,v2/automotive/R-AUTO-1,known: prop1_ii field added by A4-A4d after the recorded plan,plan.causa_secondary[0].prop1_ii,"""<absent>""","""pass"""
+v2_automotive_R_AUTO_1_runs.jsonl,v2/automotive/R-AUTO-1,known: prop1_ii field added by A4-A4d after the recorded plan,plan.coef_joint.prop1_ii,"""<absent>""","""pass"""
+v2_automotive_R_AUTO_1_runs.jsonl,v2/automotive/R-AUTO-1,compared,,3,
+v2_building_hvac_R_HVAC_1_runs.jsonl,v2/building_hvac/R-HVAC-1,known: prop1_ii field added by A4-A4d after the recorded plan,plan.causa_joint.prop1_ii,"""<absent>""","""pass"""
+v2_building_hvac_R_HVAC_1_runs.jsonl,v2/building_hvac/R-HVAC-1,known: prop1_ii field added by A4-A4d after the recorded plan,plan.coef_joint.prop1_ii,"""<absent>""","""pass"""
+v2_building_hvac_R_HVAC_1_runs.jsonl,v2/building_hvac/R-HVAC-1,compared,,2,
+v2_building_hvac_R_HVAC_2_runs.jsonl,v2/building_hvac/R-HVAC-2,known: prop1_ii field added by A4-A4d after the recorded plan,plan.causa_joint.prop1_ii,"""<absent>""","""pass"""
+v2_building_hvac_R_HVAC_2_runs.jsonl,v2/building_hvac/R-HVAC-2,known: prop1_ii field added by A4-A4d after the recorded plan,plan.coef_joint.prop1_ii,"""<absent>""","""pass"""
+v2_building_hvac_R_HVAC_2_runs.jsonl,v2/building_hvac/R-HVAC-2,compared,,2,
+v2_medical_R_MED_1_runs.jsonl,v2/medical/R-MED-1,known: prop1_ii field added by A4-A4d after the recorded plan,plan.causa_joint.prop1_ii,"""<absent>""","""pass"""
+v2_medical_R_MED_1_runs.jsonl,v2/medical/R-MED-1,known: prop1_ii field added by A4-A4d after the recorded plan,plan.coef_joint.prop1_ii,"""<absent>""","""pass"""
+v2_medical_R_MED_1_runs.jsonl,v2/medical/R-MED-1,compared,,2,
+v2_medical_R_MED_2_runs.jsonl,v2/medical/R-MED-2,known: prop1_ii field added by A4-A4d after the recorded plan,plan.causa_joint.prop1_ii,"""<absent>""","""pass"""
+v2_medical_R_MED_2_runs.jsonl,v2/medical/R-MED-2,known: prop1_ii field added by A4-A4d after the recorded plan,plan.coef_joint.prop1_ii,"""<absent>""","""pass"""
+v2_medical_R_MED_2_runs.jsonl,v2/medical/R-MED-2,compared,,2,
+v2_railway_R_RAIL_1_runs.jsonl,v2/railway/R-RAIL-1,known: prop1_ii field added by A4-A4d after the recorded plan,plan.causa_joint.prop1_ii,"""<absent>""","""pass"""
+v2_railway_R_RAIL_1_runs.jsonl,v2/railway/R-RAIL-1,known: prop1_ii field added by A4-A4d after the recorded plan,plan.coef_joint.prop1_ii,"""<absent>""","""pass"""
+v2_railway_R_RAIL_1_runs.jsonl,v2/railway/R-RAIL-1,compared,,2,
+v2_railway_R_RAIL_2_runs.jsonl,v2/railway/R-RAIL-2,known: prop1_ii field added by A4-A4d after the recorded plan,plan.causa_joint.prop1_ii,"""<absent>""","""pass"""
+v2_railway_R_RAIL_2_runs.jsonl,v2/railway/R-RAIL-2,known: prop1_ii field added by A4-A4d after the recorded plan,plan.coef_joint.prop1_ii,"""<absent>""","""pass"""
+v2_railway_R_RAIL_2_runs.jsonl,v2/railway/R-RAIL-2,compared,,2,
+v2_satellite_R_SAT_2_runs.jsonl,v2/satellite/R-SAT-2,known: prop1_ii field added by A4-A4d after the recorded plan,plan.causa_joint.prop1_ii,"""<absent>""","""pass"""
+v2_satellite_R_SAT_2_runs.jsonl,v2/satellite/R-SAT-2,known: prop1_ii field added by A4-A4d after the recorded plan,plan.coef_joint.prop1_ii,"""<absent>""","""pass"""
+v2_satellite_R_SAT_2_runs.jsonl,v2/satellite/R-SAT-2,compared,,2,
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid/R-GRID-1,known: prop1_ii field added by A4-A4d after the recorded plan,plan.causa_joint.prop1_ii,"""<absent>""","""pass"""
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid/R-GRID-1,known: prop1_ii field added by A4-A4d after the recorded plan,plan.coef_joint.prop1_ii,"""<absent>""","""pass"""
+v2_smart_grid_R_GRID_1_runs.jsonl,v2/smart_grid/R-GRID-1,compared,,2,
+ut_ov_runs.jsonl,utree/cps4/UT-OV-1,compared,,0,
+ut_ov_runs.jsonl,utree/cps4/UT-OV-2,known: prop1_ii field added by A4-A4d after the recorded plan,plan.causa_secondary[0].prop1_ii,"""<absent>""","""pass"""
+ut_ov_runs.jsonl,utree/cps4/UT-OV-2,compared,,1,
+v21_runs.jsonl,v21/brake_caliper/R-BRAKE-1,known: prop1_ii field added by A4-A4d after the recorded plan,plan.causa_joint.prop1_ii,"""<absent>""","""pass"""
+v21_runs.jsonl,v21/brake_caliper/R-BRAKE-1,known: prop1_ii field added by A4-A4d after the recorded plan,plan.causa_secondary[0].prop1_ii,"""<absent>""","""pass"""
+v21_runs.jsonl,v21/brake_caliper/R-BRAKE-1,known: prop1_ii field added by A4-A4d after the recorded plan,plan.coef_joint.prop1_ii,"""<absent>""","""pass"""
+v21_runs.jsonl,v21/brake_caliper/R-BRAKE-1,compared,,3,
+v21_runs.jsonl,v21/robot_welding/R-ROB-1,known: prop1_ii field added by A4-A4d after the recorded plan,plan.causa_joint.prop1_ii,"""<absent>""","""pass"""
+v21_runs.jsonl,v21/robot_welding/R-ROB-1,known: prop1_ii field added by A4-A4d after the recorded plan,plan.coef_joint.prop1_ii,"""<absent>""","""pass"""
+v21_runs.jsonl,v21/robot_welding/R-ROB-1,compared,,2,
+v21_runs.jsonl,v21/robot_welding/R-ROB-2,known: prop1_ii field added by A4-A4d after the recorded plan,plan.causa_joint.prop1_ii,"""<absent>""","""pass"""
+v21_runs.jsonl,v21/robot_welding/R-ROB-2,"known: LP count, review item 2 boundary-certification attempt (status unchanged)",plan.causa_secondary[0].lps,6,10
+v21_runs.jsonl,v21/robot_welding/R-ROB-2,known: prop1_ii field added by A4-A4d after the recorded plan,plan.coef_joint.prop1_ii,"""<absent>""","""pass"""
+v21_runs.jsonl,v21/robot_welding/R-ROB-2,compared,,3,
+v21_runs.jsonl,v21/water_process/R-WATER-1,known: prop1_ii field added by A4-A4d after the recorded plan,plan.causa_joint.prop1_ii,"""<absent>""","""pass"""
+v21_runs.jsonl,v21/water_process/R-WATER-1,known: prop1_ii field added by A4-A4d after the recorded plan,plan.causa_secondary[0].prop1_ii,"""<absent>""","""pass"""
+v21_runs.jsonl,v21/water_process/R-WATER-1,known: prop1_ii field added by A4-A4d after the recorded plan,plan.coef_joint.prop1_ii,"""<absent>""","""pass"""
+v21_runs.jsonl,v21/water_process/R-WATER-1,compared,,3,
+v21_runs.jsonl,v21/water_process/R-WATER-2,known: prop1_ii field added by A4-A4d after the recorded plan,plan.causa_joint.prop1_ii,"""<absent>""","""pass"""
+v21_runs.jsonl,v21/water_process/R-WATER-2,known: prop1_ii field added by A4-A4d after the recorded plan,plan.coef_joint.prop1_ii,"""<absent>""","""pass"""
+v21_runs.jsonl,v21/water_process/R-WATER-2,compared,,2,
+v21_runs.jsonl,v21/wind_turbine/R-WIND-1,compared,,0,
+v21_runs.jsonl,v21/wind_turbine/R-WIND-2,known: prop1_ii field added by A4-A4d after the recorded plan,plan.causa_joint.prop1_ii,"""<absent>""","""pass"""
+v21_runs.jsonl,v21/wind_turbine/R-WIND-2,known: prop1_ii field added by A4-A4d after the recorded plan,plan.causa_secondary[0].prop1_ii,"""<absent>""","""pass"""
+v21_runs.jsonl,v21/wind_turbine/R-WIND-2,known: prop1_ii field added by A4-A4d after the recorded plan,plan.coef_joint.prop1_ii,"""<absent>""","""pass"""
+v21_runs.jsonl,v21/wind_turbine/R-WIND-2,compared,,3,
+v21_runs.jsonl,v21/deltaiot/R-IOT-1,known: prop1_ii field added by A4-A4d after the recorded plan,plan.causa_joint.prop1_ii,"""<absent>""","""pass"""
+v21_runs.jsonl,v21/deltaiot/R-IOT-1,known: prop1_ii field added by A4-A4d after the recorded plan,plan.causa_secondary[0].prop1_ii,"""<absent>""","""pass"""
+v21_runs.jsonl,v21/deltaiot/R-IOT-1,known: prop1_ii field added by A4-A4d after the recorded plan,plan.coef_joint.prop1_ii,"""<absent>""","""pass"""
+v21_runs.jsonl,v21/deltaiot/R-IOT-1,compared,,3,
+v21_runs.jsonl,v21/deltaiot/R-IOT-2,known: prop1_ii field added by A4-A4d after the recorded plan,plan.causa_joint.prop1_ii,"""<absent>""","""pass"""
+v21_runs.jsonl,v21/deltaiot/R-IOT-2,known: prop1_ii field added by A4-A4d after the recorded plan,plan.causa_secondary[0].prop1_ii,"""<absent>""","""pass"""
+v21_runs.jsonl,v21/deltaiot/R-IOT-2,known: prop1_ii field added by A4-A4d after the recorded plan,plan.coef_joint.prop1_ii,"""<absent>""","""pass"""
+v21_runs.jsonl,v21/deltaiot/R-IOT-2,compared,,3,

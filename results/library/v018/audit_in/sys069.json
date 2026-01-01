@@ -1,0 +1,181 @@
+{
+ "id": "MSL/Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_MTPA",
+ "elements": [
+  {
+   "name": "smpmData_Jr",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "smpmData_Rrd",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q__smpmData_Js",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__smpmData_Rrq",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__smpmQS_Jr",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__smpmQS_Js",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__smpmQS_Rrd",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__smpmQS_Rrq",
+   "band": false,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "kind": "physical",
+   "target": "q__smpmData_Js",
+   "inputs": [
+    "smpmData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R2",
+   "kind": "physical",
+   "target": "q__smpmData_Rrq",
+   "inputs": [
+    "smpmData_Rrd"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R3",
+   "kind": "physical",
+   "target": "q__smpmQS_Jr",
+   "inputs": [
+    "smpmData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R4",
+   "kind": "physical",
+   "target": "q__smpmQS_Js",
+   "inputs": [
+    "smpmData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R5",
+   "kind": "physical",
+   "target": "q__smpmQS_Rrd",
+   "inputs": [
+    "smpmData_Rrd"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R6",
+   "kind": "physical",
+   "target": "q__smpmQS_Rrq",
+   "inputs": [
+    "smpmData_Rrd"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  }
+ ],
+ "rules": [
+  {
+   "id": "B4__smpmData_Js",
+   "element": "q__smpmData_Js",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B1__smpmData_Rrq",
+   "element": "q__smpmData_Rrq",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B4__smpmQS_Jr",
+   "element": "q__smpmQS_Jr",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B4__smpmQS_Js",
+   "element": "q__smpmQS_Js",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B1__smpmQS_Rrd",
+   "element": "q__smpmQS_Rrd",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B1__smpmQS_Rrq",
+   "element": "q__smpmQS_Rrq",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  }
+ ]
+}

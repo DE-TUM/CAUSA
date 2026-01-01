@@ -1,0 +1,7 @@
+# oracle tools/oracle_cz3.py at e01481aac5fd; oracle status ok, dropped []
+# module unfold_module.json provenance {"analysis_commit": "8c6e0c5fb4fe", "analysis_dirty": false, "core_commit": "84262bf68497", "core_declared": "84262bf68497", "core_path": "<HOME>/AppData/Local/Temp/claude/ANON-WORK-MATLAB-source-workspace-MMSCORE/acd8169f-197d-42d7-99b9-1bd898f74985/scratchpad/core_84262bf", "matlab": "25.1.0.2973910 (R2025a) Update 1", "pin_ok": true, "timestamp": "2026-10-13T15:48:15"}
+quantity,module,oracle,rel_diff
+D_lo,-7.5,-7.5,0.0
+D_hi,8.5,8.5,0.0
+centre,0.5,0.5,0.0
+half_width,8.0,8.0,0.0

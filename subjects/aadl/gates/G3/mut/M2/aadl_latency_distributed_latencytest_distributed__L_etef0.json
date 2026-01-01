@@ -1,0 +1,142 @@
+{
+ "id": "mut_v2_arr_M2_aadl_latency_distributed_latencytest_distributed__L_etef0",
+ "source_file": "subjects/aadl/latency_distributed/latency_distributed_mms.json",
+ "elements": [
+  {
+   "name": "L_etef0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_etef0_max",
+   "band": false,
+   "value": 10.0
+  },
+  {
+   "name": "Lp_s_task1_fsource",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Ls_r_task1_inp",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_r_task1_fsink",
+   "band": true,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "B_etef0",
+   "kind": "rule_edge",
+   "bounded": "L_etef0",
+   "bound": "L_etef0_max",
+   "operator": "<="
+  },
+  {
+   "id": "R_etef0_1+R_etef0_2+R_etef0_3",
+   "kind": "physical",
+   "target": "L_etef0",
+   "inputs": [
+    "Lp_r_task1_fsink",
+    "Lp_s_task1_fsource",
+    "Ls_r_task1_inp"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  }
+ ],
+ "rules": [
+  {
+   "id": "aadl_latency_distributed_latencytest_distributed/etef0/mag",
+   "element": "L_etef0",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 2.5
+   }
+  },
+  {
+   "id": "MUT-M2-1",
+   "element": "L_etef0",
+   "phi": {
+    "op": "nondeg",
+    "k": "arr"
+   }
+  },
+  {
+   "id": "MUT-M2-2",
+   "element": "L_etef0",
+   "phi": {
+    "op": "src",
+    "eps": [
+     {
+      "source": "Lp_r_task1_fsink",
+      "eps": 0
+     },
+     {
+      "source": "Lp_s_task1_fsource",
+      "eps": 0
+     },
+     {
+      "source": "Ls_r_task1_inp",
+      "eps": 0
+     }
+    ]
+   }
+  }
+ ],
+ "mutation": {
+  "op": "M2",
+  "class": "contradiction",
+  "reading": "arr",
+  "domain": "aadl_latency_distributed_latencytest_distributed",
+  "site_element": "L_etef0",
+  "base": "L_etef0",
+  "target_rule": null,
+  "injected": [
+   "MUT-M2-1",
+   "MUT-M2-2"
+  ],
+  "control": false,
+  "steps_closure": 3,
+  "steps_full": 4,
+  "subject": "latency_distributed",
+  "variant": "A"
+ },
+ "expected": {
+  "rules": {
+   "aadl_latency_distributed_latencytest_distributed/etef0/mag": {
+    "status": "defined",
+    "decision": "in_contradictory_group_not_in_mus"
+   },
+   "MUT-M2-1": {
+    "status": "defined",
+    "decision": "contradiction"
+   },
+   "MUT-M2-2": {
+    "status": "defined",
+    "decision": "contradiction"
+   }
+  },
+  "mutant_group": {
+   "base": "L_etef0",
+   "mus": [
+    [
+     "MUT-M2-1",
+     "MUT-M2-2"
+    ]
+   ],
+   "equivalence_classes_with_injected": []
+  },
+  "other_groups": "no MUS and no equivalence class (as at baseline)"
+ }
+}

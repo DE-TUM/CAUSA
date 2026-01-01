@@ -1,0 +1,261 @@
+{
+ "provenance": "# provenance analysis=bfa3f8078e35 core=n/a declared=n/a python=3.14.3 at=2026-10-03T15:02:15 generator=audit/tools/mutate_v2.py from=audit/out_v21run/v2_arr.csv;audit/out_v21run/v2_ret.csv;audit/inputs/v2_arr/*.json;audit/inputs/v2_ret/*.json",
+ "id": "mut_v2_ret_M7_brake_caliper__R-BRAKE-1",
+ "source_file": "data/CPS-MMS-dataset/brake_caliper_clearance_mms.json",
+ "elements": [
+  {
+   "name": "d_disc_cold",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "E_brake",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "T_disc",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "d_growth",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "d_disc",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "d_back",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "d_pad_new",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "d_wear",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "d_pad",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "w_pad",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "g_bridge",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "c_max",
+   "band": false,
+   "value": 54.0
+  }
+ ],
+ "relations": [
+  {
+   "id": "CR5",
+   "kind": "rule_edge",
+   "bounded": "g_bridge",
+   "bound": "c_max",
+   "operator": "<="
+  },
+  {
+   "id": "TG1",
+   "kind": "physical",
+   "target": "T_disc",
+   "inputs": [
+    "E_brake"
+   ],
+   "form": "affine",
+   "coeffs": [
+    137.49999997969553
+   ],
+   "offset": 0
+  },
+  {
+   "id": "GR1+GR2",
+   "kind": "physical",
+   "target": "d_growth",
+   "inputs": [
+    "d_disc_cold",
+    "T_disc"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.003025000000016177,
+    0.00032900999998493796
+   ],
+   "offset": 0
+  },
+  {
+   "id": "DD1+DD2",
+   "kind": "physical",
+   "target": "d_disc",
+   "inputs": [
+    "d_disc_cold",
+    "d_growth"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9999999999506206,
+    0.999999993922529
+   ],
+   "offset": 0
+  },
+  {
+   "id": "PD1+PD2",
+   "kind": "physical",
+   "target": "d_pad",
+   "inputs": [
+    "d_pad_new",
+    "d_wear"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9999999999717443,
+    -0.9999999974752427
+   ],
+   "offset": 0
+  },
+  {
+   "id": "WP1+WP2",
+   "kind": "physical",
+   "target": "w_pad",
+   "inputs": [
+    "d_pad",
+    "d_back"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0000000000410914,
+    0.9999999992515995
+   ],
+   "offset": 0
+  },
+  {
+   "id": "GB1+GB2",
+   "kind": "physical",
+   "target": "g_bridge",
+   "inputs": [
+    "d_disc",
+    "w_pad"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0000000000012075,
+    0.9999999999621424
+   ],
+   "offset": 0
+  }
+ ],
+ "rules": [
+  {
+   "id": "R-BRAKE-1",
+   "element": "c_max",
+   "phi": {
+    "op": "mag",
+    "k": "ret",
+    "eps": 2.0
+   }
+  },
+  {
+   "id": "R-BRAKE-2",
+   "element": "c_max",
+   "phi": {
+    "op": "and",
+    "args": [
+     {
+      "op": "mag",
+      "k": "ret",
+      "eps": 4.0
+     },
+     {
+      "op": "nondeg",
+      "k": "ret"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R-BRAKE-3",
+   "element": "c_max",
+   "phi": {
+    "op": "src",
+    "eps": [
+     {
+      "source": "d_disc",
+      "eps": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "MUT-M7",
+   "element": "c_max",
+   "phi": {
+    "op": "mag",
+    "k": "ret",
+    "eps": 2.0
+   }
+  }
+ ],
+ "mutation": {
+  "op": "M7",
+  "class": "equivalence",
+  "reading": "ret",
+  "domain": "brake_caliper",
+  "site_element": "c_max",
+  "base": "g_bridge",
+  "target_rule": "R-BRAKE-1",
+  "injected": [
+   "MUT-M7"
+  ],
+  "control": false,
+  "steps_closure": 12,
+  "steps_full": 12
+ },
+ "expected": {
+  "rules": {
+   "R-BRAKE-1": {
+    "status": "defined",
+    "decision": "redundant"
+   },
+   "R-BRAKE-2": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "R-BRAKE-3": {
+    "status": "undefined",
+    "decision": "undefined"
+   },
+   "MUT-M7": {
+    "status": "defined",
+    "decision": "redundant"
+   }
+  },
+  "mutant_group": {
+   "base": "g_bridge",
+   "mus": [],
+   "equivalence_classes_with_injected": [
+    [
+     "MUT-M7",
+     "R-BRAKE-1"
+    ]
+   ]
+  },
+  "other_groups": "no MUS and no equivalence class (as at baseline)"
+ }
+}

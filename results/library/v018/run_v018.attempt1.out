@@ -1,0 +1,4 @@
+17:44:21 export_tasks.py done: 927 tasks; 156 depend on >=1 standard-informed source
+17:45:24 mq_attr done 59 s: mq_attr: 927 tasks done
+<HOME>/AppData/Local/Temp/claude/ANON-WORK-MATLAB-source-workspace-MMSCORE/acd8169f-197d-42d7-99b9-1bd898f74985/scratchpad/mqa/v018/run_v018.sh: line 16: <HOME>/AppData/Local/Temp/claude/ANON-WORK-MATLAB-source-workspace-MMSCORE/acd8169f-197d-42d7-99b9-1bd898f74985/scratchpad/mqa/v018/analyze_C:/mqa/export/librarycorpus_icsa_3e5ed1fa.log: No such file or directory
+FAILED analyze.py <LIBRARY_EXPORT>/export/librarycorpus_icsa_3e5ed1fa

@@ -1,0 +1,270 @@
+[
+  {
+    "scenario_id": "afdemo_02_gear_drivetrain_speed",
+    "name": "Multi-Stage Gear Drivetrain (affine demonstrator)",
+    "description": "Motor speed propagates through a three-stage reduction gearbox. Each stage divides speed by a fixed gear ratio, an exact affine map.",
+    "nl_description": "Motor speed propagates through a three-stage reduction gearbox. Each stage divides speed by a fixed gear ratio, an exact affine map.",
+    "models": [
+      {
+        "id": "M1",
+        "name": "Motor Shaft",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e1",
+            "name": "omega_m",
+            "symbol": "omega_m",
+            "unit": "rpm",
+            "uncertainty": {
+              "min": 2900.0,
+              "max": 3100.0,
+              "source": "PMSM no-load speed 3000 rpm; +/-100 rpm load-dependent variation",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 3000.0,
+                "G": [
+                  100.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M2",
+        "name": "Stage 1 Output",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e2",
+            "name": "omega_1",
+            "symbol": "omega_1",
+            "unit": "rpm",
+            "uncertainty": {
+              "min": 940.0,
+              "max": 1060.0,
+              "source": "First reduction N1=3:1 (fixed); native measurement +/-60 rpm",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1000.0,
+                "G": [
+                  60.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M3",
+        "name": "Stage 2 Output",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e3",
+            "name": "omega_2",
+            "symbol": "omega_2",
+            "unit": "rpm",
+            "uncertainty": {
+              "min": 360.0,
+              "max": 440.0,
+              "source": "Second reduction N2=2.5:1 (fixed); native +/-40 rpm",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 400.0,
+                "G": [
+                  40.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M4",
+        "name": "Output Shaft",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e4",
+            "name": "omega_out",
+            "symbol": "omega_out",
+            "unit": "rpm",
+            "uncertainty": {
+              "min": 170.0,
+              "max": 230.0,
+              "source": "Third reduction N3=2:1 (fixed); native +/-30 rpm",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 200.0,
+                "G": [
+                  30.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            }
+          }
+        ]
+      },
+      {
+        "id": "M5",
+        "name": "Speed Requirements",
+        "type": "RequirementModel",
+        "elements": [
+          {
+            "id": "f5",
+            "name": "Max Output Speed",
+            "symbol": "omega_out_max",
+            "unit": "rpm",
+            "fixed_value": 250.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement"
+            }
+          }
+        ]
+      }
+    ],
+    "consistency_relations": [
+      {
+        "id": "CR1",
+        "from_element_id": "e1",
+        "to_element_id": "e2",
+        "operator": "parametric",
+        "expression": "omega_1 = omega_m / 3",
+        "description": "First gear stage N1=3:1.",
+        "upr_type": "affine",
+        "upr_sigma": "sigma(omega_m) = 0.3333333333*omega_m + 0.0 (exact constant-coefficient linear map)",
+        "upr_description": "",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine UPR - exact constant-coefficient linear map",
+          "witness": 0,
+          "margin": 0,
+          "note": ""
+        },
+        "affine_coeff": 0.3333333333,
+        "affine_offset": 0.0
+      },
+      {
+        "id": "CR2",
+        "from_element_id": "e2",
+        "to_element_id": "e3",
+        "operator": "parametric",
+        "expression": "omega_2 = omega_1 / 2.5",
+        "description": "Second gear stage N2=2.5:1.",
+        "upr_type": "affine",
+        "upr_sigma": "sigma(omega_1) = 0.4*omega_1 + 0.0 (exact constant-coefficient linear map)",
+        "upr_description": "",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine UPR - exact constant-coefficient linear map",
+          "witness": 0,
+          "margin": 0,
+          "note": ""
+        },
+        "affine_coeff": 0.4,
+        "affine_offset": 0.0
+      },
+      {
+        "id": "CR3",
+        "from_element_id": "e3",
+        "to_element_id": "e4",
+        "operator": "parametric",
+        "expression": "omega_out = omega_2 / 2",
+        "description": "Third gear stage N3=2:1.",
+        "upr_type": "affine",
+        "upr_sigma": "sigma(omega_2) = 0.5*omega_2 + 0.0 (exact constant-coefficient linear map)",
+        "upr_description": "",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine UPR - exact constant-coefficient linear map",
+          "witness": 0,
+          "margin": 0,
+          "note": ""
+        },
+        "affine_coeff": 0.5,
+        "affine_offset": 0.0
+      },
+      {
+        "id": "CR4",
+        "from_element_id": "e4",
+        "to_element_id": "f5",
+        "operator": "<=",
+        "expression": "omega_out <= omega_out_max",
+        "description": "",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: omega_out <= omega_out_max",
+        "upr_description": "",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "parametric_propagation",
+          "witness": 0,
+          "margin": 0,
+          "note": "threshold=250"
+        },
+        "affine_coeff": null,
+        "affine_offset": null
+      }
+    ],
+    "provenance": {
+      "created_by": "SEAMS evaluation scenario generator",
+      "date": "2026-07-09",
+      "references": [
+        "Fixed-ratio gear-train kinematics; standard machine-design relations."
+      ],
+      "purpose": "Realistic MMS scenario with non-identity propagation and domain-grounded parameters."
+    }
+  }
+]

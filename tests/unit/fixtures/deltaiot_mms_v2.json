@@ -1,0 +1,533 @@
+{
+  "scenario_id": "deltaiot_01_smart_campus_network",
+  "name": "DeltaIoT Smart Campus IoT Network \u2014 SNR Propagation MMS",
+  "models": [
+    {
+      "id": "M1",
+      "name": "Tier 1: Gateway-Adjacent Links",
+      "elements": [
+        {
+          "id": "e1",
+          "name": "Link m3 to Gateway SNR",
+          "symbol": "SNR_m3_gw",
+          "unit": "dB",
+          "nominal_snr": 4.6736842105,
+          "snr_equation": {
+            "multiplier": 0.0280701754386,
+            "constant": 4.25263157895,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": { "center": 0.0, "G": [5.0], "A": [[0]], "b": [0] }
+          }
+        },
+        {
+          "id": "e2",
+          "name": "Link m4 to Gateway SNR (certified/protected)",
+          "symbol": "SNR_m4_gw",
+          "unit": "dB",
+          "snr_equation": {
+            "multiplier": 0.119298245614,
+            "constant": -1.49473684211,
+            "power": 15
+          },
+          "fixed_value": 0.2947368421
+        },
+        {
+          "id": "e3",
+          "name": "Link m8 to Gateway SNR",
+          "symbol": "SNR_m8_gw",
+          "unit": "dB",
+          "nominal_snr": 0.5052631579,
+          "snr_equation": {
+            "multiplier": 0.00350877192982,
+            "constant": 0.45263157895,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": { "center": 0.0, "G": [5.0], "A": [[0]], "b": [0] }
+          }
+        },
+        {
+          "id": "e4",
+          "name": "Link m9 to Gateway SNR",
+          "symbol": "SNR_m9_gw",
+          "unit": "dB",
+          "nominal_snr": 3.9473684211,
+          "snr_equation": {
+            "multiplier": 0.0701754385965,
+            "constant": 2.89473684211,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": { "center": 0.0, "G": [5.0], "A": [[0]], "b": [0] }
+          }
+        }
+      ]
+    },
+    {
+      "id": "M2",
+      "name": "Tier 2: Inner Relay Links",
+      "elements": [
+        {
+          "id": "e5",
+          "name": "Link m2 to m4 SNR",
+          "symbol": "SNR_m2_m4",
+          "unit": "dB",
+          "nominal_snr": -4.5842105263,
+          "snr_equation": {
+            "multiplier": 0.0473684210526,
+            "constant": -5.29473684211,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": { "center": 0.0, "G": [5.0], "A": [[0]], "b": [0] }
+          }
+        },
+        {
+          "id": "e6",
+          "name": "Link m5 to m9 SNR",
+          "symbol": "SNR_m5_m9",
+          "unit": "dB",
+          "nominal_snr": 4.5105263158,
+          "snr_equation": {
+            "multiplier": -0.019298245614,
+            "constant": 4.8,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": { "center": 0.0, "G": [5.0], "A": [[0]], "b": [0] }
+          }
+        },
+        {
+          "id": "e7",
+          "name": "Link m6 to m4 SNR",
+          "symbol": "SNR_m6_m4",
+          "unit": "dB",
+          "nominal_snr": -3.5789473684,
+          "snr_equation": {
+            "multiplier": 0.0175438596491,
+            "constant": -3.84210526316,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": { "center": 0.0, "G": [5.0], "A": [[0]], "b": [0] }
+          }
+        },
+        {
+          "id": "e8",
+          "name": "Link m7 to m2 SNR",
+          "symbol": "SNR_m7_m2",
+          "unit": "dB",
+          "nominal_snr": 3.5421052632,
+          "snr_equation": {
+            "multiplier": -0.0157894736842,
+            "constant": 3.77894736842,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": { "center": 0.0, "G": [5.0], "A": [[0]], "b": [0] }
+          }
+        },
+        {
+          "id": "e9",
+          "name": "Link m7 to m3 SNR",
+          "symbol": "SNR_m7_m3",
+          "unit": "dB",
+          "nominal_snr": 4.8315789474,
+          "snr_equation": {
+            "multiplier": 0.168421052632,
+            "constant": 2.30526315789,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": { "center": 0.0, "G": [5.0], "A": [[0]], "b": [0] }
+          }
+        },
+        {
+          "id": "e10",
+          "name": "Link m12 to m7 SNR",
+          "symbol": "SNR_m12_m7",
+          "unit": "dB",
+          "nominal_snr": 7.7210526316,
+          "snr_equation": {
+            "multiplier": 0.317543859649,
+            "constant": 2.95789473684,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": { "center": 0.0, "G": [5.0], "A": [[0]], "b": [0] }
+          }
+        },
+        {
+          "id": "e11",
+          "name": "Link m12 to m3 SNR (field-measured interference)",
+          "symbol": "SNR_m12_m3",
+          "unit": "dB",
+          "nominal_snr": -4.0157894737,
+          "snr_equation": {
+            "multiplier": -0.0157894736842,
+            "constant": -3.77894736842,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": {
+              "center": -0.6930665430,
+              "G": [14.7837427247],
+              "A": [[0]],
+              "b": [0]
+            },
+            "source_profile": "deltaiot/scenario_data/SNR2.txt",
+            "profile_stats": {
+              "count": 96,
+              "p5": -20.0443580575,
+              "median": -0.6930665430,
+              "p95": 9.5231273920,
+              "robust_center": -0.6930665430,
+              "robust_half_width": 14.7837427247
+            },
+            "previous_raw_bound": {
+              "min": -42.19269974,
+              "max": 16.41852803,
+              "center_midpoint": -12.8870858550,
+              "half_range": 29.3056138850,
+              "note": "Replaced by robust p5/p95 bound to avoid outlier domination"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "M3",
+      "name": "Tier 3: Outer Relay Links",
+      "elements": [
+        {
+          "id": "e12",
+          "name": "Link m10 to m6 SNR",
+          "symbol": "SNR_m10_m6",
+          "unit": "dB",
+          "nominal_snr": -2.2105263158,
+          "snr_equation": {
+            "multiplier": 3.51139336547e-16,
+            "constant": -2.21052631579,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": { "center": 0.0, "G": [5.0], "A": [[0]], "b": [0] }
+          }
+        },
+        {
+          "id": "e13",
+          "name": "Link m10 to m5 SNR",
+          "symbol": "SNR_m10_m5",
+          "unit": "dB",
+          "nominal_snr": 2.0052631579,
+          "snr_equation": {
+            "multiplier": 0.250877192982,
+            "constant": -1.75789473684,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": { "center": 0.0, "G": [5.0], "A": [[0]], "b": [0] }
+          }
+        },
+        {
+          "id": "e14",
+          "name": "Link m11 to m7 SNR",
+          "symbol": "SNR_m11_m7",
+          "unit": "dB",
+          "nominal_snr": 3.5842105263,
+          "snr_equation": {
+            "multiplier": 0.380701754386,
+            "constant": -2.12631578947,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": { "center": 0.0, "G": [5.0], "A": [[0]], "b": [0] }
+          }
+        },
+        {
+          "id": "e15",
+          "name": "Link m14 to m12 SNR",
+          "symbol": "SNR_m14_m12",
+          "unit": "dB",
+          "nominal_snr": 3.0894736842,
+          "snr_equation": {
+            "multiplier": 0.0333333333333,
+            "constant": 2.58947368421,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": { "center": 0.0, "G": [5.0], "A": [[0]], "b": [0] }
+          }
+        },
+        {
+          "id": "e16",
+          "name": "Link m15 to m12 SNR",
+          "symbol": "SNR_m15_m12",
+          "unit": "dB",
+          "nominal_snr": 1.9736842105,
+          "snr_equation": {
+            "multiplier": 0.0438596491228,
+            "constant": 1.31578947368,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": { "center": 0.0, "G": [5.0], "A": [[0]], "b": [0] }
+          }
+        }
+      ]
+    },
+    {
+      "id": "M4",
+      "name": "Tier 4: Edge Leaf Links",
+      "elements": [
+        {
+          "id": "e17",
+          "name": "Link m13 to m11 SNR",
+          "symbol": "SNR_m13_m11",
+          "unit": "dB",
+          "nominal_snr": -3.1263157895,
+          "snr_equation": {
+            "multiplier": -0.0210526315789,
+            "constant": -2.81052631579,
+            "power": 15
+          },
+          "uncertainty": {
+            "zonotope": { "center": 0.0, "G": [5.0], "A": [[0]], "b": [0] }
+          }
+        }
+      ]
+    }
+  ],
+  "consistency_relations": [
+    {
+      "id": "CR1",
+      "from_element_id": "e17",
+      "to_element_id": "e14",
+      "upr_type": "parametric",
+      "operator": "=",
+      "expression": "SNR_m11_m7 = 0.380701754386 * 15 + (-2.12631578947)",
+      "description": "m13->m11 feeds m11->m7: mote 11 relays from mote 13 toward mote 7"
+    },
+    {
+      "id": "CR2",
+      "from_element_id": "e14",
+      "to_element_id": "e8",
+      "upr_type": "parametric",
+      "operator": "=",
+      "expression": "SNR_m7_m2 = -0.0157894736842 * 15 + 3.77894736842",
+      "description": "m11->m7 feeds m7->m2: mote 7 relays toward mote 2 via m11 parent"
+    },
+    {
+      "id": "CR3",
+      "from_element_id": "e10",
+      "to_element_id": "e8",
+      "upr_type": "parametric",
+      "operator": "=",
+      "expression": "SNR_m7_m2 = -0.0157894736842 * 15 + 3.77894736842",
+      "description": "m12->m7 feeds m7->m2: mote 7 relays toward mote 2 via m12 parent"
+    },
+    {
+      "id": "CR4",
+      "from_element_id": "e14",
+      "to_element_id": "e9",
+      "upr_type": "parametric",
+      "operator": "=",
+      "expression": "SNR_m7_m3 = 0.168421052632 * 15 + 2.30526315789",
+      "description": "m11->m7 feeds m7->m3: mote 7 relays toward mote 3 via m11 parent"
+    },
+    {
+      "id": "CR5",
+      "from_element_id": "e10",
+      "to_element_id": "e9",
+      "upr_type": "parametric",
+      "operator": "=",
+      "expression": "SNR_m7_m3 = 0.168421052632 * 15 + 2.30526315789",
+      "description": "m12->m7 feeds m7->m3: mote 7 relays toward mote 3 via m12 parent"
+    },
+    {
+      "id": "CR6",
+      "from_element_id": "e15",
+      "to_element_id": "e10",
+      "upr_type": "parametric",
+      "operator": "=",
+      "expression": "SNR_m12_m7 = 0.317543859649 * 15 + 2.95789473684",
+      "description": "m14->m12 feeds m12->m7: mote 12 relays from mote 14 toward mote 7"
+    },
+    {
+      "id": "CR7",
+      "from_element_id": "e16",
+      "to_element_id": "e10",
+      "upr_type": "parametric",
+      "operator": "=",
+      "expression": "SNR_m12_m7 = 0.317543859649 * 15 + 2.95789473684",
+      "description": "m15->m12 feeds m12->m7: mote 12 relays from mote 15 toward mote 7"
+    },
+    {
+      "id": "CR8",
+      "from_element_id": "e15",
+      "to_element_id": "e11",
+      "upr_type": "parametric",
+      "operator": "=",
+      "expression": "SNR_m12_m3 = -0.0157894736842 * 15 + (-3.77894736842)",
+      "description": "m14->m12 feeds m12->m3: mote 12 relays from mote 14 toward mote 3"
+    },
+    {
+      "id": "CR9",
+      "from_element_id": "e16",
+      "to_element_id": "e11",
+      "upr_type": "parametric",
+      "operator": "=",
+      "expression": "SNR_m12_m3 = -0.0157894736842 * 15 + (-3.77894736842)",
+      "description": "m15->m12 feeds m12->m3: mote 12 relays from mote 15 toward mote 3"
+    },
+    {
+      "id": "CR10",
+      "from_element_id": "e8",
+      "to_element_id": "e5",
+      "upr_type": "parametric",
+      "operator": "=",
+      "expression": "SNR_m2_m4 = 0.0473684210526 * 15 + (-5.29473684211)",
+      "description": "m7->m2 feeds m2->m4: mote 2 relays from mote 7 toward mote 4"
+    },
+    {
+      "id": "CR11",
+      "from_element_id": "e13",
+      "to_element_id": "e6",
+      "upr_type": "parametric",
+      "operator": "=",
+      "expression": "SNR_m5_m9 = -0.019298245614 * 15 + 4.8",
+      "description": "m10->m5 feeds m5->m9: mote 5 relays from mote 10 toward mote 9"
+    },
+    {
+      "id": "CR12",
+      "from_element_id": "e12",
+      "to_element_id": "e7",
+      "upr_type": "parametric",
+      "operator": "=",
+      "expression": "SNR_m6_m4 = 0.0175438596491 * 15 + (-3.84210526316)",
+      "description": "m10->m6 feeds m6->m4: mote 6 relays from mote 10 toward mote 4"
+    },
+    {
+      "id": "CR13",
+      "from_element_id": "e9",
+      "to_element_id": "e1",
+      "upr_type": "parametric",
+      "operator": "=",
+      "expression": "SNR_m3_gw = 0.0280701754386 * 15 + 4.25263157895",
+      "description": "m7->m3 feeds m3->GW: mote 3 relays from mote 7 toward Gateway"
+    },
+    {
+      "id": "CR14",
+      "from_element_id": "e11",
+      "to_element_id": "e1",
+      "upr_type": "parametric",
+      "operator": "=",
+      "expression": "SNR_m3_gw = 0.0280701754386 * 15 + 4.25263157895",
+      "description": "m12->m3 feeds m3->GW: mote 3 relays from mote 12 toward Gateway"
+    },
+    {
+      "id": "CR15",
+      "from_element_id": "e5",
+      "to_element_id": "e2",
+      "upr_type": "parametric",
+      "operator": "=",
+      "expression": "SNR_m4_gw = 0.119298245614 * 15 + (-1.49473684211)",
+      "description": "m2->m4 feeds m4->GW: mote 4 relays from mote 2 toward Gateway (certified element)"
+    },
+    {
+      "id": "CR16",
+      "from_element_id": "e7",
+      "to_element_id": "e2",
+      "upr_type": "parametric",
+      "operator": "=",
+      "expression": "SNR_m4_gw = 0.119298245614 * 15 + (-1.49473684211)",
+      "description": "m6->m4 feeds m4->GW: mote 4 relays from mote 6 toward Gateway (certified element)"
+    },
+    {
+      "id": "CR17",
+      "from_element_id": "e6",
+      "to_element_id": "e4",
+      "upr_type": "parametric",
+      "operator": "=",
+      "expression": "SNR_m9_gw = 0.0701754385965 * 15 + 2.89473684211",
+      "description": "m5->m9 feeds m9->GW: mote 9 relays from mote 5 toward Gateway"
+    }
+  ],
+  "metadata": {
+    "source": "DeltaIoT exemplar (KU Leuven), extracted from DeltaIoTSimulator.createSimulatorForDeltaIoT()",
+    "propagation_space": "SNR (dB), affine model — avoids piecewise-linear packet-loss map",
+    "default_power": 15,
+    "global_interference_range": [-5.0, 5.0],
+    "field_profiles": {
+      "SNR2.txt": {
+        "assigned_to": "link m12->m3 (element e11)",
+        "type": "link_interference",
+        "count": 96,
+        "robust_bound": {
+          "center_median": -0.6930665430,
+          "G_p5_p95_half_width": 14.7837427247,
+          "p5": -20.0443580575,
+          "p95": 9.5231273920
+        },
+        "raw_bound_replaced": {
+          "center_midpoint": -12.8870858550,
+          "G_half_range": 29.3056138850,
+          "min": -42.19269974,
+          "max": 16.41852803
+        }
+      }
+    },
+    "traffic_profiles_not_mapped": {
+      "PIR1.txt": {
+        "assigned_to": "mote 10 activation probability",
+        "reason_skipped": "Activation probability (0-1) affects packet generation rate, not SNR. Cannot be mapped to an SNR-space generator without introducing a nonlinear coupling."
+      },
+      "PIR2.txt": {
+        "assigned_to": "mote 13 activation probability",
+        "reason_skipped": "Same as PIR1.txt: activation probability does not map to an SNR generator."
+      }
+    },
+    "certified_element": {
+      "element_id": "e2",
+      "symbol": "SNR_m4_gw",
+      "fixed_value_dB": 0.2947368421,
+      "rationale": "Gateway-facing link on the deep spine (m4->GW). Marked fixed/protected so the pipeline preserves it during adaptation."
+    },
+    "multi_parent_wiring": {
+      "mote_7": {
+        "incoming": ["e14 (m11->m7)", "e10 (m12->m7)"],
+        "outgoing": ["e8 (m7->m2)", "e9 (m7->m3)"],
+        "relations": ["CR2: e14->e8", "CR3: e10->e8", "CR4: e14->e9", "CR5: e10->e9"],
+        "total_edges": 4
+      },
+      "mote_12": {
+        "incoming": ["e15 (m14->m12)", "e16 (m15->m12)"],
+        "outgoing": ["e10 (m12->m7)", "e11 (m12->m3)"],
+        "relations": ["CR6: e15->e10", "CR7: e16->e10", "CR8: e15->e11", "CR9: e16->e11"],
+        "total_edges": 4
+      },
+      "mote_4": {
+        "incoming": ["e5 (m2->m4)", "e7 (m6->m4)"],
+        "outgoing": ["e2 (m4->GW, certified)"],
+        "relations": ["CR15: e5->e2", "CR16: e7->e2"],
+        "total_edges": 2
+      },
+      "mote_3": {
+        "incoming": ["e9 (m7->m3)", "e11 (m12->m3)"],
+        "outgoing": ["e1 (m3->GW)"],
+        "relations": ["CR13: e9->e1", "CR14: e11->e1"],
+        "total_edges": 2
+      }
+    },
+    "leaf_elements_no_incoming_cr": [
+      "e3 (SNR_m8_gw)",
+      "e12 (SNR_m10_m6)",
+      "e13 (SNR_m10_m5)",
+      "e15 (SNR_m14_m12)",
+      "e16 (SNR_m15_m12)",
+      "e17 (SNR_m13_m11)"
+    ]
+  }
+}

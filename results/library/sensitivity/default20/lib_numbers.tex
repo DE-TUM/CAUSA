@@ -1,0 +1,29 @@
+% LibraryCorpus library evaluation, commit 3e5ed1facaca955ea3a71e1395ebfc459c6ea866; rules.csv / kmin.csv as in frozen.sha256
+\newcommand{\libSys}{82}% library systems selected (endpoints resolved, >= 2 shared roots with >= 2 consumers and an interval; copies counted once)
+\newcommand{\libSrc}{259}% uncertainty sources = shared roots with an interval (all with nonzero width: 259)
+\newcommand{\libQ}{927}% traced derived quantities (depend on >= 1 source)
+\newcommand{\libRules}{779}% scoped quantities with a bound rule (rule instances; 6 rule types, rules.csv)
+\newcommand{\libRuleSys}{74}% systems with >= 1 rule
+\newcommand{\libViol}{640}% violated rules (margin < 0, beyond 1e-9 of the bound)
+\newcommand{\libViolMulti}{49}% violated rules on multi-source quantities
+\newcommand{\libNL}{37}% violated rules on nonlinear quantities
+\newcommand{\libConf}{25}% nonlinear revisions (group Eq. 8) confirmed by renewed taylorRemainder propagation (of 25)
+\newcommand{\libBest}{47}% violated multi-source quantities where removing the largest contribution is the most effective single removal (of \libMV)
+\newcommand{\libMV}{49}% violated multi-source quantities evaluated by single-source removal (denominator of \libBest)
+\newcommand{\libUnreal}{88}% violated rules in unrealizable groups (exact certificate at k = k_min)
+\newcommand{\libExcess}{0.79}% median share of the excess removed by removing the largest contribution (multi-source, capped at 1)
+\newcommand{\libUniform}{0.52}% median exact expected share of the excess removed by a uniform choice of one upstream source (multi-source)
+\newcommand{\libSampled}{99}% nonlinear quantities sampled (20 000 random points + all corners each); samples outside the enclosure: 0
+\newcommand{\libTight}{0}% nonlinear quantities whose enclosure coincides with the sampled range (relative 1e-6)
+\newcommand{\libWider}{99}% nonlinear quantities whose enclosure is wider than the sampled range (ratio 1.050 to 2.694, median 1.100)
+\newcommand{\libCross}{803}% source-quantity pairs crossing into another component
+\newcommand{\libCrossTotal}{868}% source-quantity pairs of scoped quantities
+\newcommand{\libRealStd}{14}% violated rules, all standard sources, realizable
+\newcommand{\libUnrealStd}{14}% violated rules, all standard sources, unrealizable
+\newcommand{\libUndecStd}{0}% violated rules, all standard sources, undecided
+\newcommand{\libRealMixed}{0}% violated rules, mixed sources, realizable
+\newcommand{\libUnrealMixed}{19}% violated rules, mixed sources, unrealizable
+\newcommand{\libUndecMixed}{0}% violated rules, mixed sources, undecided
+\newcommand{\libRealDef}{538}% violated rules, all default sources, realizable
+\newcommand{\libUnrealDef}{55}% violated rules, all default sources, unrealizable
+\newcommand{\libUndecDef}{0}% violated rules, all default sources, undecided

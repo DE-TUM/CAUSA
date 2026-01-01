@@ -1,0 +1,118 @@
+{
+ "provenance": "analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T14:11:13 generator=eval_fix/phase3_build/p3_plan.py from=v2_automotive_R_AUTO_1_info.jsonl",
+ "tasks": [
+  {
+   "id": "v2/automotive/R-AUTO-1",
+   "element": "T_motor",
+   "kind": "mag",
+   "R_e": [
+    "P_motor",
+    "R_rad",
+    "R_th_motor",
+    "T_amb",
+    "eta_nom"
+   ],
+   "path": [
+    "T_amb",
+    "R_th_motor",
+    "R_rad",
+    "P_motor",
+    "eta_nom"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 25.95659999756515,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "P_motor": 1.0,
+     "R_rad": 1.0,
+     "R_th_motor": 1.0,
+     "T_amb": 1.0,
+     "eta_nom": 0.5794787079036096
+    },
+    "rhat_cert": 19.99999999998,
+    "sum_k": 4.5794787079036094,
+    "sum_k_upper_bound": 4.579478707905022,
+    "gap": 1.4119471884546065e-12,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "P_motor": 1.0,
+     "R_rad": 1.0,
+     "R_th_motor": 1.0,
+     "T_amb": 1.0,
+     "eta_nom": 0.5794787079036094
+    },
+    "sum_k": 4.5794787079036094,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 4.579478707905022,
+    "gap": 1.412037875081539e-12,
+    "rounding_loss": 8.712375738281145e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "eta_nom"
+   ],
+   "affine": [
+    "eta_nom"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "T_amb"
+   },
+   "largest_band_evaldefs": {
+    "choice": "T_amb",
+    "flagged": []
+   },
+   "greedy_order": [
+    "T_amb",
+    "R_rad",
+    "P_motor",
+    "R_th_motor",
+    "eta_nom"
+   ],
+   "rel_band": {
+    "P_motor": 0.0625,
+    "R_rad": 0.07204610951008646,
+    "R_th_motor": 0.03428649797709662,
+    "T_amb": 0.12,
+    "eta_nom": 0.010638297872340436
+   },
+   "contrib_order": [
+    "eta_nom",
+    "P_motor",
+    "T_amb",
+    "R_th_motor",
+    "R_rad"
+   ],
+   "causa_secondary": [
+    {
+     "source": "eta_nom",
+     "status": "ok",
+     "k": 0.5794787079036096,
+     "lps": 4,
+     "candidate": "C2_interior",
+     "rhat_cert": 19.99999999998,
+     "prop1_ii": "pass"
+    }
+   ],
+   "models": {
+    "P_motor": "M3",
+    "R_rad": "M1",
+    "R_th_motor": "M1",
+    "T_amb": "M1",
+    "eta_nom": "M3"
+   }
+  }
+ ]
+}

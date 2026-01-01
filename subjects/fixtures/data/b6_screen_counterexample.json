@@ -1,0 +1,91 @@
+[
+  {
+    "scenario_id": "fixture_b6_screen_counterexample",
+    "name": "fixture_b6_screen_counterexample",
+    "description": "OD2b B6 the corner screen counterexample. x in [-1, 1] (centre 0), y = sin(2*pi*x)^2. At the centre and at both corners y = 0 and the slope is 0, so the removed corner screen declared it affine (remainder 0). Hand-derived true range of y: [0, 1].",
+    "models": [
+      {
+        "id": "M",
+        "name": "M",
+        "elements": [
+          {
+            "id": "e1",
+            "name": "x",
+            "symbol": "x",
+            "unit": "-",
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "fixture"
+            },
+            "uncertainty": {
+              "type": "interval",
+              "source": "hand-written fixture",
+              "min": -1.0,
+              "max": 1.0,
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.0,
+                "G": [
+                  1.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "id": "e2",
+            "name": "y",
+            "symbol": "y",
+            "unit": "-",
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "fixture"
+            },
+            "uncertainty": {
+              "type": "interval",
+              "source": "hand-written fixture",
+              "min": -2.0,
+              "max": 2.0,
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.0,
+                "G": [
+                  2.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "consistency_relations": [
+      {
+        "id": "S1",
+        "from_element_id": "e1",
+        "to_element_id": "e2",
+        "operator": "=",
+        "upr_type": "parametric",
+        "expression": "y = sin(2*pi*x)^2",
+        "affine_coeff": null,
+        "affine_offset": null,
+        "description": "smooth, nonlinear, linear at the corners"
+      }
+    ],
+    "correlations": []
+  }
+]

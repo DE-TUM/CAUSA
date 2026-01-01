@@ -1,0 +1,7 @@
+{
+ "tasks": "results/rq4_adjust/data/msl_partB/msl_tasks.json",
+ "tag": "msl",
+ "out": "results/rq4_adjust/rerun/ordered_revision/msl",
+ "remainderMode": "fixed",
+ "note": "MSL Part B (msl-eval 4dfceb1) ran before amendment A6: fixed remainder. The 62 ordered revisions are its greedy_contrib rows."
+}

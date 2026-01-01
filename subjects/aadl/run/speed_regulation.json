@@ -1,0 +1,7 @@
+{
+ "tasks": "subjects/aadl/speed_regulation/tasks_violated.json",
+ "tag": "aadl_speed_regulation",
+ "out": "results/rq3_score/rerun/aadl/speed_regulation",
+ "remainderMode": "fixed",
+ "note": "New AADL subject (subjects/aadl/REPORT.md). Violated rules only; tasks_all.json has every rule."
+}

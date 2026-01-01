@@ -1,0 +1,2 @@
+# provenance analysis=beeefa8f8ebb core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-07T20:01:12 generator=eval_fix/a5/greedy_table.py from=cocome_RT_runs.jsonl;v2_automotive_R_AUTO_1_runs.jsonl;v2_building_hvac_R_HVAC_1_runs.jsonl;v2_building_hvac_R_HVAC_2_runs.jsonl;v2_medical_R_MED_1_runs.jsonl;v2_medical_R_MED_2_runs.jsonl;v2_railway_R_RAIL_1_runs.jsonl;v2_railway_R_RAIL_2_runs.jsonl;v2_satellite_R_SAT_2_runs.jsonl;v2_smart_grid_R_GRID_1_runs.jsonl;v21_runs.jsonl;ut_ov_runs.jsonl
+no non-ties

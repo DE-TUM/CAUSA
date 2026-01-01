@@ -1,0 +1,795 @@
+{
+ "provenance": "# provenance analysis=bfa3f8078e35 core=n/a declared=n/a python=3.14.3 at=2026-10-03T15:02:15 generator=audit/tools/mutate_v2.py from=audit/out_v21run/v2_arr.csv;audit/out_v21run/v2_ret.csv;audit/inputs/v2_arr/*.json;audit/inputs/v2_ret/*.json",
+ "id": "mut_v2_ret_M3_building_hvac__R-HVAC-1",
+ "source_file": "data/CPS-MMS-dataset/office_thermal_balance_mms.json",
+ "elements": [
+  {
+   "name": "q_person",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "N_occ",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "I_solar",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "A_window",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SHGC",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "T_supply",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "K_zone",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "G_person",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "C_out",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Q_vent_vol",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Q_occ",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Q_solar",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "G_CO2_zone",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "C_CO2",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "T_room",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_fan",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "mdot_air",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "dT_coil",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "T_cond",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "T_evap",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "eta_II",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "lift",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "COP_carnot",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "COP_chiller",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Q_air",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "A_facade",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "d_ins",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "lambda_ins",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "R_struct",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "R_surf",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "deltaT_env",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "R_ins",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "R_total",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "U_facade",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Q_envelope",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "eta_pump",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "f_darcy",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_pipe",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "D_pipe",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "sum_K",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "v_flow",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q_dyn",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "delta_P_pipe",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "delta_P_fit",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "delta_P",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "HRR_fire",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "H_ceiling",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Q_pow23",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Q_fire",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "n_hops",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "t_hop",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "t_proc",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "t_act",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "t_net",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "t_bms",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "T_max",
+   "band": false,
+   "value": 26.0
+  },
+  {
+   "name": "C_max",
+   "band": false,
+   "value": 1000.0
+  },
+  {
+   "name": "COP_min",
+   "band": false,
+   "value": 2.5
+  },
+  {
+   "name": "U_max",
+   "band": false,
+   "value": 0.5
+  },
+  {
+   "name": "delta_P_max",
+   "band": false,
+   "value": 60000.0
+  },
+  {
+   "name": "Q_fire_min",
+   "band": false,
+   "value": 30.0
+  },
+  {
+   "name": "t_max",
+   "band": false,
+   "value": 600.0
+  }
+ ],
+ "relations": [
+  {
+   "id": "CR1",
+   "kind": "rule_edge",
+   "bounded": "T_room",
+   "bound": "T_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR2",
+   "kind": "rule_edge",
+   "bounded": "C_CO2",
+   "bound": "C_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR3",
+   "kind": "rule_edge",
+   "bounded": "COP_chiller",
+   "bound": "COP_min",
+   "operator": ">="
+  },
+  {
+   "id": "CR4",
+   "kind": "rule_edge",
+   "bounded": "U_facade",
+   "bound": "U_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR5",
+   "kind": "rule_edge",
+   "bounded": "delta_P",
+   "bound": "delta_P_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR6",
+   "kind": "rule_edge",
+   "bounded": "Q_fire",
+   "bound": "Q_fire_min",
+   "operator": ">="
+  },
+  {
+   "id": "CR7",
+   "kind": "rule_edge",
+   "bounded": "t_bms",
+   "bound": "t_max",
+   "operator": "<="
+  },
+  {
+   "id": "QOC1+QOC2",
+   "kind": "physical",
+   "target": "Q_occ",
+   "inputs": [
+    "q_person",
+    "N_occ"
+   ],
+   "form": "affine",
+   "coeffs": [
+    25.0000000005457,
+    100.0000000021828
+   ],
+   "offset": 0
+  },
+  {
+   "id": "QSO1+QSO2+QSO3",
+   "kind": "physical",
+   "target": "Q_solar",
+   "inputs": [
+    "SHGC",
+    "A_window",
+    "I_solar"
+   ],
+   "form": "affine",
+   "coeffs": [
+    7500.000000391083,
+    60.00000000312867,
+    4.99999999950281
+   ],
+   "offset": 0
+  },
+  {
+   "id": "GCO1+GCO2",
+   "kind": "physical",
+   "target": "G_CO2_zone",
+   "inputs": [
+    "N_occ",
+    "G_person"
+   ],
+   "form": "affine",
+   "coeffs": [
+    5.000000000078727e-06,
+    24.999999999999932
+   ],
+   "offset": 0
+  },
+  {
+   "id": "CCO1+CCO2+CCO3",
+   "kind": "physical",
+   "target": "C_CO2",
+   "inputs": [
+    "C_out",
+    "G_CO2_zone",
+    "Q_vent_vol"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0000000000467308,
+    1440922.1902019454,
+    -259.5320948019891
+   ],
+   "offset": 0
+  },
+  {
+   "id": "RIN1+RIN2",
+   "kind": "physical",
+   "target": "R_ins",
+   "inputs": [
+    "d_ins",
+    "lambda_ins"
+   ],
+   "form": "affine",
+   "coeffs": [
+    25.000000001274003,
+    -62.500000002074785
+   ],
+   "offset": 0
+  },
+  {
+   "id": "RTO1+RTO2+RTO3",
+   "kind": "physical",
+   "target": "R_total",
+   "inputs": [
+    "R_ins",
+    "R_struct",
+    "R_surf"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9999999999621424,
+    0.9999999992515995,
+    1.0000000018082253
+   ],
+   "offset": 0
+  },
+  {
+   "id": "UFA1",
+   "kind": "physical",
+   "target": "U_facade",
+   "inputs": [
+    "R_total"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -0.12251225091772323
+   ],
+   "offset": 0
+  },
+  {
+   "id": "QEN1+QEN2+QEN3",
+   "kind": "physical",
+   "target": "Q_envelope",
+   "inputs": [
+    "U_facade",
+    "A_facade",
+    "deltaT_env"
+   ],
+   "form": "affine",
+   "coeffs": [
+    3428.5000002275865,
+    2.40007000343212,
+    175.00875043255942
+   ],
+   "offset": 0
+  },
+  {
+   "id": "LIF1+LIF2",
+   "kind": "physical",
+   "target": "lift",
+   "inputs": [
+    "T_cond",
+    "T_evap"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0000000000423648,
+    -0.9999999999113893
+   ],
+   "offset": 0
+  },
+  {
+   "id": "CAR1+CAR2",
+   "kind": "physical",
+   "target": "COP_carnot",
+   "inputs": [
+    "T_evap",
+    "lift"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.033333333328476406,
+    -0.3111111110953857
+   ],
+   "offset": 0
+  },
+  {
+   "id": "COP1+COP2",
+   "kind": "physical",
+   "target": "COP_chiller",
+   "inputs": [
+    "eta_II",
+    "COP_carnot"
+   ],
+   "form": "affine",
+   "coeffs": [
+    9.33333333286157,
+    0.3749999999810452
+   ],
+   "offset": 0
+  },
+  {
+   "id": "QAI1+QAI2",
+   "kind": "physical",
+   "target": "Q_air",
+   "inputs": [
+    "mdot_air",
+    "dT_coil"
+   ],
+   "form": "affine",
+   "coeffs": [
+    4019.9999999756146,
+    749.7299999954521
+   ],
+   "offset": 0
+  },
+  {
+   "id": "TRO1+TRO2+TRO3+TRO4+TRO5+TRO6",
+   "kind": "physical",
+   "target": "T_room",
+   "inputs": [
+    "T_supply",
+    "Q_occ",
+    "Q_solar",
+    "Q_envelope",
+    "Q_air",
+    "K_zone"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0000000000410914,
+    0.0018181818177254172,
+    0.00181818181843596,
+    0.0018181818171344555,
+    -0.001818181818435723,
+    -0.007276413230334295
+   ],
+   "offset": 0
+  },
+  {
+   "id": "QDY1",
+   "kind": "physical",
+   "target": "q_dyn",
+   "inputs": [
+    "v_flow"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1500.0000000024252
+   ],
+   "offset": 0
+  },
+  {
+   "id": "DPP1+DPP2+DPP3+DPP4",
+   "kind": "physical",
+   "target": "delta_P_pipe",
+   "inputs": [
+    "f_darcy",
+    "L_pipe",
+    "D_pipe",
+    "q_dyn"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1500749.9999774154,
+    450.00000000413655,
+    -600300.0000055181,
+    26.68000000024525
+   ],
+   "offset": 0
+  },
+  {
+   "id": "DPF1+DPF2",
+   "kind": "physical",
+   "target": "delta_P_fit",
+   "inputs": [
+    "sum_K",
+    "q_dyn"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1125.0000000274626,
+    13.30000000032467
+   ],
+   "offset": 0
+  },
+  {
+   "id": "DPT1+DPT2",
+   "kind": "physical",
+   "target": "delta_P",
+   "inputs": [
+    "delta_P_pipe",
+    "delta_P_fit"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9999999998879868,
+    0.9999999998420565
+   ],
+   "offset": 0
+  },
+  {
+   "id": "QPW1",
+   "kind": "physical",
+   "target": "Q_pow23",
+   "inputs": [
+    "HRR_fire"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.15471962777624526
+   ],
+   "offset": 0
+  },
+  {
+   "id": "QFI1+QFI2",
+   "kind": "physical",
+   "target": "Q_fire",
+   "inputs": [
+    "Q_pow23",
+    "H_ceiling"
+   ],
+   "form": "affine",
+   "coeffs": [
+    2.708224192690613,
+    -27.93436260854302
+   ],
+   "offset": 0
+  },
+  {
+   "id": "TNE1+TNE2",
+   "kind": "physical",
+   "target": "t_net",
+   "inputs": [
+    "n_hops",
+    "t_hop"
+   ],
+   "form": "affine",
+   "coeffs": [
+    30.000000000640625,
+    3.9999999998485696
+   ],
+   "offset": 0
+  },
+  {
+   "id": "TBM1+TBM2+TBM3",
+   "kind": "physical",
+   "target": "t_bms",
+   "inputs": [
+    "t_net",
+    "t_proc",
+    "t_act"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9999999998437186,
+    0.9999999997489796,
+    1.0000000003174137
+   ],
+   "offset": 0
+  }
+ ],
+ "rules": [
+  {
+   "id": "R-HVAC-1",
+   "element": "T_max",
+   "phi": {
+    "op": "mag",
+    "k": "ret",
+    "eps": 2.0
+   }
+  },
+  {
+   "id": "R-HVAC-2",
+   "element": "U_max",
+   "phi": {
+    "op": "and",
+    "args": [
+     {
+      "op": "mag",
+      "k": "ret",
+      "eps": 0.05
+     },
+     {
+      "op": "nondeg",
+      "k": "ret"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R-HVAC-3",
+   "element": "T_max",
+   "phi": {
+    "op": "src",
+    "eps": [
+     {
+      "source": "C_CO2",
+      "eps": 1.0
+     },
+     {
+      "source": "T_room",
+      "eps": 2.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "MUT-M3",
+   "element": "T_max",
+   "phi": {
+    "op": "mag",
+    "k": "ret",
+    "eps": 4.0
+   }
+  }
+ ],
+ "mutation": {
+  "op": "M3",
+  "class": "redundancy",
+  "reading": "ret",
+  "domain": "building_hvac",
+  "site_element": "T_max",
+  "base": "T_room",
+  "target_rule": "R-HVAC-1",
+  "injected": [
+   "MUT-M3"
+  ],
+  "control": false,
+  "steps_closure": 23,
+  "steps_full": 57
+ },
+ "expected": {
+  "rules": {
+   "R-HVAC-1": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "R-HVAC-2": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "R-HVAC-3": {
+    "status": "undefined",
+    "decision": "undefined"
+   },
+   "MUT-M3": {
+    "status": "defined",
+    "decision": "redundant"
+   }
+  },
+  "mutant_group": {
+   "base": "T_room",
+   "mus": [],
+   "equivalence_classes_with_injected": []
+  },
+  "other_groups": "no MUS and no equivalence class (as at baseline)"
+ }
+}

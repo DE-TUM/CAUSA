@@ -1,0 +1,8 @@
+{
+ "remainderMode": [
+  "fixed",
+  "scaled",
+  "shaped"
+ ],
+ "note": "A6 step 6 and A8 step 7 plan each task in all three modes (a6_step6.m, a8_step7.m loop over them); the paper's shaped column is mode shaped."
+}

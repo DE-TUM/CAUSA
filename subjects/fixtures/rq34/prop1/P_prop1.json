@@ -1,0 +1,331 @@
+{
+ "about": "Unit fixtures for prop1.py (amendment A4). Hand-derived before the run. Each case: a sys record (columns owned by a source or 'lambda:<key>'; rows R xi = rhs with an origin), revisions k (unlisted sources stay at 1) with the expected number of failing rows, and box checks (k_min per source, unlisted = held at 1) with the expected failing rows. Expectations revised for A4b (merged condition), hand-derived in EVAL_DEFINITIONS_ARM2.md A4b before the code; the A4 values are kept as fail_A4.",
+ "cases": [
+  {
+   "id": "P01_equation_two_sources_rhs0",
+   "sys": {
+    "owner": [
+     "s1",
+     "s2"
+    ],
+    "R": [
+     [
+      1,
+      -1
+     ]
+    ],
+    "rhs": [
+     0
+    ],
+    "origin": [
+     "equation"
+    ]
+   },
+   "revisions": [
+    {
+     "k": {
+      "s1": 0.5,
+      "s2": 0.5
+     },
+     "fail": 0,
+     "why": "equal k"
+    },
+    {
+     "k": {
+      "s1": 0,
+      "s2": 1
+     },
+     "fail": 1,
+     "why": "unequal k"
+    },
+    {
+     "k": {},
+     "fail": 0,
+     "why": "no revision: all at 1"
+    }
+   ],
+   "box": [
+    {
+     "k_min": {
+      "s1": 0,
+      "s2": 0
+     },
+     "fail": 1,
+     "why": "two revisable sources can differ"
+    },
+    {
+     "k_min": {},
+     "fail": 0,
+     "why": "both held at 1"
+    }
+   ]
+  },
+  {
+   "id": "P02_equation_one_source_rhs_nonzero",
+   "sys": {
+    "owner": [
+     "s1",
+     "s2"
+    ],
+    "R": [
+     [
+      1,
+      0
+     ]
+    ],
+    "rhs": [
+     0.3
+    ],
+    "origin": [
+     "equation"
+    ]
+   },
+   "revisions": [
+    {
+     "k": {},
+     "fail": 0,
+     "why": "rhs != 0 (the rule is literal: rhs must be 0) | A4b: no revised source in the row: passes",
+     "fail_A4": 1
+    },
+    {
+     "k": {
+      "s1": 0.5
+     },
+     "fail": 1,
+     "why": "rhs != 0"
+    }
+   ],
+   "box": [
+    {
+     "k_min": {
+      "s1": 0
+     },
+     "fail": 1,
+     "why": "rhs != 0"
+    }
+   ]
+  },
+  {
+   "id": "P03_equation_one_source_and_lambda_rhs0",
+   "sys": {
+    "owner": [
+     "s1",
+     "s2",
+     "lambda:e"
+    ],
+    "R": [
+     [
+      1,
+      0,
+      1
+     ]
+    ],
+    "rhs": [
+     0
+    ],
+    "origin": [
+     "equation"
+    ]
+   },
+   "revisions": [
+    {
+     "k": {
+      "s1": 0,
+      "s2": 1
+     },
+     "fail": 1,
+     "why": "one source; the lambda column is held, not a source | A4b: lambda column unscaled next to a revised source; factor 0",
+     "fail_A4": 0
+    }
+   ],
+   "box": [
+    {
+     "k_min": {
+      "s1": 0,
+      "s2": 0
+     },
+     "fail": 1,
+     "why": "touches one source | A4b: lambda column unscaled next to a revised source; factor 0",
+     "fail_A4": 0
+    }
+   ]
+  },
+  {
+   "id": "P04_factor_space_rows_unequal_k",
+   "sys": {
+    "owner": [
+     "s1",
+     "s2"
+    ],
+    "R": [
+     [
+      1,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    "rhs": [
+     0.2,
+     0
+    ],
+    "origin": [
+     "correlation",
+     "own"
+    ]
+   },
+   "revisions": [
+    {
+     "k": {
+      "s1": 0,
+      "s2": 1
+     },
+     "fail": 0,
+     "why": "factor-space rows pass for any revision"
+    }
+   ],
+   "box": [
+    {
+     "k_min": {
+      "s1": 0,
+      "s2": 0
+     },
+     "fail": 0,
+     "why": "factor space"
+    }
+   ]
+  },
+  {
+   "id": "P05_equation_held_and_revisable",
+   "sys": {
+    "owner": [
+     "s1",
+     "s2"
+    ],
+    "R": [
+     [
+      2,
+      3
+     ]
+    ],
+    "rhs": [
+     0
+    ],
+    "origin": [
+     "equation"
+    ]
+   },
+   "revisions": [
+    {
+     "k": {
+      "s2": 0.5
+     },
+     "fail": 1,
+     "why": "s1 at 1, s2 at 0.5"
+    }
+   ],
+   "box": [
+    {
+     "k_min": {
+      "s2": 0
+     },
+     "fail": 1,
+     "why": "s1 held at 1, s2 revisable: k can differ"
+    },
+    {
+     "k_min": {
+      "s1": 1,
+      "s2": 1
+     },
+     "fail": 0,
+     "why": "both held"
+    }
+   ]
+  },
+  {
+   "id": "P06_zero_row_entry_does_not_touch",
+   "sys": {
+    "owner": [
+     "s1",
+     "s2",
+     "s2"
+    ],
+    "R": [
+     [
+      0,
+      1,
+      -1
+     ]
+    ],
+    "rhs": [
+     0
+    ],
+    "origin": [
+     "equation"
+    ]
+   },
+   "revisions": [
+    {
+     "k": {
+      "s1": 0,
+      "s2": 0.5
+     },
+     "fail": 0,
+     "why": "touches s2 only (two of its generators); s1 entry is 0"
+    }
+   ],
+   "box": [
+    {
+     "k_min": {
+      "s1": 0,
+      "s2": 0
+     },
+     "fail": 1,
+     "why": "one source | A4b: k_min = 0: the factor can reach 0",
+     "fail_A4": 0
+    }
+   ]
+  },
+  {
+   "id": "P07_own_row_removed_source",
+   "sys": {
+    "owner": [
+     "s1",
+     "s2"
+    ],
+    "R": [
+     [
+      1,
+      1
+     ]
+    ],
+    "rhs": [
+     0.4
+    ],
+    "origin": [
+     "own"
+    ]
+   },
+   "revisions": [
+    {
+     "k": {
+      "s1": 0
+     },
+     "fail": 0,
+     "why": "factor-space row: removal allowed"
+    }
+   ],
+   "box": [
+    {
+     "k_min": {
+      "s1": 0
+     },
+     "fail": 0,
+     "why": "factor space"
+    }
+   ]
+  }
+ ]
+}

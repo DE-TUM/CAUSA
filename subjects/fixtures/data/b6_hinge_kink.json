@@ -1,0 +1,91 @@
+[
+  {
+    "scenario_id": "fixture_b6_hinge_kink",
+    "name": "fixture_b6_hinge_kink",
+    "description": "OD2b B6 hinge with its kink AT the operating point. x in [4, 6] (centre 5), y = max(x, 5). Hand-derived true range of y: [5, 6]. The central-difference slope at the kink is 0.5 (averaged), the linear part over the box is [4.5, 5.5], and g - linear lies in [0, 0.5]. The propagated enclosure of y must contain [5, 6] by construction.",
+    "models": [
+      {
+        "id": "M",
+        "name": "M",
+        "elements": [
+          {
+            "id": "e1",
+            "name": "x",
+            "symbol": "x",
+            "unit": "-",
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "fixture"
+            },
+            "uncertainty": {
+              "type": "interval",
+              "source": "hand-written fixture",
+              "min": 4.0,
+              "max": 6.0,
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 5.0,
+                "G": [
+                  1.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "id": "e2",
+            "name": "y",
+            "symbol": "y",
+            "unit": "-",
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "fixture"
+            },
+            "uncertainty": {
+              "type": "interval",
+              "source": "hand-written fixture",
+              "min": 0.0,
+              "max": 10.0,
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 5.0,
+                "G": [
+                  5.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "consistency_relations": [
+      {
+        "id": "H1",
+        "from_element_id": "e1",
+        "to_element_id": "e2",
+        "operator": "=",
+        "upr_type": "parametric",
+        "expression": "y = max(x, 5)",
+        "affine_coeff": null,
+        "affine_offset": null,
+        "description": "hinge, kink at the operating point"
+      }
+    ],
+    "correlations": []
+  }
+]

@@ -1,0 +1,240 @@
+{
+ "id": "MSL/Modelica.Electrical.Machines.Examples.DCMachines.DCPM_withLosses",
+ "elements": [
+  {
+   "name": "dcpmData1_Jr",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "dcpmData2_Jr",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "JLoad",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q__dcpm1_Jr",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__dcpm1_Js",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__dcpm2_Jr",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__dcpm2_Js",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__dcpmData1_Js",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__dcpmData2_Js",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__loadInertia1_J",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__loadInertia2_J",
+   "band": false,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "kind": "physical",
+   "target": "q__dcpm1_Jr",
+   "inputs": [
+    "dcpmData1_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R2",
+   "kind": "physical",
+   "target": "q__dcpm1_Js",
+   "inputs": [
+    "dcpmData1_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R3",
+   "kind": "physical",
+   "target": "q__dcpm2_Jr",
+   "inputs": [
+    "dcpmData2_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R4",
+   "kind": "physical",
+   "target": "q__dcpm2_Js",
+   "inputs": [
+    "dcpmData2_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R5",
+   "kind": "physical",
+   "target": "q__dcpmData1_Js",
+   "inputs": [
+    "dcpmData1_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R6",
+   "kind": "physical",
+   "target": "q__dcpmData2_Js",
+   "inputs": [
+    "dcpmData2_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R7",
+   "kind": "physical",
+   "target": "q__loadInertia1_J",
+   "inputs": [
+    "JLoad"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R8",
+   "kind": "physical",
+   "target": "q__loadInertia2_J",
+   "inputs": [
+    "JLoad"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  }
+ ],
+ "rules": [
+  {
+   "id": "B4__dcpm1_Jr",
+   "element": "q__dcpm1_Jr",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.015
+   }
+  },
+  {
+   "id": "B4__dcpm1_Js",
+   "element": "q__dcpm1_Js",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.015
+   }
+  },
+  {
+   "id": "B4__dcpm2_Jr",
+   "element": "q__dcpm2_Jr",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.015
+   }
+  },
+  {
+   "id": "B4__dcpm2_Js",
+   "element": "q__dcpm2_Js",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.015
+   }
+  },
+  {
+   "id": "B4__dcpmData1_Js",
+   "element": "q__dcpmData1_Js",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.015
+   }
+  },
+  {
+   "id": "B4__dcpmData2_Js",
+   "element": "q__dcpmData2_Js",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.015
+   }
+  },
+  {
+   "id": "B4__loadInertia1_J",
+   "element": "q__loadInertia1_J",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.015
+   }
+  },
+  {
+   "id": "B4__loadInertia2_J",
+   "element": "q__loadInertia2_J",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.015
+   }
+  }
+ ]
+}

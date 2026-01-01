@@ -1,0 +1,90 @@
+[
+ {
+  "scenario_id": "L03_square",
+  "name": "L03_square",
+  "description": "A6 fixture: y = x^2, Taylor order 1 (docs/amendments/A6.md step 4)",
+  "models": [
+   {
+    "id": "M1",
+    "name": "M1",
+    "elements": [
+     {
+      "id": "e_x",
+      "name": "x",
+      "symbol": "x",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "A6 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   },
+   {
+    "id": "M2",
+    "name": "M2",
+    "elements": [
+     {
+      "id": "e_y",
+      "name": "y",
+      "symbol": "y",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "A6 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0,
+        "G": [
+         100
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "E1",
+    "from_element_id": "e_x",
+    "to_element_id": "e_y",
+    "operator": "parametric",
+    "upr_type": "parametric",
+    "expression": "y = x^2",
+    "description": "A6 fixture"
+   }
+  ]
+ }
+]

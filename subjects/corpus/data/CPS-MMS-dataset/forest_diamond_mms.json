@@ -1,0 +1,165 @@
+[
+ {
+  "scenario_id": "diamond_mms_01_affine_reconvergent_coupling",
+  "name": "Affine Reconvergent Diamond (forest B1-relaxation demonstrator)",
+  "description": "Four scalar models wired as a diamond: M1 fans out to M2 and M3, which reconverge on M4. Every cross-model relation is an EXACT affine map, so the undirected model graph is not a forest (E = N, one reconvergent cycle) yet every edge is affine. Used to measure the one-sweep tightness gap of run_upr_forest against the exact joint-LP ground truth once assumption B1 is relaxed for all-affine components.",
+  "nl_description": "x2 = 2 x1 and x3 = 3 x1 fan out from x1; x4 = 3 x2 and x4 = 2 x3 reconverge. Both paths agree (x4 = 6 x1), so the diamond is consistent. Native element intervals are deliberately loose so the affine couplings, not the native bounds, determine every marginal except x1.",
+  "models": [
+   {
+    "id": "M1",
+    "name": "Source",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e1",
+      "name": "x1",
+      "symbol": "x1",
+      "unit": "-",
+      "uncertainty": {
+       "min": 8.0,
+       "max": 12.0,
+       "source": "root source; native +/-2",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.0,
+        "G": [2.0],
+        "A": [[0]],
+        "b": [0]
+       }
+      },
+      "classification": {"uncertainty_category": "parametric", "source_domain": "measurement"}
+     }
+    ]
+   },
+   {
+    "id": "M2",
+    "name": "Left Branch",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e2",
+      "name": "x2",
+      "symbol": "x2",
+      "unit": "-",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 40.0,
+       "source": "loose native band; coupled x2 = 2 x1",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 20.0,
+        "G": [20.0],
+        "A": [[0]],
+        "b": [0]
+       }
+      },
+      "classification": {"uncertainty_category": "parametric", "source_domain": "measurement"}
+     }
+    ]
+   },
+   {
+    "id": "M3",
+    "name": "Right Branch",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e3",
+      "name": "x3",
+      "symbol": "x3",
+      "unit": "-",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 60.0,
+       "source": "loose native band; coupled x3 = 3 x1",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 30.0,
+        "G": [30.0],
+        "A": [[0]],
+        "b": [0]
+       }
+      },
+      "classification": {"uncertainty_category": "parametric", "source_domain": "measurement"}
+     }
+    ]
+   },
+   {
+    "id": "M4",
+    "name": "Reconvergence",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e4",
+      "name": "x4",
+      "symbol": "x4",
+      "unit": "-",
+      "uncertainty": {
+       "min": 20.0,
+       "max": 100.0,
+       "source": "loose native band; coupled x4 = 3 x2 = 2 x3 = 6 x1",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 60.0,
+        "G": [40.0],
+        "A": [[0]],
+        "b": [0]
+       }
+      },
+      "classification": {"uncertainty_category": "parametric", "source_domain": "measurement"}
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "CR1",
+    "from_element_id": "e1",
+    "to_element_id": "e2",
+    "operator": "parametric",
+    "expression": "x2 = 2 * x1",
+    "description": "Left fan-out branch, gain 2.",
+    "upr_type": "affine",
+    "affine_coeff": 2.0,
+    "affine_offset": 0.0
+   },
+   {
+    "id": "CR2",
+    "from_element_id": "e1",
+    "to_element_id": "e3",
+    "operator": "parametric",
+    "expression": "x3 = 3 * x1",
+    "description": "Right fan-out branch, gain 3.",
+    "upr_type": "affine",
+    "affine_coeff": 3.0,
+    "affine_offset": 0.0
+   },
+   {
+    "id": "CR3",
+    "from_element_id": "e2",
+    "to_element_id": "e4",
+    "operator": "parametric",
+    "expression": "x4 = 3 * x2",
+    "description": "Left branch reconverges on x4, gain 3 (x4 = 6 x1).",
+    "upr_type": "affine",
+    "affine_coeff": 3.0,
+    "affine_offset": 0.0
+   },
+   {
+    "id": "CR4",
+    "from_element_id": "e3",
+    "to_element_id": "e4",
+    "operator": "parametric",
+    "expression": "x4 = 2 * x3",
+    "description": "Right branch reconverges on x4, gain 2 (x4 = 6 x1).",
+    "upr_type": "affine",
+    "affine_coeff": 2.0,
+    "affine_offset": 0.0
+   }
+  ],
+  "provenance": {"author": "forest B1-relaxation demonstrator", "note": "hand-authored; consistent reconvergent affine diamond"}
+ }
+]

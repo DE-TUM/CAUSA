@@ -1,0 +1,115 @@
+[
+  {
+    "scenario_id": "shared_factor_cross_model",
+    "name": "Two models, one shared factor, cross-model difference",
+    "description": "a and b are driven by ONE shared factor; c = a - b lives in a third place. If factor identity survives across models the answer is exactly [0,0]; if it is lost, a and b stack block-diagonally as two independent factors and the answer widens to [-2,2]. The fixture exists to make that difference visible, so its expected value must be [0,0] and nothing else.",
+    "nl_description": "Sensor A and sensor B read the same physical quantity through one shared calibration factor. Their difference is therefore identically zero, however wide each individual reading is.",
+    "models": [
+      {
+        "id": "M1",
+        "name": "Sensor A and the comparator",
+        "elements": [
+          {
+            "id": "e1",
+            "symbol": "a",
+            "name": "Sensor A reading",
+            "unit": "V",
+            "model_id": "M1",
+            "uncertainty": {
+              "type": "interval",
+              "min": -1.0,
+              "max": 1.0,
+              "source": "hand-specified fixture source",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.0,
+                "G": [1.0],
+                "A": [[0]],
+                "b": [0]
+              }
+            }
+          },
+          {
+            "id": "e3",
+            "symbol": "c",
+            "name": "Comparator output",
+            "unit": "V",
+            "model_id": "M1",
+            "uncertainty": {
+              "type": "interval",
+              "min": -10.0,
+              "max": 10.0,
+              "source": "deliberately loose native band; the equation, not this band, determines the marginal",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.0,
+                "G": [10.0],
+                "A": [[0]],
+                "b": [0]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "M2",
+        "name": "Sensor B",
+        "elements": [
+          {
+            "id": "e2",
+            "symbol": "b",
+            "name": "Sensor B reading",
+            "unit": "V",
+            "model_id": "M2",
+            "uncertainty": {
+              "type": "interval",
+              "min": -1.0,
+              "max": 1.0,
+              "source": "hand-specified fixture source",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.0,
+                "G": [1.0],
+                "A": [[0]],
+                "b": [0]
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "correlations": [
+      {
+        "id": "C1",
+        "sources": ["a", "b"],
+        "rho": 1.0,
+        "sign": 1,
+        "description": "one shared calibration factor drives both readings identically"
+      }
+    ],
+    "consistency_relations": [
+      {
+        "id": "CR1",
+        "from_element_id": "e1",
+        "to_element_id": "e3",
+        "operator": "parametric",
+        "expression": "c = a - b",
+        "description": "comparator difference, slot a",
+        "upr_type": "identity"
+      },
+      {
+        "id": "CR2",
+        "from_element_id": "e2",
+        "to_element_id": "e3",
+        "operator": "parametric",
+        "expression": "c = a - b",
+        "description": "comparator difference, slot b",
+        "upr_type": "identity"
+      }
+    ],
+    "provenance": {
+      "origin": "hand-constructed for SEMANTICS.md 12",
+      "expected": "c = [0, 0] exactly; [-2, 2] is the identity-lost answer and is a FAILURE, not a conservative pass"
+    }
+  }
+]

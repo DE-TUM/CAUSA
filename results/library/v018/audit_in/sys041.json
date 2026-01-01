@@ -1,0 +1,564 @@
+{
+ "id": "MSL/Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis",
+ "elements": [
+  {
+   "name": "a",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "b",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "l1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "l2",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "rho1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "d1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_l1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_l2",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q__L1",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__L2",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__core1_l",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__core2_l",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__core3_l",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__leakage_a",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__leakage_l",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__resistor11_R",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__resistor12_R",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__resistor13_R",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__resistor21_R",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__resistor22_R",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__resistor23_R",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__winding11_L",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__winding12_L",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__winding13_L",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__winding21_L",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__winding22_L",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__winding23_L",
+   "band": false,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "kind": "physical",
+   "target": "q__L1",
+   "inputs": [
+    "a",
+    "b"
+   ],
+   "form": "affine",
+   "coeffs": [
+    2.4,
+    2.4
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R2",
+   "kind": "physical",
+   "target": "q__L2",
+   "inputs": [
+    "a",
+    "b"
+   ],
+   "form": "affine",
+   "coeffs": [
+    2.4,
+    2.4
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R3",
+   "kind": "physical",
+   "target": "q__core1_l",
+   "inputs": [
+    "l1",
+    "l2"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    2.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R4",
+   "kind": "physical",
+   "target": "q__core2_l",
+   "inputs": [
+    "l2"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R5",
+   "kind": "physical",
+   "target": "q__core3_l",
+   "inputs": [
+    "l1",
+    "l2"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    2.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R6",
+   "kind": "physical",
+   "target": "q__leakage_a",
+   "inputs": [
+    "a"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R7",
+   "kind": "physical",
+   "target": "q__leakage_l",
+   "inputs": [
+    "l2"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R8",
+   "kind": "physical",
+   "target": "q__resistor11_R",
+   "inputs": [
+    "rho1",
+    "a",
+    "b",
+    "d1"
+   ],
+   "form": "nonlinear"
+  },
+  {
+   "id": "R9",
+   "kind": "physical",
+   "target": "q__resistor12_R",
+   "inputs": [
+    "rho1",
+    "a",
+    "b",
+    "d1"
+   ],
+   "form": "nonlinear"
+  },
+  {
+   "id": "R10",
+   "kind": "physical",
+   "target": "q__resistor13_R",
+   "inputs": [
+    "rho1",
+    "a",
+    "b",
+    "d1"
+   ],
+   "form": "nonlinear"
+  },
+  {
+   "id": "R11",
+   "kind": "physical",
+   "target": "q__resistor21_R",
+   "inputs": [
+    "rho1",
+    "a",
+    "b",
+    "d1"
+   ],
+   "form": "nonlinear"
+  },
+  {
+   "id": "R12",
+   "kind": "physical",
+   "target": "q__resistor22_R",
+   "inputs": [
+    "rho1",
+    "a",
+    "b",
+    "d1"
+   ],
+   "form": "nonlinear"
+  },
+  {
+   "id": "R13",
+   "kind": "physical",
+   "target": "q__resistor23_R",
+   "inputs": [
+    "rho1",
+    "a",
+    "b",
+    "d1"
+   ],
+   "form": "nonlinear"
+  },
+  {
+   "id": "R14",
+   "kind": "physical",
+   "target": "q__winding11_L",
+   "inputs": [
+    "L_l1"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R15",
+   "kind": "physical",
+   "target": "q__winding12_L",
+   "inputs": [
+    "L_l1"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R16",
+   "kind": "physical",
+   "target": "q__winding13_L",
+   "inputs": [
+    "L_l1"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R17",
+   "kind": "physical",
+   "target": "q__winding21_L",
+   "inputs": [
+    "L_l2"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R18",
+   "kind": "physical",
+   "target": "q__winding22_L",
+   "inputs": [
+    "L_l2"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R19",
+   "kind": "physical",
+   "target": "q__winding23_L",
+   "inputs": [
+    "L_l2"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  }
+ ],
+ "rules": [
+  {
+   "id": "B5__L1",
+   "element": "q__L1",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0003
+   }
+  },
+  {
+   "id": "B5__L2",
+   "element": "q__L2",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0003
+   }
+  },
+  {
+   "id": "B5__core1_l",
+   "element": "q__core1_l",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0005
+   }
+  },
+  {
+   "id": "B5__core2_l",
+   "element": "q__core2_l",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0003
+   }
+  },
+  {
+   "id": "B5__core3_l",
+   "element": "q__core3_l",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0005
+   }
+  },
+  {
+   "id": "B5__leakage_a",
+   "element": "q__leakage_a",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__leakage_l",
+   "element": "q__leakage_l",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0003
+   }
+  },
+  {
+   "id": "B1__resistor11_R",
+   "element": "q__resistor11_R",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0025637951472787233
+   }
+  },
+  {
+   "id": "B1__resistor12_R",
+   "element": "q__resistor12_R",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0025637951472787233
+   }
+  },
+  {
+   "id": "B1__resistor13_R",
+   "element": "q__resistor13_R",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0025637951472787233
+   }
+  },
+  {
+   "id": "B1__resistor21_R",
+   "element": "q__resistor21_R",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0025637951472787233
+   }
+  },
+  {
+   "id": "B1__resistor22_R",
+   "element": "q__resistor22_R",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0025637951472787233
+   }
+  },
+  {
+   "id": "B1__resistor23_R",
+   "element": "q__resistor23_R",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0025637951472787233
+   }
+  },
+  {
+   "id": "B5__winding11_L",
+   "element": "q__winding11_L",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__winding12_L",
+   "element": "q__winding12_L",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__winding13_L",
+   "element": "q__winding13_L",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__winding21_L",
+   "element": "q__winding21_L",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__winding22_L",
+   "element": "q__winding22_L",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__winding23_L",
+   "element": "q__winding23_L",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  }
+ ]
+}

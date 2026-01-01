@@ -1,0 +1,6040 @@
+[
+ {
+  "group": "AixLib.Airflow.WindowVentilation.Examples.OpeningArea#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasAngBtmHunInGeo.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasBtmHunInDIN16798.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasBtmHunInDIN4108.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasBtmHunInEff.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasBtmHunInEqv.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasBtmHunInGeo.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasBtmHunInHall.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasBtmHunInPrj.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasBtmHunInVDI2078.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasPivHorDIN4108.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasPivHorEff.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasPivHorEffPre.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasPivHorEqv.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasPivHorGeo.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasPivHorPrj.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasPivVerEff.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasPivVerEqv.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasPivVerGeo.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasPivVerPrj.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasSdHunInDIN4108.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasSdHunInEff.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasSdHunInEqv.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasSdHunInGeo.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasSdHunInPrj.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasSdHunOutGeo.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasSldHorGeo.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasSldVerGeo.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSasTopHunOutPrj.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSimp.winClrHeight"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     1.35
+    ],
+    "hi": [
+     1.65
+    ],
+    "quantity": "opnSimpVDI2078.winClrHeight"
+   }
+  ]
+ },
+ {
+  "group": "AixLib.Airflow.WindowVentilation.Examples.OpeningArea#2",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasAngBtmHunInGeo.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasBtmHunInDIN16798.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasBtmHunInDIN4108.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasBtmHunInEff.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasBtmHunInEqv.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasBtmHunInGeo.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasBtmHunInHall.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasBtmHunInPrj.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasBtmHunInVDI2078.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasPivHorDIN4108.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasPivHorEff.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasPivHorEffPre.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasPivHorEqv.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasPivHorGeo.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasPivHorPrj.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasPivVerEff.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasPivVerEqv.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasPivVerGeo.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasPivVerPrj.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasSdHunInDIN4108.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasSdHunInEff.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasSdHunInEqv.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasSdHunInGeo.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasSdHunInPrj.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasSdHunOutGeo.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasSldHorGeo.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasSldVerGeo.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSasTopHunOutPrj.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSimp.winClrWidth"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "opnSimpVDI2078.winClrWidth"
+   }
+  ]
+ },
+ {
+  "group": "AixLib.Airflow.WindowVentilation.Examples.OpeningArea#3",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     0.072
+    ],
+    "hi": [
+     0.088
+    ],
+    "quantity": "opnSasBtmHunInHall.sWinSas"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     0.072
+    ],
+    "hi": [
+     0.088
+    ],
+    "quantity": "opnSasBtmHunInVDI2078.sWinSas"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     0.072
+    ],
+    "hi": [
+     0.088
+    ],
+    "quantity": "opnSasPivHorDIN4108.sWinSas"
+   }
+  ]
+ },
+ {
+  "group": "AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSashOpening#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.62
+    ],
+    "hi": [
+     1.98
+    ],
+    "quantity": "ashrae.winClrHeight"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.62
+    ],
+    "hi": [
+     1.98
+    ],
+    "quantity": "caciolo.winClrHeight"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.62
+    ],
+    "hi": [
+     1.98
+    ],
+    "quantity": "din16798_1.winClrHeight"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.62
+    ],
+    "hi": [
+     1.98
+    ],
+    "quantity": "din16798_2.winClrHeight"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.62
+    ],
+    "hi": [
+     1.98
+    ],
+    "quantity": "din4108_1.winClrHeight"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.62
+    ],
+    "hi": [
+     1.98
+    ],
+    "quantity": "gidsPhaff.winClrHeight"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.62
+    ],
+    "hi": [
+     1.98
+    ],
+    "quantity": "hall.winClrHeight"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.62
+    ],
+    "hi": [
+     1.98
+    ],
+    "quantity": "jiang.winClrHeight"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.62
+    ],
+    "hi": [
+     1.98
+    ],
+    "quantity": "larsenHeiselberg.winClrHeight"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.62
+    ],
+    "hi": [
+     1.98
+    ],
+    "quantity": "maas.winClrHeight"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.62
+    ],
+    "hi": [
+     1.98
+    ],
+    "quantity": "tang.winClrHeight"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.62
+    ],
+    "hi": [
+     1.98
+    ],
+    "quantity": "vdi2078_1.winClrHeight"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.62
+    ],
+    "hi": [
+     1.98
+    ],
+    "quantity": "vdi2078_2.winClrHeight"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.62
+    ],
+    "hi": [
+     1.98
+    ],
+    "quantity": "vdi2078_3.winClrHeight"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.62
+    ],
+    "hi": [
+     1.98
+    ],
+    "quantity": "warrenParkins.winClrHeight"
+   }
+  ]
+ },
+ {
+  "group": "AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSashOpening#2",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "ashrae.winClrWidth"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "caciolo.winClrWidth"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "din16798_1.winClrWidth"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "din16798_2.winClrWidth"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "din4108_1.winClrWidth"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "gidsPhaff.winClrWidth"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "hall.winClrWidth"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "jiang.winClrWidth"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "larsenHeiselberg.winClrWidth"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "maas.winClrWidth"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "tang.winClrWidth"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "vdi2078_1.winClrWidth"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "vdi2078_2.winClrWidth"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "vdi2078_3.winClrWidth"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "warrenParkins.winClrWidth"
+   }
+  ]
+ },
+ {
+  "group": "AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSimpleOpening#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.62
+    ],
+    "hi": [
+     1.98
+    ],
+    "quantity": "ashrae.winClrHeight"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.62
+    ],
+    "hi": [
+     1.98
+    ],
+    "quantity": "caciolo.winClrHeight"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.62
+    ],
+    "hi": [
+     1.98
+    ],
+    "quantity": "din16798_1.winClrHeight"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.62
+    ],
+    "hi": [
+     1.98
+    ],
+    "quantity": "din16798_2.winClrHeight"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.62
+    ],
+    "hi": [
+     1.98
+    ],
+    "quantity": "din4108_1.winClrHeight"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.62
+    ],
+    "hi": [
+     1.98
+    ],
+    "quantity": "gidsPhaff.winClrHeight"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.62
+    ],
+    "hi": [
+     1.98
+    ],
+    "quantity": "larsenHeiselberg.winClrHeight"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.62
+    ],
+    "hi": [
+     1.98
+    ],
+    "quantity": "tang.winClrHeight"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.62
+    ],
+    "hi": [
+     1.98
+    ],
+    "quantity": "vdi2078_1.winClrHeight"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.62
+    ],
+    "hi": [
+     1.98
+    ],
+    "quantity": "vdi2078_2.winClrHeight"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.62
+    ],
+    "hi": [
+     1.98
+    ],
+    "quantity": "vdi2078_3.winClrHeight"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.62
+    ],
+    "hi": [
+     1.98
+    ],
+    "quantity": "warrenParkins.winClrHeight"
+   }
+  ]
+ },
+ {
+  "group": "AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSimpleOpening#2",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "ashrae.winClrWidth"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "caciolo.winClrWidth"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "din16798_1.winClrWidth"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "din16798_2.winClrWidth"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "din4108_1.winClrWidth"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "gidsPhaff.winClrWidth"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "larsenHeiselberg.winClrWidth"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "tang.winClrWidth"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "vdi2078_1.winClrWidth"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "vdi2078_2.winClrWidth"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "vdi2078_3.winClrWidth"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.9
+    ],
+    "hi": [
+     1.1
+    ],
+    "quantity": "warrenParkins.winClrWidth"
+   }
+  ]
+ },
+ {
+  "group": "Buildings.Electrical.AC.ThreePhasesUnbalanced.Lines.Examples.ACLine_RLC#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     27.0
+    ],
+    "hi": [
+     33.0
+    ],
+    "quantity": "RLCLine_1.R"
+   },
+   {
+    "rhs": "s1/2",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     27.0
+    ],
+    "hi": [
+     33.0
+    ],
+    "quantity": "RLCLine_2a.R"
+   },
+   {
+    "rhs": "s1/2",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     27.0
+    ],
+    "hi": [
+     33.0
+    ],
+    "quantity": "RLCLine_2b.R"
+   },
+   {
+    "rhs": "2*s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     27.0
+    ],
+    "hi": [
+     33.0
+    ],
+    "quantity": "RLCLine_3a.R"
+   },
+   {
+    "rhs": "2*s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     27.0
+    ],
+    "hi": [
+     33.0
+    ],
+    "quantity": "RLCLine_3b.R"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     27.0
+    ],
+    "hi": [
+     33.0
+    ],
+    "quantity": "RLCLine_sc.R"
+   }
+  ]
+ },
+ {
+  "group": "Buildings.Electrical.AC.ThreePhasesUnbalanced.Lines.Examples.ACLine_RLC_N#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     27.0
+    ],
+    "hi": [
+     33.0
+    ],
+    "quantity": "RLCLine_1.R"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     27.0
+    ],
+    "hi": [
+     33.0
+    ],
+    "quantity": "RLCLine_1.Rn"
+   },
+   {
+    "rhs": "s1/2",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     27.0
+    ],
+    "hi": [
+     33.0
+    ],
+    "quantity": "RLCLine_2a.R"
+   },
+   {
+    "rhs": "s1/2",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     27.0
+    ],
+    "hi": [
+     33.0
+    ],
+    "quantity": "RLCLine_2a.Rn"
+   },
+   {
+    "rhs": "s1/2",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     27.0
+    ],
+    "hi": [
+     33.0
+    ],
+    "quantity": "RLCLine_2b.R"
+   },
+   {
+    "rhs": "s1/2",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     27.0
+    ],
+    "hi": [
+     33.0
+    ],
+    "quantity": "RLCLine_2b.Rn"
+   },
+   {
+    "rhs": "2*s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     27.0
+    ],
+    "hi": [
+     33.0
+    ],
+    "quantity": "RLCLine_3a.R"
+   },
+   {
+    "rhs": "2*s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     27.0
+    ],
+    "hi": [
+     33.0
+    ],
+    "quantity": "RLCLine_3a.Rn"
+   },
+   {
+    "rhs": "2*s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     27.0
+    ],
+    "hi": [
+     33.0
+    ],
+    "quantity": "RLCLine_3b.R"
+   },
+   {
+    "rhs": "2*s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     27.0
+    ],
+    "hi": [
+     33.0
+    ],
+    "quantity": "RLCLine_3b.Rn"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     27.0
+    ],
+    "hi": [
+     33.0
+    ],
+    "quantity": "RLCLine_sc.R"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     27.0
+    ],
+    "hi": [
+     33.0
+    ],
+    "quantity": "RLCLine_sc.Rn"
+   }
+  ]
+ },
+ {
+  "group": "Buildings.Fluid.FixedResistances.BuriedPipes.Examples.DiscretizedBuriedPipe#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     0.18
+    ],
+    "hi": [
+     0.22
+    ],
+    "quantity": "pip.dIns"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     0.18
+    ],
+    "hi": [
+     0.22
+    ],
+    "quantity": "pipRev.dIns"
+   }
+  ]
+ },
+ {
+  "group": "Buildings.Fluid.FixedResistances.BuriedPipes.Examples.TwoPipesConduit#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     0.27
+    ],
+    "hi": [
+     0.33
+    ],
+    "quantity": "con.r_a"
+   },
+   {
+    "rhs": "s0 + 0.01",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     0.27
+    ],
+    "hi": [
+     0.33
+    ],
+    "quantity": "con.r_b"
+   }
+  ]
+ },
+ {
+  "group": "IDEAS.Examples.PPD12.Structure#1",
+  "verdict": "unrealizable",
+  "members": [
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     2.61
+    ],
+    "hi": [
+     3.19
+    ],
+    "quantity": "Diner.h"
+   },
+   {
+    "rhs": "s0 + 0.3",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     2.61
+    ],
+    "hi": [
+     3.19
+    ],
+    "quantity": "bathRoom.hFloor"
+   },
+   {
+    "rhs": "s0 + 0.3",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     2.61
+    ],
+    "hi": [
+     3.19
+    ],
+    "quantity": "bedRoom1.hFloor"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     2.61
+    ],
+    "hi": [
+     3.19
+    ],
+    "quantity": "hallway.h"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     2.61
+    ],
+    "hi": [
+     3.19
+    ],
+    "quantity": "living.h"
+   },
+   {
+    "rhs": "s0 + 0.3",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     2.61
+    ],
+    "hi": [
+     3.19
+    ],
+    "quantity": "stairWay.hFloor"
+   }
+  ]
+ },
+ {
+  "group": "IDEAS.Examples.PPD12.Structure#2",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s6",
+    "in_safe": [
+     "s6"
+    ],
+    "lo": [
+     1.8
+    ],
+    "hi": [
+     2.2
+    ],
+    "quantity": "Porch.w"
+   }
+  ]
+ },
+ {
+  "group": "IDEAS.Examples.PPD12.Structure#3",
+  "verdict": "unrealizable",
+  "members": [
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     2.43
+    ],
+    "hi": [
+     2.97
+    ],
+    "quantity": "bathRoom.h"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     2.43
+    ],
+    "hi": [
+     2.97
+    ],
+    "quantity": "bedRoom1.h"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     2.43
+    ],
+    "hi": [
+     2.97
+    ],
+    "quantity": "stairWay.h"
+   }
+  ]
+ },
+ {
+  "group": "IDEAS.Examples.PPD12.Structure#4",
+  "verdict": "unrealizable",
+  "members": [
+   {
+    "rhs": "s4",
+    "in_safe": [
+     "s4"
+    ],
+    "lo": [
+     3.375
+    ],
+    "hi": [
+     4.125
+    ],
+    "quantity": "bathRoom.w"
+   },
+   {
+    "rhs": "s4",
+    "in_safe": [
+     "s4"
+    ],
+    "lo": [
+     3.375
+    ],
+    "hi": [
+     4.125
+    ],
+    "quantity": "bedRoom1.w"
+   },
+   {
+    "rhs": "s4",
+    "in_safe": [
+     "s4"
+    ],
+    "lo": [
+     3.375
+    ],
+    "hi": [
+     4.125
+    ],
+    "quantity": "bedRoom2.w"
+   },
+   {
+    "rhs": "s4",
+    "in_safe": [
+     "s4"
+    ],
+    "lo": [
+     3.375
+    ],
+    "hi": [
+     4.125
+    ],
+    "quantity": "bedRoom3.w"
+   },
+   {
+    "rhs": "s4",
+    "in_safe": [
+     "s4"
+    ],
+    "lo": [
+     3.375
+    ],
+    "hi": [
+     4.125
+    ],
+    "quantity": "stairWay.w"
+   }
+  ]
+ },
+ {
+  "group": "IDEAS.Examples.PPD12.Structure#5",
+  "verdict": "unrealizable",
+  "members": [
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     2.25
+    ],
+    "hi": [
+     2.75
+    ],
+    "quantity": "bedRoom2.h"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     2.25
+    ],
+    "hi": [
+     2.75
+    ],
+    "quantity": "bedRoom3.h"
+   }
+  ]
+ },
+ {
+  "group": "IDEAS.Examples.PPD12.Structure#6",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s10/2 + s11/2",
+    "in_safe": [
+     "s10",
+     "s11"
+    ],
+    "lo": [
+     0.99,
+     1.26
+    ],
+    "hi": [
+     1.21,
+     1.54
+    ],
+    "quantity": "wHallwayAvg"
+   },
+   {
+    "rhs": "s10/2 + s11/2",
+    "in_safe": [
+     "s10",
+     "s11"
+    ],
+    "lo": [
+     0.99,
+     1.26
+    ],
+    "hi": [
+     1.21,
+     1.54
+    ],
+    "quantity": "hallway.l"
+   },
+   {
+    "rhs": "s11",
+    "in_safe": [
+     "s11"
+    ],
+    "lo": [
+     1.26
+    ],
+    "hi": [
+     1.54
+    ],
+    "quantity": "stairWay.l"
+   }
+  ]
+ },
+ {
+  "group": "IDEAS.Examples.PPD12.Structure#7",
+  "verdict": "unrealizable",
+  "members": [
+   {
+    "rhs": "-s12 + s9",
+    "in_safe": [
+     "s12",
+     "s9"
+    ],
+    "lo": [
+     1.26,
+     4.14
+    ],
+    "hi": [
+     1.54,
+     5.06
+    ],
+    "quantity": "wPorch"
+   },
+   {
+    "rhs": "-s12 + s9",
+    "in_safe": [
+     "s12",
+     "s9"
+    ],
+    "lo": [
+     1.26,
+     4.14
+    ],
+    "hi": [
+     1.54,
+     5.06
+    ],
+    "quantity": "Porch.l"
+   }
+  ]
+ },
+ {
+  "group": "IDEAS.Examples.PPD12.Structure#8",
+  "verdict": "unrealizable",
+  "members": [
+   {
+    "rhs": "s13/2 + s7/2",
+    "in_safe": [
+     "s13",
+     "s7"
+    ],
+    "lo": [
+     2.88,
+     2.565
+    ],
+    "hi": [
+     3.52,
+     3.135
+    ],
+    "quantity": "wZon"
+   },
+   {
+    "rhs": "s7",
+    "in_safe": [
+     "s7"
+    ],
+    "lo": [
+     2.565
+    ],
+    "hi": [
+     3.135
+    ],
+    "quantity": "bathRoom.l"
+   },
+   {
+    "rhs": "s13/2 + s7/2",
+    "in_safe": [
+     "s13",
+     "s7"
+    ],
+    "lo": [
+     2.88,
+     2.565
+    ],
+    "hi": [
+     3.52,
+     3.135
+    ],
+    "quantity": "living.l"
+   }
+  ]
+ },
+ {
+  "group": "IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse5#1",
+  "verdict": "unrealizable",
+  "members": [
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     2.52
+    ],
+    "hi": [
+     3.08
+    ],
+    "quantity": "recZon.h"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     2.52
+    ],
+    "hi": [
+     3.08
+    ],
+    "quantity": "recZon1.h"
+   }
+  ]
+ },
+ {
+  "group": "IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse5#2",
+  "verdict": "unrealizable",
+  "members": [
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     3.6
+    ],
+    "hi": [
+     4.4
+    ],
+    "quantity": "recZon.l"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     3.6
+    ],
+    "hi": [
+     4.4
+    ],
+    "quantity": "recZon1.l"
+   }
+  ]
+ },
+ {
+  "group": "IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse5#3",
+  "verdict": "unrealizable",
+  "members": [
+   {
+    "rhs": "s1/2",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     7.2
+    ],
+    "hi": [
+     8.8
+    ],
+    "quantity": "recZon.w"
+   },
+   {
+    "rhs": "s1/2",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     7.2
+    ],
+    "hi": [
+     8.8
+    ],
+    "quantity": "recZon1.w"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Blocks.Examples.Noise.Utilities.Parts.MotorWithCurrentControl#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpm.Rrd"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpm.Rrq"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmData.Rrq"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Electrical.Analog.Examples.CauerLowPassAnalog#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "0.343997517816417/s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.1736
+    ],
+    "hi": [
+     1.4344
+    ],
+    "quantity": "c2"
+   },
+   {
+    "rhs": "0.343997517816417/s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.1736
+    ],
+    "hi": [
+     1.4344
+    ],
+    "quantity": "C2.C"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Electrical.Analog.Examples.CauerLowPassAnalog#2",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "0.718251383838632/s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.77274
+    ],
+    "hi": [
+     0.94446
+    ],
+    "quantity": "c4"
+   },
+   {
+    "rhs": "0.718251383838632/s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.77274
+    ],
+    "hi": [
+     0.94446
+    ],
+    "quantity": "C4.C"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Electrical.Analog.Examples.CauerLowPassOPV#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "0.343997517816417/s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.1736
+    ],
+    "hi": [
+     1.4344
+    ],
+    "quantity": "c2"
+   },
+   {
+    "rhs": "0.343997517816417/s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.1736
+    ],
+    "hi": [
+     1.4344
+    ],
+    "quantity": "C2.C"
+   },
+   {
+    "rhs": "0.343997517816417/s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.1736
+    ],
+    "hi": [
+     1.4344
+    ],
+    "quantity": "C5.C"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Electrical.Analog.Examples.CauerLowPassOPV#2",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "0.718251383838632/s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.77274
+    ],
+    "hi": [
+     0.94446
+    ],
+    "quantity": "c4"
+   },
+   {
+    "rhs": "0.718251383838632/s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.77274
+    ],
+    "hi": [
+     0.94446
+    ],
+    "quantity": "C4.C"
+   },
+   {
+    "rhs": "0.718251383838632/s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.77274
+    ],
+    "hi": [
+     0.94446
+    ],
+    "quantity": "C8.C"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Electrical.Analog.Examples.CauerLowPassSC#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "0.343997517816417/s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.1736
+    ],
+    "hi": [
+     1.4344
+    ],
+    "quantity": "c2"
+   },
+   {
+    "rhs": "0.343997517816417/s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.1736
+    ],
+    "hi": [
+     1.4344
+    ],
+    "quantity": "C2.C"
+   },
+   {
+    "rhs": "0.343997517816417/s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     1.1736
+    ],
+    "hi": [
+     1.4344
+    ],
+    "quantity": "C5.C"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Electrical.Analog.Examples.CauerLowPassSC#2",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "0.718251383838632/s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.77274
+    ],
+    "hi": [
+     0.94446
+    ],
+    "quantity": "c4"
+   },
+   {
+    "rhs": "0.718251383838632/s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.77274
+    ],
+    "hi": [
+     0.94446
+    ],
+    "quantity": "C4.C"
+   },
+   {
+    "rhs": "0.718251383838632/s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.77274
+    ],
+    "hi": [
+     0.94446
+    ],
+    "quantity": "C8.C"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Electrical.Analog.Examples.OpAmps.LCOscillator#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "2.5e-7/(pi^2*s0)",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     0.0009
+    ],
+    "hi": [
+     0.0011
+    ],
+    "quantity": "C"
+   },
+   {
+    "rhs": "2.5e-7/(pi^2*s0)",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     0.0009
+    ],
+    "hi": [
+     0.0011
+    ],
+    "quantity": "c.C"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "0.025*s3/(s0*s2)",
+    "in_safe": [
+     "s0",
+     "s2",
+     "s3"
+    ],
+    "lo": [
+     900.0,
+     9.0,
+     13.5
+    ],
+    "hi": [
+     1100.0,
+     11.0,
+     16.5
+    ],
+    "quantity": "C"
+   },
+   {
+    "rhs": "s1*s3/s2",
+    "in_safe": [
+     "s1",
+     "s2",
+     "s3"
+    ],
+    "lo": [
+     950.0,
+     9.0,
+     13.5
+    ],
+    "hi": [
+     1050.0,
+     11.0,
+     16.5
+    ],
+    "quantity": "R2"
+   },
+   {
+    "rhs": "0.025*s3/(s0*s2)",
+    "in_safe": [
+     "s0",
+     "s2",
+     "s3"
+    ],
+    "lo": [
+     900.0,
+     9.0,
+     13.5
+    ],
+    "hi": [
+     1100.0,
+     11.0,
+     16.5
+    ],
+    "quantity": "c.C"
+   },
+   {
+    "rhs": "s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     900.0
+    ],
+    "hi": [
+     1100.0
+    ],
+    "quantity": "r.R"
+   },
+   {
+    "rhs": "s1*s3/s2",
+    "in_safe": [
+     "s1",
+     "s2",
+     "s3"
+    ],
+    "lo": [
+     950.0,
+     9.0,
+     13.5
+    ],
+    "hi": [
+     1050.0,
+     11.0,
+     16.5
+    ],
+    "quantity": "r2.R"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Electrical.Machines.Examples.DCMachines.DCPM_Drive#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.045
+    ],
+    "hi": [
+     0.055
+    ],
+    "quantity": "dcpm1.Ra"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.045
+    ],
+    "hi": [
+     0.055
+    ],
+    "quantity": "dcpm2.Ra"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Electrical.Machines.Examples.DCMachines.DCPM_QuasiStatic#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.045
+    ],
+    "hi": [
+     0.055
+    ],
+    "quantity": "dcpm1.Ra"
+   },
+   {
+    "rhs": "s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.045
+    ],
+    "hi": [
+     0.055
+    ],
+    "quantity": "dcpm2.Ra"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Electrical.Machines.Examples.InductionMachines.IMS_Start#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "aims.Rs"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_Braking#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpm.Rrd"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpm.Rrq"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmData.Rrq"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_CurrentSource#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpm.Rrd"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpm.Rrq"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmData.Rrq"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_Inverter#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpm.Rrd"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpm.Rrq"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmData.Rrq"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_ResistiveBraking#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpm.Rrd"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpm.Rrq"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmData.Rrq"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMPM_VoltageSource#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpm.Rrd"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpm.Rrq"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmData.Rrq"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMR_DOL#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smr.Rrd"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smr.Rrq"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smrData.Rrq"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Electrical.Machines.Examples.SynchronousMachines.SMR_Inverter#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smr.Rrd"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smr.Rrq"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smrData.Rrq"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Electrical.Polyphase.Examples.PolyphaseRectifier#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     45.0
+    ],
+    "hi": [
+     55.0
+    ],
+    "quantity": "analysatorAC.f"
+   },
+   {
+    "rhs": "s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     45.0
+    ],
+    "hi": [
+     55.0
+    ],
+    "quantity": "analysatorDC.f"
+   },
+   {
+    "rhs": "s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     45.0
+    ],
+    "hi": [
+     55.0
+    ],
+    "quantity": "analysatorDCload.f"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Electrical.Polyphase.Examples.PolyphaseRectifier#2",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     90000.0
+    ],
+    "hi": [
+     110000.0
+    ],
+    "quantity": "multiStar.R"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     90000.0
+    ],
+    "hi": [
+     110000.0
+    ],
+    "quantity": "resistor2ground.R"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Electrical.PowerConverters.Examples.ACDC.RectifierBridge2Pulse.ThyristorBridge2Pulse_DC_Drive#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "125.0*pi^2/s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     225000.0
+    ],
+    "hi": [
+     275000.0
+    ],
+    "quantity": "RMains"
+   },
+   {
+    "rhs": "1250.0*pi^2/s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     225000.0
+    ],
+    "hi": [
+     275000.0
+    ],
+    "quantity": "ZMains"
+   },
+   {
+    "rhs": "125.0*pi^2/s0",
+    "in_safe": [
+     "s0"
+    ],
+    "lo": [
+     225000.0
+    ],
+    "hi": [
+     275000.0
+    ],
+    "quantity": "rMains.R"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap#1",
+  "verdict": "unrealizable",
+  "members": [
+   {
+    "rhs": "-s0 + s2",
+    "in_safe": [
+     "s0",
+     "s2"
+    ],
+    "lo": [
+     0.0098,
+     0.0997
+    ],
+    "hi": [
+     0.0102,
+     0.1003
+    ],
+    "quantity": "leftLeg.l"
+   },
+   {
+    "rhs": "-s0 + s2",
+    "in_safe": [
+     "s0",
+     "s2"
+    ],
+    "lo": [
+     0.0098,
+     0.0997
+    ],
+    "hi": [
+     0.0102,
+     0.1003
+    ],
+    "quantity": "lowerYoke.l"
+   },
+   {
+    "rhs": "-s0 - s1 + s2",
+    "in_safe": [
+     "s0",
+     "s1",
+     "s2"
+    ],
+    "lo": [
+     0.0098,
+     0.0009,
+     0.0997
+    ],
+    "hi": [
+     0.0102,
+     0.0011,
+     0.1003
+    ],
+    "quantity": "rightLeg.l"
+   },
+   {
+    "rhs": "-s0 + s2",
+    "in_safe": [
+     "s0",
+     "s2"
+    ],
+    "lo": [
+     0.0098,
+     0.0997
+    ],
+    "hi": [
+     0.0102,
+     0.1003
+    ],
+    "quantity": "upperYoke.l"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.045
+    ],
+    "hi": [
+     0.055
+    ],
+    "quantity": "airGap.r"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.045
+    ],
+    "hi": [
+     0.055
+    ],
+    "quantity": "core.r"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.0405
+    ],
+    "hi": [
+     0.0495
+    ],
+    "quantity": "airGap.r_i"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.0405
+    ],
+    "hi": [
+     0.0495
+    ],
+    "quantity": "core.r_i"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection#2",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.0495
+    ],
+    "hi": [
+     0.0605
+    ],
+    "quantity": "airGap.r_o"
+   },
+   {
+    "rhs": "s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.0495
+    ],
+    "hi": [
+     0.0605
+    ],
+    "quantity": "core.r_o"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer1PhaseWithHysteresis#1",
+  "verdict": "unrealizable",
+  "members": [
+   {
+    "rhs": "2.4*s0 + 2.4*s1",
+    "in_safe": [
+     "s0",
+     "s1"
+    ],
+    "lo": [
+     0.0135,
+     0.009
+    ],
+    "hi": [
+     0.0165,
+     0.011
+    ],
+    "quantity": "L1"
+   },
+   {
+    "rhs": "2.4*s0 + 2.4*s1",
+    "in_safe": [
+     "s0",
+     "s1"
+    ],
+    "lo": [
+     0.0135,
+     0.009
+    ],
+    "hi": [
+     0.0165,
+     0.011
+    ],
+    "quantity": "L2"
+   },
+   {
+    "rhs": "40.0*s3*(2.4*s0 + 2.4*s1)/(pi*s2^2)",
+    "in_safe": [
+     "s0",
+     "s1",
+     "s2",
+     "s3"
+    ],
+    "lo": [
+     0.0135,
+     0.009,
+     0.000475,
+     1.5941e-08
+    ],
+    "hi": [
+     0.0165,
+     0.011,
+     0.000525,
+     1.7619e-08
+    ],
+    "quantity": "resistor1.R"
+   },
+   {
+    "rhs": "40.0*s3*(2.4*s0 + 2.4*s1)/(pi*s2^2)",
+    "in_safe": [
+     "s0",
+     "s1",
+     "s2",
+     "s3"
+    ],
+    "lo": [
+     0.0135,
+     0.009,
+     0.000475,
+     1.5941e-08
+    ],
+    "hi": [
+     0.0165,
+     0.011,
+     0.000525,
+     1.7619e-08
+    ],
+    "quantity": "resistor2.R"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis#1",
+  "verdict": "unrealizable",
+  "members": [
+   {
+    "rhs": "2.4*s4 + 2.4*s5",
+    "in_safe": [
+     "s4",
+     "s5"
+    ],
+    "lo": [
+     0.0135,
+     0.009
+    ],
+    "hi": [
+     0.0165,
+     0.011
+    ],
+    "quantity": "L1"
+   },
+   {
+    "rhs": "2.4*s4 + 2.4*s5",
+    "in_safe": [
+     "s4",
+     "s5"
+    ],
+    "lo": [
+     0.0135,
+     0.009
+    ],
+    "hi": [
+     0.0165,
+     0.011
+    ],
+    "quantity": "L2"
+   },
+   {
+    "rhs": "s4",
+    "in_safe": [
+     "s4"
+    ],
+    "lo": [
+     0.0135
+    ],
+    "hi": [
+     0.0165
+    ],
+    "quantity": "leakage.a"
+   },
+   {
+    "rhs": "40.0*s10*(2.4*s4 + 2.4*s5)/(pi*s6^2)",
+    "in_safe": [
+     "s10",
+     "s4",
+     "s5",
+     "s6"
+    ],
+    "lo": [
+     1.5941e-08,
+     0.0135,
+     0.009,
+     0.000475
+    ],
+    "hi": [
+     1.7619e-08,
+     0.0165,
+     0.011,
+     0.000525
+    ],
+    "quantity": "resistor11.R"
+   },
+   {
+    "rhs": "40.0*s10*(2.4*s4 + 2.4*s5)/(pi*s6^2)",
+    "in_safe": [
+     "s10",
+     "s4",
+     "s5",
+     "s6"
+    ],
+    "lo": [
+     1.5941e-08,
+     0.0135,
+     0.009,
+     0.000475
+    ],
+    "hi": [
+     1.7619e-08,
+     0.0165,
+     0.011,
+     0.000525
+    ],
+    "quantity": "resistor12.R"
+   },
+   {
+    "rhs": "40.0*s10*(2.4*s4 + 2.4*s5)/(pi*s6^2)",
+    "in_safe": [
+     "s10",
+     "s4",
+     "s5",
+     "s6"
+    ],
+    "lo": [
+     1.5941e-08,
+     0.0135,
+     0.009,
+     0.000475
+    ],
+    "hi": [
+     1.7619e-08,
+     0.0165,
+     0.011,
+     0.000525
+    ],
+    "quantity": "resistor13.R"
+   },
+   {
+    "rhs": "40.0*s10*(2.4*s4 + 2.4*s5)/(pi*s6^2)",
+    "in_safe": [
+     "s10",
+     "s4",
+     "s5",
+     "s6"
+    ],
+    "lo": [
+     1.5941e-08,
+     0.0135,
+     0.009,
+     0.000475
+    ],
+    "hi": [
+     1.7619e-08,
+     0.0165,
+     0.011,
+     0.000525
+    ],
+    "quantity": "resistor21.R"
+   },
+   {
+    "rhs": "40.0*s10*(2.4*s4 + 2.4*s5)/(pi*s6^2)",
+    "in_safe": [
+     "s10",
+     "s4",
+     "s5",
+     "s6"
+    ],
+    "lo": [
+     1.5941e-08,
+     0.0135,
+     0.009,
+     0.000475
+    ],
+    "hi": [
+     1.7619e-08,
+     0.0165,
+     0.011,
+     0.000525
+    ],
+    "quantity": "resistor22.R"
+   },
+   {
+    "rhs": "40.0*s10*(2.4*s4 + 2.4*s5)/(pi*s6^2)",
+    "in_safe": [
+     "s10",
+     "s4",
+     "s5",
+     "s6"
+    ],
+    "lo": [
+     1.5941e-08,
+     0.0135,
+     0.009,
+     0.000475
+    ],
+    "hi": [
+     1.7619e-08,
+     0.0165,
+     0.011,
+     0.000525
+    ],
+    "quantity": "resistor23.R"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis#2",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s7 + 2*s8",
+    "in_safe": [
+     "s7",
+     "s8"
+    ],
+    "lo": [
+     0.0397,
+     0.0597
+    ],
+    "hi": [
+     0.0403,
+     0.0603
+    ],
+    "quantity": "core1.l"
+   },
+   {
+    "rhs": "s7 + 2*s8",
+    "in_safe": [
+     "s7",
+     "s8"
+    ],
+    "lo": [
+     0.0397,
+     0.0597
+    ],
+    "hi": [
+     0.0403,
+     0.0603
+    ],
+    "quantity": "core3.l"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis#3",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.009
+    ],
+    "hi": [
+     0.011
+    ],
+    "quantity": "winding11.L"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.009
+    ],
+    "hi": [
+     0.011
+    ],
+    "quantity": "winding12.L"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.009
+    ],
+    "hi": [
+     0.011
+    ],
+    "quantity": "winding13.L"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis#4",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.009
+    ],
+    "hi": [
+     0.011
+    ],
+    "quantity": "winding21.L"
+   },
+   {
+    "rhs": "s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.009
+    ],
+    "hi": [
+     0.011
+    ],
+    "quantity": "winding22.L"
+   },
+   {
+    "rhs": "s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.009
+    ],
+    "hi": [
+     0.011
+    ],
+    "quantity": "winding23.L"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FluxTubes.Examples.MovingCoilActuator.Components.PermeanceActuator#1",
+  "verdict": "unrealizable",
+  "members": [
+   {
+    "rhs": "s0 + s1 + s2",
+    "in_safe": [
+     "s0",
+     "s1",
+     "s2"
+    ],
+    "lo": [
+     0.0034,
+     0.0029,
+     0.0123
+    ],
+    "hi": [
+     0.0036,
+     0.0031,
+     0.0127
+    ],
+    "quantity": "g_mLeak1.r_1"
+   },
+   {
+    "rhs": "s0 + s1 + s2 + 0.004",
+    "in_safe": [
+     "s0",
+     "s1",
+     "s2"
+    ],
+    "lo": [
+     0.0034,
+     0.0029,
+     0.0123
+    ],
+    "hi": [
+     0.0036,
+     0.0031,
+     0.0127
+    ],
+    "quantity": "g_mLeak1.r_2"
+   },
+   {
+    "rhs": "2*pi*(s0/2 + s1/2 + s2)",
+    "in_safe": [
+     "s0",
+     "s1",
+     "s2"
+    ],
+    "lo": [
+     0.0034,
+     0.0029,
+     0.0123
+    ],
+    "hi": [
+     0.0036,
+     0.0031,
+     0.0127
+    ],
+    "quantity": "g_mLeak2.l"
+   },
+   {
+    "rhs": "s0 + s1 + s2",
+    "in_safe": [
+     "s0",
+     "s1",
+     "s2"
+    ],
+    "lo": [
+     0.0034,
+     0.0029,
+     0.0123
+    ],
+    "hi": [
+     0.0036,
+     0.0031,
+     0.0127
+    ],
+    "quantity": "g_ma.r_o"
+   },
+   {
+    "rhs": "s0 + s1 + s2",
+    "in_safe": [
+     "s0",
+     "s1",
+     "s2"
+    ],
+    "lo": [
+     0.0034,
+     0.0029,
+     0.0123
+    ],
+    "hi": [
+     0.0036,
+     0.0031,
+     0.0127
+    ],
+    "quantity": "g_mb.r_o"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid#1",
+  "verdict": "unrealizable",
+  "members": [
+   {
+    "rhs": "s5",
+    "in_safe": [
+     "s5"
+    ],
+    "lo": [
+     0.0045
+    ],
+    "hi": [
+     0.0055
+    ],
+    "quantity": "G_mLeakRad.r_i"
+   },
+   {
+    "rhs": "s5",
+    "in_safe": [
+     "s5"
+    ],
+    "lo": [
+     0.0045
+    ],
+    "hi": [
+     0.0055
+    ],
+    "quantity": "g_mAirPar.r_i"
+   },
+   {
+    "rhs": "s5 + s8",
+    "in_safe": [
+     "s5",
+     "s8"
+    ],
+    "lo": [
+     0.0045,
+     0.00055
+    ],
+    "hi": [
+     0.0055,
+     0.00075
+    ],
+    "quantity": "g_mAirPar.r_o"
+   },
+   {
+    "rhs": "s5",
+    "in_safe": [
+     "s5"
+    ],
+    "lo": [
+     0.0045
+    ],
+    "hi": [
+     0.0055
+    ],
+    "quantity": "g_mAirWork.r_o"
+   },
+   {
+    "rhs": "s5",
+    "in_safe": [
+     "s5"
+    ],
+    "lo": [
+     0.0045
+    ],
+    "hi": [
+     0.0055
+    ],
+    "quantity": "g_mFeArm.r_o"
+   },
+   {
+    "rhs": "s5",
+    "in_safe": [
+     "s5"
+    ],
+    "lo": [
+     0.0045
+    ],
+    "hi": [
+     0.0055
+    ],
+    "quantity": "g_mFePole.r_o"
+   },
+   {
+    "rhs": "s5",
+    "in_safe": [
+     "s5"
+    ],
+    "lo": [
+     0.0045
+    ],
+    "hi": [
+     0.0055
+    ],
+    "quantity": "g_mFePoleBot.r_i"
+   },
+   {
+    "rhs": "s5 + s8",
+    "in_safe": [
+     "s5",
+     "s8"
+    ],
+    "lo": [
+     0.0045,
+     0.00055
+    ],
+    "hi": [
+     0.0055,
+     0.00075
+    ],
+    "quantity": "g_mFeYokeBot.r_i"
+   },
+   {
+    "rhs": "2*pi*(s5 + s8/2)",
+    "in_safe": [
+     "s5",
+     "s8"
+    ],
+    "lo": [
+     0.0045,
+     0.00055
+    ],
+    "hi": [
+     0.0055,
+     0.00075
+    ],
+    "quantity": "g_mLeak1.l"
+   },
+   {
+    "rhs": "2*pi*s5",
+    "in_safe": [
+     "s5"
+    ],
+    "lo": [
+     0.0045
+    ],
+    "hi": [
+     0.0055
+    ],
+    "quantity": "g_mLeak2.l"
+   },
+   {
+    "rhs": "2*pi*(s5 + s8/2)",
+    "in_safe": [
+     "s5",
+     "s8"
+    ],
+    "lo": [
+     0.0045,
+     0.00055
+    ],
+    "hi": [
+     0.0055,
+     0.00075
+    ],
+    "quantity": "g_mLeak3.l"
+   },
+   {
+    "rhs": "2*pi*(s5 + 0.0015)",
+    "in_safe": [
+     "s5"
+    ],
+    "lo": [
+     0.0045
+    ],
+    "hi": [
+     0.0055
+    ],
+    "quantity": "g_mLeakWork.w"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid#2",
+  "verdict": "unrealizable",
+  "members": [
+   {
+    "rhs": "s11",
+    "in_safe": [
+     "s11"
+    ],
+    "lo": [
+     0.0045
+    ],
+    "hi": [
+     0.0055
+    ],
+    "quantity": "armature.x_max"
+   },
+   {
+    "rhs": "-s10/2 - s11/2 - s12/2 - s3 + s4 - s9/2",
+    "in_safe": [
+     "s10",
+     "s11",
+     "s12",
+     "s3",
+     "s4",
+     "s9"
+    ],
+    "lo": [
+     0.0034,
+     0.0045,
+     0.000225,
+     0.0063,
+     0.0347,
+     0.0034
+    ],
+    "hi": [
+     0.0036,
+     0.0055,
+     0.000275,
+     0.0067,
+     0.0353,
+     0.0036
+    ],
+    "quantity": "g_mFeArm.l"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid#1",
+  "verdict": "unrealizable",
+  "members": [
+   {
+    "rhs": "s7",
+    "in_safe": [
+     "s7"
+    ],
+    "lo": [
+     0.0045
+    ],
+    "hi": [
+     0.0055
+    ],
+    "quantity": "armature.x_max"
+   },
+   {
+    "rhs": "-s0 + s1 - s5/2 - s6/2 - s7/2 - s8/2",
+    "in_safe": [
+     "s0",
+     "s1",
+     "s5",
+     "s6",
+     "s7",
+     "s8"
+    ],
+    "lo": [
+     0.0063,
+     0.0347,
+     0.0034,
+     0.0034,
+     0.0045,
+     0.000225
+    ],
+    "hi": [
+     0.0067,
+     0.0353,
+     0.0036,
+     0.0036,
+     0.0055,
+     0.000275
+    ],
+    "quantity": "g_mFeArm.l"
+   },
+   {
+    "rhs": "s1 - s5/2 - s6/2",
+    "in_safe": [
+     "s1",
+     "s5",
+     "s6"
+    ],
+    "lo": [
+     0.0347,
+     0.0034,
+     0.0034
+    ],
+    "hi": [
+     0.0353,
+     0.0036,
+     0.0036
+    ],
+    "quantity": "g_mFeYokeSide.l"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid#2",
+  "verdict": "unrealizable",
+  "members": [
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.0045
+    ],
+    "hi": [
+     0.0055
+    ],
+    "quantity": "g_mAirPar.r_i"
+   },
+   {
+    "rhs": "s2 + s4",
+    "in_safe": [
+     "s2",
+     "s4"
+    ],
+    "lo": [
+     0.0045,
+     0.00055
+    ],
+    "hi": [
+     0.0055,
+     0.00075
+    ],
+    "quantity": "g_mAirPar.r_o"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.0045
+    ],
+    "hi": [
+     0.0055
+    ],
+    "quantity": "g_mAirWork.r_o"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.0045
+    ],
+    "hi": [
+     0.0055
+    ],
+    "quantity": "g_mFeArm.r_o"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.0045
+    ],
+    "hi": [
+     0.0055
+    ],
+    "quantity": "g_mFePole.r_o"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.0045
+    ],
+    "hi": [
+     0.0055
+    ],
+    "quantity": "g_mFePoleBot.r_i"
+   },
+   {
+    "rhs": "s2 + s4",
+    "in_safe": [
+     "s2",
+     "s4"
+    ],
+    "lo": [
+     0.0045,
+     0.00055
+    ],
+    "hi": [
+     0.0055,
+     0.00075
+    ],
+    "quantity": "g_mFeYokeBot.r_i"
+   },
+   {
+    "rhs": "2*pi*(s2 + s4/2)",
+    "in_safe": [
+     "s2",
+     "s4"
+    ],
+    "lo": [
+     0.0045,
+     0.00055
+    ],
+    "hi": [
+     0.0055,
+     0.00075
+    ],
+    "quantity": "g_mLeak1.l"
+   },
+   {
+    "rhs": "2*pi*s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.0045
+    ],
+    "hi": [
+     0.0055
+    ],
+    "quantity": "g_mLeak2.l"
+   },
+   {
+    "rhs": "2*pi*(s2 + 0.0015)",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.0045
+    ],
+    "hi": [
+     0.0055
+    ],
+    "quantity": "g_mLeakWork.w"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMC_DOL_CommonLeakage#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "1.66666666666667*s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "aimc0.Rr"
+   },
+   {
+    "rhs": "1.66666666666667*s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "aimc1.Rr"
+   },
+   {
+    "rhs": "1.66666666666667*s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "aimcH.Rr"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMC_DOL_CommonLeakage#2",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "1.66666666666667*s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "aimc0.Rs"
+   },
+   {
+    "rhs": "1.66666666666667*s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "aimc1.Rs"
+   },
+   {
+    "rhs": "1.66666666666667*s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "aimcH.Rs"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMS_Start_Polyphase#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "aims3.Rs"
+   },
+   {
+    "rhs": "1.66666666666667*s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "aimsM.Rs"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "aimcE.Rr"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "aimcM.Rr"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL#2",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "aimcE.Rs"
+   },
+   {
+    "rhs": "s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "aimcM.Rs"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "aimsE.Rs"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "aimsM.Rs"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMPM_Inverter_Polyphase#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpm3.Rrd"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpm3.Rrq"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmData3.Rrq"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmM.Rrd"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmM.Rrq"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMR_Inverter_Polyphase#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smr3.Rrd"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smr3.Rrq"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smrData.Rrq"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smrM.Rrd"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smrM.Rrq"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.ComparisonPolyphase.SMR_Inverter_Polyphase#2",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "smr3.Rs"
+   },
+   {
+    "rhs": "1.66666666666667*s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "smrM.Rs"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Braking#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpm.Rrd"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpm.Rrq"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmData.Rrq"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_CurrentSource#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpm.Rrd"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpm.Rrq"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmData.Rrq"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Inverter#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmData.Rrq"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmE.Rrd"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmE.Rrq"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmM.Rrd"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmM.Rrq"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Inverter#2",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "smpmE.Rs"
+   },
+   {
+    "rhs": "s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "smpmM.Rs"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_VoltageSource#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpm.Rrd"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpm.Rrq"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmData.Rrq"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_Inverter#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smrData.Rrq"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smrE.Rrd"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smrE.Rrq"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smrM.Rrd"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smrM.Rrq"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_Inverter#2",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "smrE.Rs"
+   },
+   {
+    "rhs": "s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "smrM.Rs"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap#1",
+  "verdict": "unrealizable",
+  "members": [
+   {
+    "rhs": "-s0 + s2",
+    "in_safe": [
+     "s0",
+     "s2"
+    ],
+    "lo": [
+     0.0098,
+     0.0997
+    ],
+    "hi": [
+     0.0102,
+     0.1003
+    ],
+    "quantity": "leftLeg.l"
+   },
+   {
+    "rhs": "-s0 + s2",
+    "in_safe": [
+     "s0",
+     "s2"
+    ],
+    "lo": [
+     0.0098,
+     0.0997
+    ],
+    "hi": [
+     0.0102,
+     0.1003
+    ],
+    "quantity": "lowerYoke.l"
+   },
+   {
+    "rhs": "-s0 - s1 + s2",
+    "in_safe": [
+     "s0",
+     "s1",
+     "s2"
+    ],
+    "lo": [
+     0.0098,
+     0.0009,
+     0.0997
+    ],
+    "hi": [
+     0.0102,
+     0.0011,
+     0.1003
+    ],
+    "quantity": "rightLeg.l"
+   },
+   {
+    "rhs": "-s0 + s2",
+    "in_safe": [
+     "s0",
+     "s2"
+    ],
+    "lo": [
+     0.0098,
+     0.0997
+    ],
+    "hi": [
+     0.0102,
+     0.1003
+    ],
+    "quantity": "upperYoke.l"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.045
+    ],
+    "hi": [
+     0.055
+    ],
+    "quantity": "airGap.r"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.045
+    ],
+    "hi": [
+     0.055
+    ],
+    "quantity": "core.r"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.0405
+    ],
+    "hi": [
+     0.0495
+    ],
+    "quantity": "airGap.r_i"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.0405
+    ],
+    "hi": [
+     0.0495
+    ],
+    "quantity": "core.r_i"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection#2",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.0495
+    ],
+    "hi": [
+     0.0605
+    ],
+    "quantity": "airGap.r_o"
+   },
+   {
+    "rhs": "s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.0495
+    ],
+    "hi": [
+     0.0605
+    ],
+    "quantity": "core.r_o"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Conveyor#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "1.0*s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "imc.Rr"
+   },
+   {
+    "rhs": "1.0*s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "imcQS.Rr"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Conveyor#2",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "1.0*s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "imc.Rs"
+   },
+   {
+    "rhs": "1.0*s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "imcQS.Rs"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "1.0*s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "imc.Rr"
+   },
+   {
+    "rhs": "1.0*s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "imcQS.Rr"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_DOL#2",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "1.0*s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "imc.Rs"
+   },
+   {
+    "rhs": "1.0*s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "imcQS.Rs"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Initialize#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "1.0*s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "imc.Rr"
+   },
+   {
+    "rhs": "1.0*s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "imcQS.Rr"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Initialize#2",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "1.0*s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "imc.Rs"
+   },
+   {
+    "rhs": "1.0*s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "imcQS.Rs"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Characteristics#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "1.0*s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "imsQS.Rs"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "1.0*s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "ims.Rs"
+   },
+   {
+    "rhs": "1.0*s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "imsQS.Rs"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_CurrentSource#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpm.Rrd"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpm.Rrq"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmData.Rrq"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmQS.Rrd"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmQS.Rrq"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_CurrentSource#2",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "smpm.Rs"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "smpmQS.Rs"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_MTPA#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmData.Rrq"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmQS.Rrd"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmQS.Rrq"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Mains#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpm.Rrd"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpm.Rrq"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmData.Rrq"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmQS.Rrd"
+   },
+   {
+    "rhs": "s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmQS.Rrq"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_Mains#2",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "1.0*s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "smpm.Rs"
+   },
+   {
+    "rhs": "1.0*s3",
+    "in_safe": [
+     "s3"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "smpmQS.Rs"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_OpenCircuit#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpm.Rrd"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpm.Rrq"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmData.Rrq"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmQS.Rrd"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smpmQS.Rrq"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMPM_OpenCircuit#2",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "1.0*s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "smpm.Rs"
+   },
+   {
+    "rhs": "1.0*s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "smpmQS.Rs"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_CurrentSource#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smr.Rrd"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smr.Rrq"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smrData.Rrq"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smrQS.Rrd"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.036
+    ],
+    "hi": [
+     0.044
+    ],
+    "quantity": "smrQS.Rrq"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.SynchronousMachines.SMR_CurrentSource#2",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "1.0*s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "smr.Rs"
+   },
+   {
+    "rhs": "1.0*s2",
+    "in_safe": [
+     "s2"
+    ],
+    "lo": [
+     0.027
+    ],
+    "hi": [
+     0.033
+    ],
+    "quantity": "smrQS.Rs"
+   }
+  ]
+ },
+ {
+  "group": "Modelica.Mechanics.Translational.Examples.Vehicle#1",
+  "verdict": "realizable",
+  "members": [
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.225
+    ],
+    "hi": [
+     0.275
+    ],
+    "quantity": "trailer.R"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.225
+    ],
+    "hi": [
+     0.275
+    ],
+    "quantity": "vehicle.R"
+   },
+   {
+    "rhs": "s1",
+    "in_safe": [
+     "s1"
+    ],
+    "lo": [
+     0.225
+    ],
+    "hi": [
+     0.275
+    ],
+    "quantity": "vehicle1.R"
+   }
+  ]
+ }
+]

@@ -1,0 +1,181 @@
+{
+ "id": "MSL/Modelica.Electrical.PowerConverters.Examples.DCDC.HBridge.HBridge_DC_Drive",
+ "elements": [
+  {
+   "name": "dcpmData_La",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "dcpmData_Jr",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q__Ld",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__dcpm_Jr",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__dcpm_Js",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__dcpm_La",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__dcpmData_Js",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__inductor_L",
+   "band": false,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "kind": "physical",
+   "target": "q__Ld",
+   "inputs": [
+    "dcpmData_La"
+   ],
+   "form": "affine",
+   "coeffs": [
+    3.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R2",
+   "kind": "physical",
+   "target": "q__dcpm_Jr",
+   "inputs": [
+    "dcpmData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R3",
+   "kind": "physical",
+   "target": "q__dcpm_Js",
+   "inputs": [
+    "dcpmData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R4",
+   "kind": "physical",
+   "target": "q__dcpm_La",
+   "inputs": [
+    "dcpmData_La"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R5",
+   "kind": "physical",
+   "target": "q__dcpmData_Js",
+   "inputs": [
+    "dcpmData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R6",
+   "kind": "physical",
+   "target": "q__inductor_L",
+   "inputs": [
+    "dcpmData_La"
+   ],
+   "form": "affine",
+   "coeffs": [
+    3.0
+   ],
+   "offset": 0.0
+  }
+ ],
+ "rules": [
+  {
+   "id": "B3__Ld",
+   "element": "q__Ld",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0009000000000000002
+   }
+  },
+  {
+   "id": "B4__dcpm_Jr",
+   "element": "q__dcpm_Jr",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.015
+   }
+  },
+  {
+   "id": "B4__dcpm_Js",
+   "element": "q__dcpm_Js",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.015
+   }
+  },
+  {
+   "id": "B3__dcpm_La",
+   "element": "q__dcpm_La",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.00030000000000000003
+   }
+  },
+  {
+   "id": "B4__dcpmData_Js",
+   "element": "q__dcpmData_Js",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.015
+   }
+  },
+  {
+   "id": "B3__inductor_L",
+   "element": "q__inductor_L",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0009000000000000002
+   }
+  }
+ ]
+}

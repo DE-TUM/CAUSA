@@ -1,0 +1,3 @@
+label,element,key,verdict,boxes,detail
+cocome,U,U||U = lambda * D_tot,verified,243,
+cocome,RT,RT||RT = D_tot / (1 - U),verified,159,

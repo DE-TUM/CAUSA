@@ -1,0 +1,988 @@
+[
+ {
+  "gid": "AixLib.Airflow.WindowVentilation.Examples.OpeningArea#1",
+  "L": "AixLib",
+  "key": "AixLib.Airflow.WindowVentilation.Examples.OpeningArea",
+  "verdict": "realizable",
+  "n": 30,
+  "quantities": [
+   "opnSasAngBtmHunInGeo.winClrHeight",
+   "opnSasBtmHunInDIN16798.winClrHeight",
+   "opnSasBtmHunInDIN4108.winClrHeight",
+   "opnSasBtmHunInEff.winClrHeight",
+   "opnSasBtmHunInEqv.winClrHeight",
+   "opnSasBtmHunInGeo.winClrHeight",
+   "opnSasBtmHunInHall.winClrHeight",
+   "opnSasBtmHunInPrj.winClrHeight",
+   "opnSasBtmHunInVDI2078.winClrHeight",
+   "opnSasPivHorDIN4108.winClrHeight",
+   "opnSasPivHorEff.winClrHeight",
+   "opnSasPivHorEffPre.winClrHeight",
+   "opnSasPivHorEqv.winClrHeight",
+   "opnSasPivHorGeo.winClrHeight",
+   "opnSasPivHorPrj.winClrHeight",
+   "opnSasPivVerEff.winClrHeight",
+   "opnSasPivVerEqv.winClrHeight",
+   "opnSasPivVerGeo.winClrHeight",
+   "opnSasPivVerPrj.winClrHeight",
+   "opnSasSdHunInDIN4108.winClrHeight",
+   "opnSasSdHunInEff.winClrHeight",
+   "opnSasSdHunInEqv.winClrHeight",
+   "opnSasSdHunInGeo.winClrHeight",
+   "opnSasSdHunInPrj.winClrHeight",
+   "opnSasSdHunOutGeo.winClrHeight",
+   "opnSasSldHorGeo.winClrHeight",
+   "opnSasSldVerGeo.winClrHeight",
+   "opnSasTopHunOutPrj.winClrHeight",
+   "opnSimp.winClrHeight",
+   "opnSimpVDI2078.winClrHeight"
+  ],
+  "k": [
+   "2305843009213695/144115188075855872"
+  ],
+  "srcs": [
+   "winClrHeight"
+  ],
+  "gamma": "39893485979199055/2596148429267413814265248164610048"
+ },
+ {
+  "gid": "AixLib.Airflow.WindowVentilation.Examples.OpeningArea#2",
+  "L": "AixLib",
+  "key": "AixLib.Airflow.WindowVentilation.Examples.OpeningArea",
+  "verdict": "realizable",
+  "n": 30,
+  "quantities": [
+   "opnSasAngBtmHunInGeo.winClrWidth",
+   "opnSasBtmHunInDIN16798.winClrWidth",
+   "opnSasBtmHunInDIN4108.winClrWidth",
+   "opnSasBtmHunInEff.winClrWidth",
+   "opnSasBtmHunInEqv.winClrWidth",
+   "opnSasBtmHunInGeo.winClrWidth",
+   "opnSasBtmHunInHall.winClrWidth",
+   "opnSasBtmHunInPrj.winClrWidth",
+   "opnSasBtmHunInVDI2078.winClrWidth",
+   "opnSasPivHorDIN4108.winClrWidth",
+   "opnSasPivHorEff.winClrWidth",
+   "opnSasPivHorEffPre.winClrWidth",
+   "opnSasPivHorEqv.winClrWidth",
+   "opnSasPivHorGeo.winClrWidth",
+   "opnSasPivHorPrj.winClrWidth",
+   "opnSasPivVerEff.winClrWidth",
+   "opnSasPivVerEqv.winClrWidth",
+   "opnSasPivVerGeo.winClrWidth",
+   "opnSasPivVerPrj.winClrWidth",
+   "opnSasSdHunInDIN4108.winClrWidth",
+   "opnSasSdHunInEff.winClrWidth",
+   "opnSasSdHunInEqv.winClrWidth",
+   "opnSasSdHunInGeo.winClrWidth",
+   "opnSasSdHunInPrj.winClrWidth",
+   "opnSasSdHunOutGeo.winClrWidth",
+   "opnSasSldHorGeo.winClrWidth",
+   "opnSasSldVerGeo.winClrWidth",
+   "opnSasTopHunOutPrj.winClrWidth",
+   "opnSimp.winClrWidth",
+   "opnSimpVDI2078.winClrWidth"
+  ],
+  "k": [
+   "576460752303423/36028797018963968"
+  ],
+  "srcs": [
+   "winClrWidth"
+  ],
+  "gamma": "261208778389535/2596148429267413814265248164610048"
+ },
+ {
+  "gid": "AixLib.Airflow.WindowVentilation.Examples.OpeningArea#3",
+  "L": "AixLib",
+  "key": "AixLib.Airflow.WindowVentilation.Examples.OpeningArea",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "opnSasBtmHunInHall.sWinSas",
+   "opnSasBtmHunInVDI2078.sWinSas",
+   "opnSasPivHorDIN4108.sWinSas"
+  ],
+  "k": [
+   "5404319547440271/72057594037927936"
+  ],
+  "srcs": [
+   "sWinSas"
+  ],
+  "gamma": "6084723775643136126367/81129638414606681695789005144064"
+ },
+ {
+  "gid": "AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSashOpening#1",
+  "L": "AixLib",
+  "key": "AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSashOpening",
+  "verdict": "realizable",
+  "n": 15,
+  "quantities": [
+   "ashrae.winClrHeight",
+   "caciolo.winClrHeight",
+   "din16798_1.winClrHeight",
+   "din16798_2.winClrHeight",
+   "din4108_1.winClrHeight",
+   "gidsPhaff.winClrHeight",
+   "hall.winClrHeight",
+   "jiang.winClrHeight",
+   "larsenHeiselberg.winClrHeight",
+   "maas.winClrHeight",
+   "tang.winClrHeight",
+   "vdi2078_1.winClrHeight",
+   "vdi2078_2.winClrHeight",
+   "vdi2078_3.winClrHeight",
+   "warrenParkins.winClrHeight"
+  ],
+  "k": [
+   "7686143364045639/576460752303423488"
+  ],
+  "srcs": [
+   "winClrHeight"
+  ],
+  "gamma": "1990951323267974554698404886761/4673067172681347461825875963711900665248164610048"
+ },
+ {
+  "gid": "AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSashOpening#2",
+  "L": "AixLib",
+  "key": "AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSashOpening",
+  "verdict": "realizable",
+  "n": 15,
+  "quantities": [
+   "ashrae.winClrWidth",
+   "caciolo.winClrWidth",
+   "din16798_1.winClrWidth",
+   "din16798_2.winClrWidth",
+   "din4108_1.winClrWidth",
+   "gidsPhaff.winClrWidth",
+   "hall.winClrWidth",
+   "jiang.winClrWidth",
+   "larsenHeiselberg.winClrWidth",
+   "maas.winClrWidth",
+   "tang.winClrWidth",
+   "vdi2078_1.winClrWidth",
+   "vdi2078_2.winClrWidth",
+   "vdi2078_3.winClrWidth",
+   "warrenParkins.winClrWidth"
+  ],
+  "k": [
+   "576460752303423/36028797018963968"
+  ],
+  "srcs": [
+   "winClrWidth"
+  ],
+  "gamma": "261208778389535/2596148429267413814265248164610048"
+ },
+ {
+  "gid": "AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSimpleOpening#1",
+  "L": "AixLib",
+  "key": "AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSimpleOpening",
+  "verdict": "realizable",
+  "n": 12,
+  "quantities": [
+   "ashrae.winClrHeight",
+   "caciolo.winClrHeight",
+   "din16798_1.winClrHeight",
+   "din16798_2.winClrHeight",
+   "din4108_1.winClrHeight",
+   "gidsPhaff.winClrHeight",
+   "larsenHeiselberg.winClrHeight",
+   "tang.winClrHeight",
+   "vdi2078_1.winClrHeight",
+   "vdi2078_2.winClrHeight",
+   "vdi2078_3.winClrHeight",
+   "warrenParkins.winClrHeight"
+  ],
+  "k": [
+   "7686143364045639/576460752303423488"
+  ],
+  "srcs": [
+   "winClrHeight"
+  ],
+  "gamma": "1990951323267974554698404886761/4673067172681347461825875963711900665248164610048"
+ },
+ {
+  "gid": "AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSimpleOpening#2",
+  "L": "AixLib",
+  "key": "AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSimpleOpening",
+  "verdict": "realizable",
+  "n": 12,
+  "quantities": [
+   "ashrae.winClrWidth",
+   "caciolo.winClrWidth",
+   "din16798_1.winClrWidth",
+   "din16798_2.winClrWidth",
+   "din4108_1.winClrWidth",
+   "gidsPhaff.winClrWidth",
+   "larsenHeiselberg.winClrWidth",
+   "tang.winClrWidth",
+   "vdi2078_1.winClrWidth",
+   "vdi2078_2.winClrWidth",
+   "vdi2078_3.winClrWidth",
+   "warrenParkins.winClrWidth"
+  ],
+  "k": [
+   "576460752303423/36028797018963968"
+  ],
+  "srcs": [
+   "winClrWidth"
+  ],
+  "gamma": "261208778389535/2596148429267413814265248164610048"
+ },
+ {
+  "gid": "Buildings.Fluid.FixedResistances.BuriedPipes.Examples.DiscretizedBuriedPipe#1",
+  "L": "Buildings",
+  "key": "Buildings.Fluid.FixedResistances.BuriedPipes.Examples.DiscretizedBuriedPipe",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "pip.dIns",
+   "pipRev.dIns"
+  ],
+  "k": [
+   "7205759403792787/144115188075855872"
+  ],
+  "srcs": [
+   "dIns"
+  ],
+  "gamma": "283501596542974221147671773315/81129638414606762825427419750745695789005144064"
+ },
+ {
+  "gid": "Buildings.Fluid.FixedResistances.BuriedPipes.Examples.TwoPipesConduit#1",
+  "L": "Buildings",
+  "key": "Buildings.Fluid.FixedResistances.BuriedPipes.Examples.TwoPipesConduit",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "con.r_a",
+   "con.r_b"
+  ],
+  "k": [
+   "4803839597724685/144115188075855872"
+  ],
+  "srcs": [
+   "dCon"
+  ],
+  "gamma": "405648243132999868046483/12169445762191002254368350771609600"
+ },
+ {
+  "gid": "IDEAS.Examples.PPD12.Structure#1",
+  "L": "IDEAS",
+  "key": "IDEAS.Examples.PPD12.Structure",
+  "verdict": "unrealizable",
+  "n": 6,
+  "quantities": [
+   "Diner.h",
+   "bathRoom.hFloor",
+   "bedRoom1.hFloor",
+   "hallway.h",
+   "living.h",
+   "stairWay.hFloor"
+  ],
+  "k": null,
+  "srcs": [
+   "hFloor0"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "IDEAS.Examples.PPD12.Structure#2",
+  "L": "IDEAS",
+  "key": "IDEAS.Examples.PPD12.Structure",
+  "verdict": "realizable",
+  "n": 1,
+  "quantities": [
+   "Porch.w"
+  ],
+  "k": [
+   "6917529027641075/576460752303423488"
+  ],
+  "srcs": [
+   "lPorch"
+  ],
+  "gamma": "477381560503323/2596148429267413814265248164610048"
+ },
+ {
+  "gid": "IDEAS.Examples.PPD12.Structure#3",
+  "L": "IDEAS",
+  "key": "IDEAS.Examples.PPD12.Structure",
+  "verdict": "unrealizable",
+  "n": 3,
+  "quantities": [
+   "bathRoom.h",
+   "bedRoom1.h",
+   "stairWay.h"
+  ],
+  "k": null,
+  "srcs": [
+   "hFloor1"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "IDEAS.Examples.PPD12.Structure#4",
+  "L": "IDEAS",
+  "key": "IDEAS.Examples.PPD12.Structure",
+  "verdict": "unrealizable",
+  "n": 5,
+  "quantities": [
+   "bathRoom.w",
+   "bedRoom1.w",
+   "bedRoom2.w",
+   "bedRoom3.w",
+   "stairWay.w"
+  ],
+  "k": null,
+  "srcs": [
+   "lHalfBuilding"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "IDEAS.Examples.PPD12.Structure#5",
+  "L": "IDEAS",
+  "key": "IDEAS.Examples.PPD12.Structure",
+  "verdict": "unrealizable",
+  "n": 2,
+  "quantities": [
+   "bedRoom2.h",
+   "bedRoom3.h"
+  ],
+  "k": null,
+  "srcs": [
+   "hFloor2"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "IDEAS.Examples.PPD12.Structure#6",
+  "L": "IDEAS",
+  "key": "IDEAS.Examples.PPD12.Structure",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "wHallwayAvg",
+   "hallway.l",
+   "stairWay.l"
+  ],
+  "k": [
+   "155578896021733/4503599627370496",
+   "5000000000000/700000000000001"
+  ],
+  "srcs": [
+   "wHallway1",
+   "wHallway2"
+  ],
+  "gamma": "4956289639874569449345422576873706349/113581493780449516633381436415052991578010288128"
+ },
+ {
+  "gid": "IDEAS.Examples.PPD12.Structure#7",
+  "L": "IDEAS",
+  "key": "IDEAS.Examples.PPD12.Structure",
+  "verdict": "unrealizable",
+  "n": 2,
+  "quantities": [
+   "wPorch",
+   "Porch.l"
+  ],
+  "k": null,
+  "srcs": [
+   "wBuilding",
+   "wKitchen"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "IDEAS.Examples.PPD12.Structure#8",
+  "L": "IDEAS",
+  "key": "IDEAS.Examples.PPD12.Structure",
+  "verdict": "unrealizable",
+  "n": 3,
+  "quantities": [
+   "wZon",
+   "bathRoom.l",
+   "living.l"
+  ],
+  "k": null,
+  "srcs": [
+   "wBathroom",
+   "wZonStr"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse5#1",
+  "L": "IDEAS",
+  "key": "IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse5",
+  "verdict": "unrealizable",
+  "n": 2,
+  "quantities": [
+   "recZon.h",
+   "recZon1.h"
+  ],
+  "k": null,
+  "srcs": [
+   "h"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse5#2",
+  "L": "IDEAS",
+  "key": "IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse5",
+  "verdict": "unrealizable",
+  "n": 2,
+  "quantities": [
+   "recZon.l",
+   "recZon1.l"
+  ],
+  "k": null,
+  "srcs": [
+   "w"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse5#3",
+  "L": "IDEAS",
+  "key": "IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse5",
+  "verdict": "unrealizable",
+  "n": 2,
+  "quantities": [
+   "recZon.w",
+   "recZon1.w"
+  ],
+  "k": null,
+  "srcs": [
+   "l"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "Modelica.Electrical.Analog.Examples.CauerLowPassOPV#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Analog.Examples.CauerLowPassOPV",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "c2",
+   "C2.C",
+   "C5.C"
+  ],
+  "k": [
+   "2115430926611797/2251799813685248"
+  ],
+  "srcs": [
+   "l1"
+  ],
+  "gamma": "1839179070896153/126765060022822940149670320537600"
+ },
+ {
+  "gid": "Modelica.Electrical.Analog.Examples.CauerLowPassOPV#2",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Analog.Examples.CauerLowPassOPV",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "c4",
+   "C4.C",
+   "C8.C"
+  ],
+  "k": [
+   "8461723698454193/9007199254740992"
+  ],
+  "srcs": [
+   "l2"
+  ],
+  "gamma": "224982888106028374997823/253530120045645880299340641075200"
+ },
+ {
+  "gid": "Modelica.Electrical.Analog.Examples.CauerLowPassSC#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Analog.Examples.CauerLowPassSC",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "c2",
+   "C2.C",
+   "C5.C"
+  ],
+  "k": [
+   "2115430926611797/2251799813685248"
+  ],
+  "srcs": [
+   "l1"
+  ],
+  "gamma": "1839179070896153/126765060022822940149670320537600"
+ },
+ {
+  "gid": "Modelica.Electrical.Analog.Examples.CauerLowPassSC#2",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Analog.Examples.CauerLowPassSC",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "c4",
+   "C4.C",
+   "C8.C"
+  ],
+  "k": [
+   "8461723698454193/9007199254740992"
+  ],
+  "srcs": [
+   "l2"
+  ],
+  "gamma": "224982888106028374997823/253530120045645880299340641075200"
+ },
+ {
+  "gid": "Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "verdict": "realizable",
+  "n": 4,
+  "quantities": [
+   "C",
+   "R2",
+   "c.C",
+   "r2.R"
+  ],
+  "k": [
+   "1",
+   "1625456064272707/4503599627370496",
+   "6501824257090837/18014398509481984",
+   "4575852965067281/18014398509481984"
+  ],
+  "srcs": [
+   "R",
+   "R1",
+   "VAmp",
+   "Vps"
+  ],
+  "gamma": "18200338712283545919242431/16225927682921336339157801028812800"
+ },
+ {
+  "gid": "Modelica.Electrical.Polyphase.Examples.PolyphaseRectifier#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.Polyphase.Examples.PolyphaseRectifier",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "analysatorAC.f",
+   "analysatorDC.f",
+   "analysatorDCload.f"
+  ],
+  "k": [
+   "3602879698293517/18014398509481984"
+  ],
+  "srcs": [
+   "data.f"
+  ],
+  "gamma": "36028799/180143985094819840"
+ },
+ {
+  "gid": "Modelica.Electrical.PowerConverters.Examples.ACDC.RectifierBridge2Pulse.ThyristorBridge2Pulse_DC_Drive#1",
+  "L": "MSL",
+  "key": "Modelica.Electrical.PowerConverters.Examples.ACDC.RectifierBridge2Pulse.ThyristorBridge2Pulse_DC_Drive",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "RMains",
+   "ZMains",
+   "rMains.R"
+  ],
+  "k": [
+   "4379345253475575/4503599627370496"
+  ],
+  "srcs": [
+   "SMains"
+  ],
+  "gamma": "47978019916055090256301/50706024009129176059868128215040"
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap",
+  "verdict": "unrealizable",
+  "n": 4,
+  "quantities": [
+   "leftLeg.l",
+   "lowerYoke.l",
+   "rightLeg.l",
+   "upperYoke.l"
+  ],
+  "k": null,
+  "srcs": [
+   "a",
+   "delta",
+   "l"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "airGap.r",
+   "core.r"
+  ],
+  "k": [
+   "8646911275904433/72057594037927936"
+  ],
+  "srcs": [
+   "r"
+  ],
+  "gamma": "19471112660042914214087285919346125021/162259276829213525650854839501491391578010288128"
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "airGap.r_i",
+   "core.r_i"
+  ],
+  "k": [
+   "1200959900632131/9007199254740992"
+  ],
+  "srcs": [
+   "r_i"
+  ],
+  "gamma": "4360948109173562312566921108107/365083372865730392149604181575014783156020576256"
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "airGap.r_o",
+   "core.r_o"
+  ],
+  "k": [
+   "3930414216320197/36028797018963968"
+  ],
+  "srcs": [
+   "r_o"
+  ],
+  "gamma": "389422243487494218546791/3569704090242693994614716226338816"
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer1PhaseWithHysteresis#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer1PhaseWithHysteresis",
+  "verdict": "unrealizable",
+  "n": 4,
+  "quantities": [
+   "L1",
+   "L2",
+   "resistor1.R",
+   "resistor2.R"
+  ],
+  "k": null,
+  "srcs": [
+   "a",
+   "b",
+   "d1",
+   "rho1"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis",
+  "verdict": "unrealizable",
+  "n": 9,
+  "quantities": [
+   "L1",
+   "L2",
+   "leakage.a",
+   "resistor11.R",
+   "resistor12.R",
+   "resistor13.R",
+   "resistor21.R",
+   "resistor22.R",
+   "resistor23.R"
+  ],
+  "k": null,
+  "srcs": [
+   "a",
+   "b",
+   "d1",
+   "rho1"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "core1.l",
+   "core3.l"
+  ],
+  "k": [
+   "6004799503160683/9007199254740992",
+   "1/2"
+  ],
+  "srcs": [
+   "l1",
+   "l2"
+  ],
+  "gamma": "38346274327207/2535301200456458802993406410752"
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis#3",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "winding11.L",
+   "winding12.L",
+   "winding13.L"
+  ],
+  "k": [
+   "1801439849146757/4503599627370496"
+  ],
+  "srcs": [
+   "L_l1"
+  ],
+  "gamma": "8112964260205030958291/20282409603651670423947251286016"
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis#4",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "winding21.L",
+   "winding22.L",
+   "winding23.L"
+  ],
+  "k": [
+   "1801439849146757/4503599627370496"
+  ],
+  "srcs": [
+   "L_l2"
+  ],
+  "gamma": "8112964260205030958291/20282409603651670423947251286016"
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.MovingCoilActuator.Components.PermeanceActuator#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.MovingCoilActuator.Components.PermeanceActuator",
+  "verdict": "unrealizable",
+  "n": 5,
+  "quantities": [
+   "g_mLeak1.r_1",
+   "g_mLeak1.r_2",
+   "g_mLeak2.l",
+   "g_ma.r_o",
+   "g_mb.r_o"
+  ],
+  "k": null,
+  "srcs": [
+   "l_PM",
+   "l_air",
+   "r_core"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid",
+  "verdict": "unrealizable",
+  "n": 12,
+  "quantities": [
+   "G_mLeakRad.r_i",
+   "g_mAirPar.r_i",
+   "g_mAirPar.r_o",
+   "g_mAirWork.r_o",
+   "g_mFeArm.r_o",
+   "g_mFePole.r_o",
+   "g_mFePoleBot.r_i",
+   "g_mFeYokeBot.r_i",
+   "g_mLeak1.l",
+   "g_mLeak2.l",
+   "g_mLeak3.l",
+   "g_mLeakWork.w"
+  ],
+  "k": null,
+  "srcs": [
+   "r_arm",
+   "t_airPar"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid",
+  "verdict": "unrealizable",
+  "n": 2,
+  "quantities": [
+   "armature.x_max",
+   "g_mFeArm.l"
+  ],
+  "k": null,
+  "srcs": [
+   "l_pole",
+   "l_yoke",
+   "t_poleBot",
+   "t_yokeBot",
+   "x_max",
+   "x_min"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid",
+  "verdict": "unrealizable",
+  "n": 3,
+  "quantities": [
+   "armature.x_max",
+   "g_mFeArm.l",
+   "g_mFeYokeSide.l"
+  ],
+  "k": null,
+  "srcs": [
+   "l_pole",
+   "l_yoke",
+   "t_poleBot",
+   "t_yokeBot",
+   "x_max",
+   "x_min"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid",
+  "verdict": "unrealizable",
+  "n": 10,
+  "quantities": [
+   "g_mAirPar.r_i",
+   "g_mAirPar.r_o",
+   "g_mAirWork.r_o",
+   "g_mFeArm.r_o",
+   "g_mFePole.r_o",
+   "g_mFePoleBot.r_i",
+   "g_mFeYokeBot.r_i",
+   "g_mLeak1.l",
+   "g_mLeak2.l",
+   "g_mLeakWork.w"
+  ],
+  "k": null,
+  "srcs": [
+   "r_arm",
+   "t_airPar"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap",
+  "verdict": "unrealizable",
+  "n": 4,
+  "quantities": [
+   "leftLeg.l",
+   "lowerYoke.l",
+   "rightLeg.l",
+   "upperYoke.l"
+  ],
+  "k": null,
+  "srcs": [
+   "a",
+   "delta",
+   "l"
+  ],
+  "gamma": null
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "airGap.r",
+   "core.r"
+  ],
+  "k": [
+   "8646911275904433/72057594037927936"
+  ],
+  "srcs": [
+   "r"
+  ],
+  "gamma": "19471112660042914214087285919346125021/162259276829213525650854839501491391578010288128"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection#1",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "airGap.r_i",
+   "core.r_i"
+  ],
+  "k": [
+   "1200959900632131/9007199254740992"
+  ],
+  "srcs": [
+   "r_i"
+  ],
+  "gamma": "4360948109173562312566921108107/365083372865730392149604181575014783156020576256"
+ },
+ {
+  "gid": "Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection#2",
+  "L": "MSL",
+  "key": "Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection",
+  "verdict": "realizable",
+  "n": 2,
+  "quantities": [
+   "airGap.r_o",
+   "core.r_o"
+  ],
+  "k": [
+   "3930414216320197/36028797018963968"
+  ],
+  "srcs": [
+   "r_o"
+  ],
+  "gamma": "389422243487494218546791/3569704090242693994614716226338816"
+ },
+ {
+  "gid": "Modelica.Mechanics.Translational.Examples.Vehicle#1",
+  "L": "MSL",
+  "key": "Modelica.Mechanics.Translational.Examples.Vehicle",
+  "verdict": "realizable",
+  "n": 3,
+  "quantities": [
+   "trailer.R",
+   "vehicle.R",
+   "vehicle1.R"
+  ],
+  "k": [
+   "2882303758634811/72057594037927936"
+  ],
+  "srcs": [
+   "R"
+  ],
+  "gamma": "6490371475076256230405/162259276829213363391578010288128"
+ }
+]

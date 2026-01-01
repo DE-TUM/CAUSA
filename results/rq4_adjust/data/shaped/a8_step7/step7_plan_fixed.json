@@ -1,0 +1,4983 @@
+{
+ "provenance": "analysis=1569a5666420 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-08T13:37:33 generator=eval_fix/phase3_build/p3_plan.py from=step7_info.jsonl",
+ "tasks": [
+  {
+   "id": "v21/wind_turbine/R-WIND-1",
+   "element": "P_elec",
+   "kind": "mag",
+   "R_e": [
+    "Cp_op",
+    "eta_dt",
+    "rho_air",
+    "v_hub"
+   ],
+   "path": [
+    "v_hub",
+    "rho_air",
+    "Cp_op",
+    "eta_dt"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 19218.076513889366,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "v_hub"
+   ],
+   "affine": [
+    "v_hub"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Cp_op"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Cp_op",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Cp_op",
+    "v_hub",
+    "rho_air",
+    "eta_dt"
+   ],
+   "rel_band": {
+    "Cp_op": 0.18856494558347744,
+    "eta_dt": 0.015706806282722526,
+    "rho_air": 0.01632653061224491,
+    "v_hub": 0.16997167138810204
+   },
+   "contrib_order": [
+    "v_hub",
+    "Cp_op",
+    "rho_air",
+    "eta_dt"
+   ],
+   "causa_secondary": [
+    {
+     "source": "v_hub",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Cp_op": "M5",
+    "eta_dt": "M5",
+    "rho_air": "M4",
+    "v_hub": "M4"
+   }
+  },
+  {
+   "id": "cocome/RT",
+   "element": "RT",
+   "kind": "limit_hi",
+   "R_e": [
+    "D_db",
+    "D_logic",
+    "D_sess",
+    "lambda"
+   ],
+   "path": [
+    "D_db",
+    "D_sess",
+    "D_logic",
+    "lambda"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 6.80569792103595,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "D_logic"
+   ],
+   "affine": [
+    "D_logic"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "D_sess"
+   },
+   "largest_band_evaldefs": {
+    "choice": "D_sess",
+    "flagged": []
+   },
+   "greedy_order": [
+    "D_sess",
+    "D_db",
+    "D_logic",
+    "lambda"
+   ],
+   "rel_band": {
+    "D_db": 0.19978593727861266,
+    "D_logic": 0.192016353564587,
+    "D_sess": 0.3552659452777013,
+    "lambda": 0.15000000000000002
+   },
+   "contrib_order": [
+    "D_logic",
+    "D_db",
+    "lambda",
+    "D_sess"
+   ],
+   "causa_secondary": [
+    {
+     "source": "D_logic",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "D_db": "m_dem",
+    "D_logic": "m_dem",
+    "D_sess": "m_dem",
+    "lambda": "m_wl"
+   }
+  },
+  {
+   "id": "R-MSL-DCPM_CurrentControlled-Ta-eps1",
+   "element": "Ta",
+   "kind": "mag",
+   "R_e": [
+    "dcpmData__La",
+    "dcpmData__Ra"
+   ],
+   "path": [
+    "dcpmData__La",
+    "dcpmData__Ra"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 0.006526337448596426,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "dcpmData__Ra"
+   ],
+   "affine": [
+    "dcpmData__Ra"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "dcpmData__Ra"
+   },
+   "largest_band_evaldefs": {
+    "choice": "dcpmData__Ra",
+    "flagged": []
+   },
+   "greedy_order": [
+    "dcpmData__Ra",
+    "dcpmData__La"
+   ],
+   "rel_band": {
+    "dcpmData__La": 0.09999999999999998,
+    "dcpmData__Ra": 0.10000000000000009
+   },
+   "contrib_order": [
+    "dcpmData__Ra",
+    "dcpmData__La"
+   ],
+   "causa_secondary": [
+    {
+     "source": "dcpmData__Ra",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "dcpmData__La": "dcpmData",
+    "dcpmData__Ra": "dcpmData"
+   }
+  },
+  {
+   "id": "R-MSL-DCPM_CurrentControlled-Ta-eps2",
+   "element": "Ta",
+   "kind": "mag",
+   "R_e": [
+    "dcpmData__La",
+    "dcpmData__Ra"
+   ],
+   "path": [
+    "dcpmData__La",
+    "dcpmData__Ra"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 0.006526337448596426,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "rhat_cert": 0.0005999999999994,
+    "sum_k": 0.024554183800991957,
+    "sum_k_upper_bound": 0.024554183801191957,
+    "gap": 1.999994896966078e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "dcpmData__La": 0.024554183800991957,
+     "dcpmData__Ra": 0.0
+    }
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "sum_k": 0.024554183800991954,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 0.024554183801191957,
+    "gap": 2.0000256840800345e-13,
+    "rounding_loss": 2.5684080034106575e-18,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "dcpmData__La": 0.024554183800991954,
+     "dcpmData__Ra": 0.0
+    }
+   },
+   "causa": [
+    "dcpmData__Ra"
+   ],
+   "affine": [
+    "dcpmData__Ra"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "dcpmData__Ra"
+   },
+   "largest_band_evaldefs": {
+    "choice": "dcpmData__Ra",
+    "flagged": []
+   },
+   "greedy_order": [
+    "dcpmData__Ra",
+    "dcpmData__La"
+   ],
+   "rel_band": {
+    "dcpmData__La": 0.09999999999999998,
+    "dcpmData__Ra": 0.10000000000000009
+   },
+   "contrib_order": [
+    "dcpmData__Ra",
+    "dcpmData__La"
+   ],
+   "causa_secondary": [
+    {
+     "source": "dcpmData__Ra",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "dcpmData__La": "dcpmData",
+    "dcpmData__Ra": "dcpmData"
+   }
+  },
+  {
+   "id": "R-MSL-DCPM_CurrentControlled-Ta-eps5",
+   "element": "Ta",
+   "kind": "mag",
+   "R_e": [
+    "dcpmData__La",
+    "dcpmData__Ra"
+   ],
+   "path": [
+    "dcpmData__La",
+    "dcpmData__Ra"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 0.006526337448596426,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "rhat_cert": 0.0014999999999985,
+    "sum_k": 0.32455418380069206,
+    "sum_k_upper_bound": 0.32455418380119205,
+    "gap": 5.000054333952191e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "dcpmData__La": 0.32455418380069206,
+     "dcpmData__Ra": 0.0
+    }
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "sum_k": 0.32455418380069206,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 0.32455418380119205,
+    "gap": 5.00000268700657e-13,
+    "rounding_loss": 2.687006567991059e-19,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "dcpmData__La": 0.32455418380069206,
+     "dcpmData__Ra": 0.0
+    }
+   },
+   "causa": [
+    "dcpmData__Ra"
+   ],
+   "affine": [
+    "dcpmData__Ra"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "dcpmData__Ra"
+   },
+   "largest_band_evaldefs": {
+    "choice": "dcpmData__Ra",
+    "flagged": []
+   },
+   "greedy_order": [
+    "dcpmData__Ra",
+    "dcpmData__La"
+   ],
+   "rel_band": {
+    "dcpmData__La": 0.09999999999999998,
+    "dcpmData__Ra": 0.10000000000000009
+   },
+   "contrib_order": [
+    "dcpmData__Ra",
+    "dcpmData__La"
+   ],
+   "causa_secondary": [
+    {
+     "source": "dcpmData__Ra",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "dcpmData__La": "dcpmData",
+    "dcpmData__Ra": "dcpmData"
+   }
+  },
+  {
+   "id": "R-MSL-DCPM_CurrentControlled-Ta-eps10",
+   "element": "Ta",
+   "kind": "mag",
+   "R_e": [
+    "dcpmData__La",
+    "dcpmData__Ra"
+   ],
+   "path": [
+    "dcpmData__La",
+    "dcpmData__Ra"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 0.006526337448596426,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "rhat_cert": 0.002999999999997,
+    "sum_k": 0.8245541838001922,
+    "sum_k_upper_bound": 0.8245541838011923,
+    "gap": 1.0000358671207037e-12,
+    "gap_nonneg": true,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "dcpmData__La": 0.8245541838001922,
+     "dcpmData__Ra": 0.0
+    }
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "sum_k": 0.8245541838001922,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 0.8245541838011922,
+    "gap": 1.0000227458277983e-12,
+    "rounding_loss": 2.2745827798130892e-17,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "dcpmData__La": 0.8245541838001922,
+     "dcpmData__Ra": 0.0
+    }
+   },
+   "causa": [
+    "dcpmData__Ra"
+   ],
+   "affine": [
+    "dcpmData__Ra"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "dcpmData__Ra"
+   },
+   "largest_band_evaldefs": {
+    "choice": "dcpmData__Ra",
+    "flagged": []
+   },
+   "greedy_order": [
+    "dcpmData__Ra",
+    "dcpmData__La"
+   ],
+   "rel_band": {
+    "dcpmData__La": 0.09999999999999998,
+    "dcpmData__Ra": 0.10000000000000009
+   },
+   "contrib_order": [
+    "dcpmData__Ra",
+    "dcpmData__La"
+   ],
+   "causa_secondary": [
+    {
+     "source": "dcpmData__Ra",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "dcpmData__La": "dcpmData",
+    "dcpmData__Ra": "dcpmData"
+   }
+  },
+  {
+   "id": "R-MSL-DCPM_CurrentControlled-k-eps1",
+   "element": "k",
+   "kind": "mag",
+   "R_e": [
+    "Ts",
+    "dcpmData__La",
+    "dcpmData__Ra"
+   ],
+   "path": [
+    "Ts",
+    "dcpmData__La",
+    "dcpmData__Ra"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 0.21315397396172509,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "Ts"
+   ],
+   "affine": [
+    "Ts"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "dcpmData__Ra"
+   },
+   "largest_band_evaldefs": {
+    "choice": "dcpmData__Ra",
+    "flagged": []
+   },
+   "greedy_order": [
+    "dcpmData__Ra",
+    "Ts",
+    "dcpmData__La"
+   ],
+   "rel_band": {
+    "Ts": 0.10000000000000005,
+    "dcpmData__La": 0.09999999999999998,
+    "dcpmData__Ra": 0.10000000000000009
+   },
+   "contrib_order": [
+    "Ts",
+    "dcpmData__La",
+    "dcpmData__Ra"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Ts",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Ts": "SYSTEM",
+    "dcpmData__La": "dcpmData",
+    "dcpmData__Ra": "dcpmData"
+   }
+  },
+  {
+   "id": "R-MSL-DCPM_CurrentControlled-k-eps2",
+   "element": "k",
+   "kind": "mag",
+   "R_e": [
+    "Ts",
+    "dcpmData__La",
+    "dcpmData__Ra"
+   ],
+   "path": [
+    "Ts",
+    "dcpmData__La",
+    "dcpmData__Ra"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 0.21315397396172509,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "Ts"
+   ],
+   "affine": [
+    "Ts"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "dcpmData__Ra"
+   },
+   "largest_band_evaldefs": {
+    "choice": "dcpmData__Ra",
+    "flagged": []
+   },
+   "greedy_order": [
+    "dcpmData__Ra",
+    "Ts",
+    "dcpmData__La"
+   ],
+   "rel_band": {
+    "Ts": 0.10000000000000005,
+    "dcpmData__La": 0.09999999999999998,
+    "dcpmData__Ra": 0.10000000000000009
+   },
+   "contrib_order": [
+    "Ts",
+    "dcpmData__La",
+    "dcpmData__Ra"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Ts",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Ts": "SYSTEM",
+    "dcpmData__La": "dcpmData",
+    "dcpmData__Ra": "dcpmData"
+   }
+  },
+  {
+   "id": "R-MSL-DCPM_CurrentControlled-k-eps5",
+   "element": "k",
+   "kind": "mag",
+   "R_e": [
+    "Ts",
+    "dcpmData__La",
+    "dcpmData__Ra"
+   ],
+   "path": [
+    "Ts",
+    "dcpmData__La",
+    "dcpmData__Ra"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 0.21315397396172509,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "Ts"
+   ],
+   "affine": [
+    "Ts"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "dcpmData__Ra"
+   },
+   "largest_band_evaldefs": {
+    "choice": "dcpmData__Ra",
+    "flagged": []
+   },
+   "greedy_order": [
+    "dcpmData__Ra",
+    "Ts",
+    "dcpmData__La"
+   ],
+   "rel_band": {
+    "Ts": 0.10000000000000005,
+    "dcpmData__La": 0.09999999999999998,
+    "dcpmData__Ra": 0.10000000000000009
+   },
+   "contrib_order": [
+    "Ts",
+    "dcpmData__La",
+    "dcpmData__Ra"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Ts",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Ts": "SYSTEM",
+    "dcpmData__La": "dcpmData",
+    "dcpmData__Ra": "dcpmData"
+   }
+  },
+  {
+   "id": "R-MSL-DCPM_CurrentControlled-k-eps10",
+   "element": "k",
+   "kind": "mag",
+   "R_e": [
+    "Ts",
+    "dcpmData__La",
+    "dcpmData__Ra"
+   ],
+   "path": [
+    "Ts",
+    "dcpmData__La",
+    "dcpmData__Ra"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 0.21315397396172509,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "rhat_cert": 0.07499999999992502,
+    "sum_k": 1.1654915954613223,
+    "sum_k_upper_bound": 1.1654915954623222,
+    "gap": 9.998788312098718e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "Ts": 0.0,
+     "dcpmData__La": 0.1654915954613223,
+     "dcpmData__Ra": 1.0
+    }
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "sum_k": 1.165491595461322,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 1.1654915954623222,
+    "gap": 1.0000163842040855e-12,
+    "rounding_loss": 1.6384204085372173e-17,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "Ts": 0.0,
+     "dcpmData__La": 0.16549159546132217,
+     "dcpmData__Ra": 1.0
+    }
+   },
+   "causa": [
+    "Ts"
+   ],
+   "affine": [
+    "Ts"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "dcpmData__Ra"
+   },
+   "largest_band_evaldefs": {
+    "choice": "dcpmData__Ra",
+    "flagged": []
+   },
+   "greedy_order": [
+    "dcpmData__Ra",
+    "Ts",
+    "dcpmData__La"
+   ],
+   "rel_band": {
+    "Ts": 0.10000000000000005,
+    "dcpmData__La": 0.09999999999999998,
+    "dcpmData__Ra": 0.10000000000000009
+   },
+   "contrib_order": [
+    "Ts",
+    "dcpmData__La",
+    "dcpmData__Ra"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Ts",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Ts": "SYSTEM",
+    "dcpmData__La": "dcpmData",
+    "dcpmData__Ra": "dcpmData"
+   }
+  },
+  {
+   "id": "R-MSL-Polyphase_TestSensors-IRMS-eps1",
+   "element": "IRMS",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 15.898473690791874,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "rhat_cert": 0.999999999999,
+    "sum_k": 0.01826078451852279,
+    "sum_k_upper_bound": 0.018260784518722997,
+    "gap": 2.0020678972825779e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 0.01826078451852279,
+     "VRMS": 0.0
+    }
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "sum_k": 0.018260784518522786,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 0.018260784518722994,
+    "gap": 2.0020720392266425e-13,
+    "rounding_loss": 6.861335078948691e-19,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 0.018260784518522786,
+     "VRMS": 0.0
+    }
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-Polyphase_TestSensors-IRMS-eps2",
+   "element": "IRMS",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 15.898473690791874,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "rhat_cert": 1.9999999999980003,
+    "sum_k": 0.218467302307479,
+    "sum_k_upper_bound": 0.21846730230787934,
+    "gap": 4.003591843864618e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 0.218467302307479,
+     "VRMS": 0.0
+    }
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "sum_k": 0.2184673023074789,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 0.21846730230787934,
+    "gap": 4.004400189197828e-13,
+    "rounding_loss": 2.698334147008141e-17,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 0.2184673023074789,
+     "VRMS": 0.0
+    }
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-Polyphase_TestSensors-IRMS-eps5",
+   "element": "IRMS",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 15.898473690791874,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "rhat_cert": 4.999999999995001,
+    "sum_k": 0.8190868556743476,
+    "sum_k_upper_bound": 0.8190868556753484,
+    "gap": 1.0008233072549777e-12,
+    "gap_nonneg": true,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 0.8190868556743476,
+     "VRMS": 0.0
+    }
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "sum_k": 0.8190868556743474,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 0.8190868556753484,
+    "gap": 1.0010447888434357e-12,
+    "rounding_loss": 1.219989765389345e-17,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 0.8190868556743474,
+     "VRMS": 0.0
+    }
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-Polyphase_TestSensors-IRMS-eps10",
+   "element": "IRMS",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 15.898473690791874,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "rhat_cert": 9.99999999999,
+    "sum_k": 1.4098481745582436,
+    "sum_k_upper_bound": 1.4098481745592442,
+    "gap": 1.0004932183909713e-12,
+    "gap_nonneg": true,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 1.0,
+     "VRMS": 0.40984817455824357
+    }
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "sum_k": 1.4098481745582436,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 1.409848174559244,
+    "gap": 1.0005318206643155e-12,
+    "rounding_loss": 1.5659403743372278e-17,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 1.0,
+     "VRMS": 0.4098481745582435
+    }
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "undecided_architecture",
+     "lps": 4,
+     "candidate": "C2_interior",
+     "rhat_cert": 9.99999999999,
+     "prop1_ii": "fail_lambda_held",
+     "k_failed_prop1": 0.40984817455824357
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-Polyphase_TestSensors-P-eps1",
+   "element": "P",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 5606.8074294649705,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-Polyphase_TestSensors-P-eps2",
+   "element": "P",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 5606.8074294649705,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-Polyphase_TestSensors-P-eps5",
+   "element": "P",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 5606.8074294649705,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-Polyphase_TestSensors-P-eps10",
+   "element": "P",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 5606.8074294649705,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "rhat_cert": 2121.320343557521,
+    "sum_k": 1.1790537201338598,
+    "sum_k_upper_bound": 1.1790537201343594,
+    "gap": 4.996479818592804e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 1.0,
+     "VRMS": 0.17905372013385967
+    }
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "sum_k": 1.1790537201338598,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 1.1790537201343594,
+    "gap": 4.996421541585953e-13,
+    "rounding_loss": 1.7878261940188e-18,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 1.0,
+     "VRMS": 0.17905372013385967
+    }
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "undecided_architecture",
+     "lps": 4,
+     "candidate": "C2_interior",
+     "rhat_cert": 2121.320343557521,
+     "prop1_ii": "fail_lambda_held",
+     "k_failed_prop1": 0.17905372013385967
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-Polyphase_TestSensors-Q-eps1",
+   "element": "Q",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 7021.584304691617,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-Polyphase_TestSensors-Q-eps2",
+   "element": "Q",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 7021.584304691617,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-Polyphase_TestSensors-Q-eps5",
+   "element": "Q",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 7021.584304691617,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "rhat_cert": 1060.6601717787607,
+    "sum_k": 0.19159751081615214,
+    "sum_k_upper_bound": 0.1915975108166521,
+    "gap": 4.999708494272757e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 0.19159751081615214,
+     "VRMS": 0.0
+    }
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "sum_k": 0.19159751081615217,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 0.19159751081665208,
+    "gap": 4.999034846931764e-13,
+    "rounding_loss": 5.223358362269192e-18,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 0.19159751081615217,
+     "VRMS": 0.0
+    }
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-Polyphase_TestSensors-Q-eps10",
+   "element": "Q",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 7021.584304691617,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "rhat_cert": 2121.320343557522,
+    "sum_k": 0.6914957721504665,
+    "sum_k_upper_bound": 0.6914957721514662,
+    "gap": 9.996779282559388e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 0.6914957721504665,
+     "VRMS": 0.0
+    }
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "sum_k": 0.6914957721504663,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 0.6914957721514662,
+    "gap": 9.998848571319823e-13,
+    "rounding_loss": 8.833446235411338e-17,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 0.6914957721504663,
+     "VRMS": 0.0
+    }
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-Polyphase_TestSensors-S-eps1",
+   "element": "S",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 8885.022984594574,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-Polyphase_TestSensors-S-eps2",
+   "element": "S",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 8885.022984594574,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-Polyphase_TestSensors-S-eps5",
+   "element": "S",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 8885.022984594574,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "rhat_cert": 1499.9999999984998,
+    "sum_k": 0.0806454562119906,
+    "sum_k_upper_bound": 0.08064545621299175,
+    "gap": 1.0011524399950651e-12,
+    "gap_nonneg": true,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 0.0806454562119906,
+     "VRMS": 0.0
+    }
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "sum_k": 0.08064545621199067,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 0.0806454562129917,
+    "gap": 1.0010392911381303e-12,
+    "rounding_loss": 3.625589260586588e-18,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 0.08064545621199067,
+     "VRMS": 0.0
+    }
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-Polyphase_TestSensors-S-eps10",
+   "element": "S",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 8885.022984594574,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "rhat_cert": 2999.999999997,
+    "sum_k": 1.0203739650427814,
+    "sum_k_upper_bound": 1.0203739650432808,
+    "gap": 4.993804726856552e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 1.0,
+     "VRMS": 0.020373965042781442
+    }
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "sum_k": 1.0203739650427814,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 1.0203739650432808,
+    "gap": 4.993836939708191e-13,
+    "rounding_loss": 1.0895930012552922e-18,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 1.0,
+     "VRMS": 0.02037396504278144
+    }
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "undecided_architecture",
+     "lps": 4,
+     "candidate": "C2_interior",
+     "rhat_cert": 2999.999999997,
+     "prop1_ii": "fail_lambda_held",
+     "k_failed_prop1": 0.020373965042781442
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-IRMS-eps1",
+   "element": "IRMS",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 15.898473690791874,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "rhat_cert": 0.999999999999,
+    "sum_k": 0.01826078451852279,
+    "sum_k_upper_bound": 0.018260784518722997,
+    "gap": 2.0020678972825779e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 0.01826078451852279,
+     "VRMS": 0.0
+    }
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "sum_k": 0.018260784518522786,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 0.018260784518722994,
+    "gap": 2.0020720392266425e-13,
+    "rounding_loss": 6.861335078948691e-19,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 0.018260784518522786,
+     "VRMS": 0.0
+    }
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-IRMS-eps2",
+   "element": "IRMS",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 15.898473690791874,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "rhat_cert": 1.9999999999980003,
+    "sum_k": 0.218467302307479,
+    "sum_k_upper_bound": 0.21846730230787934,
+    "gap": 4.003591843864618e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 0.218467302307479,
+     "VRMS": 0.0
+    }
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "sum_k": 0.2184673023074789,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 0.21846730230787934,
+    "gap": 4.004400189197828e-13,
+    "rounding_loss": 2.698334147008141e-17,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 0.2184673023074789,
+     "VRMS": 0.0
+    }
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-IRMS-eps5",
+   "element": "IRMS",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 15.898473690791874,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "rhat_cert": 4.999999999995001,
+    "sum_k": 0.8190868556743476,
+    "sum_k_upper_bound": 0.8190868556753484,
+    "gap": 1.0008233072549777e-12,
+    "gap_nonneg": true,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 0.8190868556743476,
+     "VRMS": 0.0
+    }
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "sum_k": 0.8190868556743474,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 0.8190868556753484,
+    "gap": 1.0010447888434357e-12,
+    "rounding_loss": 1.219989765389345e-17,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 0.8190868556743474,
+     "VRMS": 0.0
+    }
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-IRMS-eps10",
+   "element": "IRMS",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 15.898473690791874,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "rhat_cert": 9.99999999999,
+    "sum_k": 1.4098481745582436,
+    "sum_k_upper_bound": 1.4098481745592442,
+    "gap": 1.0004932183909713e-12,
+    "gap_nonneg": true,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 1.0,
+     "VRMS": 0.40984817455824357
+    }
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "sum_k": 1.4098481745582436,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 1.409848174559244,
+    "gap": 1.0005318206643155e-12,
+    "rounding_loss": 1.5659403743372278e-17,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 1.0,
+     "VRMS": 0.4098481745582435
+    }
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "undecided_architecture",
+     "lps": 4,
+     "candidate": "C2_interior",
+     "rhat_cert": 9.99999999999,
+     "prop1_ii": "fail_lambda_held",
+     "k_failed_prop1": 0.40984817455824357
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-P-eps1",
+   "element": "P",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 5606.8074294649705,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-P-eps2",
+   "element": "P",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 5606.8074294649705,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-P-eps5",
+   "element": "P",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 5606.8074294649705,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-P-eps10",
+   "element": "P",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 5606.8074294649705,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "rhat_cert": 2121.320343557521,
+    "sum_k": 1.1790537201338598,
+    "sum_k_upper_bound": 1.1790537201343594,
+    "gap": 4.996479818592804e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 1.0,
+     "VRMS": 0.17905372013385967
+    }
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "sum_k": 1.1790537201338598,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 1.1790537201343594,
+    "gap": 4.996421541585953e-13,
+    "rounding_loss": 1.7878261940188e-18,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 1.0,
+     "VRMS": 0.17905372013385967
+    }
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "undecided_architecture",
+     "lps": 4,
+     "candidate": "C2_interior",
+     "rhat_cert": 2121.320343557521,
+     "prop1_ii": "fail_lambda_held",
+     "k_failed_prop1": 0.17905372013385967
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-Q-eps1",
+   "element": "Q",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 7021.584304691617,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-Q-eps2",
+   "element": "Q",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 7021.584304691617,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-Q-eps5",
+   "element": "Q",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 7021.584304691617,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "rhat_cert": 1060.6601717787607,
+    "sum_k": 0.19159751081615214,
+    "sum_k_upper_bound": 0.1915975108166521,
+    "gap": 4.999708494272757e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 0.19159751081615214,
+     "VRMS": 0.0
+    }
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "sum_k": 0.19159751081615217,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 0.19159751081665208,
+    "gap": 4.999034846931764e-13,
+    "rounding_loss": 5.223358362269192e-18,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 0.19159751081615217,
+     "VRMS": 0.0
+    }
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-Q-eps10",
+   "element": "Q",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 7021.584304691617,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "rhat_cert": 2121.320343557522,
+    "sum_k": 0.6914957721504665,
+    "sum_k_upper_bound": 0.6914957721514662,
+    "gap": 9.996779282559388e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 0.6914957721504665,
+     "VRMS": 0.0
+    }
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "sum_k": 0.6914957721504663,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 0.6914957721514662,
+    "gap": 9.998848571319823e-13,
+    "rounding_loss": 8.833446235411338e-17,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 0.6914957721504663,
+     "VRMS": 0.0
+    }
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-S-eps1",
+   "element": "S",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 8885.022984594574,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-S-eps2",
+   "element": "S",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 8885.022984594574,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-S-eps5",
+   "element": "S",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 8885.022984594574,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "rhat_cert": 1499.9999999984998,
+    "sum_k": 0.0806454562119906,
+    "sum_k_upper_bound": 0.08064545621299175,
+    "gap": 1.0011524399950651e-12,
+    "gap_nonneg": true,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 0.0806454562119906,
+     "VRMS": 0.0
+    }
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "sum_k": 0.08064545621199067,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 0.0806454562129917,
+    "gap": 1.0010392911381303e-12,
+    "rounding_loss": 3.625589260586588e-18,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 0.08064545621199067,
+     "VRMS": 0.0
+    }
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-QuasiStatic_Polyphase_TestSensors-S-eps10",
+   "element": "S",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VRMS"
+   ],
+   "path": [
+    "R",
+    "VRMS"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 8885.022984594574,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "rhat_cert": 2999.999999997,
+    "sum_k": 1.0203739650427814,
+    "sum_k_upper_bound": 1.0203739650432808,
+    "gap": 4.993804726856552e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 1.0,
+     "VRMS": 0.020373965042781442
+    }
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "sum_k": 1.0203739650427814,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 1.0203739650432808,
+    "gap": 4.993836939708191e-13,
+    "rounding_loss": 1.0895930012552922e-18,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R": 1.0,
+     "VRMS": 0.02037396504278144
+    }
+   },
+   "causa": [
+    "VRMS"
+   ],
+   "affine": [
+    "VRMS"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VRMS"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VRMS",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VRMS",
+    "R"
+   ],
+   "rel_band": {
+    "R": 0.09999999999978125,
+    "VRMS": 0.1
+   },
+   "contrib_order": [
+    "VRMS",
+    "R"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VRMS",
+     "status": "undecided_architecture",
+     "lps": 4,
+     "candidate": "C2_interior",
+     "rhat_cert": 2999.999999997,
+     "prop1_ii": "fail_lambda_held",
+     "k_failed_prop1": 0.020373965042781442
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VRMS": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-SignalGenerator-C-eps1",
+   "element": "C",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "path": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 1.5265469034957538e-05,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "affine": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "R"
+   },
+   "largest_band_evaldefs": {
+    "choice": "R",
+    "flagged": []
+   },
+   "greedy_order": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "rel_band": {
+    "R": 0.1,
+    "VAmp": 0.1,
+    "Vps": 0.1
+   },
+   "contrib_order": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "causa_secondary": [
+    {
+     "source": "R",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "VAmp",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "Vps",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VAmp": "SYSTEM",
+    "Vps": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-SignalGenerator-C-eps2",
+   "element": "C",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "path": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 1.5265469034957538e-05,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "affine": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "R"
+   },
+   "largest_band_evaldefs": {
+    "choice": "R",
+    "flagged": []
+   },
+   "greedy_order": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "rel_band": {
+    "R": 0.1,
+    "VAmp": 0.1,
+    "Vps": 0.1
+   },
+   "contrib_order": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "causa_secondary": [
+    {
+     "source": "R",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "VAmp",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "Vps",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VAmp": "SYSTEM",
+    "Vps": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-SignalGenerator-C-eps5",
+   "element": "C",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "path": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 1.5265469034957538e-05,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "affine": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "R"
+   },
+   "largest_band_evaldefs": {
+    "choice": "R",
+    "flagged": []
+   },
+   "greedy_order": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "rel_band": {
+    "R": 0.1,
+    "VAmp": 0.1,
+    "Vps": 0.1
+   },
+   "contrib_order": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "causa_secondary": [
+    {
+     "source": "R",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "VAmp",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "Vps",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VAmp": "SYSTEM",
+    "Vps": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-SignalGenerator-C-eps10",
+   "element": "C",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "path": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 1.5265469034957538e-05,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "affine": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "R"
+   },
+   "largest_band_evaldefs": {
+    "choice": "R",
+    "flagged": []
+   },
+   "greedy_order": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "rel_band": {
+    "R": 0.1,
+    "VAmp": 0.1,
+    "Vps": 0.1
+   },
+   "contrib_order": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "causa_secondary": [
+    {
+     "source": "R",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "VAmp",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "Vps",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VAmp": "SYSTEM",
+    "Vps": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-SignalGenerator-C-std",
+   "element": "C",
+   "kind": "mag",
+   "R_e": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "path": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 1.5265469034957538e-05,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "affine": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "R"
+   },
+   "largest_band_evaldefs": {
+    "choice": "R",
+    "flagged": []
+   },
+   "greedy_order": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "rel_band": {
+    "R": 0.1,
+    "VAmp": 0.1,
+    "Vps": 0.1
+   },
+   "contrib_order": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "causa_secondary": [
+    {
+     "source": "R",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "VAmp",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "Vps",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R": "SYSTEM",
+    "VAmp": "SYSTEM",
+    "Vps": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-SignalGenerator-R2-eps1",
+   "element": "R2",
+   "kind": "mag",
+   "R_e": [
+    "R1",
+    "VAmp",
+    "Vps"
+   ],
+   "path": [
+    "R1",
+    "VAmp",
+    "Vps"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 417.68415638053034,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "VAmp"
+   ],
+   "affine": [
+    "VAmp"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VAmp"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VAmp",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VAmp",
+    "Vps",
+    "R1"
+   ],
+   "rel_band": {
+    "R1": 0.05,
+    "VAmp": 0.1,
+    "Vps": 0.1
+   },
+   "contrib_order": [
+    "VAmp",
+    "Vps",
+    "R1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VAmp",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R1": "SYSTEM",
+    "VAmp": "SYSTEM",
+    "Vps": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-SignalGenerator-R2-eps2",
+   "element": "R2",
+   "kind": "mag",
+   "R_e": [
+    "R1",
+    "VAmp",
+    "Vps"
+   ],
+   "path": [
+    "R1",
+    "VAmp",
+    "Vps"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 417.68415638053034,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "VAmp"
+   ],
+   "affine": [
+    "VAmp"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VAmp"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VAmp",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VAmp",
+    "Vps",
+    "R1"
+   ],
+   "rel_band": {
+    "R1": 0.05,
+    "VAmp": 0.1,
+    "Vps": 0.1
+   },
+   "contrib_order": [
+    "VAmp",
+    "Vps",
+    "R1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VAmp",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R1": "SYSTEM",
+    "VAmp": "SYSTEM",
+    "Vps": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-SignalGenerator-R2-eps5",
+   "element": "R2",
+   "kind": "mag",
+   "R_e": [
+    "R1",
+    "VAmp",
+    "Vps"
+   ],
+   "path": [
+    "R1",
+    "VAmp",
+    "Vps"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 417.68415638053034,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "rhat_cert": 74.999999999925,
+    "sum_k": 0.43087791492526206,
+    "sum_k_upper_bound": 0.4308779149262621,
+    "gap": 1.0000114552686123e-12,
+    "gap_nonneg": true,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R1": 0.43087791492526206,
+     "VAmp": 0.0,
+     "Vps": 0.0
+    }
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "sum_k": 0.430877914925262,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 0.43087791492626204,
+    "gap": 1.0000393106205744e-12,
+    "rounding_loss": 3.93106205744414e-17,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R1": 0.430877914925262,
+     "VAmp": 0.0,
+     "Vps": 0.0
+    }
+   },
+   "causa": [
+    "VAmp"
+   ],
+   "affine": [
+    "VAmp"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VAmp"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VAmp",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VAmp",
+    "Vps",
+    "R1"
+   ],
+   "rel_band": {
+    "R1": 0.05,
+    "VAmp": 0.1,
+    "Vps": 0.1
+   },
+   "contrib_order": [
+    "VAmp",
+    "Vps",
+    "R1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VAmp",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R1": "SYSTEM",
+    "VAmp": "SYSTEM",
+    "Vps": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-SignalGenerator-R2-eps10",
+   "element": "R2",
+   "kind": "mag",
+   "R_e": [
+    "R1",
+    "VAmp",
+    "Vps"
+   ],
+   "path": [
+    "R1",
+    "VAmp",
+    "Vps"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 417.68415638053034,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "rhat_cert": 149.99999999985,
+    "sum_k": 1.215438957462131,
+    "sum_k_upper_bound": 1.2154389574631312,
+    "gap": 1.000224443891221e-12,
+    "gap_nonneg": true,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R1": 1.0,
+     "VAmp": 0.21543895746213096,
+     "Vps": 0.0
+    }
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "sum_k": 1.215438957462131,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 1.215438957463131,
+    "gap": 1.0000085944502265e-12,
+    "rounding_loss": 8.594450226478738e-18,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "R1": 1.0,
+     "VAmp": 0.0,
+     "Vps": 0.21543895746213101
+    }
+   },
+   "causa": [
+    "VAmp"
+   ],
+   "affine": [
+    "VAmp"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VAmp"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VAmp",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VAmp",
+    "Vps",
+    "R1"
+   ],
+   "rel_band": {
+    "R1": 0.05,
+    "VAmp": 0.1,
+    "Vps": 0.1
+   },
+   "contrib_order": [
+    "VAmp",
+    "Vps",
+    "R1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VAmp",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R1": "SYSTEM",
+    "VAmp": "SYSTEM",
+    "Vps": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-SignalGenerator-R2-std",
+   "element": "R2",
+   "kind": "mag",
+   "R_e": [
+    "R1",
+    "VAmp",
+    "Vps"
+   ],
+   "path": [
+    "R1",
+    "VAmp",
+    "Vps"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 417.68415638053034,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "VAmp"
+   ],
+   "affine": [
+    "VAmp"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VAmp"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VAmp",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VAmp",
+    "Vps",
+    "R1"
+   ],
+   "rel_band": {
+    "R1": 0.05,
+    "VAmp": 0.1,
+    "Vps": 0.1
+   },
+   "contrib_order": [
+    "VAmp",
+    "Vps",
+    "R1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VAmp",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R1": "SYSTEM",
+    "VAmp": "SYSTEM",
+    "Vps": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-SignalGenerator-r2__i__start-eps1",
+   "element": "r2__i__start",
+   "kind": "mag",
+   "R_e": [
+    "R1",
+    "VAmp",
+    "Vps"
+   ],
+   "path": [
+    "R1",
+    "VAmp",
+    "Vps"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 0.003137429026710112,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "VAmp"
+   ],
+   "affine": [
+    "VAmp"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VAmp"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VAmp",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VAmp",
+    "Vps",
+    "R1"
+   ],
+   "rel_band": {
+    "R1": 0.05,
+    "VAmp": 0.1,
+    "Vps": 0.1
+   },
+   "contrib_order": [
+    "VAmp",
+    "R1",
+    "Vps"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VAmp",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R1": "SYSTEM",
+    "VAmp": "SYSTEM",
+    "Vps": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-SignalGenerator-r2__i__start-eps2",
+   "element": "r2__i__start",
+   "kind": "mag",
+   "R_e": [
+    "R1",
+    "VAmp",
+    "Vps"
+   ],
+   "path": [
+    "R1",
+    "VAmp",
+    "Vps"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 0.003137429026710112,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "VAmp"
+   ],
+   "affine": [
+    "VAmp"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VAmp"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VAmp",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VAmp",
+    "Vps",
+    "R1"
+   ],
+   "rel_band": {
+    "R1": 0.05,
+    "VAmp": 0.1,
+    "Vps": 0.1
+   },
+   "contrib_order": [
+    "VAmp",
+    "R1",
+    "Vps"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VAmp",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R1": "SYSTEM",
+    "VAmp": "SYSTEM",
+    "Vps": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-SignalGenerator-r2__i__start-eps5",
+   "element": "r2__i__start",
+   "kind": "mag",
+   "R_e": [
+    "R1",
+    "VAmp",
+    "Vps"
+   ],
+   "path": [
+    "R1",
+    "VAmp",
+    "Vps"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 0.003137429026710112,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "VAmp"
+   ],
+   "affine": [
+    "VAmp"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VAmp"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VAmp",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VAmp",
+    "Vps",
+    "R1"
+   ],
+   "rel_band": {
+    "R1": 0.05,
+    "VAmp": 0.1,
+    "Vps": 0.1
+   },
+   "contrib_order": [
+    "VAmp",
+    "R1",
+    "Vps"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VAmp",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R1": "SYSTEM",
+    "VAmp": "SYSTEM",
+    "Vps": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-SignalGenerator-r2__i__start-eps10",
+   "element": "r2__i__start",
+   "kind": "mag",
+   "R_e": [
+    "R1",
+    "VAmp",
+    "Vps"
+   ],
+   "path": [
+    "R1",
+    "VAmp",
+    "Vps"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 0.003137429026710112,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "VAmp"
+   ],
+   "affine": [
+    "VAmp"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "VAmp"
+   },
+   "largest_band_evaldefs": {
+    "choice": "VAmp",
+    "flagged": []
+   },
+   "greedy_order": [
+    "VAmp",
+    "Vps",
+    "R1"
+   ],
+   "rel_band": {
+    "R1": 0.05,
+    "VAmp": 0.1,
+    "Vps": 0.1
+   },
+   "contrib_order": [
+    "VAmp",
+    "R1",
+    "Vps"
+   ],
+   "causa_secondary": [
+    {
+     "source": "VAmp",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R1": "SYSTEM",
+    "VAmp": "SYSTEM",
+    "Vps": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-Vehicle-fDrag-eps1",
+   "element": "fDrag",
+   "kind": "mag",
+   "R_e": [
+    "A",
+    "rho",
+    "vNom"
+   ],
+   "path": [
+    "A",
+    "rho",
+    "vNom"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 6.894872448997806,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "vNom"
+   ],
+   "affine": [
+    "vNom"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "A"
+   },
+   "largest_band_evaldefs": {
+    "choice": "A",
+    "flagged": []
+   },
+   "greedy_order": [
+    "A",
+    "rho",
+    "vNom"
+   ],
+   "rel_band": {
+    "A": 0.10000000000000009,
+    "rho": 0.10000000000000009,
+    "vNom": 0.09999999999990004
+   },
+   "contrib_order": [
+    "vNom",
+    "A",
+    "rho"
+   ],
+   "causa_secondary": [
+    {
+     "source": "vNom",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "A": "SYSTEM",
+    "rho": "SYSTEM",
+    "vNom": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-Vehicle-fDrag-eps2",
+   "element": "fDrag",
+   "kind": "mag",
+   "R_e": [
+    "A",
+    "rho",
+    "vNom"
+   ],
+   "path": [
+    "A",
+    "rho",
+    "vNom"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 6.894872448997806,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "vNom"
+   ],
+   "affine": [
+    "vNom"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "A"
+   },
+   "largest_band_evaldefs": {
+    "choice": "A",
+    "flagged": []
+   },
+   "greedy_order": [
+    "A",
+    "rho",
+    "vNom"
+   ],
+   "rel_band": {
+    "A": 0.10000000000000009,
+    "rho": 0.10000000000000009,
+    "vNom": 0.09999999999990004
+   },
+   "contrib_order": [
+    "vNom",
+    "A",
+    "rho"
+   ],
+   "causa_secondary": [
+    {
+     "source": "vNom",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "A": "SYSTEM",
+    "rho": "SYSTEM",
+    "vNom": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-Vehicle-fDrag-eps5",
+   "element": "fDrag",
+   "kind": "mag",
+   "R_e": [
+    "A",
+    "rho",
+    "vNom"
+   ],
+   "path": [
+    "A",
+    "rho",
+    "vNom"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 6.894872448997806,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "vNom"
+   ],
+   "affine": [
+    "vNom"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "A"
+   },
+   "largest_band_evaldefs": {
+    "choice": "A",
+    "flagged": []
+   },
+   "greedy_order": [
+    "A",
+    "rho",
+    "vNom"
+   ],
+   "rel_band": {
+    "A": 0.10000000000000009,
+    "rho": 0.10000000000000009,
+    "vNom": 0.09999999999990004
+   },
+   "contrib_order": [
+    "vNom",
+    "A",
+    "rho"
+   ],
+   "causa_secondary": [
+    {
+     "source": "vNom",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "A": "SYSTEM",
+    "rho": "SYSTEM",
+    "vNom": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-Vehicle-fDrag-eps10",
+   "element": "fDrag",
+   "kind": "mag",
+   "R_e": [
+    "A",
+    "rho",
+    "vNom"
+   ],
+   "path": [
+    "A",
+    "rho",
+    "vNom"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 6.894872448997806,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "rhat_cert": 1.5051020408148217,
+    "sum_k": 0.41899999998490034,
+    "sum_k_upper_bound": 0.4189999999859003,
+    "gap": 9.999984693743316e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "A": 0.0,
+     "rho": 0.41899999998490034,
+     "vNom": 0.0
+    }
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "sum_k": 0.4189999999849003,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 0.4189999999859003,
+    "gap": 1.0000220508550802e-12,
+    "rounding_loss": 2.205085508003849e-17,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "A": 0.0,
+     "rho": 0.4189999999849003,
+     "vNom": 0.0
+    }
+   },
+   "causa": [
+    "vNom"
+   ],
+   "affine": [
+    "vNom"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "A"
+   },
+   "largest_band_evaldefs": {
+    "choice": "A",
+    "flagged": []
+   },
+   "greedy_order": [
+    "A",
+    "rho",
+    "vNom"
+   ],
+   "rel_band": {
+    "A": 0.10000000000000009,
+    "rho": 0.10000000000000009,
+    "vNom": 0.09999999999990004
+   },
+   "contrib_order": [
+    "vNom",
+    "A",
+    "rho"
+   ],
+   "causa_secondary": [
+    {
+     "source": "vNom",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "A": "SYSTEM",
+    "rho": "SYSTEM",
+    "vNom": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-Vehicle-gain__k-eps1",
+   "element": "gain__k",
+   "kind": "mag",
+   "R_e": [
+    "A",
+    "R",
+    "m",
+    "rho",
+    "vNom"
+   ],
+   "path": [
+    "A",
+    "R",
+    "m",
+    "rho",
+    "vNom"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 2.789472211748725,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "vNom"
+   ],
+   "affine": [
+    "vNom"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "A"
+   },
+   "largest_band_evaldefs": {
+    "choice": "A",
+    "flagged": []
+   },
+   "greedy_order": [
+    "A",
+    "R",
+    "rho",
+    "m",
+    "vNom"
+   ],
+   "rel_band": {
+    "A": 0.10000000000000009,
+    "R": 0.10000000000000009,
+    "m": 0.1,
+    "rho": 0.10000000000000009,
+    "vNom": 0.09999999999990004
+   },
+   "contrib_order": [
+    "vNom",
+    "R",
+    "A",
+    "rho",
+    "m"
+   ],
+   "causa_secondary": [
+    {
+     "source": "vNom",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "A": "SYSTEM",
+    "R": "SYSTEM",
+    "m": "SYSTEM",
+    "rho": "SYSTEM",
+    "vNom": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-Vehicle-gain__k-eps2",
+   "element": "gain__k",
+   "kind": "mag",
+   "R_e": [
+    "A",
+    "R",
+    "m",
+    "rho",
+    "vNom"
+   ],
+   "path": [
+    "A",
+    "R",
+    "m",
+    "rho",
+    "vNom"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 2.789472211748725,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "vNom"
+   ],
+   "affine": [
+    "vNom"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "A"
+   },
+   "largest_band_evaldefs": {
+    "choice": "A",
+    "flagged": []
+   },
+   "greedy_order": [
+    "A",
+    "R",
+    "rho",
+    "m",
+    "vNom"
+   ],
+   "rel_band": {
+    "A": 0.10000000000000009,
+    "R": 0.10000000000000009,
+    "m": 0.1,
+    "rho": 0.10000000000000009,
+    "vNom": 0.09999999999990004
+   },
+   "contrib_order": [
+    "vNom",
+    "R",
+    "A",
+    "rho",
+    "m"
+   ],
+   "causa_secondary": [
+    {
+     "source": "vNom",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "A": "SYSTEM",
+    "R": "SYSTEM",
+    "m": "SYSTEM",
+    "rho": "SYSTEM",
+    "vNom": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-Vehicle-gain__k-eps5",
+   "element": "gain__k",
+   "kind": "mag",
+   "R_e": [
+    "A",
+    "R",
+    "m",
+    "rho",
+    "vNom"
+   ],
+   "path": [
+    "A",
+    "R",
+    "m",
+    "rho",
+    "vNom"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 2.789472211748725,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "undecided_architecture"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture"
+   },
+   "causa": [
+    "vNom"
+   ],
+   "affine": [
+    "vNom"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "A"
+   },
+   "largest_band_evaldefs": {
+    "choice": "A",
+    "flagged": []
+   },
+   "greedy_order": [
+    "A",
+    "R",
+    "rho",
+    "m",
+    "vNom"
+   ],
+   "rel_band": {
+    "A": 0.10000000000000009,
+    "R": 0.10000000000000009,
+    "m": 0.1,
+    "rho": 0.10000000000000009,
+    "vNom": 0.09999999999990004
+   },
+   "contrib_order": [
+    "vNom",
+    "R",
+    "A",
+    "rho",
+    "m"
+   ],
+   "causa_secondary": [
+    {
+     "source": "vNom",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "A": "SYSTEM",
+    "R": "SYSTEM",
+    "m": "SYSTEM",
+    "rho": "SYSTEM",
+    "vNom": "SYSTEM"
+   }
+  },
+  {
+   "id": "R-MSL-Vehicle-gain__k-eps10",
+   "element": "gain__k",
+   "kind": "mag",
+   "R_e": [
+    "A",
+    "R",
+    "m",
+    "rho",
+    "vNom"
+   ],
+   "path": [
+    "A",
+    "R",
+    "m",
+    "rho",
+    "vNom"
+   ],
+   "coupling_only": [],
+   "lambda_held": 1,
+   "r_e": 2.789472211748725,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "rhat_cert": 0.6214417602034603,
+    "sum_k": 0.8399902210667726,
+    "sum_k_upper_bound": 0.8399902210693072,
+    "gap": 2.5346730847116973e-12,
+    "gap_nonneg": true,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "A": 0.0,
+     "R": 0.0,
+     "m": 0.8399902210667726,
+     "rho": 0.0,
+     "vNom": 0.0
+    }
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "undecided_architecture",
+    "sum_k": 0.8399902210667723,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 0.8399902210693072,
+    "gap": 2.5348820980891047e-12,
+    "rounding_loss": 1.0514488252864972e-16,
+    "prop1_ii": "fail_lambda_held",
+    "k_failed_prop1": {
+     "A": 0.0,
+     "R": 0.0,
+     "m": 0.8399902210667723,
+     "rho": 0.0,
+     "vNom": 0.0
+    }
+   },
+   "causa": [
+    "vNom"
+   ],
+   "affine": [
+    "vNom"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "A"
+   },
+   "largest_band_evaldefs": {
+    "choice": "A",
+    "flagged": []
+   },
+   "greedy_order": [
+    "A",
+    "R",
+    "rho",
+    "m",
+    "vNom"
+   ],
+   "rel_band": {
+    "A": 0.10000000000000009,
+    "R": 0.10000000000000009,
+    "m": 0.1,
+    "rho": 0.10000000000000009,
+    "vNom": 0.09999999999990004
+   },
+   "contrib_order": [
+    "vNom",
+    "R",
+    "A",
+    "rho",
+    "m"
+   ],
+   "causa_secondary": [
+    {
+     "source": "vNom",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "A": "SYSTEM",
+    "R": "SYSTEM",
+    "m": "SYSTEM",
+    "rho": "SYSTEM",
+    "vNom": "SYSTEM"
+   }
+  }
+ ]
+}

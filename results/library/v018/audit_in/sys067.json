@@ -1,0 +1,267 @@
+{
+ "id": "MSL/Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start",
+ "elements": [
+  {
+   "name": "imsData_Jr",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "imsData_Rs",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "J_Load",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q__ims_Jr",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__ims_Js",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__ims_Rs",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__imsData_Js",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__imsQS_Jr",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__imsQS_Js",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__imsQS_Rs",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__loadInertia_J",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__loadInertiaQS_J",
+   "band": false,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "kind": "physical",
+   "target": "q__ims_Jr",
+   "inputs": [
+    "imsData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R2",
+   "kind": "physical",
+   "target": "q__ims_Js",
+   "inputs": [
+    "imsData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R3",
+   "kind": "physical",
+   "target": "q__ims_Rs",
+   "inputs": [
+    "imsData_Rs"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R4",
+   "kind": "physical",
+   "target": "q__imsData_Js",
+   "inputs": [
+    "imsData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R5",
+   "kind": "physical",
+   "target": "q__imsQS_Jr",
+   "inputs": [
+    "imsData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R6",
+   "kind": "physical",
+   "target": "q__imsQS_Js",
+   "inputs": [
+    "imsData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R7",
+   "kind": "physical",
+   "target": "q__imsQS_Rs",
+   "inputs": [
+    "imsData_Rs"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R8",
+   "kind": "physical",
+   "target": "q__loadInertia_J",
+   "inputs": [
+    "J_Load"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R9",
+   "kind": "physical",
+   "target": "q__loadInertiaQS_J",
+   "inputs": [
+    "J_Load"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  }
+ ],
+ "rules": [
+  {
+   "id": "B4__ims_Jr",
+   "element": "q__ims_Jr",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B4__ims_Js",
+   "element": "q__ims_Js",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B1__ims_Rs",
+   "element": "q__ims_Rs",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0015
+   }
+  },
+  {
+   "id": "B4__imsData_Js",
+   "element": "q__imsData_Js",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B4__imsQS_Jr",
+   "element": "q__imsQS_Jr",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B4__imsQS_Js",
+   "element": "q__imsQS_Js",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B1__imsQS_Rs",
+   "element": "q__imsQS_Rs",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0015
+   }
+  },
+  {
+   "id": "B4__loadInertia_J",
+   "element": "q__loadInertia_J",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  },
+  {
+   "id": "B4__loadInertiaQS_J",
+   "element": "q__loadInertiaQS_J",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.028999999999999998
+   }
+  }
+ ]
+}

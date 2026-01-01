@@ -1,0 +1,11 @@
+quantities with a rule: 779 of 927; systems with >=1 ruled quantity: 74 of 82
+  single-source 726 of 829 quantities, 73 systems
+  multi-source  53 of 98 quantities, 12 systems
+  B1: 174 quantities (10 multi-source) in 43 systems; libraries {'Buildings': 18, 'MSL': 156}
+  B2: 60 quantities (4 multi-source) in 12 systems; libraries {'Buildings': 18, 'MSL': 42}
+  B3: 49 quantities (2 multi-source) in 13 systems; libraries {'Buildings': 20, 'MSL': 29}
+  B4: 217 quantities (0 multi-source) in 42 systems; libraries {'MSL': 217}
+  B5: 276 quantities (37 multi-source) in 19 systems; libraries {'AixLib': 117, 'Buildings': 4, 'IDEAS': 31, 'MSL': 124}
+  B7: 3 quantities (0 multi-source) in 1 systems; libraries {'MSL': 3}
+  lengths outside ISO 2768-1 class m (0.5 mm to 4 m): 29 of 305
+  per library: {'MSL': '571/653', 'Buildings': '60/100', 'AixLib': '117/117', 'IDEAS': '31/57'}

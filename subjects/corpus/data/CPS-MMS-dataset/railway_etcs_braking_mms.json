@@ -1,0 +1,2595 @@
+[
+  {
+    "scenario_id": "rail_mms_01_etcs_signalling_traction",
+    "name": "ETCS Signalling and Traction",
+    "description": "ETCS braking with the three-stage braking curve, cant-deficiency and traction-heating chains restored; approach speed and balancing speed feed the braking and cant chains. Each certified quantity is a chain endpoint. Every propagating relation is an operating-point linearization (affine).",
+    "nl_description": "ETCS braking with the three-stage braking curve, cant-deficiency and traction-heating chains restored; approach speed and balancing speed feed the braking and cant chains. Each certified quantity is a chain endpoint. Every propagating relation is an operating-point linearization (affine).",
+    "models": [
+      {
+        "id": "M1",
+        "name": "Vehicle Dynamics Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e20",
+            "name": "Railhead Contamination",
+            "symbol": "f_contam",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.45,
+              "max": 0.75,
+              "source": "ROOT (correlated, A!=[]): railhead adhesion contamination index (modelling assumption) -> LP attribution.",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.6,
+                "G": [
+                  0.15,
+                  0.06
+                ],
+                "A": [
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": "v2 named a source that does not state this value; citation removed"
+            }
+          },
+          {
+            "id": "e21",
+            "name": "Dry Adhesion",
+            "symbol": "mu_dry",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.3,
+              "max": 0.36,
+              "source": "ROOT: dry wheel-rail adhesion (modelling assumption)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.33,
+                "G": [
+                  0.03
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": "v2 named a source that does not state this value; citation removed"
+            }
+          },
+          {
+            "id": "e22",
+            "name": "Adhesion Utilisation",
+            "symbol": "k_adh",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.42,
+              "max": 0.6,
+              "source": "ROOT: safe adhesion-utilisation factor (modelling assumption)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.51,
+                "G": [
+                  0.09
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": "v2 named a source that does not state this value; citation removed"
+            }
+          },
+          {
+            "id": "e23",
+            "name": "Track Gradient",
+            "symbol": "i_grad",
+            "unit": "-",
+            "uncertainty": {
+              "min": -0.005,
+              "max": 0.005,
+              "source": "ROOT: longitudinal gradient at braking point",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.0,
+                "G": [
+                  0.005
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e24",
+            "name": "Number of Coaches",
+            "symbol": "n_cars",
+            "unit": "-",
+            "uncertainty": {
+              "min": 7.0,
+              "max": 9.0,
+              "source": "ROOT: consist size",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 8.0,
+                "G": [
+                  1.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e25",
+            "name": "Mass per Coach",
+            "symbol": "m_car",
+            "unit": "t",
+            "uncertainty": {
+              "min": 42.0,
+              "max": 48.0,
+              "source": "ROOT: tare+load per coach",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 45.0,
+                "G": [
+                  3.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e26",
+            "name": "Locomotive Mass",
+            "symbol": "m_loco",
+            "unit": "t",
+            "uncertainty": {
+              "min": 85.0,
+              "max": 95.0,
+              "source": "ROOT: locomotive mass",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 90.0,
+                "G": [
+                  5.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e2",
+            "name": "Train Mass",
+            "symbol": "m_train",
+            "unit": "t",
+            "uncertainty": {
+              "min": 425.0,
+              "max": 475.0,
+              "source": "m_train = n_cars*m_car + m_loco",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 450.0,
+                "G": [
+                  25.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e3",
+            "name": "Rail Adhesion",
+            "symbol": "mu_rail",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.12,
+              "max": 0.18,
+              "source": "mu_rail = mu_dry*(1-0.9091*f_contam)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.14999820000000003,
+                "G": [
+                  0.03
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e27",
+            "name": "Emergency Deceleration",
+            "symbol": "a_emerg",
+            "unit": "m/s2",
+            "uncertainty": {
+              "min": 0.5505,
+              "max": 0.9505,
+              "source": "a_emerg = mu_rail*g*k_adh - g*i_grad",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.7504559944200001,
+                "G": [
+                  0.2
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e1",
+            "name": "Train Speed",
+            "symbol": "v_train",
+            "unit": "km/h",
+            "uncertainty": {
+              "min": 149.985,
+              "max": 169.985,
+              "source": "v_train = balancing speed 3.6*P_wheel*1000/R_run",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 159.985048865498,
+                "G": [
+                  10.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "M2",
+        "name": "Braking Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e28",
+            "name": "Brake Build-up Time",
+            "symbol": "t_bw",
+            "unit": "s",
+            "uncertainty": {
+              "min": 1.83,
+              "max": 3.03,
+              "source": "ROOT: equivalent brake build-up time T_be",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2.43,
+                "G": [
+                  0.6
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": "v2 named a source that does not state this value; citation removed"
+            }
+          },
+          {
+            "id": "e29",
+            "name": "Fixed Location Error",
+            "symbol": "err_fixed",
+            "unit": "m",
+            "uncertainty": {
+              "min": 11.8,
+              "max": 27.8,
+              "source": "ROOT: balise + fixed confidence interval",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 19.8,
+                "G": [
+                  8.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e30",
+            "name": "Odometer Drift",
+            "symbol": "odo_pct",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.02,
+              "max": 0.04,
+              "source": "ROOT: odometer drift fraction",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.03,
+                "G": [
+                  0.01
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e10",
+            "name": "Entry Speed",
+            "symbol": "v_entry",
+            "unit": "km/h",
+            "uncertainty": {
+              "min": 131.985,
+              "max": 147.985,
+              "source": "v_entry = v_train - 20",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 139.985048865498,
+                "G": [
+                  8.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e31",
+            "name": "Constant-Decel Distance",
+            "symbol": "d_flat",
+            "unit": "m",
+            "uncertainty": {
+              "min": 887.4026,
+              "max": 1127.4026,
+              "source": "d_flat = v_entry^2/(2*a_emerg)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1007.4026253138979,
+                "G": [
+                  120.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e32",
+            "name": "Reaction Distance",
+            "symbol": "d_react",
+            "unit": "m",
+            "uncertainty": {
+              "min": 151.7017,
+              "max": 231.7017,
+              "source": "d_react = v_entry*(t_react+t_bw)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 191.7017474741403,
+                "G": [
+                  40.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e4",
+            "name": "Braking Distance",
+            "symbol": "d_brake",
+            "unit": "m",
+            "uncertainty": {
+              "min": 1049.1044,
+              "max": 1349.1044,
+              "source": "d_brake = d_flat + d_react",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1199.1043727880383,
+                "G": [
+                  150.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e5",
+            "name": "Position Error",
+            "symbol": "err_pos",
+            "unit": "m",
+            "uncertainty": {
+              "min": 35.0221,
+              "max": 65.0221,
+              "source": "err_pos = err_fixed + odo_pct*d_flat",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 50.02207875941694,
+                "G": [
+                  15.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e6",
+            "name": "Safe Braking Distance",
+            "symbol": "d_safe",
+            "unit": "m",
+            "uncertainty": {
+              "min": 1084.1265,
+              "max": 1414.1265,
+              "source": "d_safe = d_brake + err_pos",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1249.1264515474552,
+                "G": [
+                  165.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "M3",
+        "name": "Traction and Thermal Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e33",
+            "name": "Pantograph Power",
+            "symbol": "P_panto",
+            "unit": "kW",
+            "uncertainty": {
+              "min": 616.5,
+              "max": 736.5,
+              "source": "ROOT: catenary input power",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 676.5,
+                "G": [
+                  60.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e34",
+            "name": "Drivetrain Efficiency",
+            "symbol": "eta_drive",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.82,
+              "max": 0.88,
+              "source": "ROOT: transformer+converter+motor eff",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.85,
+                "G": [
+                  0.03
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e35",
+            "name": "Rolling Resistance Coeff",
+            "symbol": "a_roll",
+            "unit": "N/t",
+            "uncertainty": {
+              "min": 15.78,
+              "max": 19.78,
+              "source": "ROOT: rolling-resistance A-term per tonne",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 17.78,
+                "G": [
+                  2.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": "v2 named a source that does not state this value; citation removed"
+            }
+          },
+          {
+            "id": "e36",
+            "name": "Aero Resistance Coeff",
+            "symbol": "C_aero",
+            "unit": "N.s2/m2",
+            "uncertainty": {
+              "min": 2.2,
+              "max": 2.8,
+              "source": "ROOT: aerodynamic resistance C-term",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2.5,
+                "G": [
+                  0.3
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": "v2 named a source that does not state this value; citation removed"
+            }
+          },
+          {
+            "id": "e37",
+            "name": "Traction Duty",
+            "symbol": "t_run",
+            "unit": "h",
+            "uncertainty": {
+              "min": 0.7496,
+              "max": 0.9896,
+              "source": "ROOT: traction duration per cycle",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.8696,
+                "G": [
+                  0.12
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e38",
+            "name": "Regen Recovery",
+            "symbol": "eta_regen",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.5,
+              "max": 0.7,
+              "source": "ROOT: regenerative braking fraction",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.6,
+                "G": [
+                  0.1
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e39",
+            "name": "Resistor Duty",
+            "symbol": "duty_frac",
+            "unit": "-",
+            "uncertainty": {
+              "min": 0.2,
+              "max": 0.3,
+              "source": "ROOT: braking time fraction",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.25,
+                "G": [
+                  0.05
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e40",
+            "name": "Curve Radius",
+            "symbol": "R_curve",
+            "unit": "m",
+            "uncertainty": {
+              "min": 1100.0,
+              "max": 1400.0,
+              "source": "ROOT: curve radius at controlling location",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 1250.0,
+                "G": [
+                  150.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e41",
+            "name": "Applied Cant",
+            "symbol": "E_applied",
+            "unit": "mm",
+            "uncertainty": {
+              "min": 110.0,
+              "max": 134.0,
+              "source": "ROOT: applied superelevation",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 122.0,
+                "G": [
+                  12.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e43",
+            "name": "Wheel Power",
+            "symbol": "P_wheel",
+            "unit": "kW",
+            "uncertainty": {
+              "min": 515.025,
+              "max": 635.025,
+              "source": "P_wheel = eta_drive*P_panto",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 575.025,
+                "G": [
+                  60.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e42",
+            "name": "Running Resistance",
+            "symbol": "R_run",
+            "unit": "N",
+            "uncertainty": {
+              "min": 11539.2716,
+              "max": 14339.2716,
+              "source": "R_run = a_roll*m_train + C_aero*v_ref^2",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 12939.271604938273,
+                "G": [
+                  1400.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e7",
+            "name": "Traction Energy",
+            "symbol": "E_trac",
+            "unit": "MJ",
+            "uncertainty": {
+              "min": 460.0417,
+              "max": 540.0417,
+              "source": "E_trac = P_wheel*t_run",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 500.04174,
+                "G": [
+                  40.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e8",
+            "name": "Resistor Heating",
+            "symbol": "P_heat",
+            "unit": "kW",
+            "uncertainty": {
+              "min": 40.0042,
+              "max": 60.0042,
+              "source": "P_heat = E_trac*(1-eta_regen)*duty_frac",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 50.004174000000006,
+                "G": [
+                  10.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e44",
+            "name": "Equilibrium Cant",
+            "symbol": "E_eq",
+            "unit": "mm",
+            "uncertainty": {
+              "min": 211.8446,
+              "max": 271.8446,
+              "source": "E_eq = 1500*v_train^2/(127*R_curve)",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 241.84455931177115,
+                "G": [
+                  30.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "e9",
+            "name": "Cant Deficiency",
+            "symbol": "delta_cant",
+            "unit": "mm",
+            "uncertainty": {
+              "min": 111.8446,
+              "max": 127.8446,
+              "source": "delta_cant = E_eq - E_applied",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 119.84455931177115,
+                "G": [
+                  8.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "derived",
+              "source_domain": "simulation"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "M4",
+        "name": "Signalling Model",
+        "type": "SimulationModel",
+        "elements": [
+          {
+            "id": "e11",
+            "name": "Driver/System Reaction",
+            "symbol": "t_react",
+            "unit": "s",
+            "uncertainty": {
+              "min": 2.0,
+              "max": 3.0,
+              "source": "ROOT: reaction time",
+              "type": "interval",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 2.5,
+                "G": [
+                  0.5
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            },
+            "classification": {
+              "uncertainty_category": "parametric",
+              "source_domain": "measurement"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      },
+      {
+        "id": "M5",
+        "name": "Safety Requirements",
+        "type": "RequirementModel",
+        "elements": [
+          {
+            "id": "f12",
+            "name": "Max Braking Distance",
+            "symbol": "d_brake_max",
+            "unit": "m",
+            "fixed_value": 1500.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "signalling headway"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "f13",
+            "name": "Max Speed",
+            "symbol": "v_max",
+            "unit": "km/h",
+            "fixed_value": 200.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "line speed limit"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "f14",
+            "name": "Max Cant Deficiency",
+            "symbol": "cant_max",
+            "unit": "mm",
+            "fixed_value": 150.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "comfort/safety"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          },
+          {
+            "id": "f15",
+            "name": "Max Resistor Heating",
+            "symbol": "P_heat_max",
+            "unit": "kW",
+            "fixed_value": 80.0,
+            "classification": {
+              "uncertainty_category": "fixed",
+              "source_domain": "requirement",
+              "note": "thermal limit"
+            },
+            "provenance": {
+              "status": "assumption",
+              "citation": null,
+              "location": null,
+              "note": null
+            }
+          }
+        ]
+      }
+    ],
+    "consistency_relations": [
+      {
+        "id": "MTR1",
+        "from_element_id": "e24",
+        "to_element_id": "e2",
+        "operator": "affine",
+        "expression": "e2 = 45*e24 + 8*e25 + 1*e26 + -360",
+        "description": "m_train = n_cars*m_car + m_loco",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          44.999999996520046
+        ],
+        "affine_offset": -359.99999997288796,
+        "upr_sigma": "sigma(e24) affine: coeff=45 offset=-360",
+        "upr_description": "m_train = n_cars*m_car + m_loco",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "MTR2",
+        "from_element_id": "e25",
+        "to_element_id": "e2",
+        "operator": "affine",
+        "expression": "e2 = 45*e24 + 8*e25 + 1*e26 + -360",
+        "description": "m_train = n_cars*m_car + m_loco",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          8.000000000012935
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e25) affine: coeff=8 offset=0",
+        "upr_description": "m_train = n_cars*m_car + m_loco",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "MTR3",
+        "from_element_id": "e26",
+        "to_element_id": "e2",
+        "operator": "affine",
+        "expression": "e2 = 45*e24 + 8*e25 + 1*e26 + -360",
+        "description": "m_train = n_cars*m_car + m_loco",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.000000000001617
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e26) affine: coeff=1 offset=0",
+        "upr_description": "m_train = n_cars*m_car + m_loco",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "MUR1",
+        "from_element_id": "e21",
+        "to_element_id": "e3",
+        "operator": "affine",
+        "expression": "e3 = 0.45454*e21 + -0.300003*e20 + 0.180002",
+        "description": "mu_rail = mu_dry*(1-0.9091*f_contam)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.45453999999916217
+        ],
+        "affine_offset": 0.1800018000072668,
+        "upr_sigma": "sigma(e21) affine: coeff=0.45454 offset=0.180002",
+        "upr_description": "mu_rail = mu_dry*(1-0.9091*f_contam)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "MUR2",
+        "from_element_id": "e20",
+        "to_element_id": "e3",
+        "operator": "affine",
+        "expression": "e3 = 0.45454*e21 + -0.300003*e20 + 0.180002",
+        "description": "mu_rail = mu_dry*(1-0.9091*f_contam)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -0.3000030000116505
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e20) affine: coeff=-0.300003 offset=0",
+        "upr_description": "mu_rail = mu_dry*(1-0.9091*f_contam)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "AEM1",
+        "from_element_id": "e3",
+        "to_element_id": "e27",
+        "operator": "affine",
+        "expression": "e27 = 5.0031*e3 + 1.47148*e22 + -9.81*e23 + -0.750456",
+        "description": "a_emerg = mu_rail*g*k_adh - g*i_grad [modelling assumption: adhesion-limited deceleration; ERA_ERTMS_040026 v1.5 section 3.3.2-3.3.3 models A_brake_safe from the emergency-brake deceleration with Kdry_rst/Kwet_rst instead]",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          5.003099999884731
+        ],
+        "affine_offset": -0.75045599438542,
+        "upr_sigma": "sigma(e3) affine: coeff=5.0031 offset=-0.750456",
+        "upr_description": "a_emerg = mu_rail*g*k_adh - g*i_grad [modelling assumption: adhesion-limited deceleration; ERA_ERTMS_040026 v1.5 section 3.3.2-3.3.3 models A_brake_safe from the emergency-brake deceleration with Kdry_rst/Kwet_rst instead]",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "adhesion-limited form; not the ERA A_brake_safe model"
+        }
+      },
+      {
+        "id": "AEM2",
+        "from_element_id": "e22",
+        "to_element_id": "e27",
+        "operator": "affine",
+        "expression": "e27 = 5.0031*e3 + 1.47148*e22 + -9.81*e23 + -0.750456",
+        "description": "a_emerg = mu_rail*g*k_adh - g*i_grad [modelling assumption: adhesion-limited deceleration; ERA_ERTMS_040026 v1.5 section 3.3.2-3.3.3 models A_brake_safe from the emergency-brake deceleration with Kdry_rst/Kwet_rst instead]",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.471482341966098
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e22) affine: coeff=1.47148 offset=0",
+        "upr_description": "a_emerg = mu_rail*g*k_adh - g*i_grad [modelling assumption: adhesion-limited deceleration; ERA_ERTMS_040026 v1.5 section 3.3.2-3.3.3 models A_brake_safe from the emergency-brake deceleration with Kdry_rst/Kwet_rst instead]",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "adhesion-limited form; not the ERA A_brake_safe model"
+        }
+      },
+      {
+        "id": "AEM3",
+        "from_element_id": "e23",
+        "to_element_id": "e27",
+        "operator": "affine",
+        "expression": "e27 = 5.0031*e3 + 1.47148*e22 + -9.81*e23 + -0.750456",
+        "description": "a_emerg = mu_rail*g*k_adh - g*i_grad",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -9.810000000110009
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e23) affine: coeff=-9.81 offset=0",
+        "upr_description": "a_emerg = mu_rail*g*k_adh - g*i_grad",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "ERA, Introduction to ETCS braking curves, ERA_ERTMS_040026 v1.5",
+          "location": "section 3.3.1, p.12: A_safe = A_brake_safe + A_gradient",
+          "note": null
+        }
+      },
+      {
+        "id": "PWH1",
+        "from_element_id": "e34",
+        "to_element_id": "e43",
+        "operator": "affine",
+        "expression": "e43 = 676.5*e34 + 0.85*e33 + -575.025",
+        "description": "P_wheel = eta_drive*P_panto",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          676.4999999872731
+        ],
+        "affine_offset": -575.0250000352077,
+        "upr_sigma": "sigma(e34) affine: coeff=676.5 offset=-575.025",
+        "upr_description": "P_wheel = eta_drive*P_panto",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PWH2",
+        "from_element_id": "e33",
+        "to_element_id": "e43",
+        "operator": "affine",
+        "expression": "e43 = 676.5*e34 + 0.85*e33 + -575.025",
+        "description": "P_wheel = eta_drive*P_panto",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.8500000000680348
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e33) affine: coeff=0.85 offset=0",
+        "upr_description": "P_wheel = eta_drive*P_panto",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "RRN1",
+        "from_element_id": "e35",
+        "to_element_id": "e42",
+        "operator": "affine",
+        "expression": "e42 = 450*e35 + 17.78*e2 + 1975.31*e36 + -8001",
+        "description": "R_run = a_roll*m_train + C_aero*v_ref^2",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          450.0000000084005
+        ],
+        "affine_offset": -8000.99999962053,
+        "upr_sigma": "sigma(e35) affine: coeff=450 offset=-8001",
+        "upr_description": "R_run = a_roll*m_train + C_aero*v_ref^2",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "RRN2",
+        "from_element_id": "e2",
+        "to_element_id": "e42",
+        "operator": "affine",
+        "expression": "e42 = 450*e35 + 17.78*e2 + 1975.31*e36 + -8001",
+        "description": "R_run = a_roll*m_train + C_aero*v_ref^2",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          17.779999998310814
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e2) affine: coeff=17.78 offset=0",
+        "upr_description": "R_run = a_roll*m_train + C_aero*v_ref^2",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "RRN3",
+        "from_element_id": "e36",
+        "to_element_id": "e42",
+        "operator": "affine",
+        "expression": "e42 = 450*e35 + 17.78*e2 + 1975.31*e36 + -8001",
+        "description": "R_run = a_roll*m_train + C_aero*v_ref^2",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1975.3086420678303
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e36) affine: coeff=1975.31 offset=0",
+        "upr_description": "R_run = a_roll*m_train + C_aero*v_ref^2",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "VTR1",
+        "from_element_id": "e43",
+        "to_element_id": "e1",
+        "operator": "affine",
+        "expression": "e1 = 0.278223*e43 + -0.0123643*e42 + 159.985",
+        "description": "v_train = balancing speed 3.6*P_wheel*1000/R_run",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.27822277095323467
+        ],
+        "affine_offset": 159.9850488512871,
+        "upr_sigma": "sigma(e43) affine: coeff=0.278223 offset=159.985",
+        "upr_description": "v_train = balancing speed 3.6*P_wheel*1000/R_run",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "VTR2",
+        "from_element_id": "e42",
+        "to_element_id": "e1",
+        "operator": "affine",
+        "expression": "e1 = 0.278223*e43 + -0.0123643*e42 + 159.985",
+        "description": "v_train = balancing speed 3.6*P_wheel*1000/R_run",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -0.012364301000692697
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e42) affine: coeff=-0.0123643 offset=0",
+        "upr_description": "v_train = balancing speed 3.6*P_wheel*1000/R_run",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "VEN1",
+        "from_element_id": "e1",
+        "to_element_id": "e10",
+        "operator": "affine",
+        "expression": "e10 = 1*e1 + -20",
+        "description": "v_entry = v_train - 20",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.000000000011787
+        ],
+        "affine_offset": -20.000000001885752,
+        "upr_sigma": "sigma(e1) affine: coeff=1 offset=-20",
+        "upr_description": "v_entry = v_train - 20",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DFL1",
+        "from_element_id": "e10",
+        "to_element_id": "e31",
+        "operator": "affine",
+        "expression": "e31 = 14.393*e10 + -1342.39*e27 + 1.79352e-07",
+        "description": "d_flat = v_entry^2/(2*a_emerg)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          14.39300315873271
+        ],
+        "affine_offset": 1.79352127815946e-07,
+        "upr_sigma": "sigma(e10) affine: coeff=14.393 offset=1.79352e-07",
+        "upr_description": "d_flat = v_entry^2/(2*a_emerg)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "ERA, Introduction to ETCS braking curves, ERA_ERTMS_040026 v1.5",
+          "location": "section 3.3.1, p.12: EBD parabolic arcs at constant deceleration",
+          "note": null
+        }
+      },
+      {
+        "id": "DFL2",
+        "from_element_id": "e27",
+        "to_element_id": "e31",
+        "operator": "affine",
+        "expression": "e31 = 14.393*e10 + -1342.39*e27 + 1.79352e-07",
+        "description": "d_flat = v_entry^2/(2*a_emerg)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -1342.3873389678286
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e27) affine: coeff=-1342.39 offset=0",
+        "upr_description": "d_flat = v_entry^2/(2*a_emerg)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "sourced",
+          "citation": "ERA, Introduction to ETCS braking curves, ERA_ERTMS_040026 v1.5",
+          "location": "section 3.3.1, p.12: EBD parabolic arcs at constant deceleration",
+          "note": null
+        }
+      },
+      {
+        "id": "DRC1",
+        "from_element_id": "e10",
+        "to_element_id": "e32",
+        "operator": "affine",
+        "expression": "e32 = 1.36944*e10 + 38.8847*e11 + 38.8847*e28 + -191.702",
+        "description": "d_react = v_entry*(t_react+t_bw)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.3694444444019165
+        ],
+        "affine_offset": -191.70174746223375,
+        "upr_sigma": "sigma(e10) affine: coeff=1.36944 offset=-191.702",
+        "upr_description": "d_react = v_entry*(t_react+t_bw)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DRC2",
+        "from_element_id": "e11",
+        "to_element_id": "e32",
+        "operator": "affine",
+        "expression": "e32 = 1.36944*e10 + 38.8847*e11 + 38.8847*e28 + -191.702",
+        "description": "d_react = v_entry*(t_react+t_bw)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          38.88473579536367
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e11) affine: coeff=38.8847 offset=0",
+        "upr_description": "d_react = v_entry*(t_react+t_bw)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DRC3",
+        "from_element_id": "e28",
+        "to_element_id": "e32",
+        "operator": "affine",
+        "expression": "e32 = 1.36944*e10 + 38.8847*e11 + 38.8847*e28 + -191.702",
+        "description": "d_react = v_entry*(t_react+t_bw)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          38.88473579414727
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e28) affine: coeff=38.8847 offset=0",
+        "upr_description": "d_react = v_entry*(t_react+t_bw)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DBR1",
+        "from_element_id": "e31",
+        "to_element_id": "e4",
+        "operator": "affine",
+        "expression": "e4 = 1*e31 + 1*e32 + 4.31969e-08",
+        "description": "d_brake = d_flat + d_react",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999999912431
+        ],
+        "affine_offset": 4.319690560805611e-08,
+        "upr_sigma": "sigma(e31) affine: coeff=1 offset=4.31969e-08",
+        "upr_description": "d_brake = d_flat + d_react",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DBR2",
+        "from_element_id": "e32",
+        "to_element_id": "e4",
+        "operator": "affine",
+        "expression": "e4 = 1*e31 + 1*e32 + 4.31969e-08",
+        "description": "d_brake = d_flat + d_react",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999998206851
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e32) affine: coeff=1 offset=0",
+        "upr_description": "d_brake = d_flat + d_react",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "EPO1",
+        "from_element_id": "e29",
+        "to_element_id": "e5",
+        "operator": "affine",
+        "expression": "e5 = 1*e29 + 1007.4*e30 + 0.03*e31 + -30.2221",
+        "description": "err_pos = err_fixed + odo_pct*d_flat",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.0000000000231484
+        ],
+        "affine_offset": -30.222078760198613,
+        "upr_sigma": "sigma(e29) affine: coeff=1 offset=-30.2221",
+        "upr_description": "err_pos = err_fixed + odo_pct*d_flat",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "EPO2",
+        "from_element_id": "e30",
+        "to_element_id": "e5",
+        "operator": "affine",
+        "expression": "e5 = 1*e29 + 1007.4*e30 + 0.03*e31 + -30.2221",
+        "description": "err_pos = err_fixed + odo_pct*d_flat",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1007.4026253192869
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e30) affine: coeff=1007.4 offset=0",
+        "upr_description": "err_pos = err_fixed + odo_pct*d_flat",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "EPO3",
+        "from_element_id": "e31",
+        "to_element_id": "e5",
+        "operator": "affine",
+        "expression": "e5 = 1*e29 + 1007.4*e30 + 0.03*e31 + -30.2221",
+        "description": "err_pos = err_fixed + odo_pct*d_flat",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.030000000000160485
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e31) affine: coeff=0.03 offset=0",
+        "upr_description": "err_pos = err_fixed + odo_pct*d_flat",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DSF1",
+        "from_element_id": "e4",
+        "to_element_id": "e6",
+        "operator": "affine",
+        "expression": "e6 = 1*e4 + 1*e5 + 3.54712e-08",
+        "description": "d_safe = d_brake + err_pos",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999999639758
+        ],
+        "affine_offset": 3.5471202863845974e-08,
+        "upr_sigma": "sigma(e4) affine: coeff=1 offset=3.54712e-08",
+        "upr_description": "d_safe = d_brake + err_pos",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DSF2",
+        "from_element_id": "e5",
+        "to_element_id": "e6",
+        "operator": "affine",
+        "expression": "e6 = 1*e4 + 1*e5 + 3.54712e-08",
+        "description": "d_safe = d_brake + err_pos",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          1.0000000001544405
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e5) affine: coeff=1 offset=0",
+        "upr_description": "d_safe = d_brake + err_pos",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "ETR1",
+        "from_element_id": "e43",
+        "to_element_id": "e7",
+        "operator": "affine",
+        "expression": "e7 = 0.8696*e43 + 575.025*e37 + -500.042",
+        "description": "E_trac = P_wheel*t_run",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.869599999994712
+        ],
+        "affine_offset": -500.04173999391844,
+        "upr_sigma": "sigma(e43) affine: coeff=0.8696 offset=-500.042",
+        "upr_description": "E_trac = P_wheel*t_run",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "ETR2",
+        "from_element_id": "e37",
+        "to_element_id": "e7",
+        "operator": "affine",
+        "expression": "e7 = 0.8696*e43 + 575.025*e37 + -500.042",
+        "description": "E_trac = P_wheel*t_run",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          575.0249999965032
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e37) affine: coeff=575.025 offset=0",
+        "upr_description": "E_trac = P_wheel*t_run",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PHT1",
+        "from_element_id": "e7",
+        "to_element_id": "e8",
+        "operator": "affine",
+        "expression": "e8 = 0.1*e7 + -125.01*e38 + 200.017*e39 + 25.0021",
+        "description": "P_heat = E_trac*(1-eta_regen)*duty_frac",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.0999999999993919
+        ],
+        "affine_offset": 25.002087007257472,
+        "upr_sigma": "sigma(e7) affine: coeff=0.1 offset=25.0021",
+        "upr_description": "P_heat = E_trac*(1-eta_regen)*duty_frac",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PHT2",
+        "from_element_id": "e38",
+        "to_element_id": "e8",
+        "operator": "affine",
+        "expression": "e8 = 0.1*e7 + -125.01*e38 + 200.017*e39 + 25.0021",
+        "description": "P_heat = E_trac*(1-eta_regen)*duty_frac",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -125.010435005161
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e38) affine: coeff=-125.01 offset=0",
+        "upr_description": "P_heat = E_trac*(1-eta_regen)*duty_frac",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "PHT3",
+        "from_element_id": "e39",
+        "to_element_id": "e8",
+        "operator": "affine",
+        "expression": "e8 = 0.1*e7 + -125.01*e38 + 200.017*e39 + 25.0021",
+        "description": "P_heat = E_trac*(1-eta_regen)*duty_frac",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          200.01669598457283
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e39) affine: coeff=200.017 offset=0",
+        "upr_description": "P_heat = E_trac*(1-eta_regen)*duty_frac",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "EEQ1",
+        "from_element_id": "e1",
+        "to_element_id": "e44",
+        "operator": "affine",
+        "expression": "e44 = 3.02334*e1 + -0.193476*e40 + -1.46384e-08",
+        "description": "E_eq = 1500*v_train^2/(127*R_curve)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          3.0233395062138184
+        ],
+        "affine_offset": -1.4638430911873002e-08,
+        "upr_sigma": "sigma(e1) affine: coeff=3.02334 offset=-1.46384e-08",
+        "upr_description": "E_eq = 1500*v_train^2/(127*R_curve)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "EEQ2",
+        "from_element_id": "e40",
+        "to_element_id": "e44",
+        "operator": "affine",
+        "expression": "e44 = 3.02334*e1 + -0.193476*e40 + -1.46384e-08",
+        "description": "E_eq = 1500*v_train^2/(127*R_curve)",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -0.19347564744975898
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e40) affine: coeff=-0.193476 offset=0",
+        "upr_description": "E_eq = 1500*v_train^2/(127*R_curve)",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DCT1",
+        "from_element_id": "e44",
+        "to_element_id": "e9",
+        "operator": "affine",
+        "expression": "e9 = 1*e44 + -1*e41 + 1.84017e-08",
+        "description": "delta_cant = E_eq - E_applied",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          0.9999999999430077
+        ],
+        "affine_offset": 1.840170682498865e-08,
+        "upr_sigma": "sigma(e44) affine: coeff=1 offset=1.84017e-08",
+        "upr_description": "delta_cant = E_eq - E_applied",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "DCT2",
+        "from_element_id": "e41",
+        "to_element_id": "e9",
+        "operator": "affine",
+        "expression": "e9 = 1*e44 + -1*e41 + 1.84017e-08",
+        "description": "delta_cant = E_eq - E_applied",
+        "upr_type": "parametric",
+        "affine_coeff": [
+          -1.000000000037856
+        ],
+        "affine_offset": 0.0,
+        "upr_sigma": "sigma(e41) affine: coeff=-1 offset=0",
+        "upr_description": "delta_cant = E_eq - E_applied",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "affine_linearization",
+          "witness": 0.0,
+          "margin": 0,
+          "note": "operating-point linearization (affine)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": null
+        }
+      },
+      {
+        "id": "CR1",
+        "from_element_id": "e6",
+        "to_element_id": "f12",
+        "operator": "<=",
+        "expression": "d_safe <= d_brake_max",
+        "description": "braking headway",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: d_safe <= d_brake_max",
+        "upr_description": "braking headway",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 1250.0,
+          "margin": 250.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "rule edge; provenance of its threshold d_brake_max"
+        }
+      },
+      {
+        "id": "CR2",
+        "from_element_id": "e1",
+        "to_element_id": "f13",
+        "operator": "<=",
+        "expression": "v_train <= v_max",
+        "description": "line speed",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: v_train <= v_max",
+        "upr_description": "line speed",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 160.0,
+          "margin": 40.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "rule edge; provenance of its threshold v_max"
+        }
+      },
+      {
+        "id": "CR3",
+        "from_element_id": "e9",
+        "to_element_id": "f14",
+        "operator": "<=",
+        "expression": "delta_cant <= cant_max",
+        "description": "cant deficiency",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: delta_cant <= cant_max",
+        "upr_description": "cant deficiency",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 120.0,
+          "margin": 30.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "rule edge; provenance of its threshold cant_max"
+        }
+      },
+      {
+        "id": "CR4",
+        "from_element_id": "e8",
+        "to_element_id": "f15",
+        "operator": "<=",
+        "expression": "P_heat <= P_heat_max",
+        "description": "resistor thermal",
+        "upr_type": "constraint_based",
+        "upr_sigma": "guard: P_heat <= P_heat_max",
+        "upr_description": "resistor thermal",
+        "consistency_check_result": {
+          "is_consistent": true,
+          "method": "CZ interval check",
+          "witness": 50.0,
+          "margin": 30.0,
+          "note": "requirement check (preserved)"
+        },
+        "provenance": {
+          "status": "assumption",
+          "citation": null,
+          "location": null,
+          "note": "rule edge; provenance of its threshold P_heat_max"
+        }
+      }
+    ],
+    "provenance": {
+      "created_by": "corpus propagation-depth rebuild (MMSCORE phase2-gate)",
+      "date": "2026-08-19",
+      "references": [
+        "https://www.era.europa.eu/content/braking-curves",
+        "https://doi.org/10.1016/j.trpro.2018.12.189",
+        "Koper-Olecka et al., ETCS braking-curve simulation"
+      ],
+      "purpose": "Restore ETCS braking/traction/cant chains; LP-attribution root preserved on f_contam (A!=[]), affine-only."
+    }
+  }
+]

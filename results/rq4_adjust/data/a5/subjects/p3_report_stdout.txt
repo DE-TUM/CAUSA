@@ -1,0 +1,9 @@
+C2 fallback per subject: CAUSA-joint fired/solved, secondary fired/solved
+  automotive       1 / 1    1 / 1
+  building_hvac    2 / 2    0 / 0
+  cocome           0 / 1    0 / 0
+  medical          2 / 2    0 / 0
+  railway          2 / 2    0 / 0
+  satellite        1 / 1    0 / 0
+  smart_grid       1 / 1    0 / 0
+elements: 10

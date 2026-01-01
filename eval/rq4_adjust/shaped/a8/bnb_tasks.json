@@ -1,0 +1,264 @@
+[
+ {
+  "id": "cocome/RT",
+  "file": "data/CoCoME-data/cocome_mms.json",
+  "sid": "cocome_qos_01_trading_system_sale",
+  "element": "RT",
+  "kind": "limit_hi",
+  "limit": 13.2,
+  "seed_order": [
+   "D_db",
+   "D_logic",
+   "D_sess",
+   "lambda"
+  ],
+  "seeds": [
+   [
+    0.23405796920712607,
+    0.0,
+    1.0,
+    0.14830849389793144
+   ],
+   [
+    0.3173623803922965,
+    0.3173623803922965,
+    0.3173623803922965,
+    0.3173623803922965
+   ],
+   [
+    0.11520961240148608,
+    0.0,
+    1.0,
+    1.0
+   ],
+   [
+    0.0,
+    0.14211133526714548,
+    0.0,
+    1.0
+   ]
+  ]
+ },
+ {
+  "id": "v21/wind_turbine/R-WIND-1",
+  "file": "data/CPS-MMS-dataset/wind_turbine_fatigue_mms.json",
+  "sid": "wind_mms_01_full_turbine_system",
+  "element": "P_elec",
+  "kind": "mag",
+  "eps": 2000,
+  "rule_element": "P_elec_min",
+  "nondeg_part_not_addressed": false,
+  "seed_order": [
+   "Cp_op",
+   "eta_dt",
+   "rho_air",
+   "v_hub"
+  ],
+  "seeds": [
+   [
+    0.3079170846178199,
+    0.1040685834796422,
+    1.0,
+    0.0
+   ],
+   [
+    0.10427330674883706,
+    0.10427330674883706,
+    0.10427330674883706,
+    0.10427330674883706
+   ],
+   [
+    0.23345658419293613,
+    1.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    1.0,
+    0.08633150008608936
+   ]
+  ]
+ },
+ {
+  "id": "R-MSL-SignalGenerator-r2__i__start-eps10",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "r2__i__start",
+  "kind": "mag",
+  "eps": 0.001,
+  "a6_ratio_to_tighten_all": 1.3445408184565113,
+  "seed_order": [
+   "R1",
+   "VAmp",
+   "Vps"
+  ],
+  "seeds": [
+   [
+    0.8999999999999999,
+    0.07870020530213183,
+    0.42542374940573363
+   ],
+   [
+    0.4933080500477445,
+    0.4933080500477445,
+    0.4933080500477445
+   ],
+   [
+    1.0,
+    0.04462605931348662,
+    1.0
+   ],
+   [
+    1.0,
+    0.04462605931348662,
+    1.0
+   ]
+  ]
+ },
+ {
+  "id": "R-MSL-SignalGenerator-r2__i__start-eps5",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "r2__i__start",
+  "kind": "mag",
+  "eps": 0.0005,
+  "a6_ratio_to_tighten_all": 1.1727075795015045,
+  "seed_order": [
+   "R1",
+   "VAmp",
+   "Vps"
+  ],
+  "seeds": [
+   [
+    0.5729097269543784,
+    0.0,
+    0.29999999999999993
+   ],
+   [
+    0.2831682686792192,
+    0.2831682686792192,
+    0.2831682686792192
+   ],
+   [
+    0.45012428641621227,
+    0.0,
+    1.0
+   ],
+   [
+    0.9725398834216321,
+    0.0,
+    0.0
+   ]
+  ]
+ },
+ {
+  "id": "R-MSL-SignalGenerator-C-eps10",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "C",
+  "kind": "mag",
+  "eps": 3.7499999999999997e-06,
+  "a6_ratio_to_tighten_all": 1.0947410078331252,
+  "seed_order": [
+   "R",
+   "VAmp",
+   "Vps"
+  ],
+  "seeds": [
+   [
+    0.3009815283549457,
+    0.3009815283549457,
+    0.3009815283549457
+   ],
+   [
+    0.3109349319502144,
+    0.3109349319502144,
+    0.3109349319502144
+   ],
+   [
+    0.0,
+    0.0,
+    0.9999999999881766
+   ],
+   [
+    0.0,
+    0.0,
+    0.9999999999881766
+   ]
+  ]
+ },
+ {
+  "id": "R-MSL-DCPM_CurrentControlled-k-eps10",
+  "file": "subjects/msl/scenarios/DCPM_CurrentControlled_mms.json",
+  "sid": "msl_Modelica.Electrical.Machines.Examples.DCMachines.DCPM_CurrentControlled",
+  "element": "k",
+  "kind": "mag",
+  "eps": 0.07500000000000001,
+  "a6_ratio_to_tighten_all": 1.0734315088902902,
+  "seed_order": [
+   "Ts",
+   "dcpmData__La",
+   "dcpmData__Ra"
+  ],
+  "seeds": [
+   [
+    0.09703319989147204,
+    0.5999999999999996,
+    0.6000000000000001
+   ],
+   [
+    0.4303286890944946,
+    0.4303286890944946,
+    0.4303286890944946
+   ],
+   [
+    0.0,
+    0.6712157551382916,
+    1.0
+   ],
+   [
+    0.0,
+    0.9999999999772626,
+    0.0
+   ]
+  ]
+ },
+ {
+  "id": "R-MSL-SignalGenerator-r2__i__start-eps2",
+  "file": "subjects/msl/scenarios/SignalGenerator_mms.json",
+  "sid": "msl_Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+  "element": "r2__i__start",
+  "kind": "mag",
+  "eps": 0.0002,
+  "a6_ratio_to_tighten_all": 1.0693105234128975,
+  "seed_order": [
+   "R1",
+   "VAmp",
+   "Vps"
+  ],
+  "seeds": [
+   [
+    0.24999999999999986,
+    0.0,
+    0.20474899192184173
+   ],
+   [
+    0.12443244378573581,
+    0.12443244378573581,
+    0.12443244378573581
+   ],
+   [
+    0.03491694144304347,
+    0.0,
+    1.0
+   ],
+   [
+    0.39584064396785834,
+    0.0,
+    0.0
+   ]
+  ]
+ }
+]

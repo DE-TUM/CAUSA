@@ -1,0 +1,7 @@
+subject,rules,median_sources,median_attribution_s,median_whatif_s,median_ratio_whatif_over_attribution
+corpus,16,5.0,1.4286,8.5548,4.737
+UncertainTree,2,2.0,0.3058,0.6071,1.984
+CoCoME,2,4.0,0.3372,1.2528,3.715
+AADL A,73,6,0.5515,2.5061,6.181
+AADL B,26,2.0,0.7349,1.5929,2.211
+libraries,47,2,0.0086,0.0131,1.406

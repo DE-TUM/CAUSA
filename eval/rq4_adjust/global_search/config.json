@@ -1,0 +1,4 @@
+{
+ "remainderMode": "shaped",
+ "note": "A9: the refined search (a9_refined.m) solves the A8 shaped program relative to its base (a9_plan_base.py, mode shaped); the exact search (a9_exact.py) replays the tape and has no remainder mode. Tasks: stage2c_tasks.json (refined, both seeds), stage1_tasks.json (exact)."
+}

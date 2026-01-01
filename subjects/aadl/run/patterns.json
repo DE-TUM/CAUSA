@@ -1,0 +1,7 @@
+{
+ "tasks": "subjects/aadl/patterns/tasks_violated.json",
+ "tag": "aadl_patterns",
+ "out": "results/rq3_score/rerun/aadl/patterns",
+ "remainderMode": "fixed",
+ "note": "New AADL subject (subjects/aadl/REPORT.md). Violated rules only; tasks_all.json has every rule."
+}

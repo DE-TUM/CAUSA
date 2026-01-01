@@ -1,0 +1,4 @@
+eq8        total 23.0598 (x1.0000 of Eq. 8)  more than Eq. 8 in 0 of 28 groups, max ratio 1, fails in 0
+greedy     total 23.9258 (x1.0376 of Eq. 8)  more than Eq. 8 in 1 of 28 groups, max ratio 1.43, fails in 0
+tight      total 23.7917 (x1.0317 of Eq. 8)  more than Eq. 8 in 3 of 28 groups, max ratio 1.33, fails in 0
+exhaustive total 30 (x1.3010 of Eq. 8)  more than Eq. 8 in 27 of 28 groups, max ratio 36.24, fails in 0

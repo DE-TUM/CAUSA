@@ -1,0 +1,107 @@
+{
+  "id": "F05_redundancy_ret_by_arr",
+  "covers": [
+    "redundancy through the facts (mag_ret implied by mag_arr)"
+  ],
+  "elements": [
+    {
+      "name": "s1",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "s2",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "x",
+      "band": true,
+      "value": null
+    },
+    {
+      "name": "x_lim",
+      "band": false,
+      "value": 100.0
+    }
+  ],
+  "relations": [
+    {
+      "id": "R1",
+      "kind": "physical",
+      "target": "x",
+      "inputs": [
+        "s1",
+        "s2"
+      ],
+      "form": "affine",
+      "coeffs": [
+        1,
+        1
+      ],
+      "offset": 0
+    },
+    {
+      "id": "L_x",
+      "kind": "rule_edge",
+      "bounded": "x",
+      "bound": "x_lim",
+      "operator": "<="
+    }
+  ],
+  "rules": [
+    {
+      "id": "q1",
+      "element": "x",
+      "phi": {
+        "op": "mag",
+        "k": "arr",
+        "eps": 1
+      }
+    },
+    {
+      "id": "q2",
+      "element": "x",
+      "phi": {
+        "op": "mag",
+        "k": "ret",
+        "eps": 1.5
+      }
+    }
+  ],
+  "expected": {
+    "rules": {
+      "q1": {
+        "status": "defined",
+        "group": [
+          "x"
+        ],
+        "redundancy": "irredundant",
+        "conditional": false
+      },
+      "q2": {
+        "status": "defined",
+        "group": [
+          "x"
+        ],
+        "redundancy": "redundant",
+        "conditional": true
+      }
+    },
+    "groups": [
+      {
+        "base_elements": [
+          "x"
+        ],
+        "rules": [
+          "q1",
+          "q2"
+        ],
+        "contradiction": false,
+        "mus": [],
+        "equivalence_classes": []
+      }
+    ]
+  },
+  "derivation": "Sat at all zero. q2 redundant: q1 AND rho>1.5 needs rho <= r <= 1 < 1.5, unsat. Not vacuous: facts AND rho>1.5 is sat (rho=r=2, a(s1)=2). q1 irredundant: q2 AND r>1 is sat at r=2, rho=1, a(s1)=2. q2 does not imply q1, so there is no equivalence. [OQ-12 amendment 2026-10-01: retained readings need a declared value limit; limit added here so the tested facts are unchanged.] [P-A1 conditional_on_definedness: q2 (mag_ret) is redundant and reads a retained reading.]"
+}

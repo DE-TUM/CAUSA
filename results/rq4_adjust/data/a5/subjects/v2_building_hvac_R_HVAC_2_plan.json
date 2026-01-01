@@ -1,0 +1,106 @@
+{
+ "provenance": "analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T14:18:42 generator=eval_fix/phase3_build/p3_plan.py from=v2_building_hvac_R_HVAC_2_info.jsonl",
+ "tasks": [
+  {
+   "id": "v2/building_hvac/R-HVAC-2",
+   "element": "U_facade",
+   "kind": "mag",
+   "R_e": [
+    "R_struct",
+    "R_surf",
+    "d_ins",
+    "lambda_ins"
+   ],
+   "path": [
+    "d_ins",
+    "lambda_ins",
+    "R_struct",
+    "R_surf"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 0.19785728522759682,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "R_struct": 1.0,
+     "R_surf": 1.0,
+     "d_ins": 0.0,
+     "lambda_ins": 0.5862449001045987
+    },
+    "rhat_cert": 0.04999999999995001,
+    "sum_k": 2.5862449001045986,
+    "sum_k_upper_bound": 2.586244900105415,
+    "gap": 8.161609905223306e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "R_struct": 1.0,
+     "R_surf": 1.0,
+     "d_ins": 0.0,
+     "lambda_ins": 0.5862449001045985
+    },
+    "sum_k": 2.5862449001045986,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 2.586244900105415,
+    "gap": 8.163425167632269e-13,
+    "rounding_loss": 9.761675217341351e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "d_ins"
+   ],
+   "affine": [
+    "d_ins"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "d_ins"
+   },
+   "largest_band_evaldefs": {
+    "choice": "d_ins",
+    "flagged": []
+   },
+   "greedy_order": [
+    "d_ins",
+    "R_struct",
+    "lambda_ins",
+    "R_surf"
+   ],
+   "rel_band": {
+    "R_struct": 0.39999999999999997,
+    "R_surf": 0.14018691588785046,
+    "d_ins": 0.4000000000000001,
+    "lambda_ins": 0.2
+   },
+   "contrib_order": [
+    "d_ins",
+    "lambda_ins",
+    "R_struct",
+    "R_surf"
+   ],
+   "causa_secondary": [
+    {
+     "source": "d_ins",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "R_struct": "M3",
+    "R_surf": "M3",
+    "d_ins": "M3",
+    "lambda_ins": "M3"
+   }
+  }
+ ]
+}

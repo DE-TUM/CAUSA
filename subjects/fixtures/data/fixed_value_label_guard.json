@@ -1,0 +1,100 @@
+[
+ {
+  "scenario_id": "fixture_fixed_value_label_guard",
+  "name": "label",
+  "description": "OD2 decision 2: a text-label fixed_value loads as non-numeric; used only by a guarded UPR it loads and runs.",
+  "models": [
+   {
+    "id": "M",
+    "name": "M",
+    "elements": [
+     {
+      "id": "e1",
+      "name": "b_sw",
+      "symbol": "b_sw",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "hand-written fixture",
+       "min": 0.0,
+       "max": 1.0,
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.5,
+        "G": [
+         0.5
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "f2",
+      "name": "mode",
+      "symbol": "mode",
+      "unit": "-",
+      "fixed_value": "label_a",
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "fixture"
+      }
+     },
+     {
+      "id": "e3",
+      "name": "y",
+      "symbol": "y",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "hand-written fixture",
+       "min": -1.0,
+       "max": 1.0,
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "G1",
+    "from_element_id": "e1",
+    "to_element_id": "f2",
+    "operator": "guarded",
+    "expression": "b_sw=1 => mode=label_a",
+    "upr_type": "guarded",
+    "upr_sigma": "sigma(b_sw)=label_a if b_sw=1"
+   }
+  ],
+  "correlations": []
+ }
+]

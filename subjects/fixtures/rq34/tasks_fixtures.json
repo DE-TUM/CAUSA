@@ -1,0 +1,82 @@
+[
+ {
+  "id": "Q01_basic",
+  "file": "eval_fix/phase3_build/fixtures/Q01_basic.json",
+  "sid": "Q01_basic",
+  "element": "e",
+  "kind": "mag",
+  "eps": 3
+ },
+ {
+  "id": "Q02_coupling_reversal",
+  "file": "eval_fix/phase3_build/fixtures/Q02_coupling_reversal.json",
+  "sid": "Q02_coupling_reversal",
+  "element": "e",
+  "kind": "mag",
+  "eps": 0.4
+ },
+ {
+  "id": "Q03_coupling_only_source",
+  "file": "eval_fix/phase3_build/fixtures/Q03_coupling_only_source.json",
+  "sid": "Q03_coupling_only_source",
+  "element": "e",
+  "kind": "mag",
+  "eps": 1.5
+ },
+ {
+  "id": "Q04_zero_centre",
+  "file": "eval_fix/phase3_build/fixtures/Q04_zero_centre.json",
+  "sid": "Q04_zero_centre",
+  "element": "e",
+  "kind": "mag",
+  "eps": 3
+ },
+ {
+  "id": "Q05_nonlinear_readback",
+  "file": "eval_fix/phase3_build/fixtures/Q05_nonlinear_readback.json",
+  "sid": "Q05_nonlinear_readback",
+  "element": "e",
+  "kind": "mag",
+  "eps": 1.5
+ },
+ {
+  "id": "Q08_exhaustive_cap",
+  "file": "eval_fix/phase3_build/fixtures/Q08_exhaustive_cap.json",
+  "sid": "Q08_exhaustive_cap",
+  "element": "e",
+  "kind": "mag",
+  "eps": 5.5
+ },
+ {
+  "id": "Q09_unrepresentable_k",
+  "file": "eval_fix/phase3_build/fixtures/Q09_unrepresentable_k.json",
+  "sid": "Q09_unrepresentable_k",
+  "element": "e",
+  "kind": "mag",
+  "eps": 3
+ },
+ {
+  "id": "Q10_codeviating_rounding",
+  "file": "eval_fix/phase3_build/fixtures/Q10_codeviating_rounding.json",
+  "sid": "Q10_codeviating_rounding",
+  "element": "e",
+  "kind": "mag",
+  "eps": 1.75
+ },
+ {
+  "id": "Q11_running_example",
+  "file": "eval_fix/phase3_build/fixtures/Q11_running_example.json",
+  "sid": "Q11_running_example",
+  "element": "T",
+  "kind": "mag",
+  "eps": 5
+ },
+ {
+  "id": "Q06_cocome",
+  "file": "data/CoCoME-data/cocome_mms.json",
+  "sid": "cocome_qos_01_trading_system_sale",
+  "element": "RT",
+  "kind": "limit_hi",
+  "limit": 13.2
+ }
+]

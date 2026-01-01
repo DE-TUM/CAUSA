@@ -1,0 +1,86 @@
+iFS core (propagation substrate) — pinned dependency, never edited by MMSCORE.
+
+remote  : <anonymized-repository>/ifscore.git
+branch  : main
+commit  : earlier-core-pin
+cora    : CORA v2025.2.0
+
+Resolution (see src/+mmscore/coreRoot.m):
+  1. env MMSCORE_IFS_CORE
+  2. extern/ifscore            (git submodule OR anonymized vendored snapshot)
+  3. ifs_core_path.local.txt     (per-machine dev clone; gitignored)
+
+The resolver pin-verifies HEAD == earlier-core-pin and ERRORS on mismatch (it used to
+only warn, which is how a 101-commit drift went unnoticed — see below). A
+deliberate override is available; see "Escape hatch".
+
+SUBMODULE IS NOW UNBLOCKED. The previous pin ec585ff was the tip of the
+local-only branch `relational-upr` and was never pushed, so `git submodule add`
+could not check it out. earlier-core-pin is the tip of `main` AND equals `origin/main`,
+i.e. it is published. The submodule can now be created:
+
+  git submodule add <anonymized-repository>/ifscore.git extern/ifscore
+  git -C extern/ifscore checkout earlier-core-pin
+
+Until that is done, dev continues to use the local clone via
+ifs_core_path.local.txt (resolution step 3).
+
+For the anonymized reviewer artifact, replace extern/ifscore with a vendored
+snapshot of the commit (provenance scrubbed) — a one-line change to the resolver
+precedence; nothing else in MMSCORE references the core path directly.
+
+Escape hatch (deliberate override of the pin check):
+  setenv('MMSCORE_ALLOW_PIN_MISMATCH','1')   % downgrades the error to a warning
+Use only for intentional substrate experiments. Any result produced under the
+override is NOT comparable to the numbers of record and must be labelled so.
+
+--------------------------------------------------------------------------
+PIN HISTORY
+
+ec585ff (branch relational-upr, unpublished)  — Phase-0/Phase-1 pin.
+earlier-core-pin (branch main, published)              — current pin.
+
+  git rev-list ec585ff..earlier-core-pin   ->  104 commits (earlier-core-pin is a descendant;
+                                      nothing from the old pin was lost)
+
+  git diff --name-status ec585ff earlier-core-pin -- src   ->  16 files, confined to
+  +io and +prop, plus one addition in +decide:
+
+    A  src/+mms/+decide/nominalBaseline.m
+    M  src/+mms/+io/importEnsure.m
+    M  src/+mms/+io/readScenario.m
+    M  src/+mms/+io/writeScenario.m
+    D  src/+mms/+prop/AffineMap.m          <-- retired, see below
+    A  src/+mms/+prop/BlockRelation.m
+    M  src/+mms/+prop/BoolRelation.m
+    M  src/+mms/+prop/DiscreteRelation.m
+    M  src/+mms/+prop/Relation.m
+    M  src/+mms/+prop/UPR.m
+    M  src/+mms/+prop/apply.m
+    M  src/+mms/+prop/boolCompatibility.m
+    M  src/+mms/+prop/compatibility.m
+    M  src/+mms/+prop/conjoin.m
+    M  src/+mms/+prop/discreteCompatibility.m
+    M  src/+mms/+prop/sweep.m
+
+  UNCHANGED between the two pins: +rep (CZ, MixedSet, LZ), +decide/support,
+  +decide/isEmpty, +id, +util, +internal, +field, +graph. There is no
+  +rep -> +prop or +decide -> +prop dependency. MMSCORE's attribution and
+  propagation hot path (runScenario -> mms.rep.CZ / mms.decide.isEmpty;
+  adapters -> mms.decide.support / mms.id.mint) therefore reads the same
+  substrate code under both pins.
+
+BREAKING CHANGE ABSORBED BY THIS BUMP
+
+  mms.prop.AffineMap is RETIRED (deleted upstream). The functional transfer
+  map sigma(x) = F x + f is now expressed as an n-ary relation:
+
+      mms.prop.AffineMap(F, f)   ->   mms.prop.Relation.fromAffine(F, f)
+
+  which lowers to Relation(-F, eye(nt), f, aligned=true). The `aligned` flag
+  makes it apply in exactly the compatibility mode the AffineMap path used
+  (see ifscore src/+mms/+prop/Relation.m:13-21 and :29-34, and the explicit
+  rejection message in UPR.m:27). tests/run_phase1_tests.m:22 was updated
+  accordingly; the propagated interval it asserts is unchanged.
+
+SEAMS results-of-record (source-to-port-from, never edited): ac05b36

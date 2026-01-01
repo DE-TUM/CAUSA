@@ -1,0 +1,49 @@
+CAUSA ready: root <WORK>\CAUSA, core 84262bf68497, CORA v2025.2.0
+CAUSA ready: root <WORK>\CAUSA, core 84262bf68497, CORA v2025.2.0
+# provenance analysis=008007eec62b core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-15T10:51:51
+CAUSA ready: root <WORK>\CAUSA, core 84262bf68497, CORA v2025.2.0
+  [v1_COMMITTED] missing <WORK>\CAUSA\eval\rq1_audit\corpus_rules\..\..\committed_corpus\CPS-MMS-dataset -- skipped
+  [v2_REBUILT] R-AUTO-1   automotive     T_motor_max  guard=admit invariant=block  rho=8          r_e=25.957     v_e=+5.957 <-- DISAGREE
+  [v2_REBUILT] R-AUTO-2   automotive     P_min        guard=admit invariant=admit  rho=5.2401     r_e=5.8267     v_e=-0.1733
+  [v2_REBUILT] R-AUTO-3   automotive     K_min        guard=undefined invariant=undefined  rho=3          r_e=1.875      v_e=+0.375
+  [v2_REBUILT] R-RAIL-1   railway        d_brake_max  guard=admit invariant=block  rho=154.44     r_e=1476.4     v_e=+1276 <-- DISAGREE
+  [v2_REBUILT] R-RAIL-2   railway        cant_max     guard=admit invariant=block  rho=8          r_e=205.97     v_e=+186 <-- DISAGREE
+  [v2_REBUILT] R-RAIL-3   railway        d_brake_max  guard=undefined invariant=undefined  rho=154.44     r_e=1476.4     v_e=+1426
+  [v2_REBUILT] R-MED-1    medical        P_max        guard=admit invariant=block  rho=15         r_e=91.734     v_e=+76.73 <-- DISAGREE
+  [v2_REBUILT] R-MED-2    medical        CO_min       guard=admit invariant=block  rho=0.8        r_e=3.0129     v_e=+2.013 <-- DISAGREE
+  [v2_REBUILT] R-MED-3    medical        C_max        guard=undefined invariant=undefined  rho=20         r_e=72.477     v_e=+52.48
+  [v2_REBUILT] R-SAT-1    satellite      SOC_min      guard=admit invariant=admit  rho=8          r_e=7.2088     v_e=-0.7912
+  [v2_REBUILT] R-SAT-2    satellite      mem_max      guard=admit invariant=block  rho=64         r_e=249.07     v_e=+185.1 <-- DISAGREE
+  [v2_REBUILT] R-SAT-3    satellite      f_min        guard=undefined invariant=undefined  rho=5          r_e=7.8889     v_e=+5.889
+  [v2_REBUILT] R-HVAC-1   building_hvac  T_max        guard=admit invariant=block  rho=0.36364    r_e=15.329     v_e=+13.33 <-- DISAGREE
+  [v2_REBUILT] R-HVAC-2   building_hvac  U_max        guard=admit invariant=block  rho=0.03       r_e=0.19786    v_e=+0.1479 <-- DISAGREE
+  [v2_REBUILT] R-HVAC-3   building_hvac  T_max        guard=undefined invariant=undefined  rho=0.36364    r_e=15.329     v_e=+14.33
+  [v2_REBUILT] R-ROB-1    robot_welding  tol_r        guard=admit invariant=block  rho=0.055739   r_e=24.061     v_e=+23.56 <-- DISAGREE
+  [v2_REBUILT] R-ROB-2    robot_welding  m_max        guard=admit invariant=block  rho=0.2        r_e=0.6        v_e=+0.3 <-- DISAGREE
+  [v2_REBUILT] R-ROB-3    robot_welding  tol_r        guard=undefined invariant=undefined  rho=0.055739   r_e=24.061     v_e=+23.86
+  [v2_REBUILT] R-WIND-1   wind_turbine   P_elec_min   guard=admit invariant=block  rho=750        r_e=5478.8     v_e=+3479 <-- DISAGREE
+  [v2_REBUILT] R-WIND-2   wind_turbine   u_max        guard=admit invariant=block  rho=0.12748    r_e=0.50609    v_e=+0.2561 <-- DISAGREE
+  [v2_REBUILT] R-WIND-3   wind_turbine   N_min        guard=undefined invariant=undefined  rho=0.23842    r_e=18.973     v_e=+13.97
+  [v2_REBUILT] R-GRID-1   smart_grid     f_min        guard=admit invariant=block  rho=0.15       r_e=0.40172    v_e=+0.2017 <-- DISAGREE
+  [v2_REBUILT] R-GRID-2   smart_grid     S_max        guard=admit invariant=admit  rho=1          r_e=8.1382     v_e=-1.862
+  [v2_REBUILT] R-GRID-3   smart_grid     P_min        guard=undefined invariant=undefined  rho=2          r_e=5.4648     v_e=+3.465
+  [v2_REBUILT] R-WATER-1  water_process  pH_max       guard=admit invariant=block  rho=0.3        r_e=0.556      v_e=+0.256 <-- DISAGREE
+  [v2_REBUILT] R-WATER-2  water_process  Cl_max       guard=admit invariant=block  rho=0.3        r_e=0.96       v_e=+0.46 <-- DISAGREE
+  [v2_REBUILT] R-WATER-3  water_process  T_max        guard=admit invariant=admit  rho=4          r_e=16.749     v_e=+11.75
+  [v2_REBUILT] R-IOT-1    deltaiot       SNR_m4_gw    guard=block invariant=block  rho=2.5        r_e=2.5        v_e=+2.2
+  [v2_REBUILT] R-IOT-2    deltaiot       SNR_m4_gw    guard=block invariant=block  rho=2.5        r_e=2.5        v_e=+1.5
+  [v2_REBUILT] R-IOT-3    deltaiot       SNR_m4_gw    guard=undefined invariant=undefined  rho=2.5        r_e=2.5        v_e=+2.3
+  [v2_REBUILT] R-BRAKE-1  brake_caliper  c_max        guard=admit invariant=block  rho=1.2135     r_e=3.0172     v_e=+1.017 <-- DISAGREE
+  [v2_REBUILT] R-BRAKE-2  brake_caliper  c_max        guard=admit invariant=admit  rho=1.2135     r_e=3.0172     v_e=-0.9828
+  [v2_REBUILT] R-BRAKE-3  brake_caliper  c_max        guard=undefined invariant=undefined  rho=1.2135     r_e=3.0172     v_e=+1.517
+
+================ declared scoping rules ================
+  rules x corpus rows              : 33
+  rows with an UNDEFINED verdict (either reading; OD2) : 10 (of which malformed rules: 10)
+  readings DISAGREE on (both defined) : 16 of 23
+  source_specific degenerate under the guard : 11
+  guard admits / invariant admits  : 21 / 5
+  ADMITTED while the aggregate r_e exceeds the same eps : 1
+  rows where r_e is undefined : 0
+  rows whose invariant reading is not_guaranteed : 1
+  wrote <WORK>\CAUSA\results\rq1_audit\rerun\rules_008007e\rules\rq1_declared_rules_rules_v21.csv

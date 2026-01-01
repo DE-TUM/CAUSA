@@ -1,0 +1,33 @@
+# A12 task 2 at 174be7f7b4b3; records:
+#   icsa2027-eval:results_v21/a5/subjects/cocome_RT_info.jsonl  provenance analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-06T14:06:39
+#   icsa2027-eval:results_v21/a5/subjects/cocome_RT_runs.jsonl  provenance analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-06T14:06:44
+#   icsa2027-eval:results_v21/a5/subjects/v2_automotive_R_AUTO_1_info.jsonl  provenance analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-06T14:10:44
+#   icsa2027-eval:results_v21/a5/subjects/v2_automotive_R_AUTO_1_runs.jsonl  provenance analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-06T14:10:45
+#   icsa2027-eval:results_v21/a5/subjects/v2_building_hvac_R_HVAC_1_info.jsonl  provenance analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-07T09:24:59
+#   icsa2027-eval:results_v21/a5/subjects/v2_building_hvac_R_HVAC_1_runs.jsonl  provenance analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-07T09:25:00
+#   icsa2027-eval:results_v21/a5/subjects/v2_building_hvac_R_HVAC_2_info.jsonl  provenance analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-06T14:18:21
+#   icsa2027-eval:results_v21/a5/subjects/v2_building_hvac_R_HVAC_2_runs.jsonl  provenance analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-06T14:18:23
+#   icsa2027-eval:results_v21/a5/subjects/v2_medical_R_MED_1_info.jsonl  provenance analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-06T14:30:48
+#   icsa2027-eval:results_v21/a5/subjects/v2_medical_R_MED_1_runs.jsonl  provenance analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-06T14:30:49
+#   icsa2027-eval:results_v21/a5/subjects/v2_medical_R_MED_2_info.jsonl  provenance analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-06T14:44:12
+#   icsa2027-eval:results_v21/a5/subjects/v2_medical_R_MED_2_runs.jsonl  provenance analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-06T14:44:13
+#   icsa2027-eval:results_v21/a5/subjects/v2_railway_R_RAIL_1_info.jsonl  provenance analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-06T19:36:19
+#   icsa2027-eval:results_v21/a5/subjects/v2_railway_R_RAIL_1_runs.jsonl  provenance analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-06T19:36:22
+#   icsa2027-eval:results_v21/a5/subjects/v2_railway_R_RAIL_2_info.jsonl  provenance analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-06T23:52:42
+#   icsa2027-eval:results_v21/a5/subjects/v2_railway_R_RAIL_2_runs.jsonl  provenance analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-06T23:52:44
+#   icsa2027-eval:results_v21/a5/subjects/v2_satellite_R_SAT_2_info.jsonl  provenance analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-06T23:59:47
+#   icsa2027-eval:results_v21/a5/subjects/v2_satellite_R_SAT_2_runs.jsonl  provenance analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-06T23:59:47
+#   icsa2027-eval:results_v21/a5/subjects/v2_smart_grid_R_GRID_1_info.jsonl  provenance analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-07T00:04:38
+#   icsa2027-eval:results_v21/a5/subjects/v2_smart_grid_R_GRID_1_runs.jsonl  provenance analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-07T00:04:38
+#   icsa2027-eval:results_v21/a5/v21/v21_info.jsonl  provenance analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-06T13:00:25
+#   icsa2027-eval:results_v21/a5/v21/v21_runs.jsonl  provenance analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-06T13:00:28
+#   4dfceb1:eval_fix/msl_eval/out_v021/msl_info.jsonl  provenance analysis=65bef29d8ce6 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-07T20:10:07
+#   4dfceb1:eval_fix/msl_eval/out_v021/msl_runs.jsonl  provenance analysis=65bef29d8ce6 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-07T20:10:08
+quantity,value
+"N removals (corpus, 16 pairs)",107
+M removals on separable affine pairs (15 pairs),103
+X max |difference| on M,8.423817199343375e-15
+rest: removals (WIND-1),4
+rest: max |difference|,0.4990583095286185
+Y Modelica rules where the largest contribution is the most effective single removal,62 of 62
+STOP,none

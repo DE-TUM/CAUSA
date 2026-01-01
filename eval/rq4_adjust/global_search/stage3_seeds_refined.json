@@ -1,0 +1,105 @@
+{
+ "cocome/RT": [
+  {
+   "source": "A8 shaped",
+   "D_db": 0.23405796920712607,
+   "D_logic": 0.0,
+   "D_sess": 1.0,
+   "lambda": 0.14830849389793144
+  },
+  {
+   "source": "refined",
+   "D_db": 0.23405796920712607,
+   "D_logic": 0,
+   "D_sess": 1,
+   "lambda": 0.14830849389793144
+  }
+ ],
+ "R-MSL-SignalGenerator-r2__i__start-eps10": [
+  {
+   "source": "A8 shaped",
+   "R1": 0.8999999999999999,
+   "VAmp": 0.07870020530213183,
+   "Vps": 0.42542374940573363
+  },
+  {
+   "source": "refined",
+   "R1": 0.8999999999999999,
+   "VAmp": 0.07870020530213183,
+   "Vps": 0.42542374940573363
+  }
+ ],
+ "R-MSL-SignalGenerator-r2__i__start-eps5": [
+  {
+   "source": "A8 shaped",
+   "R1": 0.5729097269543784,
+   "VAmp": 0.0,
+   "Vps": 0.29999999999999993
+  },
+  {
+   "source": "refined",
+   "R1": 0.7195781741724515,
+   "VAmp": 0,
+   "Vps": 0.5427177997119889
+  }
+ ],
+ "R-MSL-SignalGenerator-C-eps10": [
+  {
+   "source": "A8 shaped",
+   "R": 0.3009815283549457,
+   "VAmp": 0.3009815283549457,
+   "Vps": 0.3009815283549457
+  },
+  {
+   "source": "refined",
+   "R": 0.31028419450401135,
+   "VAmp": 0.31028419450401096,
+   "Vps": 0.31028419450401146
+  }
+ ],
+ "R-MSL-DCPM_CurrentControlled-k-eps10": [
+  {
+   "source": "A8 shaped",
+   "Ts": 0.09703319989147204,
+   "dcpmData__La": 0.5999999999999996,
+   "dcpmData__Ra": 0.6000000000000001
+  },
+  {
+   "source": "refined",
+   "Ts": 0,
+   "dcpmData__La": 0.6654796679135733,
+   "dcpmData__Ra": 1
+  }
+ ],
+ "R-MSL-SignalGenerator-r2__i__start-eps2": [
+  {
+   "source": "A8 shaped",
+   "R1": 0.24999999999999986,
+   "VAmp": 0.0,
+   "Vps": 0.20474899192184173
+  },
+  {
+   "source": "refined",
+   "R1": 0.006726161771725871,
+   "VAmp": 0,
+   "Vps": 0.99238563707513
+  }
+ ],
+ "L03_square": [
+  {
+   "source": "A8 shaped",
+   "x": 0.19080441379310348
+  },
+  {
+   "source": "refined",
+   "x": 0.1908855484698295
+  }
+ ],
+ "L05_product": [
+  {
+   "source": "refined",
+   "x": 0.30897699918051297,
+   "z": 0.30897699918051297
+  }
+ ]
+}

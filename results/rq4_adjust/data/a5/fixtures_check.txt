@@ -1,0 +1,351 @@
+PASS Q01_basic                    R_e                                              got ['a', 'b', 'd'] want ['a', 'b', 'd']
+PASS Q01_basic                    path set                                         got ['a', 'b', 'd'] want ['a', 'b', 'd']
+PASS Q01_basic                    baseline r_e                                     got 4 want 4.0
+PASS Q01_basic                    rel band a                                       got 0.1 want 0.1
+PASS Q01_basic                    rel band b                                       got 0.5 want 0.5
+PASS Q01_basic                    rel band d                                       got 0.3 want 0.3
+PASS Q01_basic                    causa choice                                     got ['a'] want ['a']
+PASS Q01_basic                    causa r_e' (mean over ties)                      got 2.0 want 2.0
+PASS Q01_basic                    causa resolved fraction                          got 1.0 want 1.0
+PASS Q01_basic                    affine choice                                    got ['a'] want ['a']
+PASS Q01_basic                    affine r_e' (mean over ties)                     got 2.0 want 2.0
+PASS Q01_basic                    affine resolved fraction                         got 1.0 want 1.0
+PASS Q01_basic                    largest band choice                              got 'b' want 'b'
+PASS Q01_basic                    largest band r_e'                                got 3.5 want 3.5
+PASS Q01_basic                    largest band resolved                            got 0 want 0
+PASS Q01_basic                    secondary k                                      got 0.4999999999985001 want 0.5
+PASS Q01_basic                    secondary r_e'                                   got 2.9999999999970015 want 3.0
+PASS Q01_basic                    secondary resolved                               got 1 want 1
+PASS Q01_basic                    causa_joint status                               got 'ok' want 'ok'
+PASS Q01_basic                    causa_joint k_a                                  got 0.4999999999985001 want 0.5
+PASS Q01_basic                    causa_joint k_b                                  got 1 want 1
+PASS Q01_basic                    causa_joint k_d                                  got 1 want 1
+PASS Q01_basic                    causa_joint r_hat(k*) certified                  got 2.999999999997 want 3.0
+PASS Q01_basic                    causa_joint r_e' (re-propagated)                 got 2.9999999999970015 want 3.0
+PASS Q01_basic                    causa_joint resolved                             got 1 want 1
+PASS Q01_basic                    causa_joint cut                                  got 0.5000000000014999 want 0.5
+PASS Q01_basic                    causa_joint revised                              got 1 want 1
+PASS Q01_basic                    causa_joint models                               got 1 want 1
+PASS Q01_basic                    read-back: reported == independent re-propagation got True want True
+PASS Q01_basic                    dual upper bound >= sum k* (exact)               got True want True
+PASS Q01_basic                    gap <= 1e-9 (includes the 1e-12 interior margin) got True want True
+PASS Q01_basic                    coef_joint status                                got 'ok' want 'ok'
+PASS Q01_basic                    coef_joint k_a                                   got 0.4999999999985 want 0.5
+PASS Q01_basic                    coef_joint k_b                                   got 1 want 1
+PASS Q01_basic                    coef_joint k_d                                   got 1 want 1
+PASS Q01_basic                    coef_joint r_e' (re-propagated)                  got 2.9999999999970015 want 3.0
+PASS Q01_basic                    coef_joint resolved                              got 1 want 1
+PASS Q01_basic                    coef_joint cut                                   got 0.5000000000015 want 0.5
+PASS Q01_basic                    coef_joint revised                               got 1 want 1
+PASS Q01_basic                    coef_joint models                                got 1 want 1
+PASS Q01_basic                    tighten-all monotone grid                        got True want True
+PASS Q01_basic                    tighten-all f                                    got 0.75 want 0.75
+PASS Q01_basic                    tighten-all cut                                  got 0.75 want 0.75
+PASS Q01_basic                    exhaustive smallest size                         got 1 want 1
+PASS Q01_basic                    exhaustive subsets                               got [['a'], ['d']] want [['a'], ['d']]
+PASS Q01_basic                    exhaustive propagations                          got 4 want 4
+PASS Q01_basic                    greedy order                                     got ['b', 'd', 'a'] want ['b', 'd', 'a']
+PASS Q01_basic                    greedy removed                                   got ['b'] want ['b']
+PASS Q01_basic                    greedy last                                      got 'd' want 'd'
+PASS Q01_basic                    greedy k_last                                    got 0.6666666666660603 want 0.6666666666666666
+PASS Q01_basic                    greedy cut                                       got 1.3333333333339397 want 1.3333333333333333
+PASS Q01_basic                    greedy revised                                   got 2 want 2
+PASS Q01_basic                    greedy models                                    got 1 want 1
+PASS Q01_basic                    greedy resolved                                  got 1 want 1
+PASS Q01_basic                    greedy_contrib status                            got 'ok' want 'ok'
+PASS Q01_basic                    greedy_contrib order                             got ['a', 'd', 'b'] want ['a', 'd', 'b']
+PASS Q01_basic                    greedy_contrib removed                           got [] want []
+PASS Q01_basic                    greedy_contrib last                              got 'a' want 'a'
+PASS Q01_basic                    greedy_contrib k_last                            got 0.5 want 0.5
+PASS Q01_basic                    greedy_contrib cut                               got 0.5 want 0.5
+PASS Q01_basic                    greedy_contrib revised                           got 1 want 1
+PASS Q01_basic                    greedy_contrib resolved                          got 1 want 1
+PASS Q02_coupling_reversal        R_e                                              got ['s1', 's2', 't'] want ['s1', 's2', 't']
+PASS Q02_coupling_reversal        path set                                         got ['s1', 's2', 't'] want ['s1', 's2', 't']
+PASS Q02_coupling_reversal        baseline r_e                                     got 0.5 want 0.5
+PASS Q02_coupling_reversal        rel band s1                                      got 0.1 want 0.1
+PASS Q02_coupling_reversal        rel band s2                                      got 0.1 want 0.1
+PASS Q02_coupling_reversal        rel band t                                       got 0.5 want 0.5
+PASS Q02_coupling_reversal        causa choice                                     got ['s1', 's2'] want ['s1', 's2']
+PASS Q02_coupling_reversal        causa r_e' (mean over ties)                      got 1.5 want 1.5
+PASS Q02_coupling_reversal        causa resolved fraction                          got 0.0 want 0.0
+PASS Q02_coupling_reversal        affine choice                                    got ['s1', 's2'] want ['s1', 's2']
+PASS Q02_coupling_reversal        affine r_e' (mean over ties)                     got 1.5 want 1.5
+PASS Q02_coupling_reversal        affine resolved fraction                         got 0.0 want 0.0
+PASS Q02_coupling_reversal        largest band choice                              got 't' want 't'
+PASS Q02_coupling_reversal        largest band r_e'                                got 0 want 0.0
+PASS Q02_coupling_reversal        largest band resolved                            got 1 want 1
+PASS Q02_coupling_reversal        secondary: none                                  got True want True
+PASS Q02_coupling_reversal        causa_joint status                               got 'ok' want 'ok'
+PASS Q02_coupling_reversal        causa_joint k_s1                                 got 1 want 1
+PASS Q02_coupling_reversal        causa_joint k_s2                                 got 1 want 1
+PASS Q02_coupling_reversal        causa_joint k_t                                  got 0.7999999999992 want 0.8
+PASS Q02_coupling_reversal        causa_joint r_hat(k*) certified                  got 0.3999999999996 want 0.4
+PASS Q02_coupling_reversal        causa_joint r_e' (re-propagated)                 got 0.3999999999996007 want 0.4
+PASS Q02_coupling_reversal        causa_joint resolved                             got 1 want 1
+PASS Q02_coupling_reversal        causa_joint cut                                  got 0.20000000000079998 want 0.2
+PASS Q02_coupling_reversal        causa_joint revised                              got 1 want 1
+PASS Q02_coupling_reversal        causa_joint models                               got 1 want 1
+PASS Q02_coupling_reversal        read-back: reported == independent re-propagation got True want True
+PASS Q02_coupling_reversal        dual upper bound >= sum k* (exact)               got True want True
+PASS Q02_coupling_reversal        gap <= 1e-9 (includes the 1e-12 interior margin) got True want True
+PASS Q02_coupling_reversal        coef_joint status                                got 'ok' want 'ok'
+PASS Q02_coupling_reversal        coef_joint k_s1                                  got 0 want 0
+PASS Q02_coupling_reversal        coef_joint k_s2                                  got 0 want 0
+PASS Q02_coupling_reversal        coef_joint k_t                                   got 0.7999999999992 want 0.8
+PASS Q02_coupling_reversal        coef_joint r_e' (re-propagated)                  got 0.3999999999996007 want 0.4
+PASS Q02_coupling_reversal        coef_joint resolved                              got 1 want 1
+PASS Q02_coupling_reversal        coef_joint cut                                   got 2.2000000000008 want 2.2
+PASS Q02_coupling_reversal        coef_joint revised                               got 3 want 3
+PASS Q02_coupling_reversal        coef_joint models                                got 2 want 2
+PASS Q02_coupling_reversal        tighten-all monotone grid                        got True want True
+PASS Q02_coupling_reversal        tighten-all f                                    got 0.7999999999992724 want 0.8
+PASS Q02_coupling_reversal        tighten-all cut                                  got 0.6000000000021828 want 0.6
+PASS Q02_coupling_reversal        exhaustive smallest size                         got 1 want 1
+PASS Q02_coupling_reversal        exhaustive subsets                               got [['t']] want [['t']]
+PASS Q02_coupling_reversal        exhaustive propagations                          got 4 want 4
+PASS Q02_coupling_reversal        greedy order                                     got ['t', 's1', 's2'] want ['t', 's1', 's2']
+PASS Q02_coupling_reversal        greedy removed                                   got [] want []
+PASS Q02_coupling_reversal        greedy last                                      got 't' want 't'
+PASS Q02_coupling_reversal        greedy k_last                                    got 0.7999999999992724 want 0.8
+PASS Q02_coupling_reversal        greedy cut                                       got 0.2000000000007276 want 0.2
+PASS Q02_coupling_reversal        greedy revised                                   got 1 want 1
+PASS Q02_coupling_reversal        greedy models                                    got 1 want 1
+PASS Q02_coupling_reversal        greedy resolved                                  got 1 want 1
+PASS Q02_coupling_reversal        greedy_contrib status                            got 'ok' want 'ok'
+PASS Q02_coupling_reversal        greedy_contrib order                             got ['s1', 's2', 't'] want ['s1', 's2', 't']
+PASS Q02_coupling_reversal        greedy_contrib removed                           got ['s1', 's2'] want ['s1', 's2']
+PASS Q02_coupling_reversal        greedy_contrib last                              got 't' want 't'
+PASS Q02_coupling_reversal        greedy_contrib k_last                            got 0.7999999999992724 want 0.8
+PASS Q02_coupling_reversal        greedy_contrib cut                               got 2.2000000000007276 want 2.2
+PASS Q02_coupling_reversal        greedy_contrib revised                           got 3 want 3
+PASS Q02_coupling_reversal        greedy_contrib resolved                          got 1 want 1
+PASS Q03_coupling_only_source     R_e                                              got ['s1', 's2', 's3'] want ['s1', 's2', 's3']
+PASS Q03_coupling_only_source     path set                                         got ['s1', 's2'] want ['s1', 's2']
+PASS Q03_coupling_only_source     coupling-only                                    got ['s3'] want ['s3']
+PASS Q03_coupling_only_source     baseline r_e                                     got 2 want 2.0
+PASS Q03_coupling_only_source     rel band s1                                      got 0.3333333333333333 want 0.3333333333333333
+PASS Q03_coupling_only_source     rel band s2                                      got 0.25 want 0.25
+PASS Q03_coupling_only_source     rel band s3                                      got 0.2 want 0.2
+PASS Q03_coupling_only_source     causa choice                                     got ['s1', 's2'] want ['s1', 's2']
+PASS Q03_coupling_only_source     causa r_e' (mean over ties)                      got 1.0 want 1.0
+PASS Q03_coupling_only_source     causa resolved fraction                          got 1.0 want 1.0
+PASS Q03_coupling_only_source     affine choice                                    got ['s1', 's2'] want ['s1', 's2']
+PASS Q03_coupling_only_source     affine r_e' (mean over ties)                     got 1.0 want 1.0
+PASS Q03_coupling_only_source     affine resolved fraction                         got 1.0 want 1.0
+PASS Q03_coupling_only_source     largest band choice                              got 's1' want 's1'
+PASS Q03_coupling_only_source     largest band r_e'                                got 1 want 1.0
+PASS Q03_coupling_only_source     largest band resolved                            got 1 want 1
+PASS Q03_coupling_only_source     secondary k                                      got 0.4999999999985001 want 0.5
+PASS Q03_coupling_only_source     secondary r_e'                                   got 1.4999999999985003 want 1.5
+PASS Q03_coupling_only_source     secondary resolved                               got 1 want 1
+PASS Q03_coupling_only_source     causa_joint status                               got 'ok' want 'ok'
+PASS Q03_coupling_only_source     causa_joint sum k                                got 2.4999999999985 want 2.5
+PASS Q03_coupling_only_source     causa_joint k_s3                                 got 1 want 1
+PASS Q03_coupling_only_source     causa_joint r_hat(k*) certified                  got 1.4999999999985 want 1.5
+PASS Q03_coupling_only_source     causa_joint r_e' (re-propagated)                 got 1.4999999999985003 want 1.5
+PASS Q03_coupling_only_source     causa_joint resolved                             got 1 want 1
+PASS Q03_coupling_only_source     causa_joint cut                                  got 0.5000000000014999 want 0.5
+PASS Q03_coupling_only_source     read-back: reported == independent re-propagation got True want True
+PASS Q03_coupling_only_source     dual upper bound >= sum k* (exact)               got True want True
+PASS Q03_coupling_only_source     gap <= 1e-9 (includes the 1e-12 interior margin) got True want True
+PASS Q03_coupling_only_source     coef_joint status                                got 'ok' want 'ok'
+PASS Q03_coupling_only_source     coef_joint sum k                                 got 2.4999999999985 want 2.5
+PASS Q03_coupling_only_source     coef_joint k_s3                                  got 1 want 1
+PASS Q03_coupling_only_source     coef_joint r_e' (re-propagated)                  got 1.4999999999985003 want 1.5
+PASS Q03_coupling_only_source     coef_joint resolved                              got 1 want 1
+PASS Q03_coupling_only_source     coef_joint cut                                   got 0.5000000000015 want 0.5
+PASS Q03_coupling_only_source     tighten-all monotone grid                        got True want True
+PASS Q03_coupling_only_source     tighten-all f                                    got 0.75 want 0.75
+PASS Q03_coupling_only_source     tighten-all cut                                  got 0.75 want 0.75
+PASS Q03_coupling_only_source     exhaustive smallest size                         got 1 want 1
+PASS Q03_coupling_only_source     exhaustive subsets                               got [['s1'], ['s2']] want [['s1'], ['s2']]
+PASS Q03_coupling_only_source     exhaustive propagations                          got 4 want 4
+PASS Q03_coupling_only_source     greedy order                                     got ['s1', 's2', 's3'] want ['s1', 's2', 's3']
+PASS Q03_coupling_only_source     greedy removed                                   got [] want []
+PASS Q03_coupling_only_source     greedy last                                      got 's1' want 's1'
+PASS Q03_coupling_only_source     greedy k_last                                    got 0.5 want 0.5
+PASS Q03_coupling_only_source     greedy cut                                       got 0.5 want 0.5
+PASS Q03_coupling_only_source     greedy revised                                   got 1 want 1
+PASS Q03_coupling_only_source     greedy models                                    got 1 want 1
+PASS Q03_coupling_only_source     greedy resolved                                  got 1 want 1
+PASS Q04_zero_centre              R_e                                              got ['a', 'b', 'd'] want ['a', 'b', 'd']
+PASS Q04_zero_centre              baseline r_e                                     got 4 want 4.0
+PASS Q04_zero_centre              causa choice                                     got ['a'] want ['a']
+PASS Q04_zero_centre              causa r_e' (mean over ties)                      got 2.0 want 2.0
+PASS Q04_zero_centre              causa resolved fraction                          got 1.0 want 1.0
+PASS Q04_zero_centre              largest band status                              got 'inapplicable_zero_centre' want 'inapplicable_zero_centre'
+PASS Q04_zero_centre              zero centre                                      got ['b'] want ['b']
+PASS Q04_zero_centre              largest band (EVAL_DEFINITIONS 1) choice         got 'b' want 'b'
+PASS Q04_zero_centre              largest band (EVAL_DEFINITIONS 1) flagged        got True want True
+PASS Q04_zero_centre              largest band (EVAL_DEFINITIONS 1) r_e'           got 3.5 want 3.5
+PASS Q04_zero_centre              causa_joint status                               got 'ok' want 'ok'
+PASS Q04_zero_centre              causa_joint k_a                                  got 0.4999999999985001 want 0.5
+PASS Q04_zero_centre              causa_joint k_b                                  got 1 want 1
+PASS Q04_zero_centre              causa_joint k_d                                  got 1 want 1
+PASS Q04_zero_centre              causa_joint r_e' (re-propagated)                 got 2.9999999999970015 want 3.0
+PASS Q04_zero_centre              causa_joint resolved                             got 1 want 1
+PASS Q04_zero_centre              read-back: reported == independent re-propagation got True want True
+PASS Q04_zero_centre              dual upper bound >= sum k* (exact)               got True want True
+PASS Q04_zero_centre              gap <= 1e-9 (includes the 1e-12 interior margin) got True want True
+PASS Q04_zero_centre              greedy status                                    got 'inapplicable_zero_centre' want 'inapplicable_zero_centre'
+PASS Q05_nonlinear_readback       R_e                                              got ['u', 'v'] want ['u', 'v']
+PASS Q05_nonlinear_readback       baseline r_e                                     got 2.7500000000087503 want 2.75000000000875
+PASS Q05_nonlinear_readback       rel band u                                       got 0.25 want 0.25
+PASS Q05_nonlinear_readback       rel band v                                       got 0.16666666666666666 want 0.16666666666666666
+PASS Q05_nonlinear_readback       causa choice                                     got ['u'] want ['u']
+PASS Q05_nonlinear_readback       causa r_e' (mean over ties)                      got 1.0000000000069997 want 1.0
+PASS Q05_nonlinear_readback       causa resolved fraction                          got 1.0 want 1.0
+PASS Q05_nonlinear_readback       affine choice                                    got ['u'] want ['u']
+PASS Q05_nonlinear_readback       affine r_e' (mean over ties)                     got 1.0000000000069997 want 1.0
+PASS Q05_nonlinear_readback       affine resolved fraction                         got 1.0 want 1.0
+PASS Q05_nonlinear_readback       largest band choice                              got 'u' want 'u'
+PASS Q05_nonlinear_readback       largest band r_e'                                got 1.0000000000069997 want 1.0
+PASS Q05_nonlinear_readback       largest band resolved                            got 1 want 1
+PASS Q05_nonlinear_readback       secondary status                                 got 'undecided_architecture' want 'undecided_architecture'
+PASS Q05_nonlinear_readback       causa_joint status                               got 'undecided_architecture' want 'undecided_architecture'
+PASS Q05_nonlinear_readback       coef_joint status                                got 'undecided_architecture' want 'undecided_architecture'
+PASS Q05_nonlinear_readback       tighten-all monotone grid                        got True want True
+PASS Q05_nonlinear_readback       tighten-all f                                    got 0.5677643628268925 want 0.5677643628300219
+PASS Q05_nonlinear_readback       exhaustive smallest size                         got 1 want 1
+PASS Q05_nonlinear_readback       exhaustive subsets                               got [['u']] want [['u']]
+PASS Q05_nonlinear_readback       exhaustive propagations                          got 3 want 3
+PASS Q05_nonlinear_readback       greedy order                                     got ['u', 'v'] want ['u', 'v']
+PASS Q05_nonlinear_readback       greedy removed                                   got [] want []
+PASS Q05_nonlinear_readback       greedy last                                      got 'u' want 'u'
+PASS Q05_nonlinear_readback       greedy k_last                                    got 0.28571428570921853 want 0.2857142857142857
+PASS Q05_nonlinear_readback       greedy resolved                                  got 1 want 1
+PASS Q08_exhaustive_cap           baseline r_e                                     got 12 want 12.0
+PASS Q08_exhaustive_cap           causa r_e' (mean over ties)                      got 11.0 want 11.0
+PASS Q08_exhaustive_cap           causa resolved fraction                          got 0.0 want 0.0
+PASS Q08_exhaustive_cap           largest band choice                              got 's01' want 's01'
+PASS Q08_exhaustive_cap           largest band r_e'                                got 11 want 11.0
+PASS Q08_exhaustive_cap           largest band resolved                            got 0 want 0
+PASS Q08_exhaustive_cap           causa_joint status                               got 'ok' want 'ok'
+PASS Q08_exhaustive_cap           causa_joint sum k                                got 5.4999999999945 want 5.5
+PASS Q08_exhaustive_cap           causa_joint r_e' (re-propagated)                 got 5.4999999999945 want 5.5
+PASS Q08_exhaustive_cap           causa_joint resolved                             got 1 want 1
+PASS Q08_exhaustive_cap           causa_joint cut                                  got 6.5000000000055 want 6.5
+PASS Q08_exhaustive_cap           read-back: reported == independent re-propagation got True want True
+PASS Q08_exhaustive_cap           dual upper bound >= sum k* (exact)               got True want True
+PASS Q08_exhaustive_cap           gap <= 1e-9 (includes the 1e-12 interior margin) got True want True
+PASS Q08_exhaustive_cap           tighten-all monotone grid                        got True want True
+PASS Q08_exhaustive_cap           tighten-all f                                    got 0.45833333333303017 want 0.4583333333333333
+PASS Q08_exhaustive_cap           tighten-all cut                                  got 6.500000000003638 want 6.5
+PASS Q08_exhaustive_cap           exhaustive smallest size                         got 7 want 7
+PASS Q08_exhaustive_cap           exhaustive number of meeting subsets             got 792 want 792
+PASS Q08_exhaustive_cap           exhaustive propagations                          got 3302 want 3302
+PASS Q08_exhaustive_cap           greedy removed                                   got ['s01', 's02', 's03', 's04', 's05', 's06'] want ['s01', 's02', 's03', 's04', 's05', 's06']
+PASS Q08_exhaustive_cap           greedy last                                      got 's07' want 's07'
+PASS Q08_exhaustive_cap           greedy k_last                                    got 0.5 want 0.5
+PASS Q08_exhaustive_cap           greedy cut                                       got 6.5 want 6.5
+PASS Q08_exhaustive_cap           greedy revised                                   got 7 want 7
+PASS Q08_exhaustive_cap           greedy resolved                                  got 1 want 1
+PASS Q06_cocome                   causa_joint status                               got 'undecided_architecture' want 'undecided_architecture'
+PASS Q06_cocome                   coef_joint status                                got 'undecided_architecture' want 'undecided_architecture'
+PASS Q06_cocome                   tighten-all monotone grid                        got True want True
+PASS Q06_cocome                   tighten-all f                                    got 0.3173623803922965 want 0.317362380392296
+PASS Q09_unrepresentable_k        R_e                                              got ['a', 'b'] want ['a', 'b']
+PASS Q09_unrepresentable_k        baseline r_e                                     got 4 want 4.0
+PASS Q09_unrepresentable_k        causa_joint status                               got 'ok' want 'ok'
+PASS Q09_unrepresentable_k        causa_joint sum k                                got 1.6666666666656669 want 1.6666666666666667
+PASS Q09_unrepresentable_k        causa_joint resolved                             got 1 want 1
+PASS Q09_unrepresentable_k        read-back: reported == independent re-propagation got True want True
+PASS Q09_unrepresentable_k        dual upper bound >= sum k* (exact)               got True want True
+PASS Q09_unrepresentable_k        gap <= 1e-9 (includes the 1e-12 interior margin) got True want True
+PASS Q09_unrepresentable_k        coef_joint k_a <= exact and within 1 ulp         got True want True
+PASS Q09_unrepresentable_k        coef_joint status                                got 'ok' want 'ok'
+PASS Q09_unrepresentable_k        coef_joint resolved                              got 1 want 1
+PASS Q10_codeviating_rounding     R_e                                              got ['s1', 's2', 't'] want ['s1', 's2', 't']
+PASS Q10_codeviating_rounding     baseline r_e                                     got 2.5 want 2.5
+PASS Q10_codeviating_rounding     causa_joint status                               got 'ok' want 'ok'
+PASS Q10_codeviating_rounding     causa_joint k_s1                                 got 0.7499999999994168 want 0.75
+PASS Q10_codeviating_rounding     causa_joint k_s2                                 got 1 want 1
+PASS Q10_codeviating_rounding     causa_joint k_t                                  got 1 want 1
+PASS Q10_codeviating_rounding     causa_joint r_e' (re-propagated)                 got 1.749999999998252 want 1.75
+PASS Q10_codeviating_rounding     causa_joint resolved                             got 1 want 1
+PASS Q10_codeviating_rounding     causa_joint revised                              got 1 want 1
+PASS Q10_codeviating_rounding     read-back: reported == independent re-propagation got True want True
+PASS Q10_codeviating_rounding     dual upper bound >= sum k* (exact)               got True want True
+PASS Q10_codeviating_rounding     gap <= 1e-9 (includes the 1e-12 interior margin) got True want True
+PASS Q10_codeviating_rounding     coef_joint exact r_hat re-verification after rounding got True want True
+PASS Q10_codeviating_rounding     coef_joint status                                got 'ok' want 'ok'
+PASS Q10_codeviating_rounding     coef_joint k_s1                                  got 0.08333333333274999 want 0.08333333333333333
+PASS Q10_codeviating_rounding     coef_joint k_s2                                  got 1 want 1
+PASS Q10_codeviating_rounding     coef_joint k_t                                   got 1 want 1
+PASS Q10_codeviating_rounding     coef_joint r_e' (re-propagated)                  got 1.2500000000017515 want 1.25
+PASS Q10_codeviating_rounding     coef_joint resolved                              got 1 want 1
+PASS Q10_codeviating_rounding     coef_joint revised                               got 1 want 1
+PASS Q10_codeviating_rounding     greedy_contrib status                            got 'non_monotone' want 'non_monotone'
+PASS Q10_codeviating_rounding     greedy_contrib order                             got ['s1', 's2', 't'] want ['s1', 's2', 't']
+PASS Q10_codeviating_rounding     greedy_contrib removed                           got [] want []
+PASS Q10_codeviating_rounding     greedy_contrib last                              got 's1' want 's1'
+PASS Q10_codeviating_rounding     greedy_contrib k_last                            got 0.75 want 0.75
+PASS Q10_codeviating_rounding     greedy_contrib cut                               got 0.25 want 0.25
+PASS Q10_codeviating_rounding     greedy_contrib revised                           got 1 want 1
+PASS Q10_codeviating_rounding     greedy_contrib resolved                          got 1 want 1
+PASS Q11_running_example          R_e                                              got ['n', 'q', 'u'] want ['n', 'q', 'u']
+PASS Q11_running_example          baseline r_e                                     got 7 want 7.0
+PASS Q11_running_example          rel band q                                       got 0.2 want 0.2
+PASS Q11_running_example          rel band u                                       got 0.125 want 0.125
+PASS Q11_running_example          rel band n                                       got 0.08333333333333333 want 0.08333333333333333
+PASS Q11_running_example          causa choice                                     got ['q'] want ['q']
+PASS Q11_running_example          causa r_e' (mean over ties)                      got 2.0 want 2.0
+PASS Q11_running_example          causa resolved fraction                          got 1.0 want 1.0
+PASS Q11_running_example          affine choice                                    got ['q'] want ['q']
+PASS Q11_running_example          affine r_e' (mean over ties)                     got 2.0 want 2.0
+PASS Q11_running_example          affine resolved fraction                         got 1.0 want 1.0
+PASS Q11_running_example          largest band choice                              got 'q' want 'q'
+PASS Q11_running_example          largest band r_e'                                got 2 want 2.0
+PASS Q11_running_example          largest band resolved                            got 1 want 1
+PASS Q11_running_example          secondary k                                      got 0.6666666666658334 want 0.6666666666666666
+PASS Q11_running_example          secondary r_e'                                   got 4.999999999994998 want 5.0
+PASS Q11_running_example          secondary resolved                               got 1 want 1
+PASS Q11_running_example          causa_joint status                               got 'ok' want 'ok'
+PASS Q11_running_example          causa_joint k_q                                  got 0.6666666666658334 want 0.6666666666666666
+PASS Q11_running_example          causa_joint k_u                                  got 1 want 1
+PASS Q11_running_example          causa_joint k_n                                  got 1 want 1
+PASS Q11_running_example          causa_joint r_hat(k*) certified                  got 4.999999999995 want 5.0
+PASS Q11_running_example          causa_joint r_e' (re-propagated)                 got 4.999999999994998 want 5.0
+PASS Q11_running_example          causa_joint resolved                             got 1 want 1
+PASS Q11_running_example          causa_joint cut                                  got 0.3333333333341666 want 0.3333333333333333
+PASS Q11_running_example          causa_joint revised                              got 1 want 1
+PASS Q11_running_example          causa_joint models                               got 1 want 1
+PASS Q11_running_example          read-back: reported == independent re-propagation got True want True
+PASS Q11_running_example          dual upper bound >= sum k* (exact)               got True want True
+PASS Q11_running_example          gap <= 1e-9 (includes the 1e-12 interior margin) got True want True
+PASS Q11_running_example          coef_joint status                                got 'ok' want 'ok'
+PASS Q11_running_example          coef_joint k_q                                   got 0.49999999999916667 want 0.5
+PASS Q11_running_example          coef_joint k_u                                   got 1 want 1
+PASS Q11_running_example          coef_joint k_n                                   got 1 want 1
+PASS Q11_running_example          coef_joint r_e' (re-propagated)                  got 3.999999999994998 want 4.0
+PASS Q11_running_example          coef_joint resolved                              got 1 want 1
+PASS Q11_running_example          coef_joint cut                                   got 0.5000000000008333 want 0.5
+PASS Q11_running_example          coef_joint revised                               got 1 want 1
+PASS Q11_running_example          coef_joint models                                got 1 want 1
+PASS Q11_running_example          tighten-all monotone grid                        got True want True
+PASS Q11_running_example          tighten-all f                                    got 0.7142857142853245 want 0.7142857142857143
+PASS Q11_running_example          tighten-all cut                                  got 0.8571428571440265 want 0.8571428571428571
+PASS Q11_running_example          exhaustive smallest size                         got 1 want 1
+PASS Q11_running_example          exhaustive subsets                               got [['q']] want [['q']]
+PASS Q11_running_example          exhaustive propagations                          got 4 want 4
+PASS Q11_running_example          greedy order                                     got ['q', 'u', 'n'] want ['q', 'u', 'n']
+PASS Q11_running_example          greedy removed                                   got [] want []
+PASS Q11_running_example          greedy last                                      got 'q' want 'q'
+PASS Q11_running_example          greedy k_last                                    got 0.6666666666660603 want 0.6666666666666666
+PASS Q11_running_example          greedy cut                                       got 0.33333333333393966 want 0.3333333333333333
+PASS Q11_running_example          greedy revised                                   got 1 want 1
+PASS Q11_running_example          greedy resolved                                  got 1 want 1
+PASS Q11_running_example          greedy_contrib status                            got 'non_monotone' want 'non_monotone'
+PASS Q11_running_example          greedy_contrib order                             got ['q', 'u', 'n'] want ['q', 'u', 'n']
+PASS Q11_running_example          greedy_contrib removed                           got [] want []
+PASS Q11_running_example          greedy_contrib last                              got 'q' want 'q'
+PASS Q11_running_example          greedy_contrib k_last                            got 0.6666666666660603 want 0.6666666666666666
+PASS Q11_running_example          greedy_contrib cut                               got 0.33333333333393966 want 0.3333333333333333
+PASS Q11_running_example          greedy_contrib revised                           got 1 want 1
+PASS Q11_running_example          greedy_contrib resolved                          got 1 want 1
+PASS Q11_running_example          removal r' of q                                  got 2 want 2.0
+PASS Q11_running_example          removal r' of u                                  got 5.5 want 5.5
+PASS Q11_running_example          removal r' of n                                  got 7.5 want 7.5
+
+349 of 349 checks pass

@@ -1,0 +1,28 @@
+{
+  "id": "F02_contradiction_via_sum_fact",
+  "covers": ["contradiction only through the facts (r <= sum a + a(lambda))"],
+  "elements": [
+    {"name": "s1", "band": true, "value": null},
+    {"name": "s2", "band": true, "value": null},
+    {"name": "x",  "band": true, "value": null}
+  ],
+  "relations": [
+    {"id": "R1", "kind": "physical", "target": "x", "inputs": ["s1", "s2"], "form": "affine", "coeffs": [1, 1], "offset": 0}
+  ],
+  "rules": [
+    {"id": "q1", "element": "x", "phi": {"op": "src", "eps": {"s1": 0, "s2": 0}}},
+    {"id": "q2", "element": "x", "phi": {"op": "nondeg", "k": "arr"}},
+    {"id": "q3", "element": "x", "phi": {"op": "mag", "k": "arr", "eps": 5}}
+  ],
+  "expected": {
+    "rules": {
+      "q1": {"status": "defined", "group": ["x"], "redundancy": "not_assessed"},
+      "q2": {"status": "defined", "group": ["x"], "redundancy": "not_assessed"},
+      "q3": {"status": "defined", "group": ["x"], "redundancy": "not_assessed"}
+    },
+    "groups": [
+      {"base_elements": ["x"], "rules": ["q1", "q2", "q3"], "contradiction": true, "mus": [["q1", "q2"]], "equivalence_classes": []}
+    ]
+  },
+  "derivation": "Relation R1 is linear and nothing is upstream, so a(lambda)=0. q1: a(s1)<=0 and a(s2)<=0, so a(s1)=a(s2)=0. Fact: r <= a(s1)+a(s2)+a(lambda) = 0. q2: r>0. Unsat, and only through the fact. {q1,q3} is sat at r=0. {q2,q3} is sat at r=1, a(s1)=1. So the only MUS is {q1,q2}."
+}

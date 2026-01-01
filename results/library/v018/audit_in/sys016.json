@@ -1,0 +1,183 @@
+{
+ "id": "MSL/Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator",
+ "elements": [
+  {
+   "name": "R",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "VAmp",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Vps",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "R1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q__C",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__R2",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__c_C",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__r_R",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__r1_R",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__r2_R",
+   "band": false,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "kind": "physical",
+   "target": "q__C",
+   "inputs": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "form": "nonlinear"
+  },
+  {
+   "id": "R2",
+   "kind": "physical",
+   "target": "q__R2",
+   "inputs": [
+    "R1",
+    "VAmp",
+    "Vps"
+   ],
+   "form": "nonlinear"
+  },
+  {
+   "id": "R3",
+   "kind": "physical",
+   "target": "q__c_C",
+   "inputs": [
+    "R",
+    "VAmp",
+    "Vps"
+   ],
+   "form": "nonlinear"
+  },
+  {
+   "id": "R4",
+   "kind": "physical",
+   "target": "q__r_R",
+   "inputs": [
+    "R"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R5",
+   "kind": "physical",
+   "target": "q__r1_R",
+   "inputs": [
+    "R1"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R6",
+   "kind": "physical",
+   "target": "q__r2_R",
+   "inputs": [
+    "R1",
+    "VAmp",
+    "Vps"
+   ],
+   "form": "nonlinear"
+  }
+ ],
+ "rules": [
+  {
+   "id": "B2__C",
+   "element": "q__C",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 3.7499999999999997e-06
+   }
+  },
+  {
+   "id": "B1__R2",
+   "element": "q__R2",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 75.0
+   }
+  },
+  {
+   "id": "B2__c_C",
+   "element": "q__c_C",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 3.7499999999999997e-06
+   }
+  },
+  {
+   "id": "B1__r_R",
+   "element": "q__r_R",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 50.0
+   }
+  },
+  {
+   "id": "B1__r1_R",
+   "element": "q__r1_R",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 50.0
+   }
+  },
+  {
+   "id": "B1__r2_R",
+   "element": "q__r2_R",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 75.0
+   }
+  }
+ ]
+}

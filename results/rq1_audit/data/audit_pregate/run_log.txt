@@ -1,0 +1,29 @@
+MATLAB 25.1.0.2973910 (R2025a) Update 1
+F01_simple_contradiction                      MATCH
+F02_contradiction_via_sum_fact                MATCH
+F03_contradiction_via_chain_fact              MATCH
+F04_contradiction_via_unreachable_source      MATCH
+F05_redundancy_ret_by_arr                     MATCH
+F06_redundancy_through_or                     MATCH
+F07_equivalence_group                         MATCH
+F08_eps_zero_edges                            MATCH
+F09_undefined_retained                        MATCH
+F10_fixed_value_and_missing_value             MATCH
+F11_malformed_src                             MATCH
+F12_consistent_irredundant                    MATCH
+F13_nonlinear_lambda                          MATCH
+F14_unknown_gain                              MATCH
+F15_unknown_gain_lambda                       MATCH
+F16_value_limit_defines_retained              MATCH
+F17_slack_below_tolerance                     MATCH
+M01_spec_bound                                MATCH
+M02_affine_translation                        MATCH
+M03_chain_contradiction_after_mapping         MATCH
+M04_zero_gain                                 MATCH
+M05_multi_edge_bound_max                      MATCH
+M06_spec_bound_retained                       MATCH
+fixtures: 23, mismatching items: 0
+wrote <WORK>\MATLAB\source-workspace\wt-audit\audit\out\v2_arr.csv (11 scenarios)
+wrote <WORK>\MATLAB\source-workspace\wt-audit\audit\out\v2_ret.csv (11 scenarios)
+wrote <WORK>\MATLAB\source-workspace\wt-audit\audit\out\mutants_arr.csv (122 mutants)
+wrote <WORK>\MATLAB\source-workspace\wt-audit\audit\out\mutants_ret.csv (105 mutants)

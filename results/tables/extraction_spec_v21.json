@@ -1,0 +1,1178 @@
+{
+ "numbers": [
+  {
+   "macro": "numRQThreeRepropagations",
+   "claim": "RQ3 v2.1: re-propagations in the exhaustive sweep",
+   "file": "eval_fix/batch_v21/out_v21_final/rq3/rq3_v21_final.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "count",
+   "format": "{:d}"
+  },
+  {
+   "macro": "numRQThreeMatching",
+   "claim": "RQ3 v2.1: re-propagations whose prediction matches (abs_err <= 1e-9)",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "rq3_matching",
+    "scope": "all"
+   },
+   "agg": "value",
+   "format": "{:d}"
+  },
+  {
+   "macro": "numRQThreeExactZero",
+   "claim": "RQ3 v2.1: re-propagations with abs_err exactly 0",
+   "file": "eval_fix/batch_v21/out_v21_final/rq3/rq3_v21_final.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "abs_err": "0"
+   }
+  },
+  {
+   "macro": "numRQThreeMaxAbsErr",
+   "claim": "RQ3 v2.1: largest abs_err",
+   "file": "eval_fix/batch_v21/out_v21_final/rq3/rq3_v21_final.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "max",
+   "format": "{:.2g}",
+   "column": "abs_err"
+  },
+  {
+   "macro": "numRQThreeParts",
+   "claim": "RQ3 v2.1: parts in the sweep (one proportional row per part at budget C = 0.25)",
+   "file": "eval_fix/batch_v21/out_v21_final/rq3/rq3_v21_final.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "mode": "proportional",
+    "budget_C": "0.25"
+   }
+  },
+  {
+   "macro": "numRQThreePairs",
+   "claim": "RQ3 v2.1: single-source (part, source) pairs (one row per pair at k = 1)",
+   "file": "eval_fix/batch_v21/out_v21_final/rq3/rq3_v21_final.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "mode": "single",
+    "k": "1"
+   }
+  },
+  {
+   "macro": "numRQThreePairsMatching",
+   "claim": "RQ3 v2.1: pairs matching at every k (abs_err <= 1e-9)",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "rq3_pairs_matching",
+    "scope": "single"
+   },
+   "agg": "value",
+   "format": "{:d}"
+  },
+  {
+   "macro": "numRQThreePairsExactEveryK",
+   "claim": "RQ3 v2.1: pairs with abs_err == 0 at every k",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "rq3_pairs_exact_every_k",
+    "scope": "single"
+   },
+   "agg": "value",
+   "format": "{:d}"
+  },
+  {
+   "macro": "numRQThreePropAutomotive",
+   "claim": "RQ3 v2.1: re-propagations for automotive",
+   "file": "eval_fix/batch_v21/out_v21_final/rq3/rq3_v21_final.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "domain": "automotive"
+   }
+  },
+  {
+   "macro": "numRQThreePropRailway",
+   "claim": "RQ3 v2.1: re-propagations for railway",
+   "file": "eval_fix/batch_v21/out_v21_final/rq3/rq3_v21_final.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "domain": "railway"
+   }
+  },
+  {
+   "macro": "numRQThreePropMedical",
+   "claim": "RQ3 v2.1: re-propagations for medical",
+   "file": "eval_fix/batch_v21/out_v21_final/rq3/rq3_v21_final.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "domain": "medical"
+   }
+  },
+  {
+   "macro": "numRQThreePropSatellite",
+   "claim": "RQ3 v2.1: re-propagations for satellite",
+   "file": "eval_fix/batch_v21/out_v21_final/rq3/rq3_v21_final.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "domain": "satellite"
+   }
+  },
+  {
+   "macro": "numRQThreePropBuildingHVAC",
+   "claim": "RQ3 v2.1: re-propagations for building_hvac",
+   "file": "eval_fix/batch_v21/out_v21_final/rq3/rq3_v21_final.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "domain": "building_hvac"
+   }
+  },
+  {
+   "macro": "numRQThreePropRobotWelding",
+   "claim": "RQ3 v2.1: re-propagations for robot_welding",
+   "file": "eval_fix/batch_v21/out_v21_final/rq3/rq3_v21_final.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "domain": "robot_welding"
+   }
+  },
+  {
+   "macro": "numRQThreePropWindTurbine",
+   "claim": "RQ3 v2.1: re-propagations for wind_turbine",
+   "file": "eval_fix/batch_v21/out_v21_final/rq3/rq3_v21_final.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "domain": "wind_turbine"
+   }
+  },
+  {
+   "macro": "numRQThreePropSmartGrid",
+   "claim": "RQ3 v2.1: re-propagations for smart_grid",
+   "file": "eval_fix/batch_v21/out_v21_final/rq3/rq3_v21_final.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "domain": "smart_grid"
+   }
+  },
+  {
+   "macro": "numRQThreePropWaterProcess",
+   "claim": "RQ3 v2.1: re-propagations for water_process",
+   "file": "eval_fix/batch_v21/out_v21_final/rq3/rq3_v21_final.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "domain": "water_process"
+   }
+  },
+  {
+   "macro": "numRQThreePropDeltaIoT",
+   "claim": "RQ3 v2.1: re-propagations for deltaiot",
+   "file": "eval_fix/batch_v21/out_v21_final/rq3/rq3_v21_final.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "domain": "deltaiot"
+   }
+  },
+  {
+   "macro": "numRQThreePropBrakeCaliper",
+   "claim": "RQ3 v2.1: re-propagations for brake_caliper",
+   "file": "eval_fix/batch_v21/out_v21_final/rq3/rq3_v21_final.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "domain": "brake_caliper"
+   }
+  },
+  {
+   "macro": "numRQThreeMaxPropSubject",
+   "claim": "RQ3 v2.1: re-propagations for satellite, the largest of the 11 subjects (see numRQThreeProp*)",
+   "file": "eval_fix/batch_v21/out_v21_final/rq3/rq3_v21_final.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "domain": "satellite"
+   }
+  },
+  {
+   "macro": "numRQThreeMaxPropPart",
+   "claim": "RQ3 v2.1: re-propagations for railway/d_brake_max (79, tied with building_hvac/T_max), the largest per part",
+   "file": "eval_fix/batch_v21/out_v21_final/rq3/rq3_v21_final.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "domain": "railway",
+    "part": "d_brake_max"
+   }
+  },
+  {
+   "macro": "numTimeBaselineMedianAutomotive",
+   "claim": "4b2df92 wall clock: baseline analysis per part (propagation + magnitude + attribution), median, s",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "baseline_sec_median",
+    "scope": "automotive"
+   },
+   "agg": "value",
+   "format": "{:.2f}"
+  },
+  {
+   "macro": "numTimeBaselineMaxAutomotive",
+   "claim": "4b2df92 wall clock: baseline analysis per part, max, s",
+   "file": "eval_fix/batch_v21/out_v21/rq3/rq3_v21.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "max",
+   "format": "{:.2f}",
+   "column": "initial_sec",
+   "where": {
+    "domain": "automotive"
+   }
+  },
+  {
+   "macro": "numTimeRepropMedianAutomotive",
+   "claim": "4b2df92 wall clock: one re-propagation, median, s",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "reprop_sec_median",
+    "scope": "automotive"
+   },
+   "agg": "value",
+   "format": "{:.2f}"
+  },
+  {
+   "macro": "numTimeRepropMaxAutomotive",
+   "claim": "4b2df92 wall clock: one re-propagation, max, s",
+   "file": "eval_fix/batch_v21/out_v21/rq3/rq3_v21.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "max",
+   "format": "{:.2f}",
+   "column": "reanalysis_sec",
+   "where": {
+    "domain": "automotive"
+   }
+  },
+  {
+   "macro": "numTimeBaselineMedianRailway",
+   "claim": "4b2df92 wall clock: baseline analysis per part (propagation + magnitude + attribution), median, s",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "baseline_sec_median",
+    "scope": "railway"
+   },
+   "agg": "value",
+   "format": "{:.2f}"
+  },
+  {
+   "macro": "numTimeBaselineMaxRailway",
+   "claim": "4b2df92 wall clock: baseline analysis per part, max, s",
+   "file": "eval_fix/batch_v21/out_v21/rq3/rq3_v21.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "max",
+   "format": "{:.2f}",
+   "column": "initial_sec",
+   "where": {
+    "domain": "railway"
+   }
+  },
+  {
+   "macro": "numTimeRepropMedianRailway",
+   "claim": "4b2df92 wall clock: one re-propagation, median, s",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "reprop_sec_median",
+    "scope": "railway"
+   },
+   "agg": "value",
+   "format": "{:.2f}"
+  },
+  {
+   "macro": "numTimeRepropMaxRailway",
+   "claim": "4b2df92 wall clock: one re-propagation, max, s",
+   "file": "eval_fix/batch_v21/out_v21/rq3/rq3_v21.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "max",
+   "format": "{:.2f}",
+   "column": "reanalysis_sec",
+   "where": {
+    "domain": "railway"
+   }
+  },
+  {
+   "macro": "numTimeBaselineMedianMedical",
+   "claim": "4b2df92 wall clock: baseline analysis per part (propagation + magnitude + attribution), median, s",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "baseline_sec_median",
+    "scope": "medical"
+   },
+   "agg": "value",
+   "format": "{:.2f}"
+  },
+  {
+   "macro": "numTimeBaselineMaxMedical",
+   "claim": "4b2df92 wall clock: baseline analysis per part, max, s",
+   "file": "eval_fix/batch_v21/out_v21/rq3/rq3_v21.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "max",
+   "format": "{:.2f}",
+   "column": "initial_sec",
+   "where": {
+    "domain": "medical"
+   }
+  },
+  {
+   "macro": "numTimeRepropMedianMedical",
+   "claim": "4b2df92 wall clock: one re-propagation, median, s",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "reprop_sec_median",
+    "scope": "medical"
+   },
+   "agg": "value",
+   "format": "{:.2f}"
+  },
+  {
+   "macro": "numTimeRepropMaxMedical",
+   "claim": "4b2df92 wall clock: one re-propagation, max, s",
+   "file": "eval_fix/batch_v21/out_v21/rq3/rq3_v21.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "max",
+   "format": "{:.2f}",
+   "column": "reanalysis_sec",
+   "where": {
+    "domain": "medical"
+   }
+  },
+  {
+   "macro": "numTimeBaselineMedianSatellite",
+   "claim": "4b2df92 wall clock: baseline analysis per part (propagation + magnitude + attribution), median, s",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "baseline_sec_median",
+    "scope": "satellite"
+   },
+   "agg": "value",
+   "format": "{:.2f}"
+  },
+  {
+   "macro": "numTimeBaselineMaxSatellite",
+   "claim": "4b2df92 wall clock: baseline analysis per part, max, s",
+   "file": "eval_fix/batch_v21/out_v21/rq3/rq3_v21.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "max",
+   "format": "{:.2f}",
+   "column": "initial_sec",
+   "where": {
+    "domain": "satellite"
+   }
+  },
+  {
+   "macro": "numTimeRepropMedianSatellite",
+   "claim": "4b2df92 wall clock: one re-propagation, median, s",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "reprop_sec_median",
+    "scope": "satellite"
+   },
+   "agg": "value",
+   "format": "{:.2f}"
+  },
+  {
+   "macro": "numTimeRepropMaxSatellite",
+   "claim": "4b2df92 wall clock: one re-propagation, max, s",
+   "file": "eval_fix/batch_v21/out_v21/rq3/rq3_v21.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "max",
+   "format": "{:.2f}",
+   "column": "reanalysis_sec",
+   "where": {
+    "domain": "satellite"
+   }
+  },
+  {
+   "macro": "numTimeBaselineMedianBuildingHVAC",
+   "claim": "4b2df92 wall clock: baseline analysis per part (propagation + magnitude + attribution), median, s",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "baseline_sec_median",
+    "scope": "building_hvac"
+   },
+   "agg": "value",
+   "format": "{:.2f}"
+  },
+  {
+   "macro": "numTimeBaselineMaxBuildingHVAC",
+   "claim": "4b2df92 wall clock: baseline analysis per part, max, s",
+   "file": "eval_fix/batch_v21/out_v21/rq3/rq3_v21.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "max",
+   "format": "{:.2f}",
+   "column": "initial_sec",
+   "where": {
+    "domain": "building_hvac"
+   }
+  },
+  {
+   "macro": "numTimeRepropMedianBuildingHVAC",
+   "claim": "4b2df92 wall clock: one re-propagation, median, s",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "reprop_sec_median",
+    "scope": "building_hvac"
+   },
+   "agg": "value",
+   "format": "{:.2f}"
+  },
+  {
+   "macro": "numTimeRepropMaxBuildingHVAC",
+   "claim": "4b2df92 wall clock: one re-propagation, max, s",
+   "file": "eval_fix/batch_v21/out_v21/rq3/rq3_v21.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "max",
+   "format": "{:.2f}",
+   "column": "reanalysis_sec",
+   "where": {
+    "domain": "building_hvac"
+   }
+  },
+  {
+   "macro": "numTimeBaselineMedianRobotWelding",
+   "claim": "4b2df92 wall clock: baseline analysis per part (propagation + magnitude + attribution), median, s",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "baseline_sec_median",
+    "scope": "robot_welding"
+   },
+   "agg": "value",
+   "format": "{:.2f}"
+  },
+  {
+   "macro": "numTimeBaselineMaxRobotWelding",
+   "claim": "4b2df92 wall clock: baseline analysis per part, max, s",
+   "file": "eval_fix/batch_v21/out_v21/rq3/rq3_v21.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "max",
+   "format": "{:.2f}",
+   "column": "initial_sec",
+   "where": {
+    "domain": "robot_welding"
+   }
+  },
+  {
+   "macro": "numTimeRepropMedianRobotWelding",
+   "claim": "4b2df92 wall clock: one re-propagation, median, s",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "reprop_sec_median",
+    "scope": "robot_welding"
+   },
+   "agg": "value",
+   "format": "{:.2f}"
+  },
+  {
+   "macro": "numTimeRepropMaxRobotWelding",
+   "claim": "4b2df92 wall clock: one re-propagation, max, s",
+   "file": "eval_fix/batch_v21/out_v21/rq3/rq3_v21.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "max",
+   "format": "{:.2f}",
+   "column": "reanalysis_sec",
+   "where": {
+    "domain": "robot_welding"
+   }
+  },
+  {
+   "macro": "numTimeBaselineMedianWindTurbine",
+   "claim": "4b2df92 wall clock: baseline analysis per part (propagation + magnitude + attribution), median, s",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "baseline_sec_median",
+    "scope": "wind_turbine"
+   },
+   "agg": "value",
+   "format": "{:.2f}"
+  },
+  {
+   "macro": "numTimeBaselineMaxWindTurbine",
+   "claim": "4b2df92 wall clock: baseline analysis per part, max, s",
+   "file": "eval_fix/batch_v21/out_v21/rq3/rq3_v21.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "max",
+   "format": "{:.2f}",
+   "column": "initial_sec",
+   "where": {
+    "domain": "wind_turbine"
+   }
+  },
+  {
+   "macro": "numTimeRepropMedianWindTurbine",
+   "claim": "4b2df92 wall clock: one re-propagation, median, s",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "reprop_sec_median",
+    "scope": "wind_turbine"
+   },
+   "agg": "value",
+   "format": "{:.2f}"
+  },
+  {
+   "macro": "numTimeRepropMaxWindTurbine",
+   "claim": "4b2df92 wall clock: one re-propagation, max, s",
+   "file": "eval_fix/batch_v21/out_v21/rq3/rq3_v21.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "max",
+   "format": "{:.2f}",
+   "column": "reanalysis_sec",
+   "where": {
+    "domain": "wind_turbine"
+   }
+  },
+  {
+   "macro": "numTimeBaselineMedianSmartGrid",
+   "claim": "4b2df92 wall clock: baseline analysis per part (propagation + magnitude + attribution), median, s",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "baseline_sec_median",
+    "scope": "smart_grid"
+   },
+   "agg": "value",
+   "format": "{:.2f}"
+  },
+  {
+   "macro": "numTimeBaselineMaxSmartGrid",
+   "claim": "4b2df92 wall clock: baseline analysis per part, max, s",
+   "file": "eval_fix/batch_v21/out_v21/rq3/rq3_v21.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "max",
+   "format": "{:.2f}",
+   "column": "initial_sec",
+   "where": {
+    "domain": "smart_grid"
+   }
+  },
+  {
+   "macro": "numTimeRepropMedianSmartGrid",
+   "claim": "4b2df92 wall clock: one re-propagation, median, s",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "reprop_sec_median",
+    "scope": "smart_grid"
+   },
+   "agg": "value",
+   "format": "{:.2f}"
+  },
+  {
+   "macro": "numTimeRepropMaxSmartGrid",
+   "claim": "4b2df92 wall clock: one re-propagation, max, s",
+   "file": "eval_fix/batch_v21/out_v21/rq3/rq3_v21.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "max",
+   "format": "{:.2f}",
+   "column": "reanalysis_sec",
+   "where": {
+    "domain": "smart_grid"
+   }
+  },
+  {
+   "macro": "numTimeBaselineMedianWaterProcess",
+   "claim": "4b2df92 wall clock: baseline analysis per part (propagation + magnitude + attribution), median, s",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "baseline_sec_median",
+    "scope": "water_process"
+   },
+   "agg": "value",
+   "format": "{:.2f}"
+  },
+  {
+   "macro": "numTimeBaselineMaxWaterProcess",
+   "claim": "4b2df92 wall clock: baseline analysis per part, max, s",
+   "file": "eval_fix/batch_v21/out_v21/rq3/rq3_v21.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "max",
+   "format": "{:.2f}",
+   "column": "initial_sec",
+   "where": {
+    "domain": "water_process"
+   }
+  },
+  {
+   "macro": "numTimeRepropMedianWaterProcess",
+   "claim": "4b2df92 wall clock: one re-propagation, median, s",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "reprop_sec_median",
+    "scope": "water_process"
+   },
+   "agg": "value",
+   "format": "{:.2f}"
+  },
+  {
+   "macro": "numTimeRepropMaxWaterProcess",
+   "claim": "4b2df92 wall clock: one re-propagation, max, s",
+   "file": "eval_fix/batch_v21/out_v21/rq3/rq3_v21.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "max",
+   "format": "{:.2f}",
+   "column": "reanalysis_sec",
+   "where": {
+    "domain": "water_process"
+   }
+  },
+  {
+   "macro": "numTimeBaselineMedianDeltaIoT",
+   "claim": "4b2df92 wall clock: baseline analysis per part (propagation + magnitude + attribution), median, s",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "baseline_sec_median",
+    "scope": "deltaiot"
+   },
+   "agg": "value",
+   "format": "{:.2f}"
+  },
+  {
+   "macro": "numTimeBaselineMaxDeltaIoT",
+   "claim": "4b2df92 wall clock: baseline analysis per part, max, s",
+   "file": "eval_fix/batch_v21/out_v21/rq3/rq3_v21.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "max",
+   "format": "{:.2f}",
+   "column": "initial_sec",
+   "where": {
+    "domain": "deltaiot"
+   }
+  },
+  {
+   "macro": "numTimeRepropMedianDeltaIoT",
+   "claim": "4b2df92 wall clock: one re-propagation, median, s",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "reprop_sec_median",
+    "scope": "deltaiot"
+   },
+   "agg": "value",
+   "format": "{:.2f}"
+  },
+  {
+   "macro": "numTimeRepropMaxDeltaIoT",
+   "claim": "4b2df92 wall clock: one re-propagation, max, s",
+   "file": "eval_fix/batch_v21/out_v21/rq3/rq3_v21.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "max",
+   "format": "{:.2f}",
+   "column": "reanalysis_sec",
+   "where": {
+    "domain": "deltaiot"
+   }
+  },
+  {
+   "macro": "numTimeBaselineMedianBrakeCaliper",
+   "claim": "4b2df92 wall clock: baseline analysis per part (propagation + magnitude + attribution), median, s",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "baseline_sec_median",
+    "scope": "brake_caliper"
+   },
+   "agg": "value",
+   "format": "{:.2f}"
+  },
+  {
+   "macro": "numTimeBaselineMaxBrakeCaliper",
+   "claim": "4b2df92 wall clock: baseline analysis per part, max, s",
+   "file": "eval_fix/batch_v21/out_v21/rq3/rq3_v21.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "max",
+   "format": "{:.2f}",
+   "column": "initial_sec",
+   "where": {
+    "domain": "brake_caliper"
+   }
+  },
+  {
+   "macro": "numTimeRepropMedianBrakeCaliper",
+   "claim": "4b2df92 wall clock: one re-propagation, median, s",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "reprop_sec_median",
+    "scope": "brake_caliper"
+   },
+   "agg": "value",
+   "format": "{:.2f}"
+  },
+  {
+   "macro": "numTimeRepropMaxBrakeCaliper",
+   "claim": "4b2df92 wall clock: one re-propagation, max, s",
+   "file": "eval_fix/batch_v21/out_v21/rq3/rq3_v21.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "max",
+   "format": "{:.2f}",
+   "column": "reanalysis_sec",
+   "where": {
+    "domain": "brake_caliper"
+   }
+  },
+  {
+   "macro": "numTimeBaselineMedianAll",
+   "claim": "4b2df92 wall clock: baseline analysis per part (propagation + magnitude + attribution), median, s",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "baseline_sec_median",
+    "scope": "all"
+   },
+   "agg": "value",
+   "format": "{:.2f}"
+  },
+  {
+   "macro": "numTimeBaselineMaxAll",
+   "claim": "4b2df92 wall clock: baseline analysis per part, max, s",
+   "file": "eval_fix/batch_v21/out_v21/rq3/rq3_v21.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "max",
+   "format": "{:.2f}",
+   "column": "initial_sec"
+  },
+  {
+   "macro": "numTimeRepropMedianAll",
+   "claim": "4b2df92 wall clock: one re-propagation, median, s",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "reprop_sec_median",
+    "scope": "all"
+   },
+   "agg": "value",
+   "format": "{:.2f}"
+  },
+  {
+   "macro": "numTimeRepropMaxAll",
+   "claim": "4b2df92 wall clock: one re-propagation, max, s",
+   "file": "eval_fix/batch_v21/out_v21/rq3/rq3_v21.csv",
+   "generator": "experiments/rq3_exhaustive.m",
+   "agg": "max",
+   "format": "{:.2f}",
+   "column": "reanalysis_sec"
+  },
+  {
+   "macro": "numElemAutomotive",
+   "claim": "elements of v2/automotive",
+   "file": "eval_fix/batch_v21/out_v21_final_labels/labels_v21.csv",
+   "generator": "eval_fix/batch_v21/label_v21.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "subject": "v2/automotive"
+   }
+  },
+  {
+   "macro": "numRelAutomotive",
+   "claim": "physical relations of v2/automotive",
+   "file": "eval_fix/batch_v21/out_v21_final_labels/declared_linearisation_relations_v21.csv",
+   "generator": "eval_fix/batch_v21/label_v21.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "subject": "v2/automotive"
+   }
+  },
+  {
+   "macro": "numElemRailway",
+   "claim": "elements of v2/railway",
+   "file": "eval_fix/batch_v21/out_v21_final_labels/labels_v21.csv",
+   "generator": "eval_fix/batch_v21/label_v21.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "subject": "v2/railway"
+   }
+  },
+  {
+   "macro": "numRelRailway",
+   "claim": "physical relations of v2/railway",
+   "file": "eval_fix/batch_v21/out_v21_final_labels/declared_linearisation_relations_v21.csv",
+   "generator": "eval_fix/batch_v21/label_v21.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "subject": "v2/railway"
+   }
+  },
+  {
+   "macro": "numElemMedical",
+   "claim": "elements of v2/medical",
+   "file": "eval_fix/batch_v21/out_v21_final_labels/labels_v21.csv",
+   "generator": "eval_fix/batch_v21/label_v21.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "subject": "v2/medical"
+   }
+  },
+  {
+   "macro": "numRelMedical",
+   "claim": "physical relations of v2/medical",
+   "file": "eval_fix/batch_v21/out_v21_final_labels/declared_linearisation_relations_v21.csv",
+   "generator": "eval_fix/batch_v21/label_v21.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "subject": "v2/medical"
+   }
+  },
+  {
+   "macro": "numElemSatellite",
+   "claim": "elements of v2/satellite",
+   "file": "eval_fix/batch_v21/out_v21_final_labels/labels_v21.csv",
+   "generator": "eval_fix/batch_v21/label_v21.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "subject": "v2/satellite"
+   }
+  },
+  {
+   "macro": "numRelSatellite",
+   "claim": "physical relations of v2/satellite",
+   "file": "eval_fix/batch_v21/out_v21_final_labels/declared_linearisation_relations_v21.csv",
+   "generator": "eval_fix/batch_v21/label_v21.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "subject": "v2/satellite"
+   }
+  },
+  {
+   "macro": "numElemBuildingHVAC",
+   "claim": "elements of v2/building_hvac",
+   "file": "eval_fix/batch_v21/out_v21_final_labels/labels_v21.csv",
+   "generator": "eval_fix/batch_v21/label_v21.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "subject": "v2/building_hvac"
+   }
+  },
+  {
+   "macro": "numRelBuildingHVAC",
+   "claim": "physical relations of v2/building_hvac",
+   "file": "eval_fix/batch_v21/out_v21_final_labels/declared_linearisation_relations_v21.csv",
+   "generator": "eval_fix/batch_v21/label_v21.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "subject": "v2/building_hvac"
+   }
+  },
+  {
+   "macro": "numElemRobotWelding",
+   "claim": "elements of v2/robot_welding",
+   "file": "eval_fix/batch_v21/out_v21_final_labels/labels_v21.csv",
+   "generator": "eval_fix/batch_v21/label_v21.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "subject": "v2/robot_welding"
+   }
+  },
+  {
+   "macro": "numRelRobotWelding",
+   "claim": "physical relations of v2/robot_welding",
+   "file": "eval_fix/batch_v21/out_v21_final_labels/declared_linearisation_relations_v21.csv",
+   "generator": "eval_fix/batch_v21/label_v21.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "subject": "v2/robot_welding"
+   }
+  },
+  {
+   "macro": "numElemWindTurbine",
+   "claim": "elements of v2/wind_turbine",
+   "file": "eval_fix/batch_v21/out_v21_final_labels/labels_v21.csv",
+   "generator": "eval_fix/batch_v21/label_v21.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "subject": "v2/wind_turbine"
+   }
+  },
+  {
+   "macro": "numRelWindTurbine",
+   "claim": "physical relations of v2/wind_turbine",
+   "file": "eval_fix/batch_v21/out_v21_final_labels/declared_linearisation_relations_v21.csv",
+   "generator": "eval_fix/batch_v21/label_v21.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "subject": "v2/wind_turbine"
+   }
+  },
+  {
+   "macro": "numElemSmartGrid",
+   "claim": "elements of v2/smart_grid",
+   "file": "eval_fix/batch_v21/out_v21_final_labels/labels_v21.csv",
+   "generator": "eval_fix/batch_v21/label_v21.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "subject": "v2/smart_grid"
+   }
+  },
+  {
+   "macro": "numRelSmartGrid",
+   "claim": "physical relations of v2/smart_grid",
+   "file": "eval_fix/batch_v21/out_v21_final_labels/declared_linearisation_relations_v21.csv",
+   "generator": "eval_fix/batch_v21/label_v21.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "subject": "v2/smart_grid"
+   }
+  },
+  {
+   "macro": "numElemWaterProcess",
+   "claim": "elements of v2/water_process",
+   "file": "eval_fix/batch_v21/out_v21_final_labels/labels_v21.csv",
+   "generator": "eval_fix/batch_v21/label_v21.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "subject": "v2/water_process"
+   }
+  },
+  {
+   "macro": "numRelWaterProcess",
+   "claim": "physical relations of v2/water_process",
+   "file": "eval_fix/batch_v21/out_v21_final_labels/declared_linearisation_relations_v21.csv",
+   "generator": "eval_fix/batch_v21/label_v21.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "subject": "v2/water_process"
+   }
+  },
+  {
+   "macro": "numElemDeltaIoT",
+   "claim": "elements of v2/deltaiot",
+   "file": "eval_fix/batch_v21/out_v21_final_labels/labels_v21.csv",
+   "generator": "eval_fix/batch_v21/label_v21.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "subject": "v2/deltaiot"
+   }
+  },
+  {
+   "macro": "numRelDeltaIoT",
+   "claim": "physical relations of v2/deltaiot",
+   "file": "eval_fix/batch_v21/out_v21_final_labels/declared_linearisation_relations_v21.csv",
+   "generator": "eval_fix/batch_v21/label_v21.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "subject": "v2/deltaiot"
+   }
+  },
+  {
+   "macro": "numElemBrakeCaliper",
+   "claim": "elements of v2/brake_caliper",
+   "file": "eval_fix/batch_v21/out_v21_final_labels/labels_v21.csv",
+   "generator": "eval_fix/batch_v21/label_v21.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "subject": "v2/brake_caliper"
+   }
+  },
+  {
+   "macro": "numRelBrakeCaliper",
+   "claim": "physical relations of v2/brake_caliper",
+   "file": "eval_fix/batch_v21/out_v21_final_labels/declared_linearisation_relations_v21.csv",
+   "generator": "eval_fix/batch_v21/label_v21.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "subject": "v2/brake_caliper"
+   }
+  },
+  {
+   "macro": "numElemCoCoME",
+   "claim": "elements of cocome",
+   "file": "eval_fix/batch_v21/out_v21_final_labels/labels_v21.csv",
+   "generator": "eval_fix/batch_v21/label_v21.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "subject": "cocome"
+   }
+  },
+  {
+   "macro": "numRelCoCoME",
+   "claim": "physical relations of cocome",
+   "file": "eval_fix/batch_v21/out_v21_final_labels/declared_linearisation_relations_v21.csv",
+   "generator": "eval_fix/batch_v21/label_v21.m",
+   "agg": "count",
+   "format": "{:d}",
+   "where": {
+    "subject": "cocome"
+   }
+  },
+  {
+   "macro": "numElemUncertainTree",
+   "claim": "elements over the 15 UncertainTree files",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "elements",
+    "scope": "utree"
+   },
+   "agg": "value",
+   "format": "{:d}"
+  },
+  {
+   "macro": "numRelUncertainTree",
+   "claim": "physical relations over the 15 UncertainTree files",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "physical_relations",
+    "scope": "utree"
+   },
+   "agg": "value",
+   "format": "{:d}"
+  },
+  {
+   "macro": "numElemTotal",
+   "claim": "elements over the 27 subjects",
+   "file": "eval_fix/batch_v21/out_v21_final_labels/labels_v21.csv",
+   "generator": "eval_fix/batch_v21/label_v21.m",
+   "agg": "count",
+   "format": "{:d}"
+  },
+  {
+   "macro": "numRelTotal",
+   "claim": "physical relations over the 27 subjects",
+   "file": "eval_fix/batch_v21/out_v21_final_labels/declared_linearisation_relations_v21.csv",
+   "generator": "eval_fix/batch_v21/label_v21.m",
+   "agg": "count",
+   "format": "{:d}"
+  },
+  {
+   "macro": "numMmscoreTestsPassed",
+   "claim": "MMSCORE test suite at the final code: passed",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "tests_passed",
+    "scope": "suite"
+   },
+   "agg": "value",
+   "format": "{:d}"
+  },
+  {
+   "macro": "numMmscoreTestsFailed",
+   "claim": "MMSCORE test suite at the final code: failed",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "tests_failed",
+    "scope": "suite"
+   },
+   "agg": "value",
+   "format": "{:d}"
+  },
+  {
+   "macro": "numMmscoreTestsTotal",
+   "claim": "MMSCORE test suite at the final code: total",
+   "file": "eval_fix/batch_v21/out_numbers/extraction_v21.csv",
+   "generator": "eval_fix/batch_v21/diff/extraction_numbers_v21.py",
+   "column": "value",
+   "where": {
+    "quantity": "tests_total",
+    "scope": "suite"
+   },
+   "agg": "value",
+   "format": "{:d}"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+quantities depending on >=1 source: 927 in 82 systems; resolution problems: 1
+linear 828, nonlinear 99
+per library (linear, nonlinear): {'AixLib': [117, 0], 'Buildings': [93, 7], 'IDEAS': [42, 15], 'MSL': [576, 77]}
+sources reaching >=1 quantity: 259 of 259
+declared bounds two-sided: 0 quantities in 0 systems
+declared bounds one-sided: 0 quantities in 0 systems
+declared bounds sign-only: 44 quantities in 21 systems
+source bounds (declared on sources): 0
+  problem: ('MSL', 'Modelica.Magnetic.FluxTubes.Examples.MovingCoilActuator.Components.PermeanceActuator', 'material.mu_r', 'unresolved mu_0 in material.mu_r')

@@ -1,0 +1,32 @@
+scenario,element,instance,flow_spec,property,lo,hi,file,line,role
+aadl_latency_distributed_latencytest_generic,proc:s.task1:fsource,s.task1,fsource,Compute_Execution_Time,3.0,7.0,core-examples/flowlatencyexamples/latency-distributed.aadl,21,designated
+aadl_latency_distributed_latencytest_generic,proc:s.task1:fsource,s.task1,fsource,Deadline,10.0,10.0,core-examples/flowlatencyexamples/latency-distributed.aadl,20,designated
+aadl_latency_distributed_latencytest_generic,proc:s.task1:fsource,s.task1,fsource,Latency (flow spec),4.0,6.0,core-examples/flowlatencyexamples/latency-distributed.aadl,17,second determination
+aadl_latency_distributed_latencytest_generic,proc:r.task1:fsink,r.task1,fsink,Compute_Execution_Time,3.0,7.0,core-examples/flowlatencyexamples/latency-distributed.aadl,35,designated
+aadl_latency_distributed_latencytest_generic,proc:r.task1:fsink,r.task1,fsink,Deadline,10.0,10.0,core-examples/flowlatencyexamples/latency-distributed.aadl,34,designated
+aadl_latency_distributed_latencytest_generic,proc:r.task1:fsink,r.task1,fsink,Latency (flow spec),2.0,3.0,core-examples/flowlatencyexamples/latency-distributed.aadl,31,second determination
+aadl_latency_distributed_latencytest_distributed,proc:s.task1:fsource,s.task1,fsource,Compute_Execution_Time,3.0,7.0,core-examples/flowlatencyexamples/latency-distributed.aadl,21,designated
+aadl_latency_distributed_latencytest_distributed,proc:s.task1:fsource,s.task1,fsource,Deadline,10.0,10.0,core-examples/flowlatencyexamples/latency-distributed.aadl,20,designated
+aadl_latency_distributed_latencytest_distributed,proc:s.task1:fsource,s.task1,fsource,Latency (flow spec),4.0,6.0,core-examples/flowlatencyexamples/latency-distributed.aadl,17,second determination
+aadl_latency_distributed_latencytest_distributed,proc:r.task1:fsink,r.task1,fsink,Compute_Execution_Time,3.0,7.0,core-examples/flowlatencyexamples/latency-distributed.aadl,35,designated
+aadl_latency_distributed_latencytest_distributed,proc:r.task1:fsink,r.task1,fsink,Deadline,10.0,10.0,core-examples/flowlatencyexamples/latency-distributed.aadl,34,designated
+aadl_latency_distributed_latencytest_distributed,proc:r.task1:fsink,r.task1,fsink,Latency (flow spec),2.0,3.0,core-examples/flowlatencyexamples/latency-distributed.aadl,31,second determination
+aadl_latency_distributed_latencytest_normal,proc:s.task1:fsource,s.task1,fsource,Compute_Execution_Time,3.0,7.0,core-examples/flowlatencyexamples/latency-distributed.aadl,21,designated
+aadl_latency_distributed_latencytest_normal,proc:s.task1:fsource,s.task1,fsource,Deadline,10.0,10.0,core-examples/flowlatencyexamples/latency-distributed.aadl,20,designated
+aadl_latency_distributed_latencytest_normal,proc:s.task1:fsource,s.task1,fsource,Latency (flow spec),4.0,6.0,core-examples/flowlatencyexamples/latency-distributed.aadl,17,second determination
+aadl_latency_distributed_latencytest_normal,tt:b,b,,Latency (bus/protocol),1.0,1.0,core-examples/flowlatencyexamples/latency-distributed.aadl,97,second determination (Transmission_Time used)
+aadl_latency_distributed_latencytest_normal,proc:r.task1:fsink,r.task1,fsink,Compute_Execution_Time,3.0,7.0,core-examples/flowlatencyexamples/latency-distributed.aadl,35,designated
+aadl_latency_distributed_latencytest_normal,proc:r.task1:fsink,r.task1,fsink,Deadline,10.0,10.0,core-examples/flowlatencyexamples/latency-distributed.aadl,34,designated
+aadl_latency_distributed_latencytest_normal,proc:r.task1:fsink,r.task1,fsink,Latency (flow spec),2.0,3.0,core-examples/flowlatencyexamples/latency-distributed.aadl,31,second determination
+aadl_latency_distributed_latencytest_nobus,proc:s.task1:fsource,s.task1,fsource,Compute_Execution_Time,3.0,7.0,core-examples/flowlatencyexamples/latency-distributed.aadl,21,designated
+aadl_latency_distributed_latencytest_nobus,proc:s.task1:fsource,s.task1,fsource,Deadline,10.0,10.0,core-examples/flowlatencyexamples/latency-distributed.aadl,20,designated
+aadl_latency_distributed_latencytest_nobus,proc:s.task1:fsource,s.task1,fsource,Latency (flow spec),4.0,6.0,core-examples/flowlatencyexamples/latency-distributed.aadl,17,second determination
+aadl_latency_distributed_latencytest_nobus,proc:r.task1:fsink,r.task1,fsink,Compute_Execution_Time,3.0,7.0,core-examples/flowlatencyexamples/latency-distributed.aadl,35,designated
+aadl_latency_distributed_latencytest_nobus,proc:r.task1:fsink,r.task1,fsink,Deadline,10.0,10.0,core-examples/flowlatencyexamples/latency-distributed.aadl,34,designated
+aadl_latency_distributed_latencytest_nobus,proc:r.task1:fsink,r.task1,fsink,Latency (flow spec),2.0,3.0,core-examples/flowlatencyexamples/latency-distributed.aadl,31,second determination
+aadl_latency_distributed_latencytest_unbound,proc:s.task1:fsource,s.task1,fsource,Compute_Execution_Time,3.0,7.0,core-examples/flowlatencyexamples/latency-distributed.aadl,21,designated
+aadl_latency_distributed_latencytest_unbound,proc:s.task1:fsource,s.task1,fsource,Deadline,10.0,10.0,core-examples/flowlatencyexamples/latency-distributed.aadl,20,designated
+aadl_latency_distributed_latencytest_unbound,proc:s.task1:fsource,s.task1,fsource,Latency (flow spec),4.0,6.0,core-examples/flowlatencyexamples/latency-distributed.aadl,17,second determination
+aadl_latency_distributed_latencytest_unbound,proc:r.task1:fsink,r.task1,fsink,Compute_Execution_Time,3.0,7.0,core-examples/flowlatencyexamples/latency-distributed.aadl,35,designated
+aadl_latency_distributed_latencytest_unbound,proc:r.task1:fsink,r.task1,fsink,Deadline,10.0,10.0,core-examples/flowlatencyexamples/latency-distributed.aadl,34,designated
+aadl_latency_distributed_latencytest_unbound,proc:r.task1:fsink,r.task1,fsink,Latency (flow spec),2.0,3.0,core-examples/flowlatencyexamples/latency-distributed.aadl,31,second determination

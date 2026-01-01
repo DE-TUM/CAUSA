@@ -1,0 +1,172 @@
+[
+ {
+  "scenario_id": "P01_free_intermediate",
+  "name": "P01_free_intermediate",
+  "description": "Intermediate m's declared band [1.4,1.6] must not enter D_e (12.1: intermediates are free).",
+  "models": [
+   {
+    "id": "M",
+    "name": "M",
+    "elements": [
+     {
+      "id": "e_x",
+      "name": "x",
+      "symbol": "x",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1,
+        "G": [
+         1
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_y",
+      "name": "y",
+      "symbol": "y",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1,
+        "G": [
+         1
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_m",
+      "name": "m",
+      "symbol": "m",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1.5,
+        "G": [
+         0.1
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_e",
+      "name": "e",
+      "symbol": "e",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 5,
+        "G": [
+         5
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "A1",
+    "from_element_id": "e_x",
+    "to_element_id": "e_m",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "m = x - 0.5*y + 1",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 1,
+    "description": "Phase-2 fixture"
+   },
+   {
+    "id": "A2",
+    "from_element_id": "e_y",
+    "to_element_id": "e_m",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "m = x - 0.5*y + 1",
+    "affine_coeff": [
+     -0.5
+    ],
+    "affine_offset": 0,
+    "description": "Phase-2 fixture"
+   },
+   {
+    "id": "B1",
+    "from_element_id": "e_m",
+    "to_element_id": "e_e",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "e = 3*m - 2",
+    "affine_coeff": [
+     3
+    ],
+    "affine_offset": -2,
+    "description": "Phase-2 fixture"
+   }
+  ]
+ }
+]

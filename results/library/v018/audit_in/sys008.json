@@ -1,0 +1,186 @@
+{
+ "id": "IDEAS/IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse5",
+ "elements": [
+  {
+   "name": "h",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "w",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "l",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q__recZon_h",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__recZon_l",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__recZon_w",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__recZon1_h",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__recZon1_l",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__recZon1_w",
+   "band": false,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "kind": "physical",
+   "target": "q__recZon_h",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R2",
+   "kind": "physical",
+   "target": "q__recZon_l",
+   "inputs": [
+    "w"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R3",
+   "kind": "physical",
+   "target": "q__recZon_w",
+   "inputs": [
+    "l"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.5
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R4",
+   "kind": "physical",
+   "target": "q__recZon1_h",
+   "inputs": [
+    "h"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R5",
+   "kind": "physical",
+   "target": "q__recZon1_l",
+   "inputs": [
+    "w"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R6",
+   "kind": "physical",
+   "target": "q__recZon1_w",
+   "inputs": [
+    "l"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.5
+   ],
+   "offset": 0.0
+  }
+ ],
+ "rules": [
+  {
+   "id": "B5__recZon_h",
+   "element": "q__recZon_h",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B5__recZon_l",
+   "element": "q__recZon_l",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B5__recZon_w",
+   "element": "q__recZon_w",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B5__recZon1_h",
+   "element": "q__recZon1_h",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B5__recZon1_l",
+   "element": "q__recZon1_l",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  },
+  {
+   "id": "B5__recZon1_w",
+   "element": "q__recZon1_w",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.002
+   }
+  }
+ ]
+}

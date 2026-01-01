@@ -1,0 +1,176 @@
+[
+ {
+  "scenario_id": "a3_shared_parameter",
+  "name": "A3 Shared parameter across two models",
+  "description": "Two models each carry a copy of one parameter: p_src in M1 and p_tgt in M2, declared equal by an identity relation. A separate affine relation t = 2*s carries the ordinary declared pair. After writeback the two copies of p must AGREE: p_tgt = [8,12] cap [5,15] = [8,12]. A writeback fix that loses cross-model parameter agreement will report p_tgt as [5,15] (uncoupled) or as the point 10 (over-pinned).",
+  "nl_description": "Tests that the shared-parameter semantics survives whatever the writeback does to the source-dimension row.",
+  "models": [
+   {
+    "id": "M1",
+    "name": "Source model",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e1",
+      "name": "s",
+      "symbol": "s",
+      "unit": "-",
+      "uncertainty": {
+       "min": 4.0,
+       "max": 6.0,
+       "source": "root; native +/-1",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 5.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     },
+     {
+      "id": "e2",
+      "name": "p_src",
+      "symbol": "p_src",
+      "unit": "-",
+      "uncertainty": {
+       "min": 8.0,
+       "max": 12.0,
+       "source": "shared parameter, source copy; native +/-2",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.0,
+        "G": [
+         2.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   },
+   {
+    "id": "M2",
+    "name": "Target model",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e3",
+      "name": "t",
+      "symbol": "t",
+      "unit": "-",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 20.0,
+       "source": "loose native; coupled t = 2*s",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.0,
+        "G": [
+         10.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     },
+     {
+      "id": "e4",
+      "name": "p_tgt",
+      "symbol": "p_tgt",
+      "unit": "-",
+      "uncertainty": {
+       "min": 5.0,
+       "max": 15.0,
+       "source": "shared parameter, target copy; looser native +/-5",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.0,
+        "G": [
+         5.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "CR1",
+    "from_element_id": "e1",
+    "to_element_id": "e3",
+    "operator": "parametric",
+    "expression": "t = 2 * s",
+    "description": "Ordinary affine coupling, declared pair (s,t).",
+    "upr_type": "affine",
+    "affine_coeff": 2.0,
+    "affine_offset": 0.0
+   },
+   {
+    "id": "CR2",
+    "from_element_id": "e2",
+    "to_element_id": "e4",
+    "operator": "parametric",
+    "expression": "p_tgt = p_src",
+    "description": "The two copies of the shared parameter are the same quantity.",
+    "upr_type": "identity",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0
+   }
+  ],
+  "provenance": {
+   "author": "Stage A fixture",
+   "note": "hand-authored; exact t=[8,12] p_tgt=[8,12]"
+  }
+ }
+]

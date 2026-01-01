@@ -1,0 +1,1734 @@
+[
+ {
+  "scenario_id": "aadl_latency_distributed_latencytest_generic",
+  "name": "core-examples/flowlatencyexamples/latency-distributed.aadl: latencytest.generic",
+  "variant": "A",
+  "description": "Extracted by tools/aadl/extract.py from osate/examples@8db5647 under the OSATE flow latency semantics of osate2@d1aa7f7 (AS-MF-DL-EQ). Mapping: subjects/aadl/MAPPING.md.",
+  "nl_description": "End-to-end latency of each flow = sum of OSATE latency contributors; requirements from the flows' Latency properties (valhi(hi), mag_arr((hi-lo)/2)); functional flow budgets as rules on the realised flow-spec latency.",
+  "models": [
+   {
+    "id": "integration",
+    "name": "Integration/deployment view (bindings, end-to-end flows, requirements)",
+    "type": "AADL integration view",
+    "elements": [
+     {
+      "id": "e_L_etef0",
+      "name": "end-to-end latency of etef0",
+      "symbol": "L_etef0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 6.0,
+       "max": 70.0,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 38.0,
+        "G": [
+         32.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:etef0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 112,
+        "property": "end to end flow",
+        "note": "s.fsource -> c0 -> r.fsink"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef0_max",
+      "name": "required maximum latency of etef0",
+      "symbol": "L_etef0_max",
+      "unit": "ms",
+      "fixed_value": 10.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:etef0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 112,
+        "property": "Latency (end to end flow)",
+        "note": "5.0 .. 10.0 ms"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "software",
+    "name": "Software view (processes, threads, timing)",
+    "type": "AADL software view",
+    "elements": [
+     {
+      "id": "e_Lp_s_task1_fsource",
+      "name": "processing latency of s.task1 (fsource): min PROCESSING_TIME, max DEADLINE",
+      "symbol": "Lp_s_task1_fsource",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 3.0,
+       "max": 10.0,
+       "source": "semantics-derived (OSATE PROCESSING_TIME/DEADLINE): Deadline @ core-examples/flowlatencyexamples/latency-distributed.aadl:20; Compute_Execution_Time @ core-examples/flowlatencyexamples/latency-distributed.aadl:21",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 6.5,
+        "G": [
+         3.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "PROCESSING_TIME/DEADLINE",
+       "instance": "s.task1",
+       "key": "proc:s.task1:fsource",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 20,
+        "property": "Deadline",
+        "note": "worst case (max)",
+        "value": [
+         10.0,
+         10.0
+        ],
+        "unit": "ms"
+       },
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 21,
+        "property": "Compute_Execution_Time",
+        "note": "best case (min)",
+        "value": [
+         3.0,
+         7.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Ls_r_task1_inp",
+      "name": "sampling delay at r.task1.inp (period 50 ms), asynchronous",
+      "symbol": "Ls_r_task1_inp",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 50.0,
+       "source": "semantics-derived (OSATE SAMPLED): Period @ core-examples/flowlatencyexamples/latency-distributed.aadl:19",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 25.0,
+        "G": [
+         25.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SAMPLED",
+       "instance": "r.task1.inp",
+       "key": "sampling:r.task1.inp",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "sampling delay band [0, 50.0] ms of the periodic receiver, scaled about its centre 25.0 ms. k=0: fix the dispatch offset (time-triggered phasing): the receiver reads at a fixed, known phase after the sender. OSATE has no setting that gives this: under its synchronous-system setting the maximum becomes roundUpDiff(cumulative latency, P), in [0, P], only after an earlier sampling point; otherwise it stays P (LatencyReportEntry.getActualLatency). 0<k<1: phase jitter k*P. A shorter receiver period P'=k*P gives [0, k*P] instead (same width, centre moved): CAUSA's revision is the fixed-offset reading, not a period change."
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 19,
+        "property": "Period",
+        "note": "",
+        "value": [
+         50.0,
+         50.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_r_task1_fsink",
+      "name": "processing latency of r.task1 (fsink): min PROCESSING_TIME, max DEADLINE",
+      "symbol": "Lp_r_task1_fsink",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 3.0,
+       "max": 10.0,
+       "source": "semantics-derived (OSATE PROCESSING_TIME/DEADLINE): Deadline @ core-examples/flowlatencyexamples/latency-distributed.aadl:34; Compute_Execution_Time @ core-examples/flowlatencyexamples/latency-distributed.aadl:35",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 6.5,
+        "G": [
+         3.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "PROCESSING_TIME/DEADLINE",
+       "instance": "r.task1",
+       "key": "proc:r.task1:fsink",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 34,
+        "property": "Deadline",
+        "note": "worst case (max)",
+        "value": [
+         10.0,
+         10.0
+        ],
+        "unit": "ms"
+       },
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 35,
+        "property": "Compute_Execution_Time",
+        "note": "best case (min)",
+        "value": [
+         3.0,
+         7.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "R_etef0_1",
+    "from_element_id": "e_Lp_r_task1_fsink",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_r_task1_fsink + 1.0*Lp_s_task1_fsource + 1.0*Ls_r_task1_inp",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_2",
+    "from_element_id": "e_Lp_s_task1_fsource",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_r_task1_fsink + 1.0*Lp_s_task1_fsource + 1.0*Ls_r_task1_inp",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_3",
+    "from_element_id": "e_Ls_r_task1_inp",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_r_task1_fsink + 1.0*Lp_s_task1_fsource + 1.0*Ls_r_task1_inp",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_etef0",
+    "from_element_id": "e_L_etef0",
+    "to_element_id": "e_L_etef0_max",
+    "operator": "<=",
+    "expression": "L_etef0 <= L_etef0_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_etef0 <= L_etef0_max",
+    "description": "valhi(10.0 ms) from Latency => 5.0 .. 10.0 ms",
+    "provenance": "core-examples/flowlatencyexamples/latency-distributed.aadl:112"
+   }
+  ],
+  "provenance": {
+   "author": "osate/examples (SEI), extracted by tools/aadl",
+   "source": "osate/examples@8db5647c7d9d",
+   "semantics": "osate/osate2@d1aa7f7fbca3",
+   "root": "latencytest.generic",
+   "scoped_parts": [
+    "L_etef0",
+    "L_etef0_max"
+   ],
+   "variant": "A"
+  }
+ },
+ {
+  "scenario_id": "aadl_latency_distributed_latencytest_distributed",
+  "name": "core-examples/flowlatencyexamples/latency-distributed.aadl: latencytest.distributed",
+  "variant": "A",
+  "description": "Extracted by tools/aadl/extract.py from osate/examples@8db5647 under the OSATE flow latency semantics of osate2@d1aa7f7 (AS-MF-DL-EQ). Mapping: subjects/aadl/MAPPING.md.",
+  "nl_description": "End-to-end latency of each flow = sum of OSATE latency contributors; requirements from the flows' Latency properties (valhi(hi), mag_arr((hi-lo)/2)); functional flow budgets as rules on the realised flow-spec latency.",
+  "models": [
+   {
+    "id": "integration",
+    "name": "Integration/deployment view (bindings, end-to-end flows, requirements)",
+    "type": "AADL integration view",
+    "elements": [
+     {
+      "id": "e_L_etef0",
+      "name": "end-to-end latency of etef0",
+      "symbol": "L_etef0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 6.0,
+       "max": 70.0,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 38.0,
+        "G": [
+         32.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:etef0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 112,
+        "property": "end to end flow",
+        "note": "s.fsource -> c0 -> r.fsink"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef0_max",
+      "name": "required maximum latency of etef0",
+      "symbol": "L_etef0_max",
+      "unit": "ms",
+      "fixed_value": 10.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:etef0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 112,
+        "property": "Latency (end to end flow)",
+        "note": "5.0 .. 10.0 ms"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "software",
+    "name": "Software view (processes, threads, timing)",
+    "type": "AADL software view",
+    "elements": [
+     {
+      "id": "e_Lp_s_task1_fsource",
+      "name": "processing latency of s.task1 (fsource): min PROCESSING_TIME, max DEADLINE",
+      "symbol": "Lp_s_task1_fsource",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 3.0,
+       "max": 10.0,
+       "source": "semantics-derived (OSATE PROCESSING_TIME/DEADLINE): Deadline @ core-examples/flowlatencyexamples/latency-distributed.aadl:20; Compute_Execution_Time @ core-examples/flowlatencyexamples/latency-distributed.aadl:21",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 6.5,
+        "G": [
+         3.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "PROCESSING_TIME/DEADLINE",
+       "instance": "s.task1",
+       "key": "proc:s.task1:fsource",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 20,
+        "property": "Deadline",
+        "note": "worst case (max)",
+        "value": [
+         10.0,
+         10.0
+        ],
+        "unit": "ms"
+       },
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 21,
+        "property": "Compute_Execution_Time",
+        "note": "best case (min)",
+        "value": [
+         3.0,
+         7.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Ls_r_task1_inp",
+      "name": "sampling delay at r.task1.inp (period 50 ms), asynchronous",
+      "symbol": "Ls_r_task1_inp",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 50.0,
+       "source": "semantics-derived (OSATE SAMPLED): Period @ core-examples/flowlatencyexamples/latency-distributed.aadl:19",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 25.0,
+        "G": [
+         25.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SAMPLED",
+       "instance": "r.task1.inp",
+       "key": "sampling:r.task1.inp",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "sampling delay band [0, 50.0] ms of the periodic receiver, scaled about its centre 25.0 ms. k=0: fix the dispatch offset (time-triggered phasing): the receiver reads at a fixed, known phase after the sender. OSATE has no setting that gives this: under its synchronous-system setting the maximum becomes roundUpDiff(cumulative latency, P), in [0, P], only after an earlier sampling point; otherwise it stays P (LatencyReportEntry.getActualLatency). 0<k<1: phase jitter k*P. A shorter receiver period P'=k*P gives [0, k*P] instead (same width, centre moved): CAUSA's revision is the fixed-offset reading, not a period change."
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 19,
+        "property": "Period",
+        "note": "",
+        "value": [
+         50.0,
+         50.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_r_task1_fsink",
+      "name": "processing latency of r.task1 (fsink): min PROCESSING_TIME, max DEADLINE",
+      "symbol": "Lp_r_task1_fsink",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 3.0,
+       "max": 10.0,
+       "source": "semantics-derived (OSATE PROCESSING_TIME/DEADLINE): Deadline @ core-examples/flowlatencyexamples/latency-distributed.aadl:34; Compute_Execution_Time @ core-examples/flowlatencyexamples/latency-distributed.aadl:35",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 6.5,
+        "G": [
+         3.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "PROCESSING_TIME/DEADLINE",
+       "instance": "r.task1",
+       "key": "proc:r.task1:fsink",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 34,
+        "property": "Deadline",
+        "note": "worst case (max)",
+        "value": [
+         10.0,
+         10.0
+        ],
+        "unit": "ms"
+       },
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 35,
+        "property": "Compute_Execution_Time",
+        "note": "best case (min)",
+        "value": [
+         3.0,
+         7.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "R_etef0_1",
+    "from_element_id": "e_Lp_r_task1_fsink",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_r_task1_fsink + 1.0*Lp_s_task1_fsource + 1.0*Ls_r_task1_inp",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_2",
+    "from_element_id": "e_Lp_s_task1_fsource",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_r_task1_fsink + 1.0*Lp_s_task1_fsource + 1.0*Ls_r_task1_inp",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_3",
+    "from_element_id": "e_Ls_r_task1_inp",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_r_task1_fsink + 1.0*Lp_s_task1_fsource + 1.0*Ls_r_task1_inp",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_etef0",
+    "from_element_id": "e_L_etef0",
+    "to_element_id": "e_L_etef0_max",
+    "operator": "<=",
+    "expression": "L_etef0 <= L_etef0_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_etef0 <= L_etef0_max",
+    "description": "valhi(10.0 ms) from Latency => 5.0 .. 10.0 ms",
+    "provenance": "core-examples/flowlatencyexamples/latency-distributed.aadl:112"
+   }
+  ],
+  "provenance": {
+   "author": "osate/examples (SEI), extracted by tools/aadl",
+   "source": "osate/examples@8db5647c7d9d",
+   "semantics": "osate/osate2@d1aa7f7fbca3",
+   "root": "latencytest.distributed",
+   "scoped_parts": [
+    "L_etef0",
+    "L_etef0_max"
+   ],
+   "variant": "A"
+  }
+ },
+ {
+  "scenario_id": "aadl_latency_distributed_latencytest_normal",
+  "name": "core-examples/flowlatencyexamples/latency-distributed.aadl: latencytest.normal",
+  "variant": "A",
+  "description": "Extracted by tools/aadl/extract.py from osate/examples@8db5647 under the OSATE flow latency semantics of osate2@d1aa7f7 (AS-MF-DL-EQ). Mapping: subjects/aadl/MAPPING.md.",
+  "nl_description": "End-to-end latency of each flow = sum of OSATE latency contributors; requirements from the flows' Latency properties (valhi(hi), mag_arr((hi-lo)/2)); functional flow budgets as rules on the realised flow-spec latency.",
+  "models": [
+   {
+    "id": "integration",
+    "name": "Integration/deployment view (bindings, end-to-end flows, requirements)",
+    "type": "AADL integration view",
+    "elements": [
+     {
+      "id": "e_Lbq_b_s_task1_outp_r_task1_inp_s_c1_c0_r_c1",
+      "name": "queuing on b for s.task1.outp->r.task1.inp[s.c1/c0/r.c1] (others: none)",
+      "symbol": "Lbq_b_s_task1_outp_r_task1_inp_s_c1_c0_r_c1",
+      "unit": "ms",
+      "fixed_value": 0.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "QUEUED",
+       "instance": "s.task1.outp->r.task1.inp[s.c1/c0/r.c1]",
+       "key": "busqueue:b:s.task1.outp->r.task1.inp[s.c1/c0/r.c1]",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "waiting for the other connections bound to the same asynchronous bus; k=0: no contention (a dedicated bus or a time-triggered bus schedule), intermediate k: fewer or shorter competing transmissions"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 169,
+        "property": "Actual_Connection_Binding",
+        "note": ""
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef0",
+      "name": "end-to-end latency of etef0",
+      "symbol": "L_etef0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 16.001,
+       "max": 100.01,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 58.0055,
+        "G": [
+         42.0045
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:etef0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 112,
+        "property": "end to end flow",
+        "note": "s.fsource -> c0 -> r.fsink"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef0_max",
+      "name": "required maximum latency of etef0",
+      "symbol": "L_etef0_max",
+      "unit": "ms",
+      "fixed_value": 10.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:etef0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 112,
+        "property": "Latency (end to end flow)",
+        "note": "5.0 .. 10.0 ms"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "platform",
+    "name": "Execution-platform view (processors, buses, devices, protocols)",
+    "type": "AADL platform view",
+    "elements": [
+     {
+      "id": "e_TTf_b",
+      "name": "transmission time, fixed part, of b",
+      "symbol": "TTf_b",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 10.0,
+       "max": 30.0,
+       "source": "authored range: Transmission_Time.Fixed @ core-examples/flowlatencyexamples/latency-distributed.aadl:98",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 20.0,
+        "G": [
+         10.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "TRANSMISSION_TIME",
+       "instance": "b",
+       "key": "ttfixed:b",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Transmission_Time.Fixed"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 98,
+        "property": "Transmission_Time.Fixed",
+        "note": "",
+        "value": [
+         10.0,
+         30.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_TTb_b",
+      "name": "transmission time per byte of b (ms/Byte)",
+      "symbol": "TTb_b",
+      "unit": "ms/Byte",
+      "uncertainty": {
+       "min": 0.001,
+       "max": 0.01,
+       "source": "authored range: Transmission_Time.PerByte @ core-examples/flowlatencyexamples/latency-distributed.aadl:98; Data_Size @ osate2:core/org.osate.contribution.sei/resources/packages/Base_Types.aadl:21",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0055,
+        "G": [
+         0.0045
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "TRANSMISSION_TIME",
+       "instance": "b",
+       "key": "ttperbyte:b",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Data_Size, Transmission_Time.PerByte"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 98,
+        "property": "Transmission_Time.PerByte",
+        "note": "",
+        "value": [
+         0.001,
+         0.01
+        ],
+        "unit": "ms/Byte"
+       },
+       {
+        "file": "osate2:core/org.osate.contribution.sei/resources/packages/Base_Types.aadl",
+        "line": 21,
+        "property": "Data_Size",
+        "note": "",
+        "value": [
+         1.0,
+         1.0
+        ],
+        "unit": "Bytes"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "software",
+    "name": "Software view (processes, threads, timing)",
+    "type": "AADL software view",
+    "elements": [
+     {
+      "id": "e_Lp_s_task1_fsource",
+      "name": "processing latency of s.task1 (fsource): min PROCESSING_TIME, max DEADLINE",
+      "symbol": "Lp_s_task1_fsource",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 3.0,
+       "max": 10.0,
+       "source": "semantics-derived (OSATE PROCESSING_TIME/DEADLINE): Deadline @ core-examples/flowlatencyexamples/latency-distributed.aadl:20; Compute_Execution_Time @ core-examples/flowlatencyexamples/latency-distributed.aadl:21",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 6.5,
+        "G": [
+         3.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "PROCESSING_TIME/DEADLINE",
+       "instance": "s.task1",
+       "key": "proc:s.task1:fsource",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 20,
+        "property": "Deadline",
+        "note": "worst case (max)",
+        "value": [
+         10.0,
+         10.0
+        ],
+        "unit": "ms"
+       },
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 21,
+        "property": "Compute_Execution_Time",
+        "note": "best case (min)",
+        "value": [
+         3.0,
+         7.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Ls_r_task1_inp",
+      "name": "sampling delay at r.task1.inp (period 50 ms), asynchronous",
+      "symbol": "Ls_r_task1_inp",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 50.0,
+       "source": "semantics-derived (OSATE SAMPLED): Period @ core-examples/flowlatencyexamples/latency-distributed.aadl:19",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 25.0,
+        "G": [
+         25.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SAMPLED",
+       "instance": "r.task1.inp",
+       "key": "sampling:r.task1.inp",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "sampling delay band [0, 50.0] ms of the periodic receiver, scaled about its centre 25.0 ms. k=0: fix the dispatch offset (time-triggered phasing): the receiver reads at a fixed, known phase after the sender. OSATE has no setting that gives this: under its synchronous-system setting the maximum becomes roundUpDiff(cumulative latency, P), in [0, P], only after an earlier sampling point; otherwise it stays P (LatencyReportEntry.getActualLatency). 0<k<1: phase jitter k*P. A shorter receiver period P'=k*P gives [0, k*P] instead (same width, centre moved): CAUSA's revision is the fixed-offset reading, not a period change."
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 19,
+        "property": "Period",
+        "note": "",
+        "value": [
+         50.0,
+         50.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_r_task1_fsink",
+      "name": "processing latency of r.task1 (fsink): min PROCESSING_TIME, max DEADLINE",
+      "symbol": "Lp_r_task1_fsink",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 3.0,
+       "max": 10.0,
+       "source": "semantics-derived (OSATE PROCESSING_TIME/DEADLINE): Deadline @ core-examples/flowlatencyexamples/latency-distributed.aadl:34; Compute_Execution_Time @ core-examples/flowlatencyexamples/latency-distributed.aadl:35",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 6.5,
+        "G": [
+         3.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "PROCESSING_TIME/DEADLINE",
+       "instance": "r.task1",
+       "key": "proc:r.task1:fsink",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 34,
+        "property": "Deadline",
+        "note": "worst case (max)",
+        "value": [
+         10.0,
+         10.0
+        ],
+        "unit": "ms"
+       },
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 35,
+        "property": "Compute_Execution_Time",
+        "note": "best case (min)",
+        "value": [
+         3.0,
+         7.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "R_etef0_1",
+    "from_element_id": "e_Lbq_b_s_task1_outp_r_task1_inp_s_c1_c0_r_c1",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lbq_b_s_task1_outp_r_task1_inp_s_c1_c0_r_c1 + 1.0*Lp_r_task1_fsink + 1.0*Lp_s_task1_fsource + 1.0*Ls_r_task1_inp + 1.0*TTf_b + 1.0*TTb_b",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_2",
+    "from_element_id": "e_Lp_r_task1_fsink",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lbq_b_s_task1_outp_r_task1_inp_s_c1_c0_r_c1 + 1.0*Lp_r_task1_fsink + 1.0*Lp_s_task1_fsource + 1.0*Ls_r_task1_inp + 1.0*TTf_b + 1.0*TTb_b",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_3",
+    "from_element_id": "e_Lp_s_task1_fsource",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lbq_b_s_task1_outp_r_task1_inp_s_c1_c0_r_c1 + 1.0*Lp_r_task1_fsink + 1.0*Lp_s_task1_fsource + 1.0*Ls_r_task1_inp + 1.0*TTf_b + 1.0*TTb_b",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_4",
+    "from_element_id": "e_Ls_r_task1_inp",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lbq_b_s_task1_outp_r_task1_inp_s_c1_c0_r_c1 + 1.0*Lp_r_task1_fsink + 1.0*Lp_s_task1_fsource + 1.0*Ls_r_task1_inp + 1.0*TTf_b + 1.0*TTb_b",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_5",
+    "from_element_id": "e_TTf_b",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lbq_b_s_task1_outp_r_task1_inp_s_c1_c0_r_c1 + 1.0*Lp_r_task1_fsink + 1.0*Lp_s_task1_fsource + 1.0*Ls_r_task1_inp + 1.0*TTf_b + 1.0*TTb_b",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_6",
+    "from_element_id": "e_TTb_b",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lbq_b_s_task1_outp_r_task1_inp_s_c1_c0_r_c1 + 1.0*Lp_r_task1_fsink + 1.0*Lp_s_task1_fsource + 1.0*Ls_r_task1_inp + 1.0*TTf_b + 1.0*TTb_b",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_etef0",
+    "from_element_id": "e_L_etef0",
+    "to_element_id": "e_L_etef0_max",
+    "operator": "<=",
+    "expression": "L_etef0 <= L_etef0_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_etef0 <= L_etef0_max",
+    "description": "valhi(10.0 ms) from Latency => 5.0 .. 10.0 ms",
+    "provenance": "core-examples/flowlatencyexamples/latency-distributed.aadl:112"
+   }
+  ],
+  "provenance": {
+   "author": "osate/examples (SEI), extracted by tools/aadl",
+   "source": "osate/examples@8db5647c7d9d",
+   "semantics": "osate/osate2@d1aa7f7fbca3",
+   "root": "latencytest.normal",
+   "scoped_parts": [
+    "L_etef0",
+    "L_etef0_max"
+   ],
+   "variant": "A"
+  }
+ },
+ {
+  "scenario_id": "aadl_latency_distributed_latencytest_nobus",
+  "name": "core-examples/flowlatencyexamples/latency-distributed.aadl: latencytest.nobus",
+  "variant": "A",
+  "description": "Extracted by tools/aadl/extract.py from osate/examples@8db5647 under the OSATE flow latency semantics of osate2@d1aa7f7 (AS-MF-DL-EQ). Mapping: subjects/aadl/MAPPING.md.",
+  "nl_description": "End-to-end latency of each flow = sum of OSATE latency contributors; requirements from the flows' Latency properties (valhi(hi), mag_arr((hi-lo)/2)); functional flow budgets as rules on the realised flow-spec latency.",
+  "models": [
+   {
+    "id": "integration",
+    "name": "Integration/deployment view (bindings, end-to-end flows, requirements)",
+    "type": "AADL integration view",
+    "elements": [
+     {
+      "id": "e_L_etef0",
+      "name": "end-to-end latency of etef0",
+      "symbol": "L_etef0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 6.0,
+       "max": 70.0,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 38.0,
+        "G": [
+         32.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:etef0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 112,
+        "property": "end to end flow",
+        "note": "s.fsource -> c0 -> r.fsink"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef0_max",
+      "name": "required maximum latency of etef0",
+      "symbol": "L_etef0_max",
+      "unit": "ms",
+      "fixed_value": 10.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:etef0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 112,
+        "property": "Latency (end to end flow)",
+        "note": "5.0 .. 10.0 ms"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "software",
+    "name": "Software view (processes, threads, timing)",
+    "type": "AADL software view",
+    "elements": [
+     {
+      "id": "e_Lp_s_task1_fsource",
+      "name": "processing latency of s.task1 (fsource): min PROCESSING_TIME, max DEADLINE",
+      "symbol": "Lp_s_task1_fsource",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 3.0,
+       "max": 10.0,
+       "source": "semantics-derived (OSATE PROCESSING_TIME/DEADLINE): Deadline @ core-examples/flowlatencyexamples/latency-distributed.aadl:20; Compute_Execution_Time @ core-examples/flowlatencyexamples/latency-distributed.aadl:21",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 6.5,
+        "G": [
+         3.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "PROCESSING_TIME/DEADLINE",
+       "instance": "s.task1",
+       "key": "proc:s.task1:fsource",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 20,
+        "property": "Deadline",
+        "note": "worst case (max)",
+        "value": [
+         10.0,
+         10.0
+        ],
+        "unit": "ms"
+       },
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 21,
+        "property": "Compute_Execution_Time",
+        "note": "best case (min)",
+        "value": [
+         3.0,
+         7.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Ls_r_task1_inp",
+      "name": "sampling delay at r.task1.inp (period 50 ms), asynchronous",
+      "symbol": "Ls_r_task1_inp",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 50.0,
+       "source": "semantics-derived (OSATE SAMPLED): Period @ core-examples/flowlatencyexamples/latency-distributed.aadl:19",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 25.0,
+        "G": [
+         25.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SAMPLED",
+       "instance": "r.task1.inp",
+       "key": "sampling:r.task1.inp",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "sampling delay band [0, 50.0] ms of the periodic receiver, scaled about its centre 25.0 ms. k=0: fix the dispatch offset (time-triggered phasing): the receiver reads at a fixed, known phase after the sender. OSATE has no setting that gives this: under its synchronous-system setting the maximum becomes roundUpDiff(cumulative latency, P), in [0, P], only after an earlier sampling point; otherwise it stays P (LatencyReportEntry.getActualLatency). 0<k<1: phase jitter k*P. A shorter receiver period P'=k*P gives [0, k*P] instead (same width, centre moved): CAUSA's revision is the fixed-offset reading, not a period change."
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 19,
+        "property": "Period",
+        "note": "",
+        "value": [
+         50.0,
+         50.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_r_task1_fsink",
+      "name": "processing latency of r.task1 (fsink): min PROCESSING_TIME, max DEADLINE",
+      "symbol": "Lp_r_task1_fsink",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 3.0,
+       "max": 10.0,
+       "source": "semantics-derived (OSATE PROCESSING_TIME/DEADLINE): Deadline @ core-examples/flowlatencyexamples/latency-distributed.aadl:34; Compute_Execution_Time @ core-examples/flowlatencyexamples/latency-distributed.aadl:35",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 6.5,
+        "G": [
+         3.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "PROCESSING_TIME/DEADLINE",
+       "instance": "r.task1",
+       "key": "proc:r.task1:fsink",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 34,
+        "property": "Deadline",
+        "note": "worst case (max)",
+        "value": [
+         10.0,
+         10.0
+        ],
+        "unit": "ms"
+       },
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 35,
+        "property": "Compute_Execution_Time",
+        "note": "best case (min)",
+        "value": [
+         3.0,
+         7.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "R_etef0_1",
+    "from_element_id": "e_Lp_r_task1_fsink",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_r_task1_fsink + 1.0*Lp_s_task1_fsource + 1.0*Ls_r_task1_inp",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_2",
+    "from_element_id": "e_Lp_s_task1_fsource",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_r_task1_fsink + 1.0*Lp_s_task1_fsource + 1.0*Ls_r_task1_inp",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_3",
+    "from_element_id": "e_Ls_r_task1_inp",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_r_task1_fsink + 1.0*Lp_s_task1_fsource + 1.0*Ls_r_task1_inp",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_etef0",
+    "from_element_id": "e_L_etef0",
+    "to_element_id": "e_L_etef0_max",
+    "operator": "<=",
+    "expression": "L_etef0 <= L_etef0_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_etef0 <= L_etef0_max",
+    "description": "valhi(10.0 ms) from Latency => 5.0 .. 10.0 ms",
+    "provenance": "core-examples/flowlatencyexamples/latency-distributed.aadl:112"
+   }
+  ],
+  "provenance": {
+   "author": "osate/examples (SEI), extracted by tools/aadl",
+   "source": "osate/examples@8db5647c7d9d",
+   "semantics": "osate/osate2@d1aa7f7fbca3",
+   "root": "latencytest.nobus",
+   "scoped_parts": [
+    "L_etef0",
+    "L_etef0_max"
+   ],
+   "variant": "A"
+  }
+ },
+ {
+  "scenario_id": "aadl_latency_distributed_latencytest_unbound",
+  "name": "core-examples/flowlatencyexamples/latency-distributed.aadl: latencytest.unbound",
+  "variant": "A",
+  "description": "Extracted by tools/aadl/extract.py from osate/examples@8db5647 under the OSATE flow latency semantics of osate2@d1aa7f7 (AS-MF-DL-EQ). Mapping: subjects/aadl/MAPPING.md.",
+  "nl_description": "End-to-end latency of each flow = sum of OSATE latency contributors; requirements from the flows' Latency properties (valhi(hi), mag_arr((hi-lo)/2)); functional flow budgets as rules on the realised flow-spec latency.",
+  "models": [
+   {
+    "id": "integration",
+    "name": "Integration/deployment view (bindings, end-to-end flows, requirements)",
+    "type": "AADL integration view",
+    "elements": [
+     {
+      "id": "e_L_etef0",
+      "name": "end-to-end latency of etef0",
+      "symbol": "L_etef0",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 6.0,
+       "max": 70.0,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 38.0,
+        "G": [
+         32.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "",
+       "key": "etef:etef0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 112,
+        "property": "end to end flow",
+        "note": "s.fsource -> c0 -> r.fsink"
+       }
+      ]
+     },
+     {
+      "id": "e_L_etef0_max",
+      "name": "required maximum latency of etef0",
+      "symbol": "L_etef0_max",
+      "unit": "ms",
+      "fixed_value": 10.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "",
+       "key": "req:etef0",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 112,
+        "property": "Latency (end to end flow)",
+        "note": "5.0 .. 10.0 ms"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "software",
+    "name": "Software view (processes, threads, timing)",
+    "type": "AADL software view",
+    "elements": [
+     {
+      "id": "e_Lp_s_task1_fsource",
+      "name": "processing latency of s.task1 (fsource): min PROCESSING_TIME, max DEADLINE",
+      "symbol": "Lp_s_task1_fsource",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 3.0,
+       "max": 10.0,
+       "source": "semantics-derived (OSATE PROCESSING_TIME/DEADLINE): Deadline @ core-examples/flowlatencyexamples/latency-distributed.aadl:20; Compute_Execution_Time @ core-examples/flowlatencyexamples/latency-distributed.aadl:21",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 6.5,
+        "G": [
+         3.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "PROCESSING_TIME/DEADLINE",
+       "instance": "s.task1",
+       "key": "proc:s.task1:fsource",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 20,
+        "property": "Deadline",
+        "note": "worst case (max)",
+        "value": [
+         10.0,
+         10.0
+        ],
+        "unit": "ms"
+       },
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 21,
+        "property": "Compute_Execution_Time",
+        "note": "best case (min)",
+        "value": [
+         3.0,
+         7.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Ls_r_task1_inp",
+      "name": "sampling delay at r.task1.inp (period 50 ms), asynchronous",
+      "symbol": "Ls_r_task1_inp",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 50.0,
+       "source": "semantics-derived (OSATE SAMPLED): Period @ core-examples/flowlatencyexamples/latency-distributed.aadl:19",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 25.0,
+        "G": [
+         25.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "SAMPLED",
+       "instance": "r.task1.inp",
+       "key": "sampling:r.task1.inp",
+       "flags": {
+        "semantics_derived": true
+       },
+       "revision_meaning": "sampling delay band [0, 50.0] ms of the periodic receiver, scaled about its centre 25.0 ms. k=0: fix the dispatch offset (time-triggered phasing): the receiver reads at a fixed, known phase after the sender. OSATE has no setting that gives this: under its synchronous-system setting the maximum becomes roundUpDiff(cumulative latency, P), in [0, P], only after an earlier sampling point; otherwise it stays P (LatencyReportEntry.getActualLatency). 0<k<1: phase jitter k*P. A shorter receiver period P'=k*P gives [0, k*P] instead (same width, centre moved): CAUSA's revision is the fixed-offset reading, not a period change."
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 19,
+        "property": "Period",
+        "note": "",
+        "value": [
+         50.0,
+         50.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_r_task1_fsink",
+      "name": "processing latency of r.task1 (fsink): min PROCESSING_TIME, max DEADLINE",
+      "symbol": "Lp_r_task1_fsink",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 3.0,
+       "max": 10.0,
+       "source": "semantics-derived (OSATE PROCESSING_TIME/DEADLINE): Deadline @ core-examples/flowlatencyexamples/latency-distributed.aadl:34; Compute_Execution_Time @ core-examples/flowlatencyexamples/latency-distributed.aadl:35",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 6.5,
+        "G": [
+         3.5
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "semantics_derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "PROCESSING_TIME/DEADLINE",
+       "instance": "r.task1",
+       "key": "proc:r.task1:fsink",
+       "flags": {
+        "semantics_derived": true,
+        "mixed": true
+       },
+       "revision_meaning": "processing band between the best case (CET.min, or 0) and the Deadline (assigned, or the default => Period); k<1: a tighter deadline / an execution-time bound closer to the best case"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 34,
+        "property": "Deadline",
+        "note": "worst case (max)",
+        "value": [
+         10.0,
+         10.0
+        ],
+        "unit": "ms"
+       },
+       {
+        "file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+        "line": 35,
+        "property": "Compute_Execution_Time",
+        "note": "best case (min)",
+        "value": [
+         3.0,
+         7.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "R_etef0_1",
+    "from_element_id": "e_Lp_r_task1_fsink",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_r_task1_fsink + 1.0*Lp_s_task1_fsource + 1.0*Ls_r_task1_inp",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_2",
+    "from_element_id": "e_Lp_s_task1_fsource",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_r_task1_fsink + 1.0*Lp_s_task1_fsource + 1.0*Ls_r_task1_inp",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_etef0_3",
+    "from_element_id": "e_Ls_r_task1_inp",
+    "to_element_id": "e_L_etef0",
+    "operator": "affine",
+    "expression": "L_etef0 = 1.0*Lp_r_task1_fsink + 1.0*Lp_s_task1_fsource + 1.0*Ls_r_task1_inp",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of etef0: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_etef0",
+    "from_element_id": "e_L_etef0",
+    "to_element_id": "e_L_etef0_max",
+    "operator": "<=",
+    "expression": "L_etef0 <= L_etef0_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_etef0 <= L_etef0_max",
+    "description": "valhi(10.0 ms) from Latency => 5.0 .. 10.0 ms",
+    "provenance": "core-examples/flowlatencyexamples/latency-distributed.aadl:112"
+   }
+  ],
+  "provenance": {
+   "author": "osate/examples (SEI), extracted by tools/aadl",
+   "source": "osate/examples@8db5647c7d9d",
+   "semantics": "osate/osate2@d1aa7f7fbca3",
+   "root": "latencytest.unbound",
+   "scoped_parts": [
+    "L_etef0",
+    "L_etef0_max"
+   ],
+   "variant": "A"
+  }
+ }
+]

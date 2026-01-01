@@ -1,0 +1,195 @@
+% Overview of CAUSA (paper Fig. 2): the five steps A-E and the report; colours of palette 3 (paper \palette).
+% Rendered to docs/approach.png for the README: pdflatex approach.tex (TEXINPUTS=figsrc), then
+% pdftoppm -r 200 -png -singlefile approach.pdf approach.
+\documentclass[border=4pt]{standalone}
+\input{common}
+\usetikzlibrary{arrows.meta,positioning,calc,fit,backgrounds,shapes.geometric}
+\definecolor{ICDark}{HTML}{27364B}
+\definecolor{srcOther}{HTML}{0077BB}\definecolor{srcOwn}{HTML}{EE7733}\definecolor{ok}{HTML}{009988}\definecolor{viol}{HTML}{CC3311}
+\colorlet{srcOwnText}{white}\colorlet{violInk}{viol}\colorlet{okInk}{ok!80!black}
+\begin{document}
+\begin{tikzpicture}[
+  font=\small,
+  text=ICDark,
+  card/.style={draw=ICDark!22, fill=ICDark!2, line width=.5pt, rounded corners=5pt},
+  badge/.style={circle, draw=ICDark!65, fill=white, line width=.7pt,
+    minimum size=5mm, inner sep=0pt, font=\small\bfseries},
+  heading/.style={font=\small\bfseries, anchor=center},
+  element/.style={circle, draw=ICDark!70, fill=white, line width=.7pt,
+    minimum size=4.8mm, inner sep=0pt, font=\scriptsize},
+  source/.style={element, text=white, draw=none},
+  target/.style={element, draw=ICDark, line width=1.1pt},
+  relation/.style={-{Stealth[length=1.5mm,width=1.1mm]}, draw=ICDark!65, line width=.65pt},
+  flow/.style={-{Stealth[length=1.8mm,width=1.3mm]}, draw=ICDark!65, line width=.85pt},
+  footer/.style={font=\scriptsize, text=ICDark!80, align=center},
+  smalllabel/.style={font=\scriptsize},
+  modelbox/.style={draw=ICDark!30, fill=white, line width=.5pt, rounded corners=3pt},
+  modellabel/.style={font=\scriptsize, text=ICDark!60, inner sep=1.5pt},
+  decision/.style={font=\scriptsize\bfseries, text=ICDark, align=center},
+  rulebox/.style={draw=ICDark!35, fill=white, line width=.6pt, rounded corners=3pt,
+    align=center, font=\scriptsize, inner sep=4pt},
+  chip/.style={draw=ICDark!55, fill=white, line width=.6pt, rounded corners=2pt,
+    font=\scriptsize, inner sep=2pt, minimum width=6mm}
+]
+
+% Panel origins (width 3.6 each)
+\def\PA{0}\def\PB{4.15}\def\PC{8.3}\def\PD{12.45}\def\PE{16.6}
+
+\begin{scope}[on background layer]
+  \foreach \x in {\PA,\PB,\PC,\PD,\PE}
+    \draw[card, draw=ICDark!25, fill=ICDark!3] (\x,-1.05) rectangle ++(3.6,4.75);
+\end{scope}
+
+\foreach \x/\letter/\title in {
+  \PA/A/Characterize, \PB/B/Audit, \PC/C/Unfold, \PD/D/Score, \PE/E/Adjust}{
+  \node[badge] at (\x+.40,3.25) {\letter};
+  \node[heading] at (\x+1.8,3.25) {\title};
+}
+
+% (A) Characterize
+\begin{scope}[xshift=\PA cm]
+  \node[smalllabel] at (1.8,2.72) {Uncertain inputs};
+  \node[source,fill=srcOther] (s1) at (.68,2.22) {$s_1$};
+  \node[source,fill=srcOther!70] (s2) at (1.8,2.22) {$s_2$};
+  \node[source,fill=srcOwn,text=srcOwnText] (s3) at (2.92,2.22) {$s_3$};
+  \node[target] (scope) at (1.8,1.30) {$e$};
+  \draw[relation] (s1) -- (scope);
+  \draw[relation] (s2) -- (scope);
+  \draw[relation] (s3) -- (scope);
+  \node[smalllabel, anchor=west, align=left] at (2.12,1.30) {Scoped\\element};
+  \node[rulebox, text width=2.95cm] at (1.8,.25)
+    {Rule on $e$: reading, bound $\varepsilon_e$, optional source bounds};
+  \node[footer] at (1.8,-.50) {Name sources and rules.};
+\end{scope}
+
+% (B) Audit
+\begin{scope}[xshift=\PB cm]
+ \begin{scope}[yshift=-.35cm]
+  \node[smalllabel] at (1.8,2.72) {Values each rule admits};
+  \draw[ICDark!30,line width=.5pt] (.75,1.02) -- (.75,2.45);
+  \node[smalllabel,anchor=east] at (.62,2.25) {$\psi_1$};
+  \fill[ICDark!16] (.75,2.12) rectangle (1.60,2.38);
+  \draw[ICDark!70,line width=.65pt] (.75,2.12) rectangle (1.60,2.38);
+  \node[smalllabel,anchor=east] at (.62,1.75) {$\psi_2$};
+  \fill[viol!20] (2.10,1.62) rectangle (3.05,1.88);
+  \draw[violInk,line width=.65pt] (3.05,1.62) -- (2.10,1.62) -- (2.10,1.88) -- (3.05,1.88);
+  \draw[violInk,line width=.65pt,-{Stealth[length=1.3mm,width=1.1mm]}] (3.05,1.75) -- (3.30,1.75);
+  \node[smalllabel,anchor=east] at (.62,1.25) {$\psi_3$};
+  \draw[ICDark!55,line width=.65pt,dashed] (.75,1.12) rectangle (2.55,1.38);
+  \node[smalllabel, text=violInk] at (1.8,.78) {$\psi_1,\psi_2$: no common value};
+  \node[smalllabel, text=ICDark!70] at (1.8,.48) {$\psi_3$: implied by $\psi_1$};
+ \end{scope}
+  \node[footer] at (1.8,-.40) {Detect conflicting rules.};
+  \node[decision] at (1.8,-.78) {Rule specification};
+\end{scope}
+
+% (C) Unfold
+\begin{scope}[xshift=\PC cm]
+ \begin{scope}[yshift=-.55cm]
+  \draw[modelbox] (.20,1.80) rectangle (1.33,3.00);
+  \draw[modelbox] (2.00,1.80) rectangle (3.39,3.00);
+  \draw[modelbox] (.72,.52) rectangle (3.39,1.48);
+  \node[modellabel,anchor=north west] at (.22,2.99) {$M_1$};
+  \node[modellabel,anchor=north west] at (2.02,2.99) {$M_2$};
+  \node[modellabel,anchor=north west] at (.74,1.47) {$M_3$};
+  \node[source,fill=srcOther] (as) at (.52,2.12) {$s_1$};
+  \node[source,fill=srcOther!70] (bs) at (1.06,2.52) {$s_2$};
+  \node[element] (u) at (2.75,2.30) {$u$};
+  \node[source,fill=srcOwn,text=srcOwnText] (cs) at (1.10,.88) {$s_3$};
+  \node[target] (e) at (2.77,.88) {$e$};
+  \draw[relation,draw=srcOther] (as) -- (u);
+  \draw[relation,draw=srcOther!70] (bs) -- (u);
+  \draw[relation,draw=srcOther] (as) -- (e);
+  \draw[relation] (u) -- (e);
+  \draw[relation,draw=srcOwn] (cs) -- (e);
+ \end{scope}
+  \node[footer] at (1.8,-.40) {Preserve sources across models\\and record their paths.};
+\end{scope}
+
+% (D) Score
+\begin{scope}[xshift=\PD cm]
+  \node[smalllabel,anchor=east] at (.63,2.40) {$r_e$};
+  \fill[ICDark!16] (.77,2.26) rectangle (3.10,2.54);
+  \fill[viol!35] (2.38,2.26) rectangle (3.10,2.54);
+  \draw[ICDark!70,line width=.65pt] (.77,2.26) rectangle (3.10,2.54);
+  \draw[ICDark,line width=1.1pt] (2.38,2.10) -- (2.38,2.70);
+  \node[smalllabel,text=ICDark,anchor=south] at (2.38,2.72) {$\varepsilon_e$};
+  \node[smalllabel,text=violInk,anchor=north] at (2.74,2.22) {excess};
+  \node[smalllabel,anchor=west] at (.40,1.60) {Contributions $a_e(s)$};
+  \draw[ICDark!30,line width=.5pt] (.77,.30) -- (.77,1.42);
+  \node[smalllabel,anchor=east] at (.63,1.22) {$s_1$};
+  \fill[srcOther] (.77,1.08) rectangle (3.10,1.36);
+  \node[smalllabel,anchor=east] at (.63,.80) {$s_2$};
+  \fill[srcOther!70] (.77,.66) rectangle (2.03,.94);
+  \node[smalllabel,anchor=east] at (.63,.38) {$s_3$};
+  \fill[srcOwn] (.77,.24) rectangle (1.26,.52);
+  \node[footer] at (1.8,-.40) {Compare with the bound;\\quantify contributions.};
+  \node[decision] at (1.8,-.78) {Requirement assessment};
+\end{scope}
+
+% (E) Adjust
+\begin{scope}[xshift=\PE cm]
+  \fill[ok!18] (.75,.55) -- (2.9,.55) -- (2.3,2.65) -- (.75,2.65) -- cycle;
+  \fill[viol!18] (2.9,.55) -- (3.25,.55) -- (3.25,2.65) -- (2.3,2.65) -- cycle;
+  \draw[ICDark,line width=.9pt,dashed] (2.9,.55) -- (2.3,2.65);
+  \draw[ICDark!60,line width=.5pt] (.75,.55) rectangle (3.25,2.65);
+  \node[smalllabel,anchor=north] at (2.0,.50) {$k_1$: $0\to1$};
+  \node[smalllabel,anchor=south,rotate=90] at (.52,1.60) {$k_2$: $0\to1$};
+  \node[smalllabel,text=okInk] at (1.55,1.60) {$\hat r_e(k)\le\varepsilon_e$};
+  \node[smalllabel,text=violInk,rotate=90] at (3.09,1.75) {violated};
+  \node[star,star points=5,fill=ICDark,inner sep=1.6pt] at (3.25,2.65) {};
+  \fill[ICDark] (2.3,2.65) circle (1.8pt);
+  \node[smalllabel,anchor=south east] at (3.30,2.72) {declared};
+  \node[smalllabel,text=ICDark,anchor=south east] at (2.25,2.66) {$k^\star$};
+  \node[footer] at (1.8,-.40) {Least revision meeting the bound,\\exact or undecided.};
+  \node[decision] at (1.8,-.78) {Tolerance allocation};
+\end{scope}
+
+% Forward flow
+\draw[flow] (3.65,1.55) -- (4.10,1.55);
+\draw[flow] (7.80,1.55) -- (8.25,1.55);
+\draw[flow] (11.95,1.55) -- (12.40,1.55);
+\draw[flow] (16.10,1.55) -- (16.55,1.55);
+
+% Output: miniature of the report, one row per step
+\begin{scope}[xshift=20.70cm, yshift=1.55cm,
+  mb/.style={circle, draw=ICDark!65, fill=white, line width=.5pt,
+    minimum size=2.4mm, inner sep=0pt, font=\tiny\bfseries},
+  tl/.style={ICDark!40, line width=.8pt, line cap=round},
+  sep/.style={ICDark!18, line width=.4pt},
+  mtag/.style={fill=#1, rounded corners=1pt, inner sep=0pt,
+    minimum width=3mm, minimum height=1.3mm, anchor=west}]
+  \colorlet{cq}{srcOther}\colorlet{cu}{srcOther!60}\colorlet{cn}{srcOther!32}
+  \draw[rulebox] (0,-1.60) rectangle (2.30,1.60);
+  \node[font=\scriptsize\bfseries, anchor=north] at (1.15,1.56) {Report};
+  \node[mb] at (.28,1.05) {a};
+  \draw[tl] (.55,1.05) -- (1.60,1.05);
+  \draw[sep] (.55,.85) -- (2.15,.85);
+  \node[mb] at (.28,.65) {b};
+  \draw[tl] (.55,.65) -- (1.95,.65);
+  \draw[sep] (.55,.45) -- (2.15,.45);
+  \node[mb] at (.28,.25) {c};
+  \draw[tl] (.55,.25) -- (1.05,.25);  \fill[cq] (1.25,.20) rectangle (2.10,.30);
+  \draw[tl] (.55,.05) -- (1.05,.05);  \fill[cu] (1.25,.00) rectangle (1.47,.10);
+  \draw[tl] (.55,-.15) -- (1.05,-.15); \fill[cn] (1.25,-.20) rectangle (1.33,-.10);
+  \draw[sep] (.55,-.35) -- (2.15,-.35);
+  \node[mb] at (.28,-.55) {d};
+  \draw[tl] (.55,-.55) -- (.95,-.55); \node[mtag=violInk] at (1.00,-.55) {};
+  \draw[tl] (1.40,-.55) -- (1.75,-.55); \node[mtag=okInk] at (1.80,-.55) {};
+  \draw[sep] (.55,-.75) -- (2.15,-.75);
+  \node[mb] at (.28,-.95) {e};
+  \draw[tl] (.55,-.95) -- (1.80,-.95);
+  \draw[tl] (.55,-1.15) -- (1.35,-1.15); \node[mtag=okInk] at (1.45,-1.15) {};
+  \coordinate (reportW) at (0,0);
+  \coordinate (reportN) at (1.15,1.60);
+\end{scope}
+\draw[flow] (20.25,1.55) -- (reportW);
+
+% Architectural revision
+\draw[flow,rounded corners=5pt]
+  (reportN) |- (1.8,4.30) -- (1.8,3.72);
+\node[font=\scriptsize, fill=white, inner sep=3pt] at (11.2,4.30)
+  {Architect revises sources, relations, or rules and repeats the analysis};
+
+\end{tikzpicture}
+\end{document}

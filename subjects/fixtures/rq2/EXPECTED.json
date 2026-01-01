@@ -1,0 +1,793 @@
+{
+ "P01_free_intermediate": {
+  "rule": "12.1 intermediates are free variables; their declared bands do not enter D_e",
+  "elements": {
+   "m": {
+    "D": [
+     0,
+     3
+    ],
+    "B": "undefined:no_specification",
+    "B_before_OQ12": [
+     1.4,
+     1.6
+    ]
+   },
+   "e": {
+    "D": [
+     -2,
+     7
+    ],
+    "B": "undefined:no_specification",
+    "B_before_OQ12": [
+     0,
+     7
+    ],
+    "rho_e": "undefined"
+   }
+  },
+  "must_not": {
+   "e.D": [
+    2.2,
+    2.8
+   ]
+  },
+  "amendment_OQ12": "B re-derived under OQ-12 (L_e = value limits); D and r_e unchanged (DESIGN.md 9.2 (4))"
+ },
+ "P02_source_Ab_rows": {
+  "rule": "12.1 source sets include their own (A,b) rows; L_e includes e's own (A,b)",
+  "elements": {
+   "s": {
+    "D": [
+     8.8,
+     11.2
+    ],
+    "B": "undefined:no_specification",
+    "B_before_OQ12": [
+     8.8,
+     11.2
+    ]
+   },
+   "e": {
+    "D": [
+     -4.6,
+     4.6
+    ],
+    "B": "undefined:no_specification",
+    "B_before_OQ12": [
+     -2,
+     2
+    ]
+   }
+  },
+  "must_not": {
+   "s.D": [
+    7.2,
+    12.8
+   ],
+   "e.D": [
+    -9.4,
+    9.4
+   ],
+   "e.B": [
+    -4,
+    4
+   ]
+  },
+  "amendment_OQ12": "B re-derived under OQ-12 (L_e = value limits); D and r_e unchanged (DESIGN.md 9.2 (4))"
+ },
+ "P03_joint_equations": {
+  "rule": "12.1 several equations for e are imposed jointly on one xi",
+  "elements": {
+   "e": {
+    "D": [
+     0,
+     2
+    ],
+    "B": "undefined:no_specification",
+    "B_before_OQ12": [
+     0,
+     2
+    ]
+   },
+   "f": {
+    "D": [
+     0,
+     2
+    ],
+    "B": "undefined:no_specification",
+    "B_before_OQ12": [
+     0,
+     2
+    ]
+   },
+   "y": {
+    "D": [
+     -1,
+     1
+    ],
+    "B": "undefined:no_specification",
+    "B_before_OQ12": [
+     -1,
+     1
+    ]
+   }
+  },
+  "must_not": {
+   "e.D": [
+    -1,
+    3
+   ],
+   "f.D": [
+    -2,
+    4
+   ]
+  },
+  "note": "y's own state is its declared set: the pinning y = 0 holds inside e's and f's systems only (ancestor closure), not in y's.",
+  "amendment_OQ12": "B re-derived under OQ-12 (L_e = value limits); D and r_e unchanged (DESIGN.md 9.2 (4))"
+ },
+ "P04_correlated_sources": {
+  "rule": "12.1 / 12.7 declared correlations belong to the joint system, closed transitively",
+  "elements": {
+   "s1": {
+    "D": [
+     -1,
+     1
+    ]
+   },
+   "s2": {
+    "D": [
+     -1,
+     1
+    ]
+   },
+   "s3": {
+    "D": [
+     -1,
+     1
+    ]
+   },
+   "e": {
+    "D": [
+     -1,
+     1
+    ],
+    "B": "undefined:no_specification",
+    "B_before_OQ12": [
+     -1,
+     1
+    ]
+   },
+   "g": {
+    "D": [
+     -2,
+     2
+    ],
+    "B": "undefined:no_specification",
+    "B_before_OQ12": [
+     -2,
+     2
+    ]
+   },
+   "h": {
+    "D": [
+     -2,
+     2
+    ],
+    "B": "undefined:no_specification",
+    "B_before_OQ12": [
+     -2,
+     2
+    ]
+   },
+   "k": {
+    "D": [
+     -2,
+     2
+    ],
+    "B": "undefined:no_specification",
+    "B_before_OQ12": [
+     -2,
+     2
+    ]
+   }
+  },
+  "must_not": {
+   "e.D": [
+    -2,
+    2
+   ]
+  },
+  "closure": {
+   "h": "C1 and C2 both admitted (transitively via s2); D_h unchanged by them"
+  },
+  "amendment_OQ12": "B re-derived under OQ-12 (L_e = value limits); D and r_e unchanged (DESIGN.md 9.2 (4))"
+ },
+ "P05_own_band_only_in_B": {
+  "rule": "12.1 e's own declared band enters only B_e = L_e n D_e; rho_e = hw(B_e)",
+  "elements": {
+   "e": {
+    "D": [
+     0,
+     6
+    ],
+    "B": "undefined:no_specification",
+    "r_e": 3,
+    "rho_e": "undefined",
+    "B_before_OQ12": [
+     2.5,
+     3.5
+    ],
+    "rho_before_OQ12": 0.5
+   },
+   "f": {
+    "D": [
+     0,
+     4
+    ],
+    "B": "undefined:no_specification",
+    "B_before_OQ12": [
+     0,
+     4
+    ]
+   },
+   "d": {
+    "D": [
+     10,
+     14
+    ],
+    "B": "undefined:no_specification",
+    "rho_e": "undefined",
+    "B_before_OQ12": "empty",
+    "rho_before_OQ12": "undefined"
+   }
+  },
+  "must_not": {
+   "f.D": [
+    0.5,
+    3.5
+   ],
+   "e.D": [
+    2.5,
+    3.5
+   ]
+  },
+  "amendment_OQ12": "B re-derived under OQ-12 (L_e = value limits); D and r_e unchanged (DESIGN.md 9.2 (4))"
+ },
+ "P06_ancestor_closure": {
+  "rule": "12.2 ancestor closure (no descendant or non-ancestor set) and 12.3 rule edges excluded",
+  "elements": {
+   "x": {
+    "D": [
+     -2,
+     2
+    ],
+    "B": [
+     -2,
+     1
+    ],
+    "B_before_OQ12": [
+     -2,
+     2
+    ],
+    "rho_e": 1.5
+   },
+   "y": {
+    "D": [
+     -4,
+     4
+    ],
+    "B": [
+     -1,
+     4
+    ],
+    "B_before_OQ12": [
+     -0.5,
+     0.5
+    ],
+    "rho_e": 2.5
+   },
+   "x_max": {
+    "D": [
+     -2,
+     2
+    ],
+    "B": [
+     -2,
+     1
+    ],
+    "status": "spec_bound pass-through of x",
+    "B_before_OQ12": [
+     -2,
+     2
+    ]
+   },
+   "y_min": {
+    "B": [
+     -1,
+     4
+    ]
+   }
+  },
+  "must_not": {
+   "x.D": [
+    -0.25,
+    0.25
+   ]
+  },
+  "amendment_OQ12": "B re-derived under OQ-12 (L_e = value limits); D and r_e unchanged (DESIGN.md 9.2 (4))"
+ },
+ "P07_bilinear_remainder": {
+  "rule": "12.1 (2nd) one factor per non-linear relation; Taylor order 1 at the hull centre; r_e includes lambda",
+  "elements": {
+   "v": {
+    "D": [
+     2,
+     10
+    ],
+    "B": "undefined:no_specification",
+    "linear_part": {
+     "const": 6,
+     "a": 3,
+     "b": 2
+    },
+    "remainder_exact": [
+     -0.5,
+     0.5
+    ],
+    "remainder_required": "equal to [-0.5, 0.5] under the 3.3 rule (IA of (a-2)(b-3) is exact)",
+    "B_before_OQ12": [
+     2,
+     10
+    ]
+   },
+   "w": {
+    "D": [
+     -2.5,
+     2.5
+    ],
+    "a": {
+     "a": 0,
+     "b": 2,
+     "lambda": 0.5
+    }
+   }
+  },
+  "samples": "every sampled true v, w inside D (seeded check in derive.py)",
+  "amendment_OQ12": "B re-derived under OQ-12 (L_e = value limits); D and r_e unchanged (DESIGN.md 9.2 (4))"
+ },
+ "P08_asymmetric_remainder": {
+  "rule": "12.1 (2nd) asymmetric remainder = centre shift (lo+hi)/2 plus one factor (hi-lo)/2",
+  "elements": {
+   "v": {
+    "D_tight": [
+     0,
+     2.25
+    ],
+    "linear_part": {
+     "const": 1,
+     "x": 2
+    },
+    "remainder_true": [
+     0,
+     0.25
+    ],
+    "remainder_admissible_outer": [
+     -0.25,
+     0.25
+    ],
+    "D_formula": "1 + (lo+hi)/2 +- (1 + (hi-lo)/2)"
+   }
+  },
+  "must_not": {
+   "v.D (symmetric rule, if [lo,hi]=[0,0.25])": [
+    -0.25,
+    2.25
+   ]
+  },
+  "unit_check": {
+   "input": [
+    0,
+    0.25
+   ],
+   "shift": 0.125,
+   "factor": 0.125
+  }
+ },
+ "P09_nonlinear_chain": {
+  "rule": "12.1 (2nd) input hull over D sets in topological order; upstream lambda enters it",
+  "elements": {
+   "u": {
+    "D": [
+     2,
+     10
+    ],
+    "remainder_exact": [
+     -0.5,
+     0.5
+    ]
+   },
+   "v": {
+    "D_tight": [
+     -12,
+     100
+    ],
+    "input_hull": {
+     "u": [
+      2,
+      10
+     ]
+    },
+    "remainder_true": [
+     0,
+     16
+    ],
+    "remainder_admissible_outer": [
+     -16,
+     16
+    ],
+    "D_formula": "36 + (lo+hi)/2 +- (48 + (hi-lo)/2)"
+   },
+   "w": {
+    "D_tight": [
+     -36,
+     -20
+    ],
+    "D_formula": "-36 + (lo+hi)/2 +- (hi-lo)/2",
+    "a_tight": {
+     "x": 0,
+     "y": 0,
+     "lambda_u": 0,
+     "lambda_v": 8
+    }
+   }
+  },
+  "must_not": {
+   "v.input_hull.u (lambda_u omitted)": [
+    2.5,
+    9.5
+   ]
+  }
+ },
+ "P10_symbolic_affine_no_zeroing": {
+  "rule": "12.1 (2nd) r_v = 0 only if affine, checked symbolically; no corner screen; no zeroing of small remainders; degenerate box gives a computed 0",
+  "elements": {
+   "v1": {
+    "D_tight": [
+     -1.25,
+     1
+    ],
+    "remainder_true": [
+     -0.25,
+     0
+    ],
+    "remainder_admissible_outer": [
+     -1,
+     1
+    ],
+    "true_min": -1.0547840621853966,
+    "D_formula": "(lo+hi)/2 +- (1 + (hi-lo)/2)"
+   },
+   "v2": {
+    "D": [
+     1,
+     1
+    ],
+    "remainder_exact": [
+     0,
+     0
+    ],
+    "classified": "affine (symbolic)"
+   },
+   "v3": {
+    "D": [
+     0.999997999999,
+     1.000002000001
+    ],
+    "remainder_exact": [
+     -1e-12,
+     1e-12
+    ]
+   },
+   "v4": {
+    "D": [
+     -3,
+     3
+    ],
+    "remainder_exact": [
+     0,
+     0
+    ]
+   }
+  },
+  "must_not": {
+   "v1.D (corner screen, r=0)": [
+    -1,
+    1
+   ]
+  }
+ },
+ "P11_undefined_and_refusal": {
+  "rule": "12.5 cycles refused; OD2 / proposed 12.8 definedness; never a number for undefined",
+  "elements": {
+   "a": {
+    "D": "undefined:cycle",
+    "B": "undefined:cycle"
+   },
+   "b": {
+    "D": "undefined:cycle",
+    "B": "undefined:cycle"
+   },
+   "c": {
+    "D": "undefined:cycle",
+    "B": "undefined:cycle"
+   },
+   "g1": {
+    "D": "undefined:unknown_gain (OQ-5)",
+    "B": "undefined:unknown_gain"
+   },
+   "g2": {
+    "D": "undefined:unresolved_name",
+    "B": "undefined:unresolved_name"
+   },
+   "g3": {
+    "D": "undefined:remainder_failed|remainder_unbounded",
+    "B": "undefined:remainder_failed|remainder_unbounded"
+   },
+   "h": {
+    "D": "undefined:upstream_undefined:g3",
+    "B": "undefined"
+   },
+   "k": {
+    "D": [
+     2,
+     2
+    ],
+    "B": "undefined:no_specification",
+    "status": "fixed_root (see OQ-3)",
+    "B_before_OQ12": [
+     2,
+     2
+    ]
+   },
+   "s": {
+    "D": [
+     -1,
+     1
+    ],
+    "B": "undefined:no_specification",
+    "status": "root (see OQ-3)",
+    "B_before_OQ12": [
+     -1,
+     1
+    ]
+   }
+  },
+  "amendment_OQ12": "B re-derived under OQ-12 (L_e = value limits); D and r_e unchanged (DESIGN.md 9.2 (4))"
+ },
+ "P11b_missing_value": {
+  "rule": "decision OQ-3/4: a missing value is undefined",
+  "expected_load": "error load_mms_scenario:MissingUncertainty (scenario refused)",
+  "elements": {}
+ },
+ "P12_limit_cuts_D": {
+  "rule": "OQ-12: a one-sided value limit is a half-line; B_e = D_e n L_e",
+  "elements": {
+   "e": {
+    "D": [
+     0,
+     6
+    ],
+    "B": [
+     0,
+     5
+    ],
+    "r_e": 3,
+    "rho_e": 2.5
+   },
+   "e_max": {
+    "D": [
+     0,
+     6
+    ],
+    "B": [
+     0,
+     5
+    ],
+    "status": "spec_bound pass-through of e"
+   }
+  },
+  "must_not": {
+   "e.B (derived band used)": [
+    2.5,
+    3.5
+   ]
+  }
+ },
+ "P13_limit_not_cutting": {
+  "rule": "OQ-12: a limit that does not cut D_e gives rho_e = r_e",
+  "elements": {
+   "e": {
+    "D": [
+     0,
+     6
+    ],
+    "B": [
+     0,
+     6
+    ],
+    "r_e": 3,
+    "rho_e": 3
+   }
+  },
+  "must_not": {
+   "e.B (derived band used)": [
+    2.5,
+    3.5
+   ]
+  }
+ },
+ "P14_limit_beyond_D": {
+  "rule": "OQ-12: an empty B_e makes rho_e undefined (empty_retained), reported as a finding",
+  "elements": {
+   "e": {
+    "D": [
+     0,
+     6
+    ],
+    "B": "empty:empty_retained",
+    "rho_e": "undefined"
+   }
+  }
+ },
+ "P15_two_limits": {
+  "rule": "OQ-12: several value limits are intersected",
+  "elements": {
+   "e": {
+    "D": [
+     0,
+     6
+    ],
+    "B": [
+     1,
+     4
+    ],
+    "rho_e": 1.5
+   }
+  }
+ },
+ "P16_no_limit": {
+  "rule": "OQ-12: no declared value limit -> rho_e undefined (no_specification)",
+  "elements": {
+   "e": {
+    "D": [
+     0,
+     6
+    ],
+    "B": "undefined:no_specification",
+    "rho_e": "undefined",
+    "r_e": 3
+   }
+  }
+ },
+ "P17_designation_missing": {
+  "rule": "12.9: several determining equations, none marked -> a_e undefined (designation_missing)",
+  "elements": {
+   "v": {
+    "D": [
+     -1,
+     1
+    ],
+    "B": "undefined:no_specification",
+    "r_e": 1,
+    "attribution": "undefined:designation_missing"
+   }
+  }
+ },
+ "P18_designation_declared": {
+  "rule": "12.9: the marked equation supplies the form (not the key order: 'v = s1' sorts first)",
+  "elements": {
+   "v": {
+    "D": [
+     -1,
+     1
+    ],
+    "r_e": 1,
+    "a": {
+     "s1": 0,
+     "s2": 1,
+     "lambda": 0
+    }
+   }
+  }
+ },
+ "P19_two_designations": {
+  "rule": "12.9: two marked equations for one element -> the scenario is refused",
+  "expected_load": "error mmscore:state:twoDesignations (scenario refused)",
+  "elements": {}
+ },
+ "_sample_checks": {
+  "seed": 20260930,
+  "n": 200000,
+  "result": {
+   "P07.v": {
+    "sampled": [
+     3.0031790595532013,
+     9.985718382788678
+    ],
+    "tight_D": [
+     2,
+     10
+    ],
+    "all_inside": true
+   },
+   "P07.w": {
+    "sampled": [
+     -2.4983273892384297,
+     2.491214425785796
+    ],
+    "tight_D": [
+     -2.5,
+     2.5
+    ],
+    "all_inside": true
+   },
+   "P08.v": {
+    "sampled": [
+     0.25001623890054986,
+     2.249986426561953
+    ],
+    "tight_D": [
+     0,
+     2.25
+    ],
+    "all_inside": true
+   },
+   "P09.u": {
+    "sampled": [
+     3.0050066287323576,
+     9.99094046363682
+    ],
+    "tight_D": [
+     2,
+     10
+    ],
+    "all_inside": true
+   },
+   "P09.v": {
+    "sampled": [
+     9.030064838725409,
+     99.8188913479355
+    ],
+    "tight_D": [
+     -12,
+     100
+    ],
+    "all_inside": true
+   },
+   "P09.w": {
+    "sampled": [
+     -35.99999999997924,
+     -20.07239421570634
+    ],
+    "tight_D": [
+     -36,
+     -20
+    ],
+    "all_inside": true
+   },
+   "P10.v1": {
+    "sampled": [
+     -1.054784062185396,
+     0.9999661157307004
+    ],
+    "tight_D": [
+     -1.25,
+     1
+    ],
+    "all_inside": true
+   }
+  }
+ },
+ "_comparison_rule": "|x-y| <= 1e-9*max(1,|y|) and |x-y| <= 1e-6*max(|x|,|y|) + 1e-15 (eval_fix/lp_scaling/PREREG.md \u00a73)"
+}

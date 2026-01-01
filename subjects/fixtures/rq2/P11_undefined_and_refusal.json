@@ -1,0 +1,394 @@
+[
+ {
+  "scenario_id": "P11_undefined_and_refusal",
+  "name": "P11_undefined_and_refusal",
+  "description": "OD2: every reading here is undefined or a valid zero; none may be a number by default.",
+  "models": [
+   {
+    "id": "M",
+    "name": "M",
+    "elements": [
+     {
+      "id": "e_s",
+      "name": "s",
+      "symbol": "s",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0,
+        "G": [
+         1
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_t",
+      "name": "t",
+      "symbol": "t",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0,
+        "G": [
+         1
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_k",
+      "name": "k",
+      "symbol": "k",
+      "unit": "-",
+      "fixed_value": 2,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "fixture"
+      }
+     },
+     {
+      "id": "e_a",
+      "name": "a",
+      "symbol": "a",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0,
+        "G": [
+         10
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_b",
+      "name": "b",
+      "symbol": "b",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0,
+        "G": [
+         10
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_c",
+      "name": "c",
+      "symbol": "c",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0,
+        "G": [
+         10
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_g1",
+      "name": "g1",
+      "symbol": "g1",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0,
+        "G": [
+         10
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_g2",
+      "name": "g2",
+      "symbol": "g2",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0,
+        "G": [
+         10
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_g3",
+      "name": "g3",
+      "symbol": "g3",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0,
+        "G": [
+         10
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_h",
+      "name": "h",
+      "symbol": "h",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0,
+        "G": [
+         10
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "A1",
+    "from_element_id": "e_b",
+    "to_element_id": "e_a",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "a = b + s",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-2 fixture"
+   },
+   {
+    "id": "A2",
+    "from_element_id": "e_s",
+    "to_element_id": "e_a",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "a = b + s",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-2 fixture"
+   },
+   {
+    "id": "B1",
+    "from_element_id": "e_a",
+    "to_element_id": "e_b",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "b = a + t",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-2 fixture"
+   },
+   {
+    "id": "B2",
+    "from_element_id": "e_t",
+    "to_element_id": "e_b",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "b = a + t",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-2 fixture"
+   },
+   {
+    "id": "C1",
+    "from_element_id": "e_a",
+    "to_element_id": "e_c",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "c = a",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-2 fixture"
+   },
+   {
+    "id": "U1",
+    "from_element_id": "e_s",
+    "to_element_id": "e_g1",
+    "operator": "=",
+    "upr_type": "parametric",
+    "expression": "g1 = 0.5 * 15 + 1",
+    "description": "input not mentioned, no coefficient (DeltaIoT A7 shape)"
+   },
+   {
+    "id": "Z1",
+    "from_element_id": "e_s",
+    "to_element_id": "e_g2",
+    "operator": "parametric",
+    "upr_type": "parametric",
+    "expression": "g2 = s * zeta",
+    "description": "Phase-2 fixture"
+   },
+   {
+    "id": "R1",
+    "from_element_id": "e_s",
+    "to_element_id": "e_g3",
+    "operator": "parametric",
+    "upr_type": "parametric",
+    "expression": "g3 = 1 / s",
+    "description": "Phase-2 fixture"
+   },
+   {
+    "id": "H1",
+    "from_element_id": "e_g3",
+    "to_element_id": "e_h",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "h = g3",
+    "affine_coeff": [
+     1
+    ],
+    "affine_offset": 0,
+    "description": "Phase-2 fixture"
+   }
+  ]
+ }
+]

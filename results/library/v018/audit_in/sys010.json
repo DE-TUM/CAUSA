@@ -1,0 +1,165 @@
+{
+ "id": "MSL/Modelica.Electrical.Analog.Examples.CauerLowPassAnalog",
+ "elements": [
+  {
+   "name": "l1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "l2",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q__c2",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__c4",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__C2_C",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__C4_C",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__L1_L",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__L2_L",
+   "band": false,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "kind": "physical",
+   "target": "q__c2",
+   "inputs": [
+    "l1"
+   ],
+   "form": "nonlinear"
+  },
+  {
+   "id": "R2",
+   "kind": "physical",
+   "target": "q__c4",
+   "inputs": [
+    "l2"
+   ],
+   "form": "nonlinear"
+  },
+  {
+   "id": "R3",
+   "kind": "physical",
+   "target": "q__C2_C",
+   "inputs": [
+    "l1"
+   ],
+   "form": "nonlinear"
+  },
+  {
+   "id": "R4",
+   "kind": "physical",
+   "target": "q__C4_C",
+   "inputs": [
+    "l2"
+   ],
+   "form": "nonlinear"
+  },
+  {
+   "id": "R5",
+   "kind": "physical",
+   "target": "q__L1_L",
+   "inputs": [
+    "l1"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R6",
+   "kind": "physical",
+   "target": "q__L2_L",
+   "inputs": [
+    "l2"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  }
+ ],
+ "rules": [
+  {
+   "id": "B2__c2",
+   "element": "q__c2",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.026380177746657765
+   }
+  },
+  {
+   "id": "B2__c4",
+   "element": "q__c4",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.08365378334947966
+   }
+  },
+  {
+   "id": "B2__C2_C",
+   "element": "q__C2_C",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.026380177746657765
+   }
+  },
+  {
+   "id": "B2__C4_C",
+   "element": "q__C4_C",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.08365378334947966
+   }
+  },
+  {
+   "id": "B3__L1_L",
+   "element": "q__L1_L",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.26080000000000003
+   }
+  },
+  {
+   "id": "B3__L2_L",
+   "element": "q__L2_L",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.17172
+   }
+  }
+ ]
+}

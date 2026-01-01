@@ -1,0 +1,84 @@
+[
+ {
+  "scenario_id": "P08_asymmetric_remainder",
+  "name": "P08_asymmetric_remainder",
+  "description": "v = x^2: remainder [0,0.25] is a centre shift 0.125 plus one factor 0.125.",
+  "models": [
+   {
+    "id": "M",
+    "name": "M",
+    "elements": [
+     {
+      "id": "e_x",
+      "name": "x",
+      "symbol": "x",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1,
+        "G": [
+         0.5
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_v",
+      "name": "v",
+      "symbol": "v",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1,
+        "G": [
+         5
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "N1",
+    "from_element_id": "e_x",
+    "to_element_id": "e_v",
+    "operator": "parametric",
+    "upr_type": "parametric",
+    "expression": "v = x^2",
+    "description": "Phase-2 fixture"
+   }
+  ]
+ }
+]

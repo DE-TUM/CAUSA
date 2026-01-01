@@ -1,0 +1,144 @@
+[
+ {
+  "scenario_id": "classv_own_band",
+  "name": "class (v): D must carry only what the arguments deliver",
+  "description": "x, y, z are ALL IN ONE MODEL, so the composed F keeps zs own generator columns in the target row of F*G unless they are zeroed. z own band [-5,5]; equation 1 is z = x + y with x,y in [-1,1] so the arguments deliver half-width 2, not 7. Equation 2, z = 2*x, is a DISTINCT equation and must intersect.",
+  "nl_description": "Expected: D half-width 2 for equation 1 (not 7), B = [-2,2]; then equation 2 delivers 2 and B stays [-2,2].",
+  "models": [
+   {
+    "id": "M1",
+    "name": "Single model holding args and target",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e1",
+      "name": "x",
+      "symbol": "x",
+      "unit": "-",
+      "uncertainty": {
+       "min": -1.0,
+       "max": 1.0,
+       "source": "hand-specified",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     },
+     {
+      "id": "e2",
+      "name": "y",
+      "symbol": "y",
+      "unit": "-",
+      "uncertainty": {
+       "min": -1.0,
+       "max": 1.0,
+       "source": "hand-specified",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     },
+     {
+      "id": "e3",
+      "name": "z",
+      "symbol": "z",
+      "unit": "-",
+      "uncertainty": {
+       "min": -5.0,
+       "max": 5.0,
+       "source": "hand-specified",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [
+         5.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "CR1",
+    "from_element_id": "e1",
+    "to_element_id": "e3",
+    "operator": "parametric",
+    "expression": "z = x + y",
+    "description": "z = x + y",
+    "upr_type": "identity"
+   },
+   {
+    "id": "CR2",
+    "from_element_id": "e2",
+    "to_element_id": "e3",
+    "operator": "parametric",
+    "expression": "z = x + y",
+    "description": "z = x + y",
+    "upr_type": "identity"
+   },
+   {
+    "id": "CR3",
+    "from_element_id": "e1",
+    "to_element_id": "e3",
+    "operator": "parametric",
+    "expression": "z = 2 * x",
+    "description": "z = 2 * x",
+    "upr_type": "affine",
+    "affine_coeff": 2.0,
+    "affine_offset": 0.0
+   }
+  ],
+  "provenance": {
+   "origin": "hand-derived class-(v) unit test"
+  }
+ }
+]

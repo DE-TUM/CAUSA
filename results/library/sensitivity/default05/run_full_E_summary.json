@@ -1,0 +1,34 @@
+{
+ "eq8": {
+  "total": 23.05976799363281,
+  "total_over_eq8": 1.0,
+  "groups_more_than_eq8": 0,
+  "max_ratio": 1.0,
+  "groups_failing": 0,
+  "groups": 28
+ },
+ "greedy": {
+  "total": 23.925794504710105,
+  "total_over_eq8": 1.0375557339222328,
+  "groups_more_than_eq8": 1,
+  "max_ratio": 1.4300411134088078,
+  "groups_failing": 0,
+  "groups": 28
+ },
+ "tight": {
+  "total": 23.79169561559127,
+  "total_over_eq8": 1.0317404590610173,
+  "groups_more_than_eq8": 3,
+  "max_ratio": 1.330495387212609,
+  "groups_failing": 0,
+  "groups": 28
+ },
+ "exhaustive": {
+  "total": 30.0,
+  "total_over_eq8": 1.300967121971197,
+  "groups_more_than_eq8": 27,
+  "max_ratio": 36.244998756978035,
+  "groups_failing": 0,
+  "groups": 28
+ }
+}

@@ -1,0 +1,12 @@
+domain,bounded_quantity,q_row_constrained,regime_source,regime_component,eps_LP,r_healed_source,r_healed_component,violation
+automotive,T_motor,0,repairable,repairable,4,4,4,0
+railway,d_safe,0,irreducible,repairable,82.5,165,82.5,0
+medical,P_sys,0,repairable,repairable,7.5,7.5,7.5,0
+satellite,f_struct,1,structural,structural,0,0,0,0
+building_hvac,T_room,0,irreducible,repairable,0.75,1.5,0.75,0
+robot_welding,b_tool,0,repairable,repairable,0.25,0.25,0.25,0
+wind_turbine,N_fatigue,1,structural,structural,2.32831e-10,2.32831e-10,2.32831e-10,0
+smart_grid,f_nadir,1,structural,structural,0,0,0,0
+water_process,AIT202,0,repairable,repairable,0.15,0.15,0.15,0
+deltaiot,SNR_m6_m4,1,structural,structural,0,0,0,0
+brake_caliper,g_bridge,1,irreducible,repairable,2.25,4.5,2.25,0

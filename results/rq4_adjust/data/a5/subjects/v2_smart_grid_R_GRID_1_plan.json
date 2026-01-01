@@ -1,0 +1,162 @@
+{
+ "provenance": "analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-07T00:04:45 generator=eval_fix/phase3_build/p3_plan.py from=v2_smart_grid_R_GRID_1_info.jsonl",
+ "tasks": [
+  {
+   "id": "v2/smart_grid/R-GRID-1",
+   "element": "f_nadir",
+   "kind": "mag",
+   "R_e": [
+    "E_cap",
+    "H_conv",
+    "P_imb",
+    "SOC",
+    "S_base_load",
+    "c_arr",
+    "dr_fraction",
+    "eta_cell",
+    "eta_conv",
+    "f_sync",
+    "t_disch"
+   ],
+   "path": [
+    "f_sync",
+    "H_conv",
+    "P_imb",
+    "c_arr",
+    "S_base_load",
+    "SOC",
+    "eta_conv",
+    "eta_cell",
+    "E_cap",
+    "t_disch",
+    "dr_fraction"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 0.40172482706221757,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "E_cap": 1.0,
+     "H_conv": 1.0,
+     "P_imb": 0.0,
+     "SOC": 1.0,
+     "S_base_load": 1.0,
+     "c_arr": 0.9624954553664907,
+     "dr_fraction": 1.0,
+     "eta_cell": 1.0,
+     "eta_conv": 1.0,
+     "f_sync": 1.0,
+     "t_disch": 1.0
+    },
+    "rhat_cert": 0.1999999999998,
+    "sum_k": 9.96249545536649,
+    "sum_k_upper_bound": 9.962495455371176,
+    "gap": 4.68492151600637e-12,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "E_cap": 1.0,
+     "H_conv": 1.0,
+     "P_imb": 0.0,
+     "SOC": 1.0,
+     "S_base_load": 1.0,
+     "c_arr": 0.962495455366491,
+     "dr_fraction": 1.0,
+     "eta_cell": 1.0,
+     "eta_conv": 1.0,
+     "f_sync": 1.0,
+     "t_disch": 1.0
+    },
+    "sum_k": 9.962495455366492,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 9.962495455371176,
+    "gap": 4.6846446792610905e-12,
+    "rounding_loss": 4.0792321630686635e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "P_imb"
+   ],
+   "affine": [
+    "P_imb"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "P_imb"
+   },
+   "largest_band_evaldefs": {
+    "choice": "P_imb",
+    "flagged": []
+   },
+   "greedy_order": [
+    "P_imb",
+    "dr_fraction",
+    "SOC",
+    "c_arr",
+    "f_sync",
+    "t_disch",
+    "S_base_load",
+    "H_conv",
+    "E_cap",
+    "eta_conv",
+    "eta_cell"
+   ],
+   "rel_band": {
+    "E_cap": 0.11049723756906077,
+    "H_conv": 0.125,
+    "P_imb": 0.5,
+    "SOC": 0.25,
+    "S_base_load": 0.14644351464435149,
+    "c_arr": 0.2133333333333333,
+    "dr_fraction": 0.28680688336520077,
+    "eta_cell": 0.01565271835542107,
+    "eta_conv": 0.020833333333333353,
+    "f_sync": 0.15999999999999998,
+    "t_disch": 0.14999999999999997
+   },
+   "contrib_order": [
+    "P_imb",
+    "c_arr",
+    "SOC",
+    "f_sync",
+    "H_conv",
+    "t_disch",
+    "dr_fraction",
+    "E_cap",
+    "S_base_load",
+    "eta_conv",
+    "eta_cell"
+   ],
+   "causa_secondary": [
+    {
+     "source": "P_imb",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "E_cap": "M3",
+    "H_conv": "M1",
+    "P_imb": "M1",
+    "SOC": "M3",
+    "S_base_load": "M2",
+    "c_arr": "M1",
+    "dr_fraction": "M5",
+    "eta_cell": "M3",
+    "eta_conv": "M3",
+    "f_sync": "M1",
+    "t_disch": "M3"
+   }
+  }
+ ]
+}

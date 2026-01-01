@@ -1,0 +1,35 @@
+# ref icsa2027-eval (commit 01d3edf); records:
+#   results_v21/a5/subjects/rq3_arm1.csv  provenance analysis=beeefa8f8ebb core=n/a declared=n/a python=3.14.3 at=2026-10-07T20:01:05 generator=eval_fix/phase3_build/p3_report.py
+#   results_v21/a5/subjects/rq3_arm2.csv  provenance analysis=beeefa8f8ebb core=n/a declared=n/a python=3.14.3 at=2026-10-07T20:01:06 generator=eval_fix/phase3_build/p3_report.py
+#   results_v21/a5/subjects/cocome_RT_plan.json  analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T14:07:22 generator=eval_fix/phase3_build/p3_plan.py from=cocome_RT_info.jsonl
+#   results_v21/a5/subjects/v2_automotive_R_AUTO_1_plan.json  analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T14:11:13 generator=eval_fix/phase3_build/p3_plan.py from=v2_automotive_R_AUTO_1_info.jsonl
+#   results_v21/a5/subjects/v2_building_hvac_R_HVAC_1_plan.json  analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-07T09:26:03 generator=eval_fix/phase3_build/p3_plan.py from=v2_building_hvac_R_HVAC_1_info.jsonl
+#   results_v21/a5/subjects/v2_building_hvac_R_HVAC_2_plan.json  analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T14:18:42 generator=eval_fix/phase3_build/p3_plan.py from=v2_building_hvac_R_HVAC_2_info.jsonl
+#   results_v21/a5/subjects/v2_medical_R_MED_1_plan.json  analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T14:31:10 generator=eval_fix/phase3_build/p3_plan.py from=v2_medical_R_MED_1_info.jsonl
+#   results_v21/a5/subjects/v2_medical_R_MED_2_plan.json  analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T14:44:41 generator=eval_fix/phase3_build/p3_plan.py from=v2_medical_R_MED_2_info.jsonl
+#   results_v21/a5/subjects/v2_railway_R_RAIL_1_plan.json  analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T19:36:38 generator=eval_fix/phase3_build/p3_plan.py from=v2_railway_R_RAIL_1_info.jsonl
+#   results_v21/a5/subjects/v2_railway_R_RAIL_2_plan.json  analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T23:53:02 generator=eval_fix/phase3_build/p3_plan.py from=v2_railway_R_RAIL_2_info.jsonl
+#   results_v21/a5/subjects/v2_satellite_R_SAT_2_plan.json  analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T23:59:56 generator=eval_fix/phase3_build/p3_plan.py from=v2_satellite_R_SAT_2_info.jsonl
+#   results_v21/a5/subjects/v2_smart_grid_R_GRID_1_plan.json  analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-07T00:04:45 generator=eval_fix/phase3_build/p3_plan.py from=v2_smart_grid_R_GRID_1_info.jsonl
+#   results_v21/a5/v21/rq3_arm1.csv  provenance analysis=beeefa8f8ebb core=n/a declared=n/a python=3.14.3 at=2026-10-07T20:01:03 generator=eval_fix/phase3_build/p3_report.py
+#   results_v21/a5/v21/rq3_arm2.csv  provenance analysis=beeefa8f8ebb core=n/a declared=n/a python=3.14.3 at=2026-10-07T20:01:04 generator=eval_fix/phase3_build/p3_report.py
+#   results_v21/a5/v21/v21_plan.json  analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T13:01:33 generator=eval_fix/phase3_build/p3_plan.py from=v21_info.jsonl
+#   results_v21/a5/greedy_contrib.csv  provenance analysis=beeefa8f8ebb core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-07T20:01:12 generator=eval_fix/a5/greedy_table.py from=cocome_RT_runs.jsonl;v2_automotive_R_AUTO_1_runs.jsonl;v2_building_hvac_R_HVAC_1_runs.jsonl;v2_building_hvac_R_HVAC_2_runs.jsonl;v2_medical_R_MED_1_runs.jsonl;v2_medical_R_MED_2_runs.jsonl;v2_railway_R_RAIL_1_runs.jsonl;v2_railway_R_RAIL_2_runs.jsonl;v2_satellite_R_SAT_2_runs.jsonl;v2_smart_grid_R_GRID_1_runs.jsonl;v21_runs.jsonl;ut_ov_runs.jsonl
+# ablation_differs: |coefficient-joint - CAUSA-joint| above the A5-1 tie tolerance (gamma + 1e-6 on A3-retry pairs, 1e-6 otherwise); greedy_contrib_tie from greedy_contrib.csv
+y pair causa coefficient greedy tightenall exhaustive ablation_differs greedy_contrib_tie
+1 RAIL-1 8.373462099978907 1.0 nan 1.548709171269503 1.07482423548829 0 1
+2 HVAC-1 8.703454920146223 1.0 1.4986735447147428 1.498594194251868 1.0340721107393056 0 1
+3 RAIL-2 6.706810742358675 1.0000000000000002 1.0614193566521337 1.2116176083560353 1.0437151529846531 0 1
+4 MED-1 3.7306821358098228 1.0 1.4748457414558847 1.3453029022089182 1.0721899787722644 0 1
+5 MED-2 1.778222222187516 1.0000000000000002 1.2586139179972737 1.12712661230684 1.1247188203168779 0 1
+6 SAT-2 1.5689381069498056 1.0000000000000002 4.769286277677019 5.6831527490050515 1.2747475449418637 0 1
+7 WIND-1 nan nan nan nan nan 0 nan
+8 HVAC-2 1.4137550998954014 1.0 1.5658688695149319 2.1143480951304987 1.4146721735242354 0 1
+9 WATER-2 1.1874999998728488 1.0000000000000002 0.9999999999990842 1.2105263159313446 1.6842105264961258 0 1
+10 ROB-1 1.5473455285948516 1.0 nan 3.1641902291586743 1.292536129158046 0 1
+11 GRID-1 1.0375045446335092 1.0 1.0444681399239661 5.323942505285787 1.9277023993244147 0 1
+12 ROB-2 1.0000012000098017 0.9999988000026401 0.9999988000016427 1.4999982000392986 1.9999975999832766 0 1
+13 WIND-2 0.9416794748418382 1.035389976384151 0.999999999999422 2.1494186078386592 1.0619324586722645 1 1
+14 BRAKE-1 0.8451115884698239 1.1047289670844334 3.7907775063188964 1.9946131135554894 1.1832756923977579 1 1
+15 WATER-1 0.5120000000894115 1.0000000000000002 4.687499999253533 2.697841726490285 1.9531249996589222 0 1
+16 AUTO-1 0.42052129209639044 1.0000000000000002 5.5961230686814005 2.728554587201781 2.3780008736651164 0 1

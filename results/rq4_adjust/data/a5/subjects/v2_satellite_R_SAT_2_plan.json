@@ -1,0 +1,170 @@
+{
+ "provenance": "analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T23:59:56 generator=eval_fix/phase3_build/p3_plan.py from=v2_satellite_R_SAT_2_info.jsonl",
+ "tasks": [
+  {
+   "id": "v2/satellite/R-SAT-2",
+   "element": "mem_used",
+   "kind": "mag",
+   "R_e": [
+    "EbN0_req",
+    "G_rx",
+    "G_tx",
+    "L_misc",
+    "N_orbit",
+    "P_tx",
+    "R_payload",
+    "T_contact",
+    "T_orbit",
+    "T_sys",
+    "d_slant",
+    "f_dl"
+   ],
+   "path": [
+    "P_tx",
+    "G_tx",
+    "f_dl",
+    "d_slant",
+    "G_rx",
+    "T_sys",
+    "L_misc",
+    "EbN0_req",
+    "R_payload",
+    "T_orbit",
+    "T_contact",
+    "N_orbit"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 249.06882276409283,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "EbN0_req": 1.0,
+     "G_rx": 1.0,
+     "G_tx": 1.0,
+     "L_misc": 1.0,
+     "N_orbit": 0.43106189305019427,
+     "P_tx": 1.0,
+     "R_payload": 0.0,
+     "T_contact": 1.0,
+     "T_orbit": 1.0,
+     "T_sys": 1.0,
+     "d_slant": 1.0,
+     "f_dl": 1.0
+    },
+    "rhat_cert": 63.999999999936016,
+    "sum_k": 10.431061893050193,
+    "sum_k_upper_bound": 10.431061893050838,
+    "gap": 6.447932356302299e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "EbN0_req": 1.0,
+     "G_rx": 1.0,
+     "G_tx": 1.0,
+     "L_misc": 1.0,
+     "N_orbit": 0.4310618930501941,
+     "P_tx": 1.0,
+     "R_payload": 0.0,
+     "T_contact": 1.0,
+     "T_orbit": 1.0,
+     "T_sys": 1.0,
+     "d_slant": 1.0,
+     "f_dl": 1.0
+    },
+    "sum_k": 10.431061893050193,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 10.431061893050838,
+    "gap": 6.449292932966291e-13,
+    "rounding_loss": 4.123599753119259e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "R_payload"
+   ],
+   "affine": [
+    "R_payload"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "G_tx"
+   },
+   "largest_band_evaldefs": {
+    "choice": "G_tx",
+    "flagged": []
+   },
+   "greedy_order": [
+    "G_tx",
+    "P_tx",
+    "d_slant",
+    "R_payload",
+    "T_contact",
+    "T_sys",
+    "L_misc",
+    "N_orbit",
+    "G_rx",
+    "EbN0_req",
+    "T_orbit",
+    "f_dl"
+   ],
+   "rel_band": {
+    "EbN0_req": 0.10416666666666667,
+    "G_rx": 0.13333333333333333,
+    "G_tx": 0.75,
+    "L_misc": 0.1990049751243781,
+    "N_orbit": 0.19390581717451516,
+    "P_tx": 0.5,
+    "R_payload": 0.25,
+    "T_contact": 0.25,
+    "T_orbit": 0.021052631578947368,
+    "T_sys": 0.25,
+    "d_slant": 0.5,
+    "f_dl": 0.004576659038901602
+   },
+   "contrib_order": [
+    "R_payload",
+    "N_orbit",
+    "T_orbit",
+    "d_slant",
+    "L_misc",
+    "P_tx",
+    "G_rx",
+    "G_tx",
+    "T_sys",
+    "T_contact",
+    "EbN0_req",
+    "f_dl"
+   ],
+   "causa_secondary": [
+    {
+     "source": "R_payload",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "EbN0_req": "M4",
+    "G_rx": "M4",
+    "G_tx": "M4",
+    "L_misc": "M4",
+    "N_orbit": "M4",
+    "P_tx": "M4",
+    "R_payload": "M4",
+    "T_contact": "M4",
+    "T_orbit": "M4",
+    "T_sys": "M4",
+    "d_slant": "M4",
+    "f_dl": "M4"
+   }
+  }
+ ]
+}

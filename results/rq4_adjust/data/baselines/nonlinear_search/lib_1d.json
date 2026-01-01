@@ -1,0 +1,159 @@
+[
+ {
+  "group": "Modelica.Electrical.Analog.Examples.CauerLowPassAnalog#1",
+  "source": "l1",
+  "k_min": 0.5,
+  "rules": [
+   "c2",
+   "C2.C"
+  ],
+  "monotone_on_grid": true,
+  "k_star_feasible": 0.9405169764431776,
+  "k_star_infeasible": 0.940516976444087,
+  "search_best": 0.059483023556822445,
+  "lower_bound": 0.05948302355591295,
+  "causa": 0.059483023556822445,
+  "causa_from": "ordered revision",
+  "search_over_causa": 1.0,
+  "replays": 815,
+  "wall_s": 0.23446169996168464
+ },
+ {
+  "group": "Modelica.Electrical.Analog.Examples.CauerLowPassAnalog#2",
+  "source": "l2",
+  "k_min": 0.5,
+  "rules": [
+   "c4",
+   "C4.C"
+  ],
+  "monotone_on_grid": true,
+  "k_star_feasible": 0.9405169764431776,
+  "k_star_infeasible": 0.940516976444087,
+  "search_best": 0.059483023556822445,
+  "lower_bound": 0.05948302355591295,
+  "causa": 0.059483023556822445,
+  "causa_from": "ordered revision",
+  "search_over_causa": 1.0,
+  "replays": 815,
+  "wall_s": 0.2270274999900721
+ },
+ {
+  "group": "Modelica.Electrical.Analog.Examples.CauerLowPassOPV#1",
+  "source": "l1",
+  "k_min": 0.2,
+  "rules": [
+   "c2",
+   "C2.C",
+   "C5.C"
+  ],
+  "monotone_on_grid": true,
+  "k_star_feasible": 0.9405169764431777,
+  "k_star_infeasible": 0.9405169764439052,
+  "search_best": 0.059483023556822334,
+  "lower_bound": 0.059483023556094805,
+  "causa": 0.059483023556822334,
+  "causa_from": "ordered revision",
+  "search_over_causa": 1.0,
+  "replays": 1233,
+  "wall_s": 0.30022039997857064
+ },
+ {
+  "group": "Modelica.Electrical.Analog.Examples.CauerLowPassOPV#2",
+  "source": "l2",
+  "k_min": 0.2,
+  "rules": [
+   "c4",
+   "C4.C",
+   "C8.C"
+  ],
+  "monotone_on_grid": true,
+  "k_star_feasible": 0.9405169764431777,
+  "k_star_infeasible": 0.9405169764439052,
+  "search_best": 0.059483023556822334,
+  "lower_bound": 0.059483023556094805,
+  "causa": 0.059483023556822334,
+  "causa_from": "ordered revision",
+  "search_over_causa": 1.0,
+  "replays": 1233,
+  "wall_s": 0.3168306999723427
+ },
+ {
+  "group": "Modelica.Electrical.Analog.Examples.CauerLowPassSC#1",
+  "source": "l1",
+  "k_min": 0.2,
+  "rules": [
+   "c2",
+   "C2.C",
+   "C5.C"
+  ],
+  "monotone_on_grid": true,
+  "k_star_feasible": 0.9405169764431777,
+  "k_star_infeasible": 0.9405169764439052,
+  "search_best": 0.059483023556822334,
+  "lower_bound": 0.059483023556094805,
+  "causa": 0.059483023556822334,
+  "causa_from": "ordered revision",
+  "search_over_causa": 1.0,
+  "replays": 1233,
+  "wall_s": 0.2973131000180729
+ },
+ {
+  "group": "Modelica.Electrical.Analog.Examples.CauerLowPassSC#2",
+  "source": "l2",
+  "k_min": 0.2,
+  "rules": [
+   "c4",
+   "C4.C",
+   "C8.C"
+  ],
+  "monotone_on_grid": true,
+  "k_star_feasible": 0.9405169764431777,
+  "k_star_infeasible": 0.9405169764439052,
+  "search_best": 0.059483023556822334,
+  "lower_bound": 0.059483023556094805,
+  "causa": 0.059483023556822334,
+  "causa_from": "ordered revision",
+  "search_over_causa": 1.0,
+  "replays": 1233,
+  "wall_s": 0.32332000002497807
+ },
+ {
+  "group": "Modelica.Electrical.Analog.Examples.OpAmps.LCOscillator#1",
+  "source": "L",
+  "k_min": 0.5,
+  "rules": [
+   "C",
+   "c.C"
+  ],
+  "monotone_on_grid": true,
+  "k_star_feasible": 0.9405169764431776,
+  "k_star_infeasible": 0.940516976444087,
+  "search_best": 0.059483023556822445,
+  "lower_bound": 0.05948302355591295,
+  "causa": 0.059483023556822445,
+  "causa_from": "ordered revision",
+  "search_over_causa": 1.0,
+  "replays": 815,
+  "wall_s": 0.23197220003930852
+ },
+ {
+  "group": "Modelica.Electrical.PowerConverters.Examples.ACDC.RectifierBridge2Pulse.ThyristorBridge2Pulse_DC_Drive#1",
+  "source": "SMains",
+  "k_min": 0.1,
+  "rules": [
+   "RMains",
+   "ZMains",
+   "rMains.R"
+  ],
+  "monotone_on_grid": true,
+  "k_star_feasible": 0.48626994173055205,
+  "k_star_infeasible": 0.4862699417313706,
+  "search_best": 0.513730058269448,
+  "lower_bound": 0.5137300582686294,
+  "causa": 0.513730058269448,
+  "causa_from": "ordered revision",
+  "search_over_causa": 1.0,
+  "replays": 835,
+  "wall_s": 8.402432599978056
+ }
+]

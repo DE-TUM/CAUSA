@@ -1,0 +1,5 @@
+2026-10-03 14:10:09 pid 665 waiter start; yield='' grace=1800s
+2026-10-03 14:10:12 pid 665 lock acquired
+2026-10-03 14:10:12 pid 665 MMSCORE_IFS_CORE=<HOME>/AppData/Local/Temp/claude/ANON-WORK-MATLAB-source-workspace-MMSCORE/fbfe383e-6234-4e91-b9bc-d8043cb3f143/scratchpad/core_84262bf
+2026-10-03 14:15:45 pid 665 matlab exited
+2026-10-03 14:15:46 pid 665 lock released (content verified ours)

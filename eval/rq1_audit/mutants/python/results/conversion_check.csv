@@ -1,0 +1,157 @@
+input,element,rule_ids,property,converted,corpus,differs
+automotive,T_motor_max,R-AUTO-1,effective,T_motor,T_motor,false
+automotive,T_motor_max,R-AUTO-1,reach_element,,,false
+automotive,T_motor_max,R-AUTO-1,reach_effective,P_motor R_rad R_th_motor T_amb eta_nom,P_motor R_rad R_th_motor T_amb eta_nom,false
+automotive,T_motor_max,R-AUTO-1,nonlinear_upstream_element,false,false,false
+automotive,T_motor_max,R-AUTO-1,nonlinear_upstream_effective,false,false,false
+automotive,T_motor_max,R-AUTO-1,issue_dependent,false (rule note),false,false
+automotive,P_min,R-AUTO-2,effective,P_useful,P_useful,false
+automotive,P_min,R-AUTO-2,reach_element,,,false
+automotive,P_min,R-AUTO-2,reach_effective,P_motor R_rad R_th_motor T_amb eta_nom,P_motor R_rad R_th_motor T_amb eta_nom,false
+automotive,P_min,R-AUTO-2,nonlinear_upstream_element,false,false,false
+automotive,P_min,R-AUTO-2,nonlinear_upstream_effective,false,false,false
+automotive,P_min,R-AUTO-2,issue_dependent,false (rule note),false,false
+automotive,K_min,R-AUTO-3,effective,k_tyre*0.12500000000414957,k_tyre*0.12500000000414957,false
+automotive,K_min,R-AUTO-3,reach_element,,,false
+automotive,K_min,R-AUTO-3,reach_effective,k_tyre,k_tyre,false
+automotive,K_min,R-AUTO-3,nonlinear_upstream_element,false,false,false
+automotive,K_min,R-AUTO-3,nonlinear_upstream_effective,false,false,false
+automotive,K_min,R-AUTO-3,issue_dependent,false (rule note),false,false
+brake_caliper,c_max,R-BRAKE-1+R-BRAKE-2+R-BRAKE-3,effective,g_bridge,g_bridge,false
+brake_caliper,c_max,R-BRAKE-1+R-BRAKE-2+R-BRAKE-3,reach_element,,,false
+brake_caliper,c_max,R-BRAKE-1+R-BRAKE-2+R-BRAKE-3,reach_effective,E_brake d_back d_disc_cold d_pad_new d_wear,E_brake d_back d_disc_cold d_pad_new d_wear,false
+brake_caliper,c_max,R-BRAKE-1+R-BRAKE-2+R-BRAKE-3,nonlinear_upstream_element,false,false,false
+brake_caliper,c_max,R-BRAKE-1+R-BRAKE-2+R-BRAKE-3,nonlinear_upstream_effective,false,false,false
+brake_caliper,c_max,R-BRAKE-1+R-BRAKE-2+R-BRAKE-3,issue_dependent,false (rule note),false,false
+building_hvac,T_max,R-HVAC-1+R-HVAC-3,effective,T_room,T_room,false
+building_hvac,T_max,R-HVAC-1+R-HVAC-3,reach_element,,,false
+building_hvac,T_max,R-HVAC-1+R-HVAC-3,reach_effective,A_facade A_window I_solar K_zone N_occ R_struct R_surf SHGC T_supply dT_coil d_ins deltaT_env lambda_ins mdot_air q_person,A_facade A_window I_solar K_zone N_occ R_struct R_surf SHGC T_supply dT_coil d_ins deltaT_env lambda_ins mdot_air q_person,false
+building_hvac,T_max,R-HVAC-1+R-HVAC-3,nonlinear_upstream_element,false,false,false
+building_hvac,T_max,R-HVAC-1+R-HVAC-3,nonlinear_upstream_effective,false,false,false
+building_hvac,T_max,R-HVAC-1+R-HVAC-3,issue_dependent,false (rule note),false,false
+building_hvac,U_max,R-HVAC-2,effective,R_total*0.12251225091772323,R_total*0.12251225091772323,false
+building_hvac,U_max,R-HVAC-2,reach_element,,,false
+building_hvac,U_max,R-HVAC-2,reach_effective,R_struct R_surf d_ins lambda_ins,R_struct R_surf d_ins lambda_ins,false
+building_hvac,U_max,R-HVAC-2,nonlinear_upstream_element,false,false,false
+building_hvac,U_max,R-HVAC-2,nonlinear_upstream_effective,false,false,false
+building_hvac,U_max,R-HVAC-2,issue_dependent,false (rule note),false,false
+deltaiot,SNR_m4_gw,R-IOT-1+R-IOT-2+R-IOT-3,effective,SNR_m4_gw,SNR_m4_gw,false
+deltaiot,SNR_m4_gw,R-IOT-1+R-IOT-2+R-IOT-3,reach_element,SNR_m10_m6 SNR_m13_m11 SNR_m14_m12 SNR_m15_m12,SNR_m10_m6 SNR_m13_m11 SNR_m14_m12 SNR_m15_m12,false
+deltaiot,SNR_m4_gw,R-IOT-1+R-IOT-2+R-IOT-3,reach_effective,SNR_m10_m6 SNR_m13_m11 SNR_m14_m12 SNR_m15_m12,SNR_m10_m6 SNR_m13_m11 SNR_m14_m12 SNR_m15_m12,false
+deltaiot,SNR_m4_gw,R-IOT-1+R-IOT-2+R-IOT-3,nonlinear_upstream_element,true,true,false
+deltaiot,SNR_m4_gw,R-IOT-1+R-IOT-2+R-IOT-3,nonlinear_upstream_effective,true,true,false
+deltaiot,SNR_m4_gw,R-IOT-1+R-IOT-2+R-IOT-3,issue_dependent,true,true,false
+medical,P_max,R-MED-1,effective,P_sys,P_sys,false
+medical,P_max,R-MED-1,reach_element,,,false
+medical,P_max,R-MED-1,reach_effective,CVP C_art EDV ESV HR SVR,CVP C_art EDV ESV HR SVR,false
+medical,P_max,R-MED-1,nonlinear_upstream_element,false,false,false
+medical,P_max,R-MED-1,nonlinear_upstream_effective,false,false,false
+medical,P_max,R-MED-1,issue_dependent,false (rule note),false,false
+medical,CO_min,R-MED-2,effective,CO,CO,false
+medical,CO_min,R-MED-2,reach_element,,,false
+medical,CO_min,R-MED-2,reach_effective,EDV ESV HR,EDV ESV HR,false
+medical,CO_min,R-MED-2,nonlinear_upstream_element,false,false,false
+medical,CO_min,R-MED-2,nonlinear_upstream_effective,false,false,false
+medical,CO_min,R-MED-2,issue_dependent,false (rule note),false,false
+medical,C_max,R-MED-3,effective,C_drug,C_drug,false
+medical,C_max,R-MED-3,reach_element,,,false
+medical,C_max,R-MED-3,reach_effective,CL_hep C_stock R_ins eGFR,CL_hep C_stock R_ins eGFR,false
+medical,C_max,R-MED-3,nonlinear_upstream_element,false,false,false
+medical,C_max,R-MED-3,nonlinear_upstream_effective,false,false,false
+medical,C_max,R-MED-3,issue_dependent,false (rule note),false,false
+railway,d_brake_max,R-RAIL-1+R-RAIL-3,effective,d_safe,d_safe,false
+railway,d_brake_max,R-RAIL-1+R-RAIL-3,reach_element,,,false
+railway,d_brake_max,R-RAIL-1+R-RAIL-3,reach_effective,C_aero P_panto a_roll err_fixed eta_drive f_contam i_grad k_adh m_car m_loco mu_dry n_cars odo_pct t_bw t_react,C_aero P_panto a_roll err_fixed eta_drive f_contam i_grad k_adh m_car m_loco mu_dry n_cars odo_pct t_bw t_react,false
+railway,d_brake_max,R-RAIL-1+R-RAIL-3,nonlinear_upstream_element,false,false,false
+railway,d_brake_max,R-RAIL-1+R-RAIL-3,nonlinear_upstream_effective,false,false,false
+railway,d_brake_max,R-RAIL-1+R-RAIL-3,issue_dependent,false (rule note),false,false
+railway,cant_max,R-RAIL-2,effective,delta_cant,delta_cant,false
+railway,cant_max,R-RAIL-2,reach_element,,,false
+railway,cant_max,R-RAIL-2,reach_effective,C_aero E_applied P_panto R_curve a_roll eta_drive m_car m_loco n_cars,C_aero E_applied P_panto R_curve a_roll eta_drive m_car m_loco n_cars,false
+railway,cant_max,R-RAIL-2,nonlinear_upstream_element,false,false,false
+railway,cant_max,R-RAIL-2,nonlinear_upstream_effective,false,false,false
+railway,cant_max,R-RAIL-2,issue_dependent,false (rule note),false,false
+robot_welding,tol_r,R-ROB-1+R-ROB-3,effective,r_tcp,r_tcp,false
+robot_welding,tol_r,R-ROB-1+R-ROB-3,reach_element,,,false
+robot_welding,tol_r,R-ROB-1+R-ROB-3,reach_effective,L_reach epsilon_vis theta_1 theta_kin_x theta_kin_y,L_reach epsilon_vis theta_1 theta_kin_x theta_kin_y,false
+robot_welding,tol_r,R-ROB-1+R-ROB-3,nonlinear_upstream_element,false,false,false
+robot_welding,tol_r,R-ROB-1+R-ROB-3,nonlinear_upstream_effective,false,false,false
+robot_welding,tol_r,R-ROB-1+R-ROB-3,issue_dependent,false (rule note),false,false
+robot_welding,m_max,R-ROB-2,effective,m_eff,m_eff,false
+robot_welding,m_max,R-ROB-2,reach_element,,,false
+robot_welding,m_max,R-ROB-2,reach_effective,b_grip m_tool_base m_tool_extra,b_grip m_tool_base m_tool_extra,false
+robot_welding,m_max,R-ROB-2,nonlinear_upstream_element,false,false,false
+robot_welding,m_max,R-ROB-2,nonlinear_upstream_effective,false,false,false
+robot_welding,m_max,R-ROB-2,issue_dependent,false (rule note),false,false
+satellite,SOC_min,R-SAT-1,effective,DoD*0.999999999843177,DoD*0.999999999843177,false
+satellite,SOC_min,R-SAT-1,reach_element,,,false
+satellite,SOC_min,R-SAT-1,reach_effective,C_batt_nom P_loads T_battery T_ref beta_T t_eclipse,C_batt_nom P_loads T_battery T_ref beta_T t_eclipse,false
+satellite,SOC_min,R-SAT-1,nonlinear_upstream_element,false,false,false
+satellite,SOC_min,R-SAT-1,nonlinear_upstream_effective,false,false,false
+satellite,SOC_min,R-SAT-1,issue_dependent,false (rule note),false,false
+satellite,mem_max,R-SAT-2,effective,mem_used,mem_used,false
+satellite,mem_max,R-SAT-2,reach_element,,,false
+satellite,mem_max,R-SAT-2,reach_effective,EbN0_req G_rx G_tx L_misc N_orbit P_tx R_payload T_contact T_orbit T_sys d_slant f_dl,EbN0_req G_rx G_tx L_misc N_orbit P_tx R_payload T_contact T_orbit T_sys d_slant f_dl,false
+satellite,mem_max,R-SAT-2,nonlinear_upstream_element,false,false,false
+satellite,mem_max,R-SAT-2,nonlinear_upstream_effective,false,false,false
+satellite,mem_max,R-SAT-2,issue_dependent,false (rule note),false,false
+satellite,f_min,R-SAT-3,effective,f_struct,f_struct,false
+satellite,f_min,R-SAT-3,reach_element,,,false
+satellite,f_min,R-SAT-3,reach_effective,E_mod I_area L_struct c_bc m_dry m_prop,E_mod I_area L_struct c_bc m_dry m_prop,false
+satellite,f_min,R-SAT-3,nonlinear_upstream_element,false,false,false
+satellite,f_min,R-SAT-3,nonlinear_upstream_effective,false,false,false
+satellite,f_min,R-SAT-3,issue_dependent,false (rule note),false,false
+smart_grid,f_min,R-GRID-1,effective,df_nadir*1.000000002769306,df_nadir*1.000000002769306,false
+smart_grid,f_min,R-GRID-1,reach_element,,,false
+smart_grid,f_min,R-GRID-1,reach_effective,E_cap H_conv P_imb SOC S_base_load c_arr dr_fraction eta_cell eta_conv f_sync t_disch,E_cap H_conv P_imb SOC S_base_load c_arr dr_fraction eta_cell eta_conv f_sync t_disch,false
+smart_grid,f_min,R-GRID-1,nonlinear_upstream_element,false,false,false
+smart_grid,f_min,R-GRID-1,nonlinear_upstream_effective,false,false,false
+smart_grid,f_min,R-GRID-1,issue_dependent,false (rule note),false,false
+smart_grid,S_max,R-GRID-2,effective,S_load,S_load,false
+smart_grid,S_max,R-GRID-2,reach_element,,,false
+smart_grid,S_max,R-GRID-2,reach_effective,N_ev P_ev S_base_load f_div,N_ev P_ev S_base_load f_div,false
+smart_grid,S_max,R-GRID-2,nonlinear_upstream_element,false,false,false
+smart_grid,S_max,R-GRID-2,nonlinear_upstream_effective,false,false,false
+smart_grid,S_max,R-GRID-2,issue_dependent,false (rule note),false,false
+smart_grid,P_min,R-GRID-3,effective,P_bess,P_bess,false
+smart_grid,P_min,R-GRID-3,reach_element,,,false
+smart_grid,P_min,R-GRID-3,reach_effective,E_cap SOC eta_cell eta_conv t_disch,E_cap SOC eta_cell eta_conv t_disch,false
+smart_grid,P_min,R-GRID-3,nonlinear_upstream_element,false,false,false
+smart_grid,P_min,R-GRID-3,nonlinear_upstream_effective,false,false,false
+smart_grid,P_min,R-GRID-3,issue_dependent,false (rule note),false,false
+water_process,pH_max,R-WATER-1,effective,AIT202,AIT202,false
+water_process,pH_max,R-WATER-1,reach_element,,,false
+water_process,pH_max,R-WATER-1,reach_effective,FIT101 R_dose pH_raw,FIT101 R_dose pH_raw,false
+water_process,pH_max,R-WATER-1,nonlinear_upstream_element,false,false,false
+water_process,pH_max,R-WATER-1,nonlinear_upstream_effective,false,false,false
+water_process,pH_max,R-WATER-1,issue_dependent,false (rule note),false,false
+water_process,Cl_max,R-WATER-2,effective,Cl_res,Cl_res,false
+water_process,Cl_max,R-WATER-2,reach_element,,,false
+water_process,Cl_max,R-WATER-2,reach_effective,Cl_demand FIT101 R_dose,Cl_demand FIT101 R_dose,false
+water_process,Cl_max,R-WATER-2,nonlinear_upstream_element,false,false,false
+water_process,Cl_max,R-WATER-2,nonlinear_upstream_effective,false,false,false
+water_process,Cl_max,R-WATER-2,issue_dependent,false (rule note),false,false
+water_process,T_max,R-WATER-3,effective,XMEAS11,XMEAS11,false
+water_process,T_max,R-WATER-3,reach_element,,,false
+water_process,T_max,R-WATER-3,reach_effective,F_A F_C PMP101 P_static T_feed XMEAS21 k_rxn valve_open,F_A F_C PMP101 P_static T_feed XMEAS21 k_rxn valve_open,false
+water_process,T_max,R-WATER-3,nonlinear_upstream_element,false,false,false
+water_process,T_max,R-WATER-3,nonlinear_upstream_effective,false,false,false
+water_process,T_max,R-WATER-3,issue_dependent,false (rule note),false,false
+wind_turbine,P_elec_min,R-WIND-1,effective,P_elec,P_elec,false
+wind_turbine,P_elec_min,R-WIND-1,reach_element,,,false
+wind_turbine,P_elec_min,R-WIND-1,reach_effective,Cp_op eta_dt rho_air v_hub,Cp_op eta_dt rho_air v_hub,false
+wind_turbine,P_elec_min,R-WIND-1,nonlinear_upstream_element,false,false,false
+wind_turbine,P_elec_min,R-WIND-1,nonlinear_upstream_effective,false,false,false
+wind_turbine,P_elec_min,R-WIND-1,issue_dependent,false (rule note),false,false
+wind_turbine,u_max,R-WIND-2,effective,u_tower,u_tower,false
+wind_turbine,u_max,R-WIND-2,reach_element,,,false
+wind_turbine,u_max,R-WIND-2,reach_effective,Ct_op k_tower rho_air v_hub,Ct_op k_tower rho_air v_hub,false
+wind_turbine,u_max,R-WIND-2,nonlinear_upstream_element,false,false,false
+wind_turbine,u_max,R-WIND-2,nonlinear_upstream_effective,false,false,false
+wind_turbine,u_max,R-WIND-2,issue_dependent,false (rule note),false,false
+wind_turbine,N_min,R-WIND-3,effective,N_fatigue,N_fatigue,false
+wind_turbine,N_min,R-WIND-3,reach_element,,,false
+wind_turbine,N_min,R-WIND-3,reach_effective,A_SN Ct_op R_eff_blade TI Z_root g_range m_SN rho_air v_hub,A_SN Ct_op R_eff_blade TI Z_root g_range m_SN rho_air v_hub,false
+wind_turbine,N_min,R-WIND-3,nonlinear_upstream_element,false,false,false
+wind_turbine,N_min,R-WIND-3,nonlinear_upstream_effective,false,false,false
+wind_turbine,N_min,R-WIND-3,issue_dependent,false (rule note),false,false

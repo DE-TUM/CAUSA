@@ -1,0 +1,11 @@
+[
+ {
+  "id": "v2/building_hvac/R-HVAC-1",
+  "file": "data/CPS-MMS-dataset/office_thermal_balance_mms.json",
+  "sid": "bldg_mms_01_smart_office_building",
+  "element": "T_room",
+  "kind": "mag",
+  "eps": 2.0,
+  "rule_element": "T_max"
+ }
+]

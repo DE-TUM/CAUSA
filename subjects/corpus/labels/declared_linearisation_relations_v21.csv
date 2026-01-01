@@ -1,0 +1,443 @@
+# provenance analysis=bcd077475c53 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-03T01:10:17
+subject,relation,operator,symbolic_affine,corpus_documents_linearisation,corpus_note,declared_linearisation
+v2/automotive,CP_PLOSS1,affine,1,1,"operating-point linearization (affine)",1
+v2/automotive,CP_PLOSS2,affine,1,1,"operating-point linearization (affine)",1
+v2/automotive,CP_QREJ1,affine,1,1,"operating-point linearization (affine)",1
+v2/automotive,CP_TCOOL1,affine,1,1,"operating-point linearization (affine)",1
+v2/automotive,CP_TCOOL2,affine,1,1,"operating-point linearization (affine)",1
+v2/automotive,CP_TCOOL3,affine,1,1,"operating-point linearization (affine)",1
+v2/automotive,CP_TMOT1,affine,1,1,"operating-point linearization (affine)",1
+v2/automotive,CP_TMOT2,affine,1,1,"operating-point linearization (affine)",1
+v2/automotive,CP_TMOT3,affine,1,1,"operating-point linearization (affine)",1
+v2/automotive,CP_PDC1,affine,1,1,"operating-point linearization (affine)",1
+v2/automotive,CP_PDC2,affine,1,1,"operating-point linearization (affine)",1
+v2/automotive,CP_IBAT1,affine,1,1,"operating-point linearization (affine)",1
+v2/automotive,CP_IBAT2,affine,1,1,"operating-point linearization (affine)",1
+v2/automotive,CP_TBAT1,affine,1,1,"operating-point linearization (affine)",1
+v2/automotive,CP_TBAT2,affine,1,1,"operating-point linearization (affine)",1
+v2/automotive,CP_ETA1,affine,1,1,"operating-point linearization (affine)",1
+v2/automotive,CP_PUSE1,affine,1,1,"operating-point linearization (affine)",1
+v2/automotive,CP_PUSE2,affine,1,1,"operating-point linearization (affine)",1
+v2/automotive,CP_CD1,affine,1,1,"operating-point linearization (affine)",1
+v2/automotive,CP_CL1,affine,1,1,"operating-point linearization (affine)",1
+v2/automotive,CP_KCH1,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,MTR1,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,MTR2,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,MTR3,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,MUR1,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,MUR2,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,AEM1,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,AEM2,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,AEM3,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,PWH1,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,PWH2,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,RRN1,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,RRN2,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,RRN3,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,VTR1,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,VTR2,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,VEN1,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,DFL1,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,DFL2,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,DRC1,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,DRC2,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,DRC3,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,DBR1,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,DBR2,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,EPO1,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,EPO2,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,EPO3,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,DSF1,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,DSF2,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,ETR1,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,ETR2,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,PHT1,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,PHT2,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,PHT3,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,EEQ1,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,EEQ2,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,DCT1,affine,1,1,"operating-point linearization (affine)",1
+v2/railway,DCT2,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,SV1,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,SV2,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,CO1,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,CO2,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,PP1,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,PP2,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,MAP1,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,MAP2,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,MAP3,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,PDIA1,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,PDIA2,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,PSYS1,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,PSYS2,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,PLAT1,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,PLAT2,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,PEAK1,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,PEAK2,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,PEAK3,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,VT1,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,VT2,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,DM1,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,DM2,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,CLR1,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,CLP1,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,CLP2,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,CD1,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,CD2,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,PACO21,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,PACO22,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,PACO23,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,PACO24,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,PAO21,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,PAO22,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,PAO2A1,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,PAO2A2,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,SPO21,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,POCC1,affine,1,1,"operating-point linearization (affine)",1
+v2/medical,POCC2,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,GG1,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,GG2,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,AERO1,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,AERO2,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,AERO3,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,AERO4,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,AERO5,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,SRP1,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,SRP2,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,SRP3,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,SRP4,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,TDIST1,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,TDIST2,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,TDIST3,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,PERR1,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,PERR2,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,INORM1,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,INORM2,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,PSOL1,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,PSOL2,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,PSOL3,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,PSOL4,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,PNET1,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,PNET2,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,CEFF1,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,CEFF2,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,CEFF3,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,CEFF4,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,EECL1,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,EECL2,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,DOD1,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,DOD2,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,SOC1,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,QABS1,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,QABS2,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,QABS3,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,QABS4,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,TPAN1,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,TPAN2,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,TPAN3,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,EIRP1,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,EIRP2,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,LFS1,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,LFS2,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,GT1,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,GT2,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,CN01,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,CN02,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,CN03,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,CN04,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,RDL1,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,RDL2,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,DGEN1,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,DGEN2,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,DDL1,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,DDL2,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,DNET1,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,DNET2,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,MEM1,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,MEM2,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,KEFF1,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,KEFF2,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,KEFF3,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,KEFF4,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,MEFF1,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,MEFF2,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,FSTR1,affine,1,1,"operating-point linearization (affine)",1
+v2/satellite,FSTR2,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,QOC1,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,QOC2,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,QSO1,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,QSO2,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,QSO3,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,GCO1,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,GCO2,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,CCO1,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,CCO2,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,CCO3,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,RIN1,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,RIN2,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,RTO1,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,RTO2,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,RTO3,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,UFA1,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,QEN1,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,QEN2,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,QEN3,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,LIF1,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,LIF2,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,CAR1,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,CAR2,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,COP1,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,COP2,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,QAI1,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,QAI2,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,TRO1,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,TRO2,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,TRO3,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,TRO4,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,TRO5,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,TRO6,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,QDY1,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,DPP1,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,DPP2,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,DPP3,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,DPP4,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,DPF1,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,DPF2,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,DPT1,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,DPT2,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,QPW1,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,QFI1,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,QFI2,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,TNE1,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,TNE2,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,TBM1,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,TBM2,affine,1,1,"operating-point linearization (affine)",1
+v2/building_hvac,TBM3,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,MGRIP1,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,MTOOL1,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,MTOOL2,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,MEFF1,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,MEFF2,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,IARM1,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,IARM2,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,IARM3,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,TGRAV1,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,TGRAV2,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,TGRAV3,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,TDYN1,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,TDYN2,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,TAU11,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,TAU12,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,ERRX1,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,ERRX2,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,ERRX3,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,ERRX4,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,ERRY1,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,ERRY2,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,ERRY3,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,ERRY4,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,RTCP1,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,RTCP2,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,PARC1,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,PARC2,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,PARC3,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,HWELD1,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,HWELD2,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,FWELD1,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,FWELD2,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,FWELD3,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,TCTRL1,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,TCTRL2,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,DELT1,affine,1,1,"operating-point linearization (affine)",1
+v2/robot_welding,DELT2,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,SIG1,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,SIG2,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,PAERO1,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,PAERO2,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,PAERO3,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,PELEC1,=,0,0,"rated-power cap (non-affine; enclosure on the non-affine path)",0
+v2/wind_turbine,PELEC2,=,0,0,"rated-power cap (non-affine; enclosure on the non-affine path)",0
+v2/wind_turbine,FTH1,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,FTH2,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,FTH3,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,FBL1,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,MBL1,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,MBL2,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,UTW1,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,UTW2,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,DTDV1,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,DTDV2,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,DTDV3,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,FFL1,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,FFL2,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,ANAC1,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,ANAC2,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,ANAC3,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,MFND1,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,MFND2,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,MFND3,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,MFND4,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,DMDV1,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,DMDV2,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,DMR1,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,DMR2,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,DMR3,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,SR1,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,SR2,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,NFAT1,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,NFAT2,affine,1,1,"operating-point linearization (affine)",1
+v2/wind_turbine,NFAT3,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,HSYS1,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,HSYS2,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,ROCOF1,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,ROCOF2,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,ETAB1,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,ETAB2,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,PBESS1,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,PBESS2,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,PBESS3,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,PBESS4,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,DRDR1,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,DRDR2,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,TARR1,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,TARR2,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,TARR3,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,TARR4,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,DFNAD1,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,DFNAD2,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,FNAD1,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,PEVAGG1,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,PEVAGG2,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,PEVAGG3,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,SLOAD1,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,SLOAD2,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,ILINE1,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,PLOSS1,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,PLOSS2,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,DVPU1,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,DVPU2,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,DVPU3,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,VBUS1,affine,1,1,"operating-point linearization (affine)",1
+v2/smart_grid,VBUS2,affine,1,1,"operating-point linearization (affine)",1
+v2/water_process,QP11,affine,1,1,"operating-point linearization (affine)",1
+v2/water_process,QP12,affine,1,1,"operating-point linearization (affine)",1
+v2/water_process,QNET1,affine,1,1,"operating-point linearization (affine)",1
+v2/water_process,QNET2,affine,1,1,"operating-point linearization (affine)",1
+v2/water_process,LIT1,affine,1,1,"operating-point linearization (affine)",1
+v2/water_process,LIT2,affine,1,1,"operating-point linearization (affine)",1
+v2/water_process,PPMP1,affine,1,1,"operating-point linearization (affine)",1
+v2/water_process,PPMP2,affine,1,1,"operating-point linearization (affine)",1
+v2/water_process,QTOT1,affine,1,1,"operating-point linearization (affine)",1
+v2/water_process,QTOT2,affine,1,1,"operating-point linearization (affine)",1
+v2/water_process,CLAP1,affine,1,1,"operating-point linearization (affine)",1
+v2/water_process,CLAP2,affine,1,1,"operating-point linearization (affine)",1
+v2/water_process,CLRES1,affine,1,1,"operating-point linearization (affine)",1
+v2/water_process,CLRES2,affine,1,1,"operating-point linearization (affine)",1
+v2/water_process,AIT1,affine,1,1,"operating-point linearization (affine)",1
+v2/water_process,AIT2,affine,1,1,"operating-point linearization (affine)",1
+v2/water_process,FAC1,affine,1,1,"operating-point linearization (affine)",1
+v2/water_process,FAC2,affine,1,1,"operating-point linearization (affine)",1
+v2/water_process,QRXN1,affine,1,1,"operating-point linearization (affine)",1
+v2/water_process,QRXN2,affine,1,1,"operating-point linearization (affine)",1
+v2/water_process,QCOOL1,affine,1,1,"operating-point linearization (affine)",1
+v2/water_process,QCOOL2,affine,1,1,"operating-point linearization (affine)",1
+v2/water_process,XMEAS1,affine,1,1,"operating-point linearization (affine)",1
+v2/water_process,XMEAS2,affine,1,1,"operating-point linearization (affine)",1
+v2/water_process,XMEAS3,affine,1,1,"operating-point linearization (affine)",1
+v2/deltaiot,INT_SNR_m3_gw,affine,1,0,"",0
+v2/deltaiot,INT_SNR_m4_gw,affine,1,0,"",0
+v2/deltaiot,INT_SNR_m8_gw,affine,1,0,"",0
+v2/deltaiot,INT_SNR_m9_gw,affine,1,0,"",0
+v2/deltaiot,INT_SNR_m2_m4,affine,1,0,"",0
+v2/deltaiot,INT_SNR_m5_m9,affine,1,0,"",0
+v2/deltaiot,INT_SNR_m6_m4,affine,1,0,"",0
+v2/deltaiot,INT_SNR_m7_m2,affine,1,0,"",0
+v2/deltaiot,INT_SNR_m7_m3,affine,1,0,"",0
+v2/deltaiot,INT_SNR_m12_m7,affine,1,0,"",0
+v2/deltaiot,INT_SNR_m10_m6,affine,1,0,"",0
+v2/deltaiot,INT_SNR_m10_m5,affine,1,0,"",0
+v2/deltaiot,INT_SNR_m11_m7,affine,1,0,"",0
+v2/deltaiot,INT_SNR_m14_m12,affine,1,0,"",0
+v2/deltaiot,INT_SNR_m15_m12,affine,1,0,"",0
+v2/deltaiot,INT_SNR_m13_m11,affine,1,0,"",0
+v2/deltaiot,M12M3_P,=,0,0,"",0
+v2/deltaiot,M12M3_H,=,0,0,"",0
+v2/brake_caliper,TG1,affine,1,1,"operating-point linearization (affine)",1
+v2/brake_caliper,GR1,affine,1,1,"operating-point linearization (affine)",1
+v2/brake_caliper,GR2,affine,1,1,"operating-point linearization (affine)",1
+v2/brake_caliper,DD1,affine,1,1,"operating-point linearization (affine)",1
+v2/brake_caliper,DD2,affine,1,1,"operating-point linearization (affine)",1
+v2/brake_caliper,PD1,affine,1,1,"operating-point linearization (affine)",1
+v2/brake_caliper,PD2,affine,1,1,"operating-point linearization (affine)",1
+v2/brake_caliper,WP1,affine,1,1,"operating-point linearization (affine)",1
+v2/brake_caliper,WP2,affine,1,1,"operating-point linearization (affine)",1
+v2/brake_caliper,GB1,affine,1,1,"operating-point linearization (affine)",1
+v2/brake_caliper,GB2,affine,1,1,"operating-point linearization (affine)",1
+cocome,CR1,parametric,1,0,"D_tot = D_db + D_sess + D_logic",0
+cocome,CR2,parametric,1,0,"D_tot = D_db + D_sess + D_logic",0
+cocome,CR3,parametric,1,0,"D_tot = D_db + D_sess + D_logic",0
+cocome,CR4,parametric,0,0,"U = lambda * D_tot",0
+cocome,CR5,parametric,0,0,"U = lambda * D_tot",0
+cocome,CR6,parametric,0,0,"RT = D_tot / (1 - U)",0
+cocome,CR7,parametric,0,0,"RT = D_tot / (1 - U)",0
+utree/utree_brakeDiscDiameterSingleUncertaintyTest_mms.json,UT_R1,affine,1,0,"",0
+utree/utree_brakeDiscDiameterSingleUncertaintyTest_mms.json,UT_R2,affine,1,0,"",0
+utree/utree_brakeDiscDiameterSingleUncertaintyVsumStateExplorationTest_mms.json,UT_R1,affine,1,0,"",0
+utree/utree_brakeDiscDiameterSingleUncertaintyVsumStateExplorationTest_mms.json,UT_R2,affine,1,0,"",0
+utree/utree_brakeDiscDiameterTwoUncertaintiesVsumStateExplorationTest_mms.json,UT_R1,affine,1,0,"",0
+utree/utree_brakeDiscDiameterTwoUncertaintiesVsumStateExplorationTest_mms.json,UT_R2,affine,1,0,"",0
+utree/utree_brakeDiscTwoUncertaintiesTest_mms.json,UT_R1,affine,1,0,"",0
+utree/utree_brakeDiscTwoUncertaintiesTest_mms.json,UT_R2,affine,1,0,"",0
+utree/utree_caliperBridgeBlockContCoordinateUncertaintyWithDiameterUIAndBooleanTest_mms.json,UT_R1,affine,1,0,"",0
+utree/utree_caliperBridgeBlockContCoordinateUncertaintyWithDiameterUIAndBooleanTest_mms.json,UT_R2,affine,1,0,"",0
+utree/utree_caliperBridgeBlockContCoordinateUncertaintyWithDiameterUIAndBooleanTest_mms.json,UT_G1,affine,1,0,"",0
+utree/utree_caliperBridgeBlockContCoordinateUncertaintyWithDiameterUIAndBooleanTest_mms.json,UT_G2,affine,1,0,"",0
+utree/utree_caliperBridgeBlockContCoordinateUncertaintyWithDiameterUIAndBooleanTest_mms.json,UT_G3,affine,1,0,"",0
+utree/utree_caliperBridgeBlockContCoordinateUncertaintyWithDiameterUIAndBooleanTest_mms.json,UT_G4,affine,1,0,"",0
+utree/utree_caliperBridgeBlockCoordinateUncertaintyWithDiameterUIVsumStExpTest_mms.json,UT_R1,affine,1,0,"",0
+utree/utree_caliperBridgeBlockCoordinateUncertaintyWithDiameterUIVsumStExpTest_mms.json,UT_R2,affine,1,0,"",0
+utree/utree_caliperBridgeBlockCoordinateUncertaintyWithDiameterUIVsumStExpTest_mms.json,UT_G1,affine,1,0,"",0
+utree/utree_caliperBridgeBlockCoordinateUncertaintyWithDiameterUIVsumStExpTest_mms.json,UT_G2,affine,1,0,"",0
+utree/utree_caliperBridgeBlockCoordinateUncertaintyWithDiameterUIVsumStExpTest_mms.json,UT_G3,affine,1,0,"",0
+utree/utree_caliperBridgeBlockCoordinateUncertaintyWithDiameterUIVsumStExpTest_mms.json,UT_G4,affine,1,0,"",0
+utree/utree_caliperBridgeBlockGroupedCoordinateUncertaintyVsumStateExplorationTest_mms.json,UT_R1,affine,1,0,"",0
+utree/utree_caliperBridgeBlockGroupedCoordinateUncertaintyVsumStateExplorationTest_mms.json,UT_R2,affine,1,0,"",0
+utree/utree_caliperBridgeBlockGroupedCoordinateUncertaintyVsumStateExplorationTest_mms.json,UT_G1,affine,1,0,"",0
+utree/utree_caliperBridgeBlockGroupedCoordinateUncertaintyVsumStateExplorationTest_mms.json,UT_G2,affine,1,0,"",0
+utree/utree_caliperBridgeBlockGroupedCoordinateUncertaintyVsumStateExplorationTest_mms.json,UT_G3,affine,1,0,"",0
+utree/utree_caliperBridgeBlockGroupedCoordinateUncertaintyVsumStateExplorationTest_mms.json,UT_G4,affine,1,0,"",0
+utree/utree_cps1DiameterUncertaintyTest_mms.json,UT_R1,affine,1,0,"",0
+utree/utree_cps1DiameterUncertaintyTest_mms.json,UT_R2,affine,1,0,"",0
+utree/utree_cps1DiameterUncertaintyTest_mms.json,UT_OV1,affine,1,0,"",0
+utree/utree_cps1DiameterUncertaintyTest_mms.json,UT_OV2,affine,1,0,"",0
+utree/utree_cps2DiscreteUncertaintiesNoInteractionTest_mms.json,UT_R1,affine,1,0,"",0
+utree/utree_cps2DiscreteUncertaintiesNoInteractionTest_mms.json,UT_R2,affine,1,0,"",0
+utree/utree_cps2DiscreteUncertaintiesNoInteractionTest_mms.json,UT_OV1,affine,1,0,"",0
+utree/utree_cps2DiscreteUncertaintiesNoInteractionTest_mms.json,UT_OV2,affine,1,0,"",0
+utree/utree_cps3ContUncertaintyInteractingWithSeveralObjectsUncertaintyTest_mms.json,UT_R1,affine,1,0,"",0
+utree/utree_cps3ContUncertaintyInteractingWithSeveralObjectsUncertaintyTest_mms.json,UT_R2,affine,1,0,"",0
+utree/utree_cps3ContUncertaintyInteractingWithSeveralObjectsUncertaintyTest_mms.json,UT_G1,affine,1,0,"",0
+utree/utree_cps3ContUncertaintyInteractingWithSeveralObjectsUncertaintyTest_mms.json,UT_G2,affine,1,0,"",0
+utree/utree_cps3ContUncertaintyInteractingWithSeveralObjectsUncertaintyTest_mms.json,UT_G3,affine,1,0,"",0
+utree/utree_cps3ContUncertaintyInteractingWithSeveralObjectsUncertaintyTest_mms.json,UT_G4,affine,1,0,"",0
+utree/utree_cps4DiscreteAndContinousUncertaintyTest_mms.json,UT_R1,affine,1,0,"",0
+utree/utree_cps4DiscreteAndContinousUncertaintyTest_mms.json,UT_R2,affine,1,0,"",0
+utree/utree_cps4DiscreteAndContinousUncertaintyTest_mms.json,UT_OV1,affine,1,0,"",0
+utree/utree_cps4DiscreteAndContinousUncertaintyTest_mms.json,UT_OV2,affine,1,0,"",0
+utree/utree_cps5ExistenceUncertaintyTest_mms.json,UT_R1,affine,1,0,"",0
+utree/utree_cps5ExistenceUncertaintyTest_mms.json,UT_R2,affine,1,0,"",0
+utree/utree_cps5ExistenceUncertaintyTest_mms.json,UT_OV1,affine,1,0,"",0
+utree/utree_cps5ExistenceUncertaintyTest_mms.json,UT_OV2,affine,1,0,"",0
+utree/utree_cps6ContinuousUncertaintyTest_mms.json,UT_R1,affine,1,0,"",0
+utree/utree_cps6ContinuousUncertaintyTest_mms.json,UT_R2,affine,1,0,"",0
+utree/utree_cps6ContinuousUncertaintyTest_mms.json,UT_OV1,affine,1,0,"",0
+utree/utree_cps6ContinuousUncertaintyTest_mms.json,UT_OV2,affine,1,0,"",0
+utree/utree_cps7StringUncertaintyTest_mms.json,UT_R1,affine,1,0,"",0
+utree/utree_cps7StringUncertaintyTest_mms.json,UT_R2,affine,1,0,"",0
+utree/utree_cps7StringUncertaintyTest_mms.json,UT_OV1,affine,1,0,"",0
+utree/utree_cps7StringUncertaintyTest_mms.json,UT_OV2,affine,1,0,"",0
+utree/utree_cps8CombinedUncertaintyExplorationTest_mms.json,UT_R1,affine,1,0,"",0
+utree/utree_cps8CombinedUncertaintyExplorationTest_mms.json,UT_R2,affine,1,0,"",0
+utree/utree_cps8CombinedUncertaintyExplorationTest_mms.json,UT_OV1,affine,1,0,"",0
+utree/utree_cps8CombinedUncertaintyExplorationTest_mms.json,UT_OV2,affine,1,0,"",0

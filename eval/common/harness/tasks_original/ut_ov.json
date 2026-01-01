@@ -1,0 +1,24 @@
+[
+ {
+  "id": "utree/cps4/UT-OV-1",
+  "file": "data/external/uncertaintree/utree_cps4DiscreteAndContinousUncertaintyTest_mms.json",
+  "sid": "utree_cps4DiscreteAndContinousUncertaintyTest",
+  "element": "overlap",
+  "kind": "mag",
+  "eps": 2.0,
+  "rule_element": "overlap",
+  "nondeg_part_not_addressed": false,
+  "declared_by": "us (UT_RULES_PREREG.md), eps from RULES.md R-BRAKE-1"
+ },
+ {
+  "id": "utree/cps4/UT-OV-2",
+  "file": "data/external/uncertaintree/utree_cps4DiscreteAndContinousUncertaintyTest_mms.json",
+  "sid": "utree_cps4DiscreteAndContinousUncertaintyTest",
+  "element": "overlap",
+  "kind": "mag",
+  "eps": 4.0,
+  "rule_element": "overlap",
+  "nondeg_part_not_addressed": true,
+  "declared_by": "us (UT_RULES_PREREG.md), eps from RULES.md R-BRAKE-2"
+ }
+]

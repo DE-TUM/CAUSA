@@ -1,0 +1,250 @@
+[
+ {
+  "scenario_id": "a2_independent_roots",
+  "name": "A2 Independent roots reconverging",
+  "description": "y1 and y2 are INDEPENDENT roots. x2 = 2*y1, x3 = 4*y2, and x4 reconverges as x4 = 3*x2 and x4 = 2*x3. The two incoming images at x4 share no upstream factor, so the exact answer at x4 is the intersection of two independent sets: [48,72] cap [64,96] = [64,72].",
+  "nl_description": "Same diamond shape as the forest fixture but with two separate roots, so nothing is aliased upstream.",
+  "models": [
+   {
+    "id": "M1",
+    "name": "Root A",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e1",
+      "name": "y1",
+      "symbol": "y1",
+      "unit": "-",
+      "uncertainty": {
+       "min": 8.0,
+       "max": 12.0,
+       "source": "root A; native +/-2",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.0,
+        "G": [
+         2.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   },
+   {
+    "id": "M2",
+    "name": "Root B",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e2",
+      "name": "y2",
+      "symbol": "y2",
+      "unit": "-",
+      "uncertainty": {
+       "min": 8.0,
+       "max": 12.0,
+       "source": "root B; native +/-2",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 10.0,
+        "G": [
+         2.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   },
+   {
+    "id": "M3",
+    "name": "Left",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e3",
+      "name": "x2",
+      "symbol": "x2",
+      "unit": "-",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 40.0,
+       "source": "loose native; coupled x2 = 2*y1",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 20.0,
+        "G": [
+         20.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   },
+   {
+    "id": "M4",
+    "name": "Right",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e4",
+      "name": "x3",
+      "symbol": "x3",
+      "unit": "-",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 80.0,
+       "source": "loose native; coupled x3 = 4*y2",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 40.0,
+        "G": [
+         40.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   },
+   {
+    "id": "M5",
+    "name": "Merge",
+    "type": "SimulationModel",
+    "elements": [
+     {
+      "id": "e5",
+      "name": "x4",
+      "symbol": "x4",
+      "unit": "-",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 140.0,
+       "source": "loose native; coupled from both branches",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 70.0,
+        "G": [
+         70.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "measurement"
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "CR1",
+    "from_element_id": "e1",
+    "to_element_id": "e3",
+    "operator": "parametric",
+    "expression": "x2 = 2 * y1",
+    "description": "Left branch from root A, gain 2.",
+    "upr_type": "affine",
+    "affine_coeff": 2.0,
+    "affine_offset": 0.0
+   },
+   {
+    "id": "CR2",
+    "from_element_id": "e2",
+    "to_element_id": "e4",
+    "operator": "parametric",
+    "expression": "x3 = 4 * y2",
+    "description": "Right branch from root B, gain 4.",
+    "upr_type": "affine",
+    "affine_coeff": 4.0,
+    "affine_offset": 0.0
+   },
+   {
+    "id": "CR3",
+    "from_element_id": "e3",
+    "to_element_id": "e5",
+    "operator": "parametric",
+    "expression": "x4 = 3 * x2",
+    "description": "Left reconvergence, gain 3.",
+    "upr_type": "affine",
+    "affine_coeff": 3.0,
+    "affine_offset": 0.0
+   },
+   {
+    "id": "CR4",
+    "from_element_id": "e4",
+    "to_element_id": "e5",
+    "operator": "parametric",
+    "expression": "x4 = 2 * x3",
+    "description": "Right reconvergence, gain 2.",
+    "upr_type": "affine",
+    "affine_coeff": 2.0,
+    "affine_offset": 0.0
+   }
+  ],
+  "provenance": {
+   "author": "Stage A fixture",
+   "note": "hand-authored; exact x2=[16,24] x3=[32,48] x4=[64,72]"
+  }
+ }
+]

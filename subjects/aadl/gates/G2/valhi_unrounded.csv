@@ -1,0 +1,5 @@
+variant,rule,total_cut
+A,aadl_latency_cs_integration_software_generic/etef0/valhi,2.0
+A,aadl_latency_cs_integration_software_generic/etef1/valhi,2.0
+A,aadl_speed_regulation_integration_implementation2/f0/valhi,1.5641666666666667
+B,aadl_speed_regulation_integration_implementation2_b/f0/valhi,0.11750000000000005

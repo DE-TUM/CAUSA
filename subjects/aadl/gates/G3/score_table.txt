@@ -1,0 +1,13 @@
+variant op  kind     mutants detected not_det false undec
+A       M2  defect        44       44       0     0     0
+A       M3  defect        44       44       0     0     0
+A       M4  defect        44       44       0     0     0
+A       M5  defect        36       36       0     0     0
+A       M7  defect        44       44       0     0     0
+B       M2  defect        36       36       0     0     0
+B       M3  defect        44       36       8     0     0
+B       M4  defect        36       36       0     0     0
+B       M5  defect        29       29       0     0     0
+B       M7  defect        44       36       8     0     0
+clean inputs, variant A: rules 44; contradiction 0, undecided 0, redundant/equivalent/vacuous (findings, not failures) 0
+clean inputs, variant B: rules 44; contradiction 0, undecided 0, redundant/equivalent/vacuous (findings, not failures) 8

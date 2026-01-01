@@ -1,0 +1,179 @@
+[
+  {
+    "scenario_id": "corr_transitive_chain",
+    "name": "Transitive correlation closure",
+    "description": "C1 ties s1,s2 (rho=1,+1); C2 ties s2,s3 (rho=1,-1); e = s1 + s3 is identically 0. Admitting only the rows that touch Anc(e)={s1,s3} directly pulls in s2 and then stops, leaving xi_3 free and giving [-2,2] -- the wrong answer to a different question.",
+    "models": [
+      {
+        "id": "M1",
+        "name": "Sources",
+        "elements": [
+          {
+            "id": "e1",
+            "symbol": "s1",
+            "name": "s1",
+            "unit": "-",
+            "model_id": "M1",
+            "uncertainty": {
+              "type": "interval",
+              "min": -1.0,
+              "max": 1.0,
+              "source": "hand fixture",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.0,
+                "G": [
+                  1.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "id": "e2",
+            "symbol": "s2",
+            "name": "s2",
+            "unit": "-",
+            "model_id": "M1",
+            "uncertainty": {
+              "type": "interval",
+              "min": -1.0,
+              "max": 1.0,
+              "source": "hand fixture",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.0,
+                "G": [
+                  1.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "id": "e3",
+            "symbol": "s3",
+            "name": "s3",
+            "unit": "-",
+            "model_id": "M1",
+            "uncertainty": {
+              "type": "interval",
+              "min": -1.0,
+              "max": 1.0,
+              "source": "hand fixture",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.0,
+                "G": [
+                  1.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "M2",
+        "name": "Target",
+        "elements": [
+          {
+            "id": "e4",
+            "symbol": "e_sum",
+            "name": "e_sum",
+            "unit": "-",
+            "model_id": "M1",
+            "uncertainty": {
+              "type": "interval",
+              "min": -10.0,
+              "max": 10.0,
+              "source": "hand fixture",
+              "zonotope": {
+                "type": "constrained_zonotope",
+                "center": 0.0,
+                "G": [
+                  10.0
+                ],
+                "A": [
+                  [
+                    0
+                  ]
+                ],
+                "b": [
+                  0
+                ]
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "correlations": [
+      {
+        "id": "C1",
+        "sources": [
+          "s1",
+          "s2"
+        ],
+        "rho": 1.0,
+        "sign": 1,
+        "description": "s1 and s2 share one factor"
+      },
+      {
+        "id": "C2",
+        "sources": [
+          "s2",
+          "s3"
+        ],
+        "rho": 1.0,
+        "sign": -1,
+        "description": "s2 and s3 share one factor, opposed"
+      }
+    ],
+    "consistency_relations": [
+      {
+        "id": "CR1",
+        "from_element_id": "e1",
+        "to_element_id": "e4",
+        "operator": "parametric",
+        "expression": "e_sum = s1 + s3",
+        "description": "sum, slot s1",
+        "upr_type": "identity"
+      },
+      {
+        "id": "CR2",
+        "from_element_id": "e3",
+        "to_element_id": "e4",
+        "operator": "parametric",
+        "expression": "e_sum = s1 + s3",
+        "description": "sum, slot s3",
+        "upr_type": "identity"
+      }
+    ],
+    "provenance": {
+      "origin": "hand-constructed for SEMANTICS.md 12.7",
+      "expected": "e_sum = [0,0] exactly; [-2,2] is the non-transitive answer and is a FAILURE"
+    }
+  }
+]

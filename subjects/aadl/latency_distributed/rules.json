@@ -1,0 +1,282 @@
+[
+ {
+  "scenario": "aadl_latency_distributed_latencytest_generic",
+  "root": "latencytest.generic",
+  "etef": "etef0",
+  "element": "L_etef0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 5.0,
+  "req_hi": 10.0,
+  "req_file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+  "req_line": 112,
+  "rules": [
+   {
+    "id": "aadl_latency_distributed_latencytest_generic/etef0/valhi",
+    "kind": "limit_hi",
+    "limit": 10.0
+   },
+   {
+    "id": "aadl_latency_distributed_latencytest_generic/etef0/mag",
+    "kind": "mag",
+    "eps": 2.5
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_distributed_latencytest_generic_b",
+  "root": "latencytest.generic",
+  "etef": "etef0",
+  "element": "L_etef0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 5.0,
+  "req_hi": 10.0,
+  "req_file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+  "req_line": 112,
+  "rules": [
+   {
+    "id": "aadl_latency_distributed_latencytest_generic_b/etef0/valhi",
+    "kind": "limit_hi",
+    "limit": 10.0
+   },
+   {
+    "id": "aadl_latency_distributed_latencytest_generic_b/etef0/mag",
+    "kind": "mag",
+    "eps": 2.5
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_distributed_latencytest_distributed",
+  "root": "latencytest.distributed",
+  "etef": "etef0",
+  "element": "L_etef0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 5.0,
+  "req_hi": 10.0,
+  "req_file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+  "req_line": 112,
+  "rules": [
+   {
+    "id": "aadl_latency_distributed_latencytest_distributed/etef0/valhi",
+    "kind": "limit_hi",
+    "limit": 10.0
+   },
+   {
+    "id": "aadl_latency_distributed_latencytest_distributed/etef0/mag",
+    "kind": "mag",
+    "eps": 2.5
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_distributed_latencytest_distributed_b",
+  "root": "latencytest.distributed",
+  "etef": "etef0",
+  "element": "L_etef0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 5.0,
+  "req_hi": 10.0,
+  "req_file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+  "req_line": 112,
+  "rules": [
+   {
+    "id": "aadl_latency_distributed_latencytest_distributed_b/etef0/valhi",
+    "kind": "limit_hi",
+    "limit": 10.0
+   },
+   {
+    "id": "aadl_latency_distributed_latencytest_distributed_b/etef0/mag",
+    "kind": "mag",
+    "eps": 2.5
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_distributed_latencytest_normal",
+  "root": "latencytest.normal",
+  "etef": "etef0",
+  "element": "L_etef0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 5.0,
+  "req_hi": 10.0,
+  "req_file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+  "req_line": 112,
+  "rules": [
+   {
+    "id": "aadl_latency_distributed_latencytest_normal/etef0/valhi",
+    "kind": "limit_hi",
+    "limit": 10.0
+   },
+   {
+    "id": "aadl_latency_distributed_latencytest_normal/etef0/mag",
+    "kind": "mag",
+    "eps": 2.5
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_distributed_latencytest_normal_b",
+  "root": "latencytest.normal",
+  "etef": "etef0",
+  "element": "L_etef0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 5.0,
+  "req_hi": 10.0,
+  "req_file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+  "req_line": 112,
+  "rules": [
+   {
+    "id": "aadl_latency_distributed_latencytest_normal_b/etef0/valhi",
+    "kind": "limit_hi",
+    "limit": 10.0
+   },
+   {
+    "id": "aadl_latency_distributed_latencytest_normal_b/etef0/mag",
+    "kind": "mag",
+    "eps": 2.5
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_distributed_latencytest_nobus",
+  "root": "latencytest.nobus",
+  "etef": "etef0",
+  "element": "L_etef0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 5.0,
+  "req_hi": 10.0,
+  "req_file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+  "req_line": 112,
+  "rules": [
+   {
+    "id": "aadl_latency_distributed_latencytest_nobus/etef0/valhi",
+    "kind": "limit_hi",
+    "limit": 10.0
+   },
+   {
+    "id": "aadl_latency_distributed_latencytest_nobus/etef0/mag",
+    "kind": "mag",
+    "eps": 2.5
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_distributed_latencytest_nobus_b",
+  "root": "latencytest.nobus",
+  "etef": "etef0",
+  "element": "L_etef0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 5.0,
+  "req_hi": 10.0,
+  "req_file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+  "req_line": 112,
+  "rules": [
+   {
+    "id": "aadl_latency_distributed_latencytest_nobus_b/etef0/valhi",
+    "kind": "limit_hi",
+    "limit": 10.0
+   },
+   {
+    "id": "aadl_latency_distributed_latencytest_nobus_b/etef0/mag",
+    "kind": "mag",
+    "eps": 2.5
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_distributed_latencytest_unbound",
+  "root": "latencytest.unbound",
+  "etef": "etef0",
+  "element": "L_etef0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 5.0,
+  "req_hi": 10.0,
+  "req_file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+  "req_line": 112,
+  "rules": [
+   {
+    "id": "aadl_latency_distributed_latencytest_unbound/etef0/valhi",
+    "kind": "limit_hi",
+    "limit": 10.0
+   },
+   {
+    "id": "aadl_latency_distributed_latencytest_unbound/etef0/mag",
+    "kind": "mag",
+    "eps": 2.5
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_latency_distributed_latencytest_unbound_b",
+  "root": "latencytest.unbound",
+  "etef": "etef0",
+  "element": "L_etef0",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 5.0,
+  "req_hi": 10.0,
+  "req_file": "core-examples/flowlatencyexamples/latency-distributed.aadl",
+  "req_line": 112,
+  "rules": [
+   {
+    "id": "aadl_latency_distributed_latencytest_unbound_b/etef0/valhi",
+    "kind": "limit_hi",
+    "limit": 10.0
+   },
+   {
+    "id": "aadl_latency_distributed_latencytest_unbound_b/etef0/mag",
+    "kind": "mag",
+    "eps": 2.5
+   }
+  ]
+ }
+]

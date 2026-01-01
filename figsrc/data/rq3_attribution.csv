@@ -1,0 +1,109 @@
+# RQ3 attribution join: score records at icsa2027-eval (results/rq4_adjust/data/a5/*/_info.jsonl, _runs.jsonl) and the subject files (model membership, model depth = model changes on the longest physical path source -> e)
+pair,source,model,a_e,eps_e,r_e,same_model,model_of_e,model_depth,a_lambda
+AUTO-1,eta_nom,Powertrain Model,14.164799998331098,20.0,25.95659999756515,0,Motor & Battery Thermal Model,1,0
+AUTO-1,P_motor,Powertrain Model,5.311799999813321,20.0,25.95659999756515,0,Motor & Battery Thermal Model,1,0
+AUTO-1,T_amb,Motor & Battery Thermal Model,2.9999999999264007,20.0,25.95659999756515,1,Motor & Battery Thermal Model,0,0
+AUTO-1,R_th_motor,Motor & Battery Thermal Model,2.3999999997827905,20.0,25.95659999756515,1,Motor & Battery Thermal Model,0,0
+AUTO-1,R_rad,Motor & Battery Thermal Model,1.0799999997115328,20.0,25.95659999756515,1,Motor & Battery Thermal Model,0,0
+HVAC-1,dT_coil,HVAC Plant Model,2.7262909094550913,2.0,15.329171056304624,0,Zone Thermal Model,1,0
+HVAC-1,T_supply,Zone Thermal Model,2.0000000000821827,2.0,15.329171056304624,1,Zone Thermal Model,0,0
+HVAC-1,mdot_air,HVAC Plant Model,1.8272727275168172,2.0,15.329171056304624,0,Zone Thermal Model,1,0
+HVAC-1,I_solar,Zone Thermal Model,1.8181818182551635,2.0,15.329171056304624,1,Zone Thermal Model,0,0
+HVAC-1,N_occ,Zone Thermal Model,1.8181818177651043,2.0,15.329171056304624,1,Zone Thermal Model,0,0
+HVAC-1,deltaT_env,Building Envelope Model,0.954593183627704,2.0,15.329171056304624,0,Zone Thermal Model,1,0
+HVAC-1,q_person,Zone Thermal Model,0.9090909088825522,2.0,15.329171056304624,1,Zone Thermal Model,0,0
+HVAC-1,d_ins,Building Envelope Model,0.7636968219324359,2.0,15.329171056304624,0,Zone Thermal Model,1,0
+HVAC-1,K_zone,Zone Thermal Model,0.7276413230334294,2.0,15.329171056304624,1,Zone Thermal Model,0,0
+HVAC-1,SHGC,Zone Thermal Model,0.681818181949038,2.0,15.329171056304624,1,Zone Thermal Model,0,0
+HVAC-1,A_window,Zone Thermal Model,0.5454545455592305,2.0,15.329171056304624,1,Zone Thermal Model,0,0
+HVAC-1,lambda_ins,Building Envelope Model,0.38184841095943506,2.0,15.329171056304624,0,Zone Thermal Model,1,0
+HVAC-1,A_facade,Building Envelope Model,0.08727527280180221,2.0,15.329171056304624,0,Zone Thermal Model,1,0
+HVAC-1,R_struct,Building Envelope Model,0.07636968213508785,2.0,15.329171056304624,0,Zone Thermal Model,1,0
+HVAC-1,R_surf,Building Envelope Model,0.011455452349550484,2.0,15.329171056304624,0,Zone Thermal Model,1,0
+HVAC-2,d_ins,Building Envelope Model,0.12251225091932844,0.05,0.19785728522759682,1,Building Envelope Model,0,0
+HVAC-2,lambda_ins,Building Envelope Model,0.0612561254585761,0.05,0.19785728522759682,1,Building Envelope Model,0,0
+HVAC-2,R_struct,Building Envelope Model,0.012251225082603501,0.05,0.19785728522759682,1,Building Envelope Model,0,0
+HVAC-2,R_surf,Building Envelope Model,0.0018376837670887947,0.05,0.19785728522759682,1,Building Envelope Model,0,0
+MED-1,EDV,Hemodynamic Model,30.131412776832164,15.0,91.73353489040639,1,Hemodynamic Model,0,0
+MED-1,ESV,Hemodynamic Model,20.661540192430667,15.0,91.73353489040639,1,Hemodynamic Model,0,0
+MED-1,SVR,Hemodynamic Model,15.632812499832978,15.0,91.73353489040639,1,Hemodynamic Model,0,0
+MED-1,HR,Hemodynamic Model,14.107049996372737,15.0,91.73353489040639,1,Hemodynamic Model,0,0
+MED-1,C_art,Hemodynamic Model,7.2007194240674774,15.0,91.73353489040639,1,Hemodynamic Model,0,0
+MED-1,CVP,Hemodynamic Model,4.000000000870373,15.0,91.73353489040639,1,Hemodynamic Model,0,0
+MED-2,EDV,Hemodynamic Model,1.312500000071435,1.0,3.012900000165555,1,Hemodynamic Model,0,0
+MED-2,ESV,Hemodynamic Model,0.9000000001623641,1.0,3.012900000165555,1,Hemodynamic Model,0,0
+MED-2,HR,Hemodynamic Model,0.8003999999317557,1.0,3.012900000165555,1,Hemodynamic Model,0,0
+RAIL-1,P_panto,Traction and Thermal Model,229.78588998374033,200.0,1476.419767338387,0,Braking Model,2,0
+RAIL-1,f_contam,Vehicle Dynamics Model,186.77655578093567,200.0,1476.419767338387,0,Braking Model,1,0
+RAIL-1,k_adh,Vehicle Dynamics Model,183.1102418926919,200.0,1476.419767338387,0,Braking Model,1,0
+RAIL-1,a_roll,Traction and Thermal Model,180.2073864320047,200.0,1476.419767338387,0,Braking Model,2,0
+RAIL-1,n_cars,Vehicle Dynamics Model,160.20436650745236,200.0,1476.419767338387,0,Braking Model,3,0
+RAIL-1,C_aero,Traction and Thermal Model,118.65506925898362,200.0,1476.419767338387,0,Braking Model,2,0
+RAIL-1,mu_dry,Vehicle Dynamics Model,94.32951855060679,200.0,1476.419767338387,0,Braking Model,1,0
+RAIL-1,eta_drive,Traction and Thermal Model,91.44126738743147,200.0,1476.419767338387,0,Braking Model,2,0
+RAIL-1,m_car,Vehicle Dynamics Model,85.4423288107202,200.0,1476.419767338387,0,Braking Model,3,0
+RAIL-1,i_grad,Vehicle Dynamics Model,67.81942194379074,200.0,1476.419767338387,0,Braking Model,1,0
+RAIL-1,t_bw,Braking Model,23.330841471464314,200.0,1476.419767338387,1,Braking Model,0,0
+RAIL-1,t_react,Signalling Model,19.44236789349513,200.0,1476.419767338387,0,Braking Model,1,0
+RAIL-1,m_loco,Vehicle Dynamics Model,17.800485168900035,200.0,1476.419767338387,0,Braking Model,3,0
+RAIL-1,odo_pct,Braking Model,10.074026254748707,200.0,1476.419767338387,1,Braking Model,0,0
+RAIL-1,err_fixed,Braking Model,8.00000000142071,200.0,1476.419767338387,1,Braking Model,0,0
+RAIL-2,P_panto,Traction and Thermal Model,42.899256643499605,20.0,205.97086452625513,1,Traction and Thermal Model,2,0
+RAIL-2,a_roll,Traction and Thermal Model,33.643331712612586,20.0,205.97086452625513,1,Traction and Thermal Model,2,0
+RAIL-2,n_cars,Vehicle Dynamics Model,29.90892188679984,20.0,205.97086452625513,0,Traction and Thermal Model,3,0
+RAIL-2,R_curve,Traction and Thermal Model,29.021347115809853,20.0,205.97086452625513,1,Traction and Thermal Model,0,0
+RAIL-2,C_aero,Traction and Thermal Model,22.151987959545917,20.0,205.97086452625513,1,Traction and Thermal Model,2,0
+RAIL-2,eta_drive,Traction and Thermal Model,17.07138065674036,20.0,205.97086452625513,1,Traction and Thermal Model,2,0
+RAIL-2,m_car,Vehicle Dynamics Model,15.951425007552597,20.0,205.97086452625513,0,Traction and Thermal Model,3,0
+RAIL-2,E_applied,Traction and Thermal Model,12.000000000454271,20.0,205.97086452625513,1,Traction and Thermal Model,0,0
+RAIL-2,m_loco,Vehicle Dynamics Model,3.323213543240125,20.0,205.97086452625513,0,Traction and Thermal Model,3,0
+SAT-2,R_payload,Communication Link Model,128.60625002356767,64.0,249.06882276409283,1,Communication Link Model,0,0
+SAT-2,N_orbit,Communication Link Model,99.2420301099124,64.0,249.06882276409283,1,Communication Link Model,0,0
+SAT-2,T_orbit,Communication Link Model,10.830000001984645,64.0,249.06882276409283,1,Communication Link Model,0,0
+SAT-2,d_slant,Communication Link Model,2.619673236114777,64.0,249.06882276409283,1,Communication Link Model,0,0
+SAT-2,L_misc,Communication Link Model,2.4128082164977895,64.0,249.06882276409283,1,Communication Link Model,0,0
+SAT-2,P_tx,Communication Link Model,1.309836614548517,64.0,249.06882276409283,1,Communication Link Model,0,0
+SAT-2,G_rx,Communication Link Model,1.2064041081096444,64.0,249.06882276409283,1,Communication Link Model,0,0
+SAT-2,G_tx,Communication Link Model,0.9048030788595327,64.0,249.06882276409283,1,Communication Link Model,0,0
+SAT-2,T_sys,Communication Link Model,0.6549183090075695,64.0,249.06882276409283,1,Communication Link Model,0,0
+SAT-2,T_contact,Communication Link Model,0.6549183088900428,64.0,249.06882276409283,1,Communication Link Model,0,0
+SAT-2,EbN0_req,Communication Link Model,0.6032020542102066,64.0,249.06882276409283,1,Communication Link Model,0,0
+SAT-2,f_dl,Communication Link Model,0.023978702390066615,64.0,249.06882276409283,1,Communication Link Model,0,0
+GRID-1,P_imb,Frequency Response Model,0.20012364388711917,0.2,0.40172482706221757,1,Frequency Response Model,0,0
+GRID-1,c_arr,Frequency Response Model,0.04269304402824628,0.2,0.40172482706221757,1,Frequency Response Model,0,0
+GRID-1,SOC,BESS Storage Model,0.03334403116488222,0.2,0.40172482706221757,0,Frequency Response Model,1,0
+GRID-1,f_sync,Frequency Response Model,0.03201978301792854,0.2,0.40172482706221757,1,Frequency Response Model,0,0
+GRID-1,H_conv,Frequency Response Model,0.025015455482756663,0.2,0.40172482706221757,1,Frequency Response Model,0,0
+GRID-1,t_disch,BESS Storage Model,0.02000641869892933,0.2,0.40172482706221757,0,Frequency Response Model,1,0
+GRID-1,dr_fraction,Demand Response Model,0.019143647962841355,0.2,0.40172482706221757,0,Frequency Response Model,1,0
+GRID-1,E_cap,BESS Storage Model,0.014737693331234454,0.2,0.40172482706221757,0,Frequency Response Model,1,0
+GRID-1,S_base_load,Network Load Flow Model,0.0097747413098971,0.2,0.40172482706221757,0,Frequency Response Model,2,0
+GRID-1,eta_conv,BESS Storage Model,0.002778669263745027,0.2,0.40172482706221757,0,Frequency Response Model,1,0
+GRID-1,eta_cell,BESS Storage Model,0.0020876989146367724,0.2,0.40172482706221757,0,Frequency Response Model,1,0
+BRAKE-1,d_disc_cold,Disc Model (CAD + Thermal),1.2036299999201558,2.0,3.017201661160456,0,Assembly Clearance Model,1,0
+BRAKE-1,d_pad_new,Pad Assembly Model (CAD + BOM + Wear),0.9999999999749779,2.0,3.017201661160456,0,Assembly Clearance Model,1,0
+BRAKE-1,d_back,Pad Assembly Model (CAD + BOM + Wear),0.49999999960687097,2.0,3.017201661160456,0,Assembly Clearance Model,1,0
+BRAKE-1,d_wear,Pad Assembly Model (CAD + BOM + Wear),0.2999999992435429,2.0,3.017201661160456,0,Assembly Clearance Model,1,0
+BRAKE-1,E_brake,Disc Model (CAD + Thermal),0.013571662414909582,2.0,3.017201661160456,0,Assembly Clearance Model,1,0
+ROB-1,theta_1,Robot Kinematic Error Model,23.321148060668346,0.5,24.060579390030686,1,Robot Kinematic Error Model,0,0
+ROB-1,theta_kin_x,Robot Kinematic Error Model,0.4374409159375218,0.5,24.060579390030686,1,Robot Kinematic Error Model,0,0
+ROB-1,theta_kin_y,Robot Kinematic Error Model,0.21849460490210715,0.5,24.060579390030686,1,Robot Kinematic Error Model,0,0
+ROB-1,epsilon_vis,Vision and Control Model,0.05573898812697285,0.5,24.060579390030686,0,Robot Kinematic Error Model,1,0
+ROB-1,L_reach,Robot Kinematic Error Model,0.027756820395737115,0.5,24.060579390030686,1,Robot Kinematic Error Model,0,0
+ROB-2,m_tool_extra,End Effector Configuration Model,0.3000000000172534,0.3,0.6000000000197039,1,End Effector Configuration Model,0,0
+ROB-2,m_tool_base,End Effector Configuration Model,0.2499999999912482,0.3,0.6000000000197039,1,End Effector Configuration Model,0,0
+ROB-2,b_grip,End Effector Configuration Model,0.05000000001120224,0.3,0.6000000000197039,1,End Effector Configuration Model,0,0
+WATER-1,pH_raw,Chemical Dosing Model,0.5000000000307047,0.3,0.5560000000601271,1,Chemical Dosing Model,0,0
+WATER-1,R_dose,Chemical Dosing Model,0.032000000016051224,0.3,0.5560000000601271,1,Chemical Dosing Model,0,0
+WATER-1,FIT101,Tank Level Model,0.024000000013370684,0.3,0.5560000000601271,0,Chemical Dosing Model,1,0
+WATER-2,Cl_demand,Chemical Dosing Model,0.4000000000559112,0.5,0.9600000000081814,1,Chemical Dosing Model,0,0
+WATER-2,R_dose,Chemical Dosing Model,0.31999999996511297,0.5,0.9600000000081814,1,Chemical Dosing Model,0,0
+WATER-2,FIT101,Tank Level Model,0.2399999999871574,0.5,0.9600000000081814,0,Chemical Dosing Model,1,0
+WIND-1,v_hub,Wind and Environmental Model,3824.362606436351,2000.0,19218.076513889366,0,Control and Power Model,1,13739.226788939379
+WIND-1,Cp_op,Control and Power Model,1414.2370917877588,2000.0,19218.076513889366,1,Control and Power Model,0,13739.226788939379
+WIND-1,rho_air,Wind and Environmental Model,122.44897960546052,2000.0,19218.076513889366,0,Control and Power Model,1,13739.226788939379
+WIND-1,eta_dt,Control and Power Model,117.80104712041873,2000.0,19218.076513889366,1,Control and Power Model,0,13739.226788939379
+WIND-2,v_hub,Wind and Environmental Model,0.2719493368914492,0.25,0.5060891087472759,0,Aeroelastic Model,1,0
+WIND-2,k_tower,Aeroelastic Model,0.11441423044972847,0.25,0.5060891087472759,1,Aeroelastic Model,0,0
+WIND-2,Ct_op,Aeroelastic Model,0.1066645732517598,0.25,0.5060891087472759,1,Aeroelastic Model,0,0
+WIND-2,rho_air,Wind and Environmental Model,0.013060968154338558,0.25,0.5060891087472759,0,Aeroelastic Model,1,0

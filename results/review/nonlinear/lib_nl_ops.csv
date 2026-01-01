@@ -1,0 +1,100 @@
+library,system,quantity,n_sources,closed_form,ops,sampled,outside_enclosure,outside_raw,enc_over_sample,revised_confirmed,counterfactual,verdict
+Buildings,Buildings.ThermalZones.Detailed.Constructions.Examples.ExteriorWallWithWindow,AFra,2,0.1*s0*s1,product of source terms,True,0,0,1.0500000000060499,False,,
+Buildings,Buildings.ThermalZones.Detailed.Constructions.Examples.ExteriorWallWithWindow,AGla,2,0.9*s0*s1,product of source terms,True,0,1,1.05000000000605,False,,
+Buildings,Buildings.ThermalZones.Detailed.Constructions.Examples.ExteriorWallWithWindow,AWin,2,s0*s1,product of source terms,True,0,0,1.05000000000605,False,,
+Buildings,Buildings.ThermalZones.Detailed.Constructions.Examples.ExteriorWallWithWindow,indRad.A,2,s0*s1,product of source terms,True,0,0,1.05000000000605,False,,
+Buildings,Buildings.ThermalZones.Detailed.Constructions.Examples.ExteriorWallWithWindow,intShaRad.A,2,0.9*s0*s1,product of source terms,True,0,1,1.05000000000605,False,,
+Buildings,Buildings.Utilities.IO.BCVTB.Examples.TwoRooms,C1.C,2,s0*s1/20,product of source terms,True,0,0,1.05000000000605,False,,
+Buildings,Buildings.Utilities.IO.BCVTB.Examples.TwoRooms,C2.C,2,s0*s1/10,product of source terms,True,0,0,1.05000000000605,False,,
+IDEAS,IDEAS.Buildings.Examples.ZoneExample,internalWall.A,2,s1*s2,product of source terms,True,0,1,1.0500000000060496,False,,
+IDEAS,IDEAS.Buildings.Examples.ZoneExample,outerWall.A,3,s0*(2*s1 + 2*s2),product of source terms,True,0,0,1.0500000000060505,False,,
+IDEAS,IDEAS.Buildings.Examples.ZoneExample,outerWall1.A,3,s0*(2*s1 + 2*s2) - 2.0,product of source terms,True,0,0,1.0500000000058187,False,,
+IDEAS,IDEAS.Buildings.Examples.ZoneExample,slabOnGround.A,2,s1*s2,product of source terms,True,0,1,1.0500000000060496,False,,
+IDEAS,IDEAS.Buildings.Examples.ZoneExample,zone.V,3,s0*s1*s2,product of source terms,True,0,1,1.0996677740908007,False,,
+IDEAS,IDEAS.Buildings.Examples.ZoneExample,zone1.V,3,s0*s1*s2,product of source terms,True,0,1,1.0996677740908007,False,,
+IDEAS,IDEAS.Examples.PPD12.Structure,Porch.A_winCei,3,0.9*s6*(-s12 + s9),product of source terms,True,0,0,1.0652173913088914,False,,
+IDEAS,IDEAS.Examples.PPD12.Structure,Roof1.A,2,sqrt(2)*s4*s8,product of source terms,True,0,0,1.0500000000060505,False,,
+IDEAS,IDEAS.Examples.PPD12.Structure,Roof2.A,2,sqrt(2)*s4*s8/2,product of source terms,True,0,0,1.0500000000060505,False,,
+IDEAS,IDEAS.Examples.PPD12.Structure,cei1.A,2,s10*s5,product of source terms,True,0,0,1.05000000000605,False,,
+IDEAS,IDEAS.Examples.PPD12.Structure,cei2.A,3,s5*(s13/2 + s7/2)/2,product of source terms,True,0,0,1.05000000000605,False,,
+IDEAS,IDEAS.Examples.PPD12.Structure,cei3.A,2,s11*s5,product of source terms,True,0,1,1.0500000000060499,False,,
+IDEAS,IDEAS.Examples.PPD12.Structure,out1.A,2,s0*s12,product of source terms,True,0,0,1.0500000000060499,False,,
+IDEAS,IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse1,cei.A,2,s0*s1,product of source terms,True,0,1,1.0500000000060496,False,,
+IDEAS,IDEAS.Examples.Tutorial.DetailedHouse.DetailedHouse1,slaOnGro.A,2,s0*s1,product of source terms,True,0,1,1.0500000000060496,False,,
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassAnalog,c2,1,0.343997517816417/s0,reciprocal/quotient (^-1),True,0,0,1.0579012345789278,True,"confirmed (renewed propagation r = 0.0263476185502, bound 0.0263801777467)",realizable
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassAnalog,c4,1,0.718251383838632/s1,reciprocal/quotient (^-1),True,0,0,1.057901234578927,True,"confirmed (renewed propagation r = 0.0835505352882, bound 0.0836537833495)",realizable
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassAnalog,C2.C,1,0.343997517816417/s0,reciprocal/quotient (^-1),True,0,0,1.0579012345789278,True,"confirmed (renewed propagation r = 0.0263476185502, bound 0.0263801777467)",realizable
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassAnalog,C4.C,1,0.718251383838632/s1,reciprocal/quotient (^-1),True,0,0,1.057901234578927,True,"confirmed (renewed propagation r = 0.0835505352882, bound 0.0836537833495)",realizable
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassOPV,c2,1,0.343997517816417/s0,reciprocal/quotient (^-1),True,0,0,1.0579012345789278,True,"confirmed (renewed propagation r = 0.0263476185502, bound 0.0263801777467)",realizable
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassOPV,c4,1,0.718251383838632/s1,reciprocal/quotient (^-1),True,0,0,1.057901234578927,True,"confirmed (renewed propagation r = 0.0835505352882, bound 0.0836537833495)",realizable
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassOPV,C1.C,1,1.072 + 0.343997517816417/s0,reciprocal/quotient (^-1),True,0,0,1.0579012346191523,False,,
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassOPV,C2.C,1,0.343997517816417/s0,reciprocal/quotient (^-1),True,0,0,1.0579012345789278,True,"confirmed (renewed propagation r = 0.0263476185502, bound 0.0263801777467)",realizable
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassOPV,C4.C,1,0.718251383838632/s1,reciprocal/quotient (^-1),True,0,0,1.057901234578927,True,"confirmed (renewed propagation r = 0.0835505352882, bound 0.0836537833495)",realizable
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassOPV,C5.C,1,0.343997517816417/s0,reciprocal/quotient (^-1),True,0,0,1.0579012345789278,True,"confirmed (renewed propagation r = 0.0263476185502, bound 0.0263801777467)",realizable
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassOPV,C6.C,2,1.682 + 0.718251383838632/s1 + 0.343997517816417/s0,reciprocal/quotient (^-1),True,0,0,1.0579012345940602,False,,
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassOPV,C8.C,1,0.718251383838632/s1,reciprocal/quotient (^-1),True,0,0,1.057901234578927,True,"confirmed (renewed propagation r = 0.0835505352882, bound 0.0836537833495)",realizable
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassOPV,C9.C,1,0.7262 + 0.718251383838632/s1,reciprocal/quotient (^-1),True,0,0,1.0579012345875203,False,,
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassSC,c2,1,0.343997517816417/s0,reciprocal/quotient (^-1),True,0,0,1.0579012345789278,True,"confirmed (renewed propagation r = 0.0263476185502, bound 0.0263801777467)",realizable
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassSC,c4,1,0.718251383838632/s1,reciprocal/quotient (^-1),True,0,0,1.057901234578927,True,"confirmed (renewed propagation r = 0.0835505352882, bound 0.0836537833495)",realizable
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassSC,C1.C,1,1.072 + 0.343997517816417/s0,reciprocal/quotient (^-1),True,0,0,1.0579012346191523,False,,
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassSC,C2.C,1,0.343997517816417/s0,reciprocal/quotient (^-1),True,0,0,1.0579012345789278,True,"confirmed (renewed propagation r = 0.0263476185502, bound 0.0263801777467)",realizable
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassSC,C4.C,1,0.718251383838632/s1,reciprocal/quotient (^-1),True,0,0,1.057901234578927,True,"confirmed (renewed propagation r = 0.0835505352882, bound 0.0836537833495)",realizable
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassSC,C5.C,1,0.343997517816417/s0,reciprocal/quotient (^-1),True,0,0,1.0579012345789278,True,"confirmed (renewed propagation r = 0.0263476185502, bound 0.0263801777467)",realizable
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassSC,C6.C,2,1.682 + 0.718251383838632/s1 + 0.343997517816417/s0,reciprocal/quotient (^-1),True,0,0,1.0579012345940602,False,,
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassSC,C8.C,1,0.718251383838632/s1,reciprocal/quotient (^-1),True,0,0,1.057901234578927,True,"confirmed (renewed propagation r = 0.0835505352882, bound 0.0836537833495)",realizable
+MSL,Modelica.Electrical.Analog.Examples.CauerLowPassSC,C9.C,1,0.7262 + 0.718251383838632/s1,reciprocal/quotient (^-1),True,0,0,1.0579012345875203,False,,
+MSL,Modelica.Electrical.Analog.Examples.OpAmps.LCOscillator,C,1,2.5e-7/(pi**2*s0),reciprocal/quotient (^-1),True,0,0,1.0579012345789278,True,"confirmed (renewed propagation r = 2.52990324836e-06, bound 2.53302959106e-06)",realizable
+MSL,Modelica.Electrical.Analog.Examples.OpAmps.LCOscillator,c.C,1,2.5e-7/(pi**2*s0),reciprocal/quotient (^-1),True,0,0,1.0579012345789278,True,"confirmed (renewed propagation r = 2.52990324836e-06, bound 2.53302959106e-06)",realizable
+MSL,Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator,C,3,0.025*s3/(s0*s2),reciprocal/quotient (^-1),True,0,0,1.3255092979988379,True,"confirmed (renewed propagation r = 2.77423787859e-06, bound 3.75e-06)",realizable
+MSL,Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator,R2,3,s1*s3/s2,product of source terms;reciprocal/quotient (^-1),True,0,0,1.1004852024397207,True,"confirmed (renewed propagation r = 66.384084977, bound 75)",realizable
+MSL,Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator,c.C,3,0.025*s3/(s0*s2),reciprocal/quotient (^-1),True,0,0,1.3255092979988379,True,"confirmed (renewed propagation r = 2.77423787859e-06, bound 3.75e-06)",realizable
+MSL,Modelica.Electrical.Analog.Examples.OpAmps.SignalGenerator,r2.R,3,s1*s3/s2,product of source terms;reciprocal/quotient (^-1),True,0,0,1.1004852024397207,True,"confirmed (renewed propagation r = 66.384084977, bound 75)",realizable
+MSL,Modelica.Electrical.Analog.Examples.ResonanceCircuits,fRes,2,1/(2*pi*sqrt(s0*s1)),product of source terms;reciprocal sqrt (^-1/2),True,0,0,1.4716177542512916,False,,
+MSL,Modelica.Electrical.Machines.Examples.InductionMachines.IMS_Start,aims.VrLockedRotor,1,289.822359385883/sqrt(s1**2 + 9.0),"integer power (^n, n>=2);reciprocal sqrt (^-1/2)",True,0,0,1.025010655242126,False,,
+MSL,Modelica.Electrical.Machines.Examples.InductionMachines.IMS_Start,aimsData.VrLockedRotor,1,289.822359385883/sqrt(s1**2 + 9.0),"integer power (^n, n>=2);reciprocal sqrt (^-1/2)",True,0,0,1.025010655242126,False,,
+MSL,Modelica.Electrical.PowerConverters.Examples.ACDC.RectifierBridge2Pulse.ThyristorBridge2Pulse_DC_Drive,LMains,1,12.4373429638327*pi/s0,reciprocal/quotient (^-1),True,0,0,1.0579012345789267,False,,
+MSL,Modelica.Electrical.PowerConverters.Examples.ACDC.RectifierBridge2Pulse.ThyristorBridge2Pulse_DC_Drive,RMains,1,125.0*pi**2/s0,reciprocal/quotient (^-1),True,0,0,1.0579012345789254,True,"confirmed (renewed propagation r = 0.000245500807972, bound 0.000246740110027)",realizable
+MSL,Modelica.Electrical.PowerConverters.Examples.ACDC.RectifierBridge2Pulse.ThyristorBridge2Pulse_DC_Drive,ZMains,1,1250.0*pi**2/s0,reciprocal/quotient (^-1),True,0,0,1.0579012345789276,True,"confirmed (renewed propagation r = 0.00245500807972, bound 0.00246740110027)",realizable
+MSL,Modelica.Electrical.PowerConverters.Examples.ACDC.RectifierBridge2Pulse.ThyristorBridge2Pulse_DC_Drive,lMains.L,1,12.4373429638327*pi/s0,reciprocal/quotient (^-1),True,0,0,1.0579012345789267,False,,
+MSL,Modelica.Electrical.PowerConverters.Examples.ACDC.RectifierBridge2Pulse.ThyristorBridge2Pulse_DC_Drive,rMains.R,1,125.0*pi**2/s0,reciprocal/quotient (^-1),True,0,0,1.0579012345789254,True,"confirmed (renewed propagation r = 0.000245500807972, bound 0.000246740110027)",realizable
+MSL,Modelica.Electrical.QuasiStatic.SinglePhase.Examples.MultipleResonance,M,2,0.95*sqrt(s0*s1),product of source terms;sqrt,True,0,0,1.1107049009946368,False,,
+MSL,Modelica.Electrical.QuasiStatic.SinglePhase.Examples.MultipleResonance,transformer.M,2,0.95*sqrt(s0*s1),product of source terms;sqrt,True,0,0,1.1107049009946368,False,,
+MSL,Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap,alpha,2,pi*(-s1/(pi*s2) + 2),reciprocal/quotient (^-1),True,0,0,1.0768456805635849,False,,
+MSL,Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap,airGap.alpha,2,-pi*(-s1/(pi*s2) + 2) + 2*pi,reciprocal/quotient (^-1),True,0,0,1.0768456790184036,False,,
+MSL,Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap,core.alpha,2,pi*(-s1/(pi*s2) + 2),reciprocal/quotient (^-1),True,0,0,1.0768456805635849,False,,
+MSL,Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection,alpha,3,pi*(-2*s0/(pi*(s2 + s3)) + 2),reciprocal/quotient (^-1),True,0,0,1.095331791674707,False,,
+MSL,Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection,airGap.alpha,3,-pi*(-2*s0/(pi*(s2 + s3)) + 2) + 2*pi,reciprocal/quotient (^-1),True,0,0,1.0953317901295145,False,,
+MSL,Modelica.Magnetic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection,core.alpha,3,pi*(-2*s0/(pi*(s2 + s3)) + 2),reciprocal/quotient (^-1),True,0,0,1.095331791674707,False,,
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer1PhaseWithHysteresis,core.A,2,s0*s1,product of source terms,True,0,1,1.0500000000060499,False,,
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer1PhaseWithHysteresis,resistor1.R,4,40.0*s3*(2.4*s0 + 2.4*s1)/(pi*s2**2),"negative integer power (^-n, n>=2);product of source terms",True,0,0,1.1132598242814034,False,n/a (no revision),unrealizable
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer1PhaseWithHysteresis,resistor2.R,4,40.0*s3*(2.4*s0 + 2.4*s1)/(pi*s2**2),"negative integer power (^-n, n>=2);product of source terms",True,0,0,1.1132598242814034,False,n/a (no revision),unrealizable
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,core1.A,2,s4*s5,product of source terms,True,0,1,1.0500000000060499,False,,
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,core2.A,2,s4*s5,product of source terms,True,0,1,1.0500000000060499,False,,
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,core3.A,2,s4*s5,product of source terms,True,0,1,1.0500000000060499,False,,
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,resistor11.R,4,40.0*s10*(2.4*s4 + 2.4*s5)/(pi*s6**2),"negative integer power (^-n, n>=2);product of source terms",True,0,0,1.1132598242814034,False,n/a (no revision),unrealizable
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,resistor12.R,4,40.0*s10*(2.4*s4 + 2.4*s5)/(pi*s6**2),"negative integer power (^-n, n>=2);product of source terms",True,0,0,1.1132598242814034,False,n/a (no revision),unrealizable
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,resistor13.R,4,40.0*s10*(2.4*s4 + 2.4*s5)/(pi*s6**2),"negative integer power (^-n, n>=2);product of source terms",True,0,0,1.1132598242814034,False,n/a (no revision),unrealizable
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,resistor21.R,4,40.0*s10*(2.4*s4 + 2.4*s5)/(pi*s6**2),"negative integer power (^-n, n>=2);product of source terms",True,0,0,1.1132598242814034,False,n/a (no revision),unrealizable
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,resistor22.R,4,40.0*s10*(2.4*s4 + 2.4*s5)/(pi*s6**2),"negative integer power (^-n, n>=2);product of source terms",True,0,0,1.1132598242814034,False,n/a (no revision),unrealizable
+MSL,Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer3PhaseYyWithHysteresis,resistor23.R,4,40.0*s10*(2.4*s4 + 2.4*s5)/(pi*s6**2),"negative integer power (^-n, n>=2);product of source terms",True,0,0,1.1132598242814034,False,n/a (no revision),unrealizable
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid,armature.m,1,204.178*pi*s5**2,"integer power (^n, n>=2)",True,0,1,1.0250000000060502,False,,
+MSL,Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.SimpleSolenoid,armature.m,1,204.178*pi*s2**2,"integer power (^n, n>=2)",True,0,1,1.0250000000060502,False,,
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMS_Start_Polyphase,aims3.VrLockedRotor,1,289.822359385883/sqrt(s2**2 + 9.0),"integer power (^n, n>=2);reciprocal sqrt (^-1/2)",True,0,0,1.025010655242126,False,,
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMS_Start_Polyphase,aimsData3.VrLockedRotor,1,289.822359385883/sqrt(s2**2 + 9.0),"integer power (^n, n>=2);reciprocal sqrt (^-1/2)",True,0,0,1.025010655242126,False,,
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.ComparisonPolyphase.IMS_Start_Polyphase,aimsM.VrLockedRotor,1,289.822359385883/sqrt(s2**2 + 9.0),"integer power (^n, n>=2);reciprocal sqrt (^-1/2)",True,0,0,1.025010655242126,False,,
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start,aimsData.VrLockedRotor,1,289.822359385883/sqrt(s2**2 + 9.0),"integer power (^n, n>=2);reciprocal sqrt (^-1/2)",True,0,0,1.025010655242126,False,,
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start,aimsE.VrLockedRotor,1,289.822359385883/sqrt(s2**2 + 9.0),"integer power (^n, n>=2);reciprocal sqrt (^-1/2)",True,0,0,1.025010655242126,False,,
+MSL,Modelica.Magnetic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start,aimsM.VrLockedRotor,1,289.822359385883/sqrt(s2**2 + 9.0),"integer power (^n, n>=2);reciprocal sqrt (^-1/2)",True,0,0,1.025010655242126,False,,
+MSL,Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap,alpha,2,pi*(-s1/(pi*s2) + 2),reciprocal/quotient (^-1),True,0,0,1.0768456805635849,False,,
+MSL,Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap,airGap.alpha,2,-pi*(-s1/(pi*s2) + 2) + 2*pi,reciprocal/quotient (^-1),True,0,0,1.0768456790184036,False,,
+MSL,Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreAirgap,core.alpha,2,pi*(-s1/(pi*s2) + 2),reciprocal/quotient (^-1),True,0,0,1.0768456805635849,False,,
+MSL,Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection,alpha,3,pi*(-2*s0/(pi*(s2 + s3)) + 2),reciprocal/quotient (^-1),True,0,0,1.095331791674707,False,,
+MSL,Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection,airGap.alpha,3,-pi*(-2*s0/(pi*(s2 + s3)) + 2) + 2*pi,reciprocal/quotient (^-1),True,0,0,1.0953317901295145,False,,
+MSL,Modelica.Magnetic.QuasiStatic.FluxTubes.Examples.BasicExamples.ToroidalCoreQuadraticCrossSection,core.alpha,3,pi*(-2*s0/(pi*(s2 + s3)) + 2),reciprocal/quotient (^-1),True,0,0,1.095331791674707,False,,
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Conveyor,mass.m,2,s0/s4**2,"negative integer power (^-n, n>=2);product of source terms",True,0,0,1.228120400103236,False,,
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMC_Conveyor,massQS.m,2,s0/s4**2,"negative integer power (^-n, n>=2);product of source terms",True,0,0,1.228120400103236,False,,
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Characteristics,imsData.VrLockedRotor,1,289.822359385883/sqrt(s1**2 + 9.0),"integer power (^n, n>=2);reciprocal sqrt (^-1/2)",True,0,0,1.025010655242126,False,,
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Characteristics,imsQS.VrLockedRotor,1,289.822359385883/sqrt(s1**2 + 9.0),"integer power (^n, n>=2);reciprocal sqrt (^-1/2)",True,0,0,1.025010655242126,False,,
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start,ims.VrLockedRotor,1,289.822359385883/sqrt(s2**2 + 9.0),"integer power (^n, n>=2);reciprocal sqrt (^-1/2)",True,0,0,1.025010655242126,False,,
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start,imsData.VrLockedRotor,1,289.822359385883/sqrt(s2**2 + 9.0),"integer power (^n, n>=2);reciprocal sqrt (^-1/2)",True,0,0,1.025010655242126,False,,
+MSL,Modelica.Magnetic.QuasiStatic.FundamentalWave.Examples.BasicMachines.InductionMachines.IMS_Start,imsQS.VrLockedRotor,1,289.822359385883/sqrt(s2**2 + 9.0),"integer power (^n, n>=2);reciprocal sqrt (^-1/2)",True,0,0,1.025010655242126,False,,

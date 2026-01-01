@@ -1,0 +1,3 @@
+2026-10-07 00:06:59 pid 8268 waiter start; yield='' grace=1800s allow_other_matlab=1
+2026-10-07 00:06:59 pid 8268 lock acquired
+2026-10-07 00:07:00 pid 8268 MMSCORE_IFS_CORE=<HOME>/AppData/Local/Temp/claude/ANON-WORK-MATLAB-source-workspace-MMSCORE/fbfe383e-6234-4e91-b9bc-d8043cb3f143/scratchpad/core_84262bf

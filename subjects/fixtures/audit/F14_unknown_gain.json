@@ -1,0 +1,36 @@
+{
+  "id": "F14_unknown_gain",
+  "covers": ["relation with an input the text does not mention: gain unknown, no mapping, source still reachable, never a(s)=0 from it", "corpus-issue marking of rules that depend on it"],
+  "elements": [
+    {"name": "s1", "band": true, "value": null},
+    {"name": "s2", "band": true, "value": null},
+    {"name": "s3", "band": true, "value": null},
+    {"name": "u",  "band": true, "value": null},
+    {"name": "v",  "band": true, "value": null},
+    {"name": "w",  "band": true, "value": null}
+  ],
+  "relations": [
+    {"id": "R1", "kind": "physical", "target": "u", "inputs": ["s1", "s2"], "form": "affine", "coeffs": [1, 1], "offset": 0},
+    {"id": "R2", "kind": "physical", "target": "v", "inputs": ["u"], "form": "unknown_gain", "expr": "v = 0.5 * 15 + 1", "issue": "affected by known corpus issue (tracker step 11, DeltaIoT A7)"},
+    {"id": "R3", "kind": "physical", "target": "w", "inputs": ["s3"], "form": "affine", "coeffs": [2], "offset": 0}
+  ],
+  "rules": [
+    {"id": "q1", "element": "u", "phi": {"op": "mag", "k": "arr", "eps": 0}},
+    {"id": "q2", "element": "v", "phi": {"op": "nondeg", "k": "arr"}},
+    {"id": "q3", "element": "v", "phi": {"op": "src", "eps": {"s1": 1}}},
+    {"id": "q4", "element": "v", "phi": {"op": "src", "eps": {"s3": 0}}}
+  ],
+  "expected": {
+    "rules": {
+      "q1": {"status": "defined", "group": ["u"], "redundancy": "irredundant", "corpus_issue": false},
+      "q2": {"status": "defined", "group": ["v"], "redundancy": "irredundant", "corpus_issue": true},
+      "q3": {"status": "defined", "group": ["v"], "redundancy": "irredundant", "corpus_issue": true},
+      "q4": {"status": "defined", "group": ["v"], "redundancy": "vacuous", "corpus_issue": true}
+    },
+    "groups": [
+      {"base_elements": ["u"], "rules": ["q1"], "contradiction": false, "mus": [], "equivalence_classes": []},
+      {"base_elements": ["v"], "rules": ["q2", "q3", "q4"], "contradiction": false, "mus": [], "equivalence_classes": []}
+    ]
+  },
+  "derivation": "R2's text does not mention its declared input u, so its gain is unknown. v is therefore NOT mapped to u (a gain of 0 would give r_v = 0 and make q2 a contradiction; any other gain would join q1 and q2 in one group and make them contradict). v is its own base element. The edge u->v is kept for reachability, so s1 and s2 reach v, a_v(s1) and a_v(s2) are only >= 0, and nothing infers a_v(s)=0 from R2. Group u: q1 is sat, and irredundant because facts AND r>0 is sat. Group v: sat at r=1, a(s1)=1. q2 irredundant: q3, q4 AND r<=0 is sat at 0. q3 irredundant: q2, q4 AND a(s1)>1 is sat at a(s1)=2, r=1. q4 vacuous: s3 reaches only w, not v, so a_v(s3)=0 by the facts alone; this comes from the graph, not from R2. None of these decisions depends on a_v(lambda): whether or not it is fixed to 0, every witness above sets it to 0 and no unsat proof uses it. Marking: q2, q3 and q4 sit on v, whose determination depends on R2, so they carry the corpus-issue note. q1 sits on u, whose ancestry contains no unknown-gain relation, so it does not."
+}

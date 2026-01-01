@@ -1,0 +1,4 @@
+FAIL P08_asymmetric_remainder           v      D tight (informative)                            D (-2.2499779817053422e-12, 2.2500000000022498) tight [0.0, 2.25]
+FAIL P10_symbolic_affine_no_zeroing     v1     remainder within admissible outer                raw [-2.0, 1.0] outer [-1.0, 1.0]
+FAIL P10_symbolic_affine_no_zeroing     v1     D tight (informative)                            D (-3.0000000000030003, 2.0000000000030003) tight [-1.25, 1.0]
+graded checks: 149, pass 148, fail 1; informative: 4 (2 at the tight value)

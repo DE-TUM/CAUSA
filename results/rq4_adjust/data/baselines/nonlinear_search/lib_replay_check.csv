@@ -1,0 +1,125 @@
+set,id,rhs,status,equal
+k=1,207,0.1*s0*s1,ok,True
+k=1,208,0.9*s0*s1,ok,True
+k=1,209,s0*s1,ok,True
+k=1,210,s0*s1,ok,True
+k=1,211,0.9*s0*s1,ok,True
+k=1,213,s0*s1/20,ok,True
+k=1,214,s0*s1/10,ok,True
+k=1,217,s1*s2,ok,True
+k=1,218,s0*(2*s1 + 2*s2),ok,True
+k=1,219,s0*(2*s1 + 2*s2) - 2.0,ok,True
+k=1,220,s1*s2,ok,True
+k=1,222,s0*s1*s2,ok,True
+k=1,223,s0*s1*s2,ok,True
+k=1,229,0.9*s6*(-s12 + s9),ok,True
+k=1,232,sqrt(2)*s4*s8,not_covered: expression node Call,False
+k=1,233,sqrt(2)*s4*s8/2,not_covered: expression node Call,False
+k=1,250,s10*s5,ok,True
+k=1,251,s5*(s13/2 + s7/2)/2,ok,True
+k=1,252,s11*s5,ok,True
+k=1,260,s0*s12,ok,True
+k=1,266,s0*s1,ok,True
+k=1,267,s0*s1,ok,True
+k=1,280,0.343997517816417/s0,ok,True
+k=1,281,0.718251383838632/s1,ok,True
+k=1,282,0.343997517816417/s0,ok,True
+k=1,283,0.718251383838632/s1,ok,True
+k=1,286,0.343997517816417/s0,ok,True
+k=1,287,0.718251383838632/s1,ok,True
+k=1,288,1.072 + 0.343997517816417/s0,ok,True
+k=1,289,0.343997517816417/s0,ok,True
+k=1,291,0.718251383838632/s1,ok,True
+k=1,292,0.343997517816417/s0,ok,True
+k=1,293,1.682 + 0.718251383838632/s1 + 0.343997517816417/s0,ok,True
+k=1,295,0.718251383838632/s1,ok,True
+k=1,296,0.7262 + 0.718251383838632/s1,ok,True
+k=1,297,0.343997517816417/s0,ok,True
+k=1,298,0.718251383838632/s1,ok,True
+k=1,299,1.072 + 0.343997517816417/s0,ok,True
+k=1,300,0.343997517816417/s0,ok,True
+k=1,302,0.718251383838632/s1,ok,True
+k=1,303,0.343997517816417/s0,ok,True
+k=1,304,1.682 + 0.718251383838632/s1 + 0.343997517816417/s0,ok,True
+k=1,306,0.718251383838632/s1,ok,True
+k=1,307,0.7262 + 0.718251383838632/s1,ok,True
+k=1,328,2.5e-7/(pi^2*s0),ok,True
+k=1,330,2.5e-7/(pi^2*s0),ok,True
+k=1,334,0.025*s3/(s0*s2),ok,True
+k=1,335,s1*s3/s2,ok,True
+k=1,337,0.025*s3/(s0*s2),ok,True
+k=1,340,s1*s3/s2,ok,True
+k=1,346,1/(2*pi*sqrt(s0*s1)),not_covered: expression node Call,False
+k=1,400,289.822359385883/sqrt(s1^2 + 9.0),not_covered: expression node Call,False
+k=1,402,289.822359385883/sqrt(s1^2 + 9.0),not_covered: expression node Call,False
+k=1,456,12.4373429638327*pi/s0,ok,True
+k=1,458,125.0*pi^2/s0,ok,True
+k=1,459,1250.0*pi^2/s0,ok,True
+k=1,465,12.4373429638327*pi/s0,ok,True
+k=1,466,125.0*pi^2/s0,ok,True
+k=1,479,0.95*sqrt(s0*s1),not_covered: expression node Call,False
+k=1,482,0.95*sqrt(s0*s1),not_covered: expression node Call,False
+k=1,498,pi*(-s1/(pi*s2) + 2),ok,True
+k=1,499,-pi*(-s1/(pi*s2) + 2) + 2*pi,ok,True
+k=1,502,pi*(-s1/(pi*s2) + 2),ok,True
+k=1,505,pi*(-2*s0/(pi*(s2 + s3)) + 2),ok,True
+k=1,506,-pi*(-2*s0/(pi*(s2 + s3)) + 2) + 2*pi,ok,True
+k=1,510,pi*(-2*s0/(pi*(s2 + s3)) + 2),ok,True
+k=1,518,s0*s1,ok,True
+k=1,519,40.0*s3*(2.4*s0 + 2.4*s1)/(pi*s2^2),ok,True
+k=1,520,40.0*s3*(2.4*s0 + 2.4*s1)/(pi*s2^2),ok,True
+k=1,526,s4*s5,ok,True
+k=1,530,s4*s5,ok,True
+k=1,534,s4*s5,ok,True
+k=1,541,40.0*s10*(2.4*s4 + 2.4*s5)/(pi*s6^2),ok,True
+k=1,542,40.0*s10*(2.4*s4 + 2.4*s5)/(pi*s6^2),ok,True
+k=1,543,40.0*s10*(2.4*s4 + 2.4*s5)/(pi*s6^2),ok,True
+k=1,544,40.0*s10*(2.4*s4 + 2.4*s5)/(pi*s6^2),ok,True
+k=1,545,40.0*s10*(2.4*s4 + 2.4*s5)/(pi*s6^2),ok,True
+k=1,546,40.0*s10*(2.4*s4 + 2.4*s5)/(pi*s6^2),ok,True
+k=1,570,204.178*pi*s5^2,ok,True
+k=1,603,204.178*pi*s2^2,ok,True
+k=1,650,289.822359385883/sqrt(s2^2 + 9.0),not_covered: expression node Call,False
+k=1,652,289.822359385883/sqrt(s2^2 + 9.0),not_covered: expression node Call,False
+k=1,656,289.822359385883/sqrt(s2^2 + 9.0),not_covered: expression node Call,False
+k=1,679,289.822359385883/sqrt(s2^2 + 9.0),not_covered: expression node Call,False
+k=1,683,289.822359385883/sqrt(s2^2 + 9.0),not_covered: expression node Call,False
+k=1,687,289.822359385883/sqrt(s2^2 + 9.0),not_covered: expression node Call,False
+k=1,778,pi*(-s1/(pi*s2) + 2),ok,True
+k=1,779,-pi*(-s1/(pi*s2) + 2) + 2*pi,ok,True
+k=1,782,pi*(-s1/(pi*s2) + 2),ok,True
+k=1,785,pi*(-2*s0/(pi*(s2 + s3)) + 2),ok,True
+k=1,786,-pi*(-2*s0/(pi*(s2 + s3)) + 2) + 2*pi,ok,True
+k=1,790,pi*(-2*s0/(pi*(s2 + s3)) + 2),ok,True
+k=1,803,s0/s4^2,ok,True
+k=1,804,s0/s4^2,ok,True
+k=1,842,289.822359385883/sqrt(s1^2 + 9.0),not_covered: expression node Call,False
+k=1,846,289.822359385883/sqrt(s1^2 + 9.0),not_covered: expression node Call,False
+k=1,850,289.822359385883/sqrt(s2^2 + 9.0),not_covered: expression node Call,False
+k=1,852,289.822359385883/sqrt(s2^2 + 9.0),not_covered: expression node Call,False
+k=1,856,289.822359385883/sqrt(s2^2 + 9.0),not_covered: expression node Call,False
+revised,280,0.343997517816417/s0,ok,True
+revised,282,0.343997517816417/s0,ok,True
+revised,281,0.718251383838632/s1,ok,False
+revised,283,0.718251383838632/s1,ok,False
+revised,286,0.343997517816417/s0,ok,True
+revised,289,0.343997517816417/s0,ok,True
+revised,292,0.343997517816417/s0,ok,True
+revised,287,0.718251383838632/s1,ok,False
+revised,291,0.718251383838632/s1,ok,False
+revised,295,0.718251383838632/s1,ok,False
+revised,297,0.343997517816417/s0,ok,True
+revised,300,0.343997517816417/s0,ok,True
+revised,303,0.343997517816417/s0,ok,True
+revised,298,0.718251383838632/s1,ok,False
+revised,302,0.718251383838632/s1,ok,False
+revised,306,0.718251383838632/s1,ok,False
+revised,328,2.5e-7/(pi^2*s0),ok,True
+revised,330,2.5e-7/(pi^2*s0),ok,True
+revised,334,0.025*s3/(s0*s2),ok,True
+revised,335,s1*s3/s2,ok,True
+revised,337,0.025*s3/(s0*s2),ok,True
+revised,340,s1*s3/s2,ok,True
+revised,458,125.0*pi^2/s0,ok,False
+revised,459,1250.0*pi^2/s0,ok,False
+revised,466,125.0*pi^2/s0,ok,False

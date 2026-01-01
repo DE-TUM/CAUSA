@@ -1,0 +1,14 @@
+rule_id,quantity_type,unit,bound_kind,bound,applies_to,basis_reference
+B1,resistance,Ohm,relative,0.05,all values,IEC 60062 tolerance code J (+-5 %); E24 series of IEC 60063
+B2,capacitance,F,relative,0.10,all values,IEC 60062 tolerance code K (+-10 %); E12 series of IEC 60063
+B3,inductance,H,relative,0.20,all values,IEC 60062 tolerance code M (+-20 %); E6 series of IEC 60063
+B4,moment of inertia,kg.m2,relative,0.10,all values,IEC 60034-1 tolerance on the moment of inertia (+-10 %)
+B5,length,m,absolute by nominal size,"ISO 2768-1 class m: >0.5-3 mm 0.1; >3-6 mm 0.1; >6-30 mm 0.2; >30-120 mm 0.3; >120-400 mm 0.5; >400-1000 mm 0.8; >1000-2000 mm 1.2; >2000-4000 mm 2 (mm)",0.5 mm < |value| <= 4000 mm (outside: not defined),ISO 2768-1:1989 Table 1 (linear dimensions) tolerance class m (medium)
+B7,supply frequency,Hz,relative,0.01,"supply/grid frequency only: Modelica.Electrical.Polyphase.Examples.PolyphaseRectifier analysatorAC.f; analysatorDC.f; analysatorDCload.f (bound to data.f = 50 Hz supply)",EN 50160 supply frequency 50 Hz +-1 % (interconnected systems; 99.5 % of a year)
+-,circuit frequency,Hz,none,,"resonance and other circuit frequencies (ResonanceCircuits fRes)",EN 50160 applies to supply frequency only; not covered
+-,temperature,K,none,,,dropped (v1 B6); not covered
+-,area,m2,none,,,no standard tolerance for a derived area; not covered
+-,angle,rad,none,,,ISO 2768-1 angular tolerances need the shorter leg length (not in the data); not covered
+-,time,s,none,,,no standard basis; not covered
+-,mass,kg,none,,,no standard basis for model masses; not covered
+-,"other (S/m, W/K, W/(m.K), J/K, m3, Ohm.m, V, N)",,none,,,no standard basis; not covered

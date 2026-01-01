@@ -1,0 +1,28 @@
+{
+  "id": "M01_spec_bound",
+  "covers": ["mapping: rule on a specification bound (single rule edge)", "contradiction that exists only after mapping"],
+  "elements": [
+    {"name": "s1",    "band": true,  "value": null},
+    {"name": "s2",    "band": true,  "value": null},
+    {"name": "g",     "band": true,  "value": null},
+    {"name": "g_max", "band": false, "value": 5.0}
+  ],
+  "relations": [
+    {"id": "R1",  "kind": "physical",  "target": "g", "inputs": ["s1", "s2"], "form": "affine", "coeffs": [1, 1], "offset": 0},
+    {"id": "CR1", "kind": "rule_edge", "bounded": "g", "bound": "g_max", "operator": "<="}
+  ],
+  "rules": [
+    {"id": "q1", "element": "g_max", "phi": {"op": "mag", "k": "arr", "eps": 0}},
+    {"id": "q2", "element": "g",     "phi": {"op": "nondeg", "k": "arr"}}
+  ],
+  "expected": {
+    "rules": {
+      "q1": {"status": "defined", "group": ["g"], "redundancy": "not_assessed"},
+      "q2": {"status": "defined", "group": ["g"], "redundancy": "not_assessed"}
+    },
+    "groups": [
+      {"base_elements": ["g"], "rules": ["q1", "q2"], "contradiction": true, "mus": [["q1", "q2"]], "equivalence_classes": []}
+    ]
+  },
+  "derivation": "g_max is the bound of exactly one rule edge, with bounded element g, so every quantity of g_max equals the corresponding quantity of g. q1 becomes r_g <= 0 and q2 is r_g > 0: unsat, MUS {q1,q2}. Without the mapping, g_max would be an unmapped fixed-value root with r = 0. Then q1 would be sat, q2 would sit in a separate group {g} and be sat, and no contradiction would be found. The rule edge does not enter reachability: g's sources are s1 and s2 through R1."
+}

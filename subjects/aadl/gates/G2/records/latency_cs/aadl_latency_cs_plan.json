@@ -1,0 +1,2809 @@
+{
+ "provenance": "analysis=2a6b44e021d0 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-22T12:34:12 generator=eval_fix/phase3_build/p3_plan.py from=aadl_latency_cs_info.jsonl",
+ "tasks": [
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/a.actuating_sink/valhi",
+   "element": "Lpath_a_actuating_sink",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Ls_a_tc_datain"
+   ],
+   "path": [
+    "Ls_a_tc_datain",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 11.5,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Ls_a_tc_datain"
+   ],
+   "affine": [
+    "Ls_a_tc_datain"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Ls_a_tc_datain"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Ls_a_tc_datain",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Ls_a_tc_datain",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "rel_band": {
+    "Lp_a_tc_collect_path": 0.5,
+    "Lp_a_td_display_sink": 0.3333333333333333,
+    "Ls_a_tc_datain": 1.0
+   },
+   "contrib_order": [
+    "Ls_a_tc_datain",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Ls_a_tc_datain",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_a_tc_collect_path": "software",
+    "Lp_a_td_display_sink": "software",
+    "Ls_a_tc_datain": "software"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/a.actuating_sink/mag",
+   "element": "Lpath_a_actuating_sink",
+   "kind": "mag",
+   "R_e": [
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Ls_a_tc_datain"
+   ],
+   "path": [
+    "Ls_a_tc_datain",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 11.5,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_a_tc_collect_path": 0.499999999999,
+     "Lp_a_td_display_sink": 1.0,
+     "Ls_a_tc_datain": 0.0
+    },
+    "rhat_cert": 0.999999999999,
+    "sum_k": 1.499999999999,
+    "sum_k_upper_bound": 1.5,
+    "gap": 9.999778782798785e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_a_tc_collect_path": 0.49999999999899997,
+     "Lp_a_td_display_sink": 1.0,
+     "Ls_a_tc_datain": 0.0
+    },
+    "sum_k": 1.499999999999,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 1.5,
+    "gap": 1.0000333894311098e-12,
+    "rounding_loss": 3.33894311097739e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Ls_a_tc_datain"
+   ],
+   "affine": [
+    "Ls_a_tc_datain"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Ls_a_tc_datain"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Ls_a_tc_datain",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Ls_a_tc_datain",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "rel_band": {
+    "Lp_a_tc_collect_path": 0.5,
+    "Lp_a_td_display_sink": 0.3333333333333333,
+    "Ls_a_tc_datain": 1.0
+   },
+   "contrib_order": [
+    "Ls_a_tc_datain",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Ls_a_tc_datain",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_a_tc_collect_path": "software",
+    "Lp_a_td_display_sink": "software",
+    "Ls_a_tc_datain": "software"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/p.processing_path0/valhi",
+   "element": "Lpath_p_processing_path0",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_p_tf_filter_path0",
+    "Ls_p_tf_datain1"
+   ],
+   "path": [
+    "Ls_p_tf_datain1",
+    "Lp_p_tf_filter_path0"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 10.5,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Ls_p_tf_datain1"
+   ],
+   "affine": [
+    "Ls_p_tf_datain1"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Ls_p_tf_datain1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Ls_p_tf_datain1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Ls_p_tf_datain1",
+    "Lp_p_tf_filter_path0"
+   ],
+   "rel_band": {
+    "Lp_p_tf_filter_path0": 0.2,
+    "Ls_p_tf_datain1": 1.0
+   },
+   "contrib_order": [
+    "Ls_p_tf_datain1",
+    "Lp_p_tf_filter_path0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Ls_p_tf_datain1",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_p_tf_filter_path0": "software",
+    "Ls_p_tf_datain1": "software"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/p.processing_path0/mag",
+   "element": "Lpath_p_processing_path0",
+   "kind": "mag",
+   "R_e": [
+    "Lp_p_tf_filter_path0",
+    "Ls_p_tf_datain1"
+   ],
+   "path": [
+    "Ls_p_tf_datain1",
+    "Lp_p_tf_filter_path0"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 10.5,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C1_boundary",
+    "status": "ok",
+    "k": {
+     "Lp_p_tf_filter_path0": 1.0,
+     "Ls_p_tf_datain1": 0.0
+    },
+    "rhat_cert": 0.5,
+    "sum_k": 1.0,
+    "sum_k_upper_bound": 1.0,
+    "gap": 0.0,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_p_tf_filter_path0": 0.9999999999989999,
+     "Ls_p_tf_datain1": 0.0
+    },
+    "sum_k": 0.9999999999989999,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 1.0,
+    "gap": 1.000088900582341e-12,
+    "rounding_loss": 8.890058234103173e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Ls_p_tf_datain1"
+   ],
+   "affine": [
+    "Ls_p_tf_datain1"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Ls_p_tf_datain1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Ls_p_tf_datain1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Ls_p_tf_datain1",
+    "Lp_p_tf_filter_path0"
+   ],
+   "rel_band": {
+    "Lp_p_tf_filter_path0": 0.2,
+    "Ls_p_tf_datain1": 1.0
+   },
+   "contrib_order": [
+    "Ls_p_tf_datain1",
+    "Lp_p_tf_filter_path0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Ls_p_tf_datain1",
+     "status": "ok",
+     "k": 0.0,
+     "lps": 4,
+     "candidate": "C1_boundary",
+     "rhat_cert": 0.5,
+     "prop1_ii": "pass"
+    }
+   ],
+   "models": {
+    "Lp_p_tf_filter_path0": "software",
+    "Ls_p_tf_datain1": "software"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/etef0/valhi",
+   "element": "L_etef0",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Lp_p_tf_filter_path0",
+    "Lp_s1_ts_sensing_source",
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain1"
+   ],
+   "path": [
+    "Ls_a_tc_datain",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Ls_p_tf_datain1",
+    "Lp_p_tf_filter_path0",
+    "Lp_s1_ts_sensing_source"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 22.5,
+   "causa_joint": {
+    "lps": 4,
+    "candidate": "C1_boundary",
+    "status": "ok",
+    "k": {
+     "Lp_a_tc_collect_path": 1.0,
+     "Lp_a_td_display_sink": 1.0,
+     "Lp_p_tf_filter_path0": 1.0,
+     "Lp_s1_ts_sensing_source": 1.0,
+     "Ls_a_tc_datain": 0.0,
+     "Ls_p_tf_datain1": 0.0
+    },
+    "rhat_cert": 30.0,
+    "sum_k": 4.0,
+    "sum_k_upper_bound": 4.0,
+    "gap": 0.0,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_a_tc_collect_path": 0.9999999999975,
+     "Lp_a_td_display_sink": 1.0,
+     "Lp_p_tf_filter_path0": 1.0,
+     "Lp_s1_ts_sensing_source": 1.0,
+     "Ls_a_tc_datain": 0.0,
+     "Ls_p_tf_datain1": 0.0
+    },
+    "sum_k": 3.9999999999974998,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 4.0,
+    "gap": 2.5000002068509275e-12,
+    "rounding_loss": 2.0685092754800931e-19,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain1"
+   ],
+   "affine": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain1"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Ls_a_tc_datain"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Ls_a_tc_datain",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain1",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Lp_s1_ts_sensing_source",
+    "Lp_p_tf_filter_path0"
+   ],
+   "rel_band": {
+    "Lp_a_tc_collect_path": 0.5,
+    "Lp_a_td_display_sink": 0.3333333333333333,
+    "Lp_p_tf_filter_path0": 0.2,
+    "Lp_s1_ts_sensing_source": 0.3333333333333333,
+    "Ls_a_tc_datain": 1.0,
+    "Ls_p_tf_datain1": 1.0
+   },
+   "contrib_order": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain1",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Lp_p_tf_filter_path0",
+    "Lp_s1_ts_sensing_source"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Ls_a_tc_datain",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "Ls_p_tf_datain1",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_a_tc_collect_path": "software",
+    "Lp_a_td_display_sink": "software",
+    "Lp_p_tf_filter_path0": "software",
+    "Lp_s1_ts_sensing_source": "software",
+    "Ls_a_tc_datain": "software",
+    "Ls_p_tf_datain1": "software"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/etef0/mag",
+   "element": "L_etef0",
+   "kind": "mag",
+   "R_e": [
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Lp_p_tf_filter_path0",
+    "Lp_s1_ts_sensing_source",
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain1"
+   ],
+   "path": [
+    "Ls_a_tc_datain",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Ls_p_tf_datain1",
+    "Lp_p_tf_filter_path0",
+    "Lp_s1_ts_sensing_source"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 22.5,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_a_tc_collect_path": 1.0,
+     "Lp_a_td_display_sink": 1.0,
+     "Lp_p_tf_filter_path0": 1.0,
+     "Lp_s1_ts_sensing_source": 1.0,
+     "Ls_a_tc_datain": 0.24999999999950004,
+     "Ls_p_tf_datain1": 0.0
+    },
+    "rhat_cert": 4.999999999995,
+    "sum_k": 4.2499999999995,
+    "sum_k_upper_bound": 4.25,
+    "gap": 4.999750613521314e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_a_tc_collect_path": 1.0,
+     "Lp_a_td_display_sink": 1.0,
+     "Lp_p_tf_filter_path0": 1.0,
+     "Lp_s1_ts_sensing_source": 1.0,
+     "Ls_a_tc_datain": 0.0,
+     "Ls_p_tf_datain1": 0.24999999999949998
+    },
+    "sum_k": 4.2499999999995,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 4.25,
+    "gap": 5.000166947155549e-13,
+    "rounding_loss": 1.669471555488695e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain1"
+   ],
+   "affine": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain1"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Ls_a_tc_datain"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Ls_a_tc_datain",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain1",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Lp_s1_ts_sensing_source",
+    "Lp_p_tf_filter_path0"
+   ],
+   "rel_band": {
+    "Lp_a_tc_collect_path": 0.5,
+    "Lp_a_td_display_sink": 0.3333333333333333,
+    "Lp_p_tf_filter_path0": 0.2,
+    "Lp_s1_ts_sensing_source": 0.3333333333333333,
+    "Ls_a_tc_datain": 1.0,
+    "Ls_p_tf_datain1": 1.0
+   },
+   "contrib_order": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain1",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Lp_p_tf_filter_path0",
+    "Lp_s1_ts_sensing_source"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Ls_a_tc_datain",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "Ls_p_tf_datain1",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_a_tc_collect_path": "software",
+    "Lp_a_td_display_sink": "software",
+    "Lp_p_tf_filter_path0": "software",
+    "Lp_s1_ts_sensing_source": "software",
+    "Ls_a_tc_datain": "software",
+    "Ls_p_tf_datain1": "software"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/p.processing_path1/valhi",
+   "element": "Lpath_p_processing_path1",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_p_tf_filter_path1",
+    "Ls_p_tf_datain2"
+   ],
+   "path": [
+    "Ls_p_tf_datain2",
+    "Lp_p_tf_filter_path1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 10.5,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Ls_p_tf_datain2"
+   ],
+   "affine": [
+    "Ls_p_tf_datain2"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Ls_p_tf_datain2"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Ls_p_tf_datain2",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Ls_p_tf_datain2",
+    "Lp_p_tf_filter_path1"
+   ],
+   "rel_band": {
+    "Lp_p_tf_filter_path1": 0.2,
+    "Ls_p_tf_datain2": 1.0
+   },
+   "contrib_order": [
+    "Ls_p_tf_datain2",
+    "Lp_p_tf_filter_path1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Ls_p_tf_datain2",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_p_tf_filter_path1": "software",
+    "Ls_p_tf_datain2": "software"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/p.processing_path1/mag",
+   "element": "Lpath_p_processing_path1",
+   "kind": "mag",
+   "R_e": [
+    "Lp_p_tf_filter_path1",
+    "Ls_p_tf_datain2"
+   ],
+   "path": [
+    "Ls_p_tf_datain2",
+    "Lp_p_tf_filter_path1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 10.5,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C1_boundary",
+    "status": "ok",
+    "k": {
+     "Lp_p_tf_filter_path1": 1.0,
+     "Ls_p_tf_datain2": 0.0
+    },
+    "rhat_cert": 0.5,
+    "sum_k": 1.0,
+    "sum_k_upper_bound": 1.0,
+    "gap": 0.0,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_p_tf_filter_path1": 0.9999999999989999,
+     "Ls_p_tf_datain2": 0.0
+    },
+    "sum_k": 0.9999999999989999,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 1.0,
+    "gap": 1.000088900582341e-12,
+    "rounding_loss": 8.890058234103173e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Ls_p_tf_datain2"
+   ],
+   "affine": [
+    "Ls_p_tf_datain2"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Ls_p_tf_datain2"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Ls_p_tf_datain2",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Ls_p_tf_datain2",
+    "Lp_p_tf_filter_path1"
+   ],
+   "rel_band": {
+    "Lp_p_tf_filter_path1": 0.2,
+    "Ls_p_tf_datain2": 1.0
+   },
+   "contrib_order": [
+    "Ls_p_tf_datain2",
+    "Lp_p_tf_filter_path1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Ls_p_tf_datain2",
+     "status": "ok",
+     "k": 0.0,
+     "lps": 4,
+     "candidate": "C1_boundary",
+     "rhat_cert": 0.5,
+     "prop1_ii": "pass"
+    }
+   ],
+   "models": {
+    "Lp_p_tf_filter_path1": "software",
+    "Ls_p_tf_datain2": "software"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/etef1/valhi",
+   "element": "L_etef1",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Lp_p_tf_filter_path1",
+    "Lp_s2_ts_sensing_source",
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain2"
+   ],
+   "path": [
+    "Ls_a_tc_datain",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Ls_p_tf_datain2",
+    "Lp_p_tf_filter_path1",
+    "Lp_s2_ts_sensing_source"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 22.5,
+   "causa_joint": {
+    "lps": 4,
+    "candidate": "C1_boundary",
+    "status": "ok",
+    "k": {
+     "Lp_a_tc_collect_path": 1.0,
+     "Lp_a_td_display_sink": 1.0,
+     "Lp_p_tf_filter_path1": 1.0,
+     "Lp_s2_ts_sensing_source": 1.0,
+     "Ls_a_tc_datain": 0.0,
+     "Ls_p_tf_datain2": 0.0
+    },
+    "rhat_cert": 30.0,
+    "sum_k": 4.0,
+    "sum_k_upper_bound": 4.0,
+    "gap": 0.0,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_a_tc_collect_path": 0.9999999999975,
+     "Lp_a_td_display_sink": 1.0,
+     "Lp_p_tf_filter_path1": 1.0,
+     "Lp_s2_ts_sensing_source": 1.0,
+     "Ls_a_tc_datain": 0.0,
+     "Ls_p_tf_datain2": 0.0
+    },
+    "sum_k": 3.9999999999974998,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 4.0,
+    "gap": 2.5000002068509275e-12,
+    "rounding_loss": 2.0685092754800931e-19,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain2"
+   ],
+   "affine": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain2"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Ls_a_tc_datain"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Ls_a_tc_datain",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain2",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Lp_s2_ts_sensing_source",
+    "Lp_p_tf_filter_path1"
+   ],
+   "rel_band": {
+    "Lp_a_tc_collect_path": 0.5,
+    "Lp_a_td_display_sink": 0.3333333333333333,
+    "Lp_p_tf_filter_path1": 0.2,
+    "Lp_s2_ts_sensing_source": 0.3333333333333333,
+    "Ls_a_tc_datain": 1.0,
+    "Ls_p_tf_datain2": 1.0
+   },
+   "contrib_order": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain2",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Lp_p_tf_filter_path1",
+    "Lp_s2_ts_sensing_source"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Ls_a_tc_datain",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "Ls_p_tf_datain2",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_a_tc_collect_path": "software",
+    "Lp_a_td_display_sink": "software",
+    "Lp_p_tf_filter_path1": "software",
+    "Lp_s2_ts_sensing_source": "software",
+    "Ls_a_tc_datain": "software",
+    "Ls_p_tf_datain2": "software"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic/etef1/mag",
+   "element": "L_etef1",
+   "kind": "mag",
+   "R_e": [
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Lp_p_tf_filter_path1",
+    "Lp_s2_ts_sensing_source",
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain2"
+   ],
+   "path": [
+    "Ls_a_tc_datain",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Ls_p_tf_datain2",
+    "Lp_p_tf_filter_path1",
+    "Lp_s2_ts_sensing_source"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 22.5,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_a_tc_collect_path": 1.0,
+     "Lp_a_td_display_sink": 1.0,
+     "Lp_p_tf_filter_path1": 1.0,
+     "Lp_s2_ts_sensing_source": 1.0,
+     "Ls_a_tc_datain": 0.24999999999950004,
+     "Ls_p_tf_datain2": 0.0
+    },
+    "rhat_cert": 4.999999999995,
+    "sum_k": 4.2499999999995,
+    "sum_k_upper_bound": 4.25,
+    "gap": 4.999750613521314e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_a_tc_collect_path": 1.0,
+     "Lp_a_td_display_sink": 1.0,
+     "Lp_p_tf_filter_path1": 1.0,
+     "Lp_s2_ts_sensing_source": 1.0,
+     "Ls_a_tc_datain": 0.0,
+     "Ls_p_tf_datain2": 0.24999999999949998
+    },
+    "sum_k": 4.2499999999995,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 4.25,
+    "gap": 5.000166947155549e-13,
+    "rounding_loss": 1.669471555488695e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain2"
+   ],
+   "affine": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain2"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Ls_a_tc_datain"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Ls_a_tc_datain",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain2",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Lp_s2_ts_sensing_source",
+    "Lp_p_tf_filter_path1"
+   ],
+   "rel_band": {
+    "Lp_a_tc_collect_path": 0.5,
+    "Lp_a_td_display_sink": 0.3333333333333333,
+    "Lp_p_tf_filter_path1": 0.2,
+    "Lp_s2_ts_sensing_source": 0.3333333333333333,
+    "Ls_a_tc_datain": 1.0,
+    "Ls_p_tf_datain2": 1.0
+   },
+   "contrib_order": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain2",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Lp_p_tf_filter_path1",
+    "Lp_s2_ts_sensing_source"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Ls_a_tc_datain",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "Ls_p_tf_datain2",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_a_tc_collect_path": "software",
+    "Lp_a_td_display_sink": "software",
+    "Lp_p_tf_filter_path1": "software",
+    "Lp_s2_ts_sensing_source": "software",
+    "Ls_a_tc_datain": "software",
+    "Ls_p_tf_datain2": "software"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic_b/a.actuating_sink/valhi",
+   "element": "Lpath_a_actuating_sink",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "path": [
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 1.5,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Lp_a_tc_collect_path"
+   ],
+   "affine": [
+    "Lp_a_tc_collect_path"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_a_tc_collect_path"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_a_tc_collect_path",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "rel_band": {
+    "Lp_a_tc_collect_path": 0.5,
+    "Lp_a_td_display_sink": 0.3333333333333333
+   },
+   "contrib_order": [
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_a_tc_collect_path",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_a_tc_collect_path": "software",
+    "Lp_a_td_display_sink": "software"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic_b/a.actuating_sink/mag",
+   "element": "Lpath_a_actuating_sink",
+   "kind": "mag",
+   "R_e": [
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "path": [
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 1.5,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_a_tc_collect_path": 0.499999999999,
+     "Lp_a_td_display_sink": 1.0
+    },
+    "rhat_cert": 0.999999999999,
+    "sum_k": 1.499999999999,
+    "sum_k_upper_bound": 1.5,
+    "gap": 9.999778782798785e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_a_tc_collect_path": 0.49999999999899997,
+     "Lp_a_td_display_sink": 1.0
+    },
+    "sum_k": 1.499999999999,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 1.5,
+    "gap": 1.0000333894311098e-12,
+    "rounding_loss": 3.33894311097739e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Lp_a_tc_collect_path"
+   ],
+   "affine": [
+    "Lp_a_tc_collect_path"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_a_tc_collect_path"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_a_tc_collect_path",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "rel_band": {
+    "Lp_a_tc_collect_path": 0.5,
+    "Lp_a_td_display_sink": 0.3333333333333333
+   },
+   "contrib_order": [
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_a_tc_collect_path",
+     "status": "ok",
+     "k": 0.499999999999,
+     "lps": 4,
+     "candidate": "C2_interior",
+     "rhat_cert": 0.999999999999,
+     "prop1_ii": "pass"
+    }
+   ],
+   "models": {
+    "Lp_a_tc_collect_path": "software",
+    "Lp_a_td_display_sink": "software"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic_b/p.processing_path0/valhi",
+   "element": "Lpath_p_processing_path0",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_p_tf_filter_path0"
+   ],
+   "path": [
+    "Lp_p_tf_filter_path0"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 0.5,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Lp_p_tf_filter_path0"
+   ],
+   "affine": [
+    "Lp_p_tf_filter_path0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_p_tf_filter_path0"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_p_tf_filter_path0",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_p_tf_filter_path0"
+   ],
+   "rel_band": {
+    "Lp_p_tf_filter_path0": 0.2
+   },
+   "contrib_order": [
+    "Lp_p_tf_filter_path0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_p_tf_filter_path0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_p_tf_filter_path0": "software"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_generic_b/p.processing_path1/valhi",
+   "element": "Lpath_p_processing_path1",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_p_tf_filter_path1"
+   ],
+   "path": [
+    "Lp_p_tf_filter_path1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 0.5,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Lp_p_tf_filter_path1"
+   ],
+   "affine": [
+    "Lp_p_tf_filter_path1"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_p_tf_filter_path1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_p_tf_filter_path1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_p_tf_filter_path1"
+   ],
+   "rel_band": {
+    "Lp_p_tf_filter_path1": 0.2
+   },
+   "contrib_order": [
+    "Lp_p_tf_filter_path1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_p_tf_filter_path1",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_p_tf_filter_path1": "software"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/a.actuating_sink/valhi",
+   "element": "Lpath_a_actuating_sink",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Ls_a_tc_datain"
+   ],
+   "path": [
+    "Ls_a_tc_datain",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 11.5,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Ls_a_tc_datain"
+   ],
+   "affine": [
+    "Ls_a_tc_datain"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Ls_a_tc_datain"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Ls_a_tc_datain",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Ls_a_tc_datain",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "rel_band": {
+    "Lp_a_tc_collect_path": 0.5,
+    "Lp_a_td_display_sink": 0.3333333333333333,
+    "Ls_a_tc_datain": 1.0
+   },
+   "contrib_order": [
+    "Ls_a_tc_datain",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Ls_a_tc_datain",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_a_tc_collect_path": "software",
+    "Lp_a_td_display_sink": "software",
+    "Ls_a_tc_datain": "software"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/a.actuating_sink/mag",
+   "element": "Lpath_a_actuating_sink",
+   "kind": "mag",
+   "R_e": [
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Ls_a_tc_datain"
+   ],
+   "path": [
+    "Ls_a_tc_datain",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 11.5,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_a_tc_collect_path": 0.499999999999,
+     "Lp_a_td_display_sink": 1.0,
+     "Ls_a_tc_datain": 0.0
+    },
+    "rhat_cert": 0.999999999999,
+    "sum_k": 1.499999999999,
+    "sum_k_upper_bound": 1.5,
+    "gap": 9.999778782798785e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_a_tc_collect_path": 0.49999999999899997,
+     "Lp_a_td_display_sink": 1.0,
+     "Ls_a_tc_datain": 0.0
+    },
+    "sum_k": 1.499999999999,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 1.5,
+    "gap": 1.0000333894311098e-12,
+    "rounding_loss": 3.33894311097739e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Ls_a_tc_datain"
+   ],
+   "affine": [
+    "Ls_a_tc_datain"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Ls_a_tc_datain"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Ls_a_tc_datain",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Ls_a_tc_datain",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "rel_band": {
+    "Lp_a_tc_collect_path": 0.5,
+    "Lp_a_td_display_sink": 0.3333333333333333,
+    "Ls_a_tc_datain": 1.0
+   },
+   "contrib_order": [
+    "Ls_a_tc_datain",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Ls_a_tc_datain",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_a_tc_collect_path": "software",
+    "Lp_a_td_display_sink": "software",
+    "Ls_a_tc_datain": "software"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/p.processing_path0/valhi",
+   "element": "Lpath_p_processing_path0",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_p_tf_filter_path0",
+    "Ls_p_tf_datain1"
+   ],
+   "path": [
+    "Ls_p_tf_datain1",
+    "Lp_p_tf_filter_path0"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 10.5,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Ls_p_tf_datain1"
+   ],
+   "affine": [
+    "Ls_p_tf_datain1"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Ls_p_tf_datain1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Ls_p_tf_datain1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Ls_p_tf_datain1",
+    "Lp_p_tf_filter_path0"
+   ],
+   "rel_band": {
+    "Lp_p_tf_filter_path0": 0.2,
+    "Ls_p_tf_datain1": 1.0
+   },
+   "contrib_order": [
+    "Ls_p_tf_datain1",
+    "Lp_p_tf_filter_path0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Ls_p_tf_datain1",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_p_tf_filter_path0": "software",
+    "Ls_p_tf_datain1": "software"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/p.processing_path0/mag",
+   "element": "Lpath_p_processing_path0",
+   "kind": "mag",
+   "R_e": [
+    "Lp_p_tf_filter_path0",
+    "Ls_p_tf_datain1"
+   ],
+   "path": [
+    "Ls_p_tf_datain1",
+    "Lp_p_tf_filter_path0"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 10.5,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C1_boundary",
+    "status": "ok",
+    "k": {
+     "Lp_p_tf_filter_path0": 1.0,
+     "Ls_p_tf_datain1": 0.0
+    },
+    "rhat_cert": 0.5,
+    "sum_k": 1.0,
+    "sum_k_upper_bound": 1.0,
+    "gap": 0.0,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_p_tf_filter_path0": 0.9999999999989999,
+     "Ls_p_tf_datain1": 0.0
+    },
+    "sum_k": 0.9999999999989999,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 1.0,
+    "gap": 1.000088900582341e-12,
+    "rounding_loss": 8.890058234103173e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Ls_p_tf_datain1"
+   ],
+   "affine": [
+    "Ls_p_tf_datain1"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Ls_p_tf_datain1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Ls_p_tf_datain1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Ls_p_tf_datain1",
+    "Lp_p_tf_filter_path0"
+   ],
+   "rel_band": {
+    "Lp_p_tf_filter_path0": 0.2,
+    "Ls_p_tf_datain1": 1.0
+   },
+   "contrib_order": [
+    "Ls_p_tf_datain1",
+    "Lp_p_tf_filter_path0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Ls_p_tf_datain1",
+     "status": "ok",
+     "k": 0.0,
+     "lps": 4,
+     "candidate": "C1_boundary",
+     "rhat_cert": 0.5,
+     "prop1_ii": "pass"
+    }
+   ],
+   "models": {
+    "Lp_p_tf_filter_path0": "software",
+    "Ls_p_tf_datain1": "software"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/etef0/valhi",
+   "element": "L_etef0",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lb_generic_protocol",
+    "Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Lp_p_tf_filter_path0",
+    "Lp_s1_ts_sensing_source",
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain1",
+    "TTb_p_a_bus",
+    "TTb_s_p_bus",
+    "TTf_p_a_bus",
+    "TTf_s_p_bus"
+   ],
+   "path": [
+    "Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0",
+    "Lb_generic_protocol",
+    "TTf_s_p_bus",
+    "TTb_s_p_bus",
+    "TTf_p_a_bus",
+    "TTb_p_a_bus",
+    "Ls_a_tc_datain",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Ls_p_tf_datain1",
+    "Lp_p_tf_filter_path0",
+    "Lp_s1_ts_sensing_source"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 25.724000000000004,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain1"
+   ],
+   "affine": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain1"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0",
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain1",
+    "TTb_p_a_bus",
+    "TTb_s_p_bus",
+    "Lp_a_tc_collect_path",
+    "Lb_generic_protocol",
+    "Lp_a_td_display_sink",
+    "Lp_s1_ts_sensing_source",
+    "TTf_p_a_bus",
+    "TTf_s_p_bus",
+    "Lp_p_tf_filter_path0"
+   ],
+   "rel_band": {
+    "Lb_generic_protocol": 0.3333333333333333,
+    "Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0": 1.0,
+    "Lp_a_tc_collect_path": 0.5,
+    "Lp_a_td_display_sink": 0.3333333333333333,
+    "Lp_p_tf_filter_path0": 0.2,
+    "Lp_s1_ts_sensing_source": 0.3333333333333333,
+    "Ls_a_tc_datain": 1.0,
+    "Ls_p_tf_datain1": 1.0,
+    "TTb_p_a_bus": 0.818181818181818,
+    "TTb_s_p_bus": 0.818181818181818,
+    "TTf_p_a_bus": 0.3333333333333333,
+    "TTf_s_p_bus": 0.3333333333333333
+   },
+   "contrib_order": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain1",
+    "Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0",
+    "Lb_generic_protocol",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Lp_p_tf_filter_path0",
+    "Lp_s1_ts_sensing_source",
+    "TTf_p_a_bus",
+    "TTf_s_p_bus",
+    "TTb_p_a_bus",
+    "TTb_s_p_bus"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Ls_a_tc_datain",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "Ls_p_tf_datain1",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lb_generic_protocol": "platform",
+    "Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0": "integration",
+    "Lp_a_tc_collect_path": "software",
+    "Lp_a_td_display_sink": "software",
+    "Lp_p_tf_filter_path0": "software",
+    "Lp_s1_ts_sensing_source": "software",
+    "Ls_a_tc_datain": "software",
+    "Ls_p_tf_datain1": "software",
+    "TTb_p_a_bus": "platform",
+    "TTb_s_p_bus": "platform",
+    "TTf_p_a_bus": "platform",
+    "TTf_s_p_bus": "platform"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/etef0/mag",
+   "element": "L_etef0",
+   "kind": "mag",
+   "R_e": [
+    "Lb_generic_protocol",
+    "Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Lp_p_tf_filter_path0",
+    "Lp_s1_ts_sensing_source",
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain1",
+    "TTb_p_a_bus",
+    "TTb_s_p_bus",
+    "TTf_p_a_bus",
+    "TTf_s_p_bus"
+   ],
+   "path": [
+    "Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0",
+    "Lb_generic_protocol",
+    "TTf_s_p_bus",
+    "TTb_s_p_bus",
+    "TTf_p_a_bus",
+    "TTb_p_a_bus",
+    "Ls_a_tc_datain",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Ls_p_tf_datain1",
+    "Lp_p_tf_filter_path0",
+    "Lp_s1_ts_sensing_source"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 25.724000000000004,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lb_generic_protocol": 1.0,
+     "Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0": 0.3296296296250007,
+     "Lp_a_tc_collect_path": 1.0,
+     "Lp_a_td_display_sink": 1.0,
+     "Lp_p_tf_filter_path0": 1.0,
+     "Lp_s1_ts_sensing_source": 1.0,
+     "Ls_a_tc_datain": 0.0,
+     "Ls_p_tf_datain1": 0.0,
+     "TTb_p_a_bus": 1.0,
+     "TTb_s_p_bus": 1.0,
+     "TTf_p_a_bus": 1.0,
+     "TTf_s_p_bus": 1.0
+    },
+    "rhat_cert": 4.999999999995,
+    "sum_k": 9.329629629625,
+    "sum_k_upper_bound": 9.329629629629629,
+    "gap": 4.628953903312655e-12,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lb_generic_protocol": 1.0,
+     "Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0": 0.329629629625,
+     "Lp_a_tc_collect_path": 1.0,
+     "Lp_a_td_display_sink": 1.0,
+     "Lp_p_tf_filter_path0": 1.0,
+     "Lp_s1_ts_sensing_source": 1.0,
+     "Ls_a_tc_datain": 0.0,
+     "Ls_p_tf_datain1": 0.0,
+     "TTb_p_a_bus": 1.0,
+     "TTb_s_p_bus": 1.0,
+     "TTf_p_a_bus": 1.0,
+     "TTf_s_p_bus": 1.0
+    },
+    "sum_k": 9.329629629625,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 9.329629629629629,
+    "gap": 4.6296422495072085e-12,
+    "rounding_loss": 1.2619877579252388e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain1"
+   ],
+   "affine": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain1"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0",
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain1",
+    "TTb_p_a_bus",
+    "TTb_s_p_bus",
+    "Lp_a_tc_collect_path",
+    "Lb_generic_protocol",
+    "Lp_a_td_display_sink",
+    "Lp_s1_ts_sensing_source",
+    "TTf_p_a_bus",
+    "TTf_s_p_bus",
+    "Lp_p_tf_filter_path0"
+   ],
+   "rel_band": {
+    "Lb_generic_protocol": 0.3333333333333333,
+    "Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0": 1.0,
+    "Lp_a_tc_collect_path": 0.5,
+    "Lp_a_td_display_sink": 0.3333333333333333,
+    "Lp_p_tf_filter_path0": 0.2,
+    "Lp_s1_ts_sensing_source": 0.3333333333333333,
+    "Ls_a_tc_datain": 1.0,
+    "Ls_p_tf_datain1": 1.0,
+    "TTb_p_a_bus": 0.818181818181818,
+    "TTb_s_p_bus": 0.818181818181818,
+    "TTf_p_a_bus": 0.3333333333333333,
+    "TTf_s_p_bus": 0.3333333333333333
+   },
+   "contrib_order": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain1",
+    "Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0",
+    "Lb_generic_protocol",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Lp_p_tf_filter_path0",
+    "Lp_s1_ts_sensing_source",
+    "TTf_p_a_bus",
+    "TTf_s_p_bus",
+    "TTb_p_a_bus",
+    "TTb_s_p_bus"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Ls_a_tc_datain",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "Ls_p_tf_datain1",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lb_generic_protocol": "platform",
+    "Lbq_s_p_bus_s1_ts_dataout_p_tf_datain1_s1_c0_c0_p_c0": "integration",
+    "Lp_a_tc_collect_path": "software",
+    "Lp_a_td_display_sink": "software",
+    "Lp_p_tf_filter_path0": "software",
+    "Lp_s1_ts_sensing_source": "software",
+    "Ls_a_tc_datain": "software",
+    "Ls_p_tf_datain1": "software",
+    "TTb_p_a_bus": "platform",
+    "TTb_s_p_bus": "platform",
+    "TTf_p_a_bus": "platform",
+    "TTf_s_p_bus": "platform"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/p.processing_path1/valhi",
+   "element": "Lpath_p_processing_path1",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_p_tf_filter_path1",
+    "Ls_p_tf_datain2"
+   ],
+   "path": [
+    "Ls_p_tf_datain2",
+    "Lp_p_tf_filter_path1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 10.5,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Ls_p_tf_datain2"
+   ],
+   "affine": [
+    "Ls_p_tf_datain2"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Ls_p_tf_datain2"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Ls_p_tf_datain2",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Ls_p_tf_datain2",
+    "Lp_p_tf_filter_path1"
+   ],
+   "rel_band": {
+    "Lp_p_tf_filter_path1": 0.2,
+    "Ls_p_tf_datain2": 1.0
+   },
+   "contrib_order": [
+    "Ls_p_tf_datain2",
+    "Lp_p_tf_filter_path1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Ls_p_tf_datain2",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_p_tf_filter_path1": "software",
+    "Ls_p_tf_datain2": "software"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/p.processing_path1/mag",
+   "element": "Lpath_p_processing_path1",
+   "kind": "mag",
+   "R_e": [
+    "Lp_p_tf_filter_path1",
+    "Ls_p_tf_datain2"
+   ],
+   "path": [
+    "Ls_p_tf_datain2",
+    "Lp_p_tf_filter_path1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 10.5,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C1_boundary",
+    "status": "ok",
+    "k": {
+     "Lp_p_tf_filter_path1": 1.0,
+     "Ls_p_tf_datain2": 0.0
+    },
+    "rhat_cert": 0.5,
+    "sum_k": 1.0,
+    "sum_k_upper_bound": 1.0,
+    "gap": 0.0,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_p_tf_filter_path1": 0.9999999999989999,
+     "Ls_p_tf_datain2": 0.0
+    },
+    "sum_k": 0.9999999999989999,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 1.0,
+    "gap": 1.000088900582341e-12,
+    "rounding_loss": 8.890058234103173e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Ls_p_tf_datain2"
+   ],
+   "affine": [
+    "Ls_p_tf_datain2"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Ls_p_tf_datain2"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Ls_p_tf_datain2",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Ls_p_tf_datain2",
+    "Lp_p_tf_filter_path1"
+   ],
+   "rel_band": {
+    "Lp_p_tf_filter_path1": 0.2,
+    "Ls_p_tf_datain2": 1.0
+   },
+   "contrib_order": [
+    "Ls_p_tf_datain2",
+    "Lp_p_tf_filter_path1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Ls_p_tf_datain2",
+     "status": "ok",
+     "k": 0.0,
+     "lps": 4,
+     "candidate": "C1_boundary",
+     "rhat_cert": 0.5,
+     "prop1_ii": "pass"
+    }
+   ],
+   "models": {
+    "Lp_p_tf_filter_path1": "software",
+    "Ls_p_tf_datain2": "software"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/etef1/valhi",
+   "element": "L_etef1",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lb_generic_protocol",
+    "Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Lp_p_tf_filter_path1",
+    "Lp_s2_ts_sensing_source",
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain2",
+    "TTb_p_a_bus",
+    "TTb_s_p_bus",
+    "TTf_p_a_bus",
+    "TTf_s_p_bus"
+   ],
+   "path": [
+    "Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1",
+    "Lb_generic_protocol",
+    "TTf_s_p_bus",
+    "TTb_s_p_bus",
+    "TTf_p_a_bus",
+    "TTb_p_a_bus",
+    "Ls_a_tc_datain",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Ls_p_tf_datain2",
+    "Lp_p_tf_filter_path1",
+    "Lp_s2_ts_sensing_source"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 25.724000000000004,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain2"
+   ],
+   "affine": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain2"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1",
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain2",
+    "TTb_p_a_bus",
+    "TTb_s_p_bus",
+    "Lp_a_tc_collect_path",
+    "Lb_generic_protocol",
+    "Lp_a_td_display_sink",
+    "Lp_s2_ts_sensing_source",
+    "TTf_p_a_bus",
+    "TTf_s_p_bus",
+    "Lp_p_tf_filter_path1"
+   ],
+   "rel_band": {
+    "Lb_generic_protocol": 0.3333333333333333,
+    "Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1": 1.0,
+    "Lp_a_tc_collect_path": 0.5,
+    "Lp_a_td_display_sink": 0.3333333333333333,
+    "Lp_p_tf_filter_path1": 0.2,
+    "Lp_s2_ts_sensing_source": 0.3333333333333333,
+    "Ls_a_tc_datain": 1.0,
+    "Ls_p_tf_datain2": 1.0,
+    "TTb_p_a_bus": 0.818181818181818,
+    "TTb_s_p_bus": 0.818181818181818,
+    "TTf_p_a_bus": 0.3333333333333333,
+    "TTf_s_p_bus": 0.3333333333333333
+   },
+   "contrib_order": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain2",
+    "Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1",
+    "Lb_generic_protocol",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Lp_p_tf_filter_path1",
+    "Lp_s2_ts_sensing_source",
+    "TTf_p_a_bus",
+    "TTf_s_p_bus",
+    "TTb_p_a_bus",
+    "TTb_s_p_bus"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Ls_a_tc_datain",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "Ls_p_tf_datain2",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lb_generic_protocol": "platform",
+    "Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1": "integration",
+    "Lp_a_tc_collect_path": "software",
+    "Lp_a_td_display_sink": "software",
+    "Lp_p_tf_filter_path1": "software",
+    "Lp_s2_ts_sensing_source": "software",
+    "Ls_a_tc_datain": "software",
+    "Ls_p_tf_datain2": "software",
+    "TTb_p_a_bus": "platform",
+    "TTb_s_p_bus": "platform",
+    "TTf_p_a_bus": "platform",
+    "TTf_s_p_bus": "platform"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed/etef1/mag",
+   "element": "L_etef1",
+   "kind": "mag",
+   "R_e": [
+    "Lb_generic_protocol",
+    "Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Lp_p_tf_filter_path1",
+    "Lp_s2_ts_sensing_source",
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain2",
+    "TTb_p_a_bus",
+    "TTb_s_p_bus",
+    "TTf_p_a_bus",
+    "TTf_s_p_bus"
+   ],
+   "path": [
+    "Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1",
+    "Lb_generic_protocol",
+    "TTf_s_p_bus",
+    "TTb_s_p_bus",
+    "TTf_p_a_bus",
+    "TTb_p_a_bus",
+    "Ls_a_tc_datain",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Ls_p_tf_datain2",
+    "Lp_p_tf_filter_path1",
+    "Lp_s2_ts_sensing_source"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 25.724000000000004,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lb_generic_protocol": 1.0,
+     "Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1": 0.3296296296250007,
+     "Lp_a_tc_collect_path": 1.0,
+     "Lp_a_td_display_sink": 1.0,
+     "Lp_p_tf_filter_path1": 1.0,
+     "Lp_s2_ts_sensing_source": 1.0,
+     "Ls_a_tc_datain": 0.0,
+     "Ls_p_tf_datain2": 0.0,
+     "TTb_p_a_bus": 1.0,
+     "TTb_s_p_bus": 1.0,
+     "TTf_p_a_bus": 1.0,
+     "TTf_s_p_bus": 1.0
+    },
+    "rhat_cert": 4.999999999995,
+    "sum_k": 9.329629629625,
+    "sum_k_upper_bound": 9.329629629629629,
+    "gap": 4.628953903312655e-12,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lb_generic_protocol": 1.0,
+     "Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1": 0.329629629625,
+     "Lp_a_tc_collect_path": 1.0,
+     "Lp_a_td_display_sink": 1.0,
+     "Lp_p_tf_filter_path1": 1.0,
+     "Lp_s2_ts_sensing_source": 1.0,
+     "Ls_a_tc_datain": 0.0,
+     "Ls_p_tf_datain2": 0.0,
+     "TTb_p_a_bus": 1.0,
+     "TTb_s_p_bus": 1.0,
+     "TTf_p_a_bus": 1.0,
+     "TTf_s_p_bus": 1.0
+    },
+    "sum_k": 9.329629629625,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 9.329629629629629,
+    "gap": 4.6296422495072085e-12,
+    "rounding_loss": 1.2619877579252388e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain2"
+   ],
+   "affine": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain2"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1",
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain2",
+    "TTb_p_a_bus",
+    "TTb_s_p_bus",
+    "Lp_a_tc_collect_path",
+    "Lb_generic_protocol",
+    "Lp_a_td_display_sink",
+    "Lp_s2_ts_sensing_source",
+    "TTf_p_a_bus",
+    "TTf_s_p_bus",
+    "Lp_p_tf_filter_path1"
+   ],
+   "rel_band": {
+    "Lb_generic_protocol": 0.3333333333333333,
+    "Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1": 1.0,
+    "Lp_a_tc_collect_path": 0.5,
+    "Lp_a_td_display_sink": 0.3333333333333333,
+    "Lp_p_tf_filter_path1": 0.2,
+    "Lp_s2_ts_sensing_source": 0.3333333333333333,
+    "Ls_a_tc_datain": 1.0,
+    "Ls_p_tf_datain2": 1.0,
+    "TTb_p_a_bus": 0.818181818181818,
+    "TTb_s_p_bus": 0.818181818181818,
+    "TTf_p_a_bus": 0.3333333333333333,
+    "TTf_s_p_bus": 0.3333333333333333
+   },
+   "contrib_order": [
+    "Ls_a_tc_datain",
+    "Ls_p_tf_datain2",
+    "Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1",
+    "Lb_generic_protocol",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Lp_p_tf_filter_path1",
+    "Lp_s2_ts_sensing_source",
+    "TTf_p_a_bus",
+    "TTf_s_p_bus",
+    "TTb_p_a_bus",
+    "TTb_s_p_bus"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Ls_a_tc_datain",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "Ls_p_tf_datain2",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lb_generic_protocol": "platform",
+    "Lbq_s_p_bus_s2_ts_dataout_p_tf_datain2_s2_c0_c1_p_c1": "integration",
+    "Lp_a_tc_collect_path": "software",
+    "Lp_a_td_display_sink": "software",
+    "Lp_p_tf_filter_path1": "software",
+    "Lp_s2_ts_sensing_source": "software",
+    "Ls_a_tc_datain": "software",
+    "Ls_p_tf_datain2": "software",
+    "TTb_p_a_bus": "platform",
+    "TTb_s_p_bus": "platform",
+    "TTf_p_a_bus": "platform",
+    "TTf_s_p_bus": "platform"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed_b/a.actuating_sink/valhi",
+   "element": "Lpath_a_actuating_sink",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "path": [
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 1.5,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Lp_a_tc_collect_path"
+   ],
+   "affine": [
+    "Lp_a_tc_collect_path"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_a_tc_collect_path"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_a_tc_collect_path",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "rel_band": {
+    "Lp_a_tc_collect_path": 0.5,
+    "Lp_a_td_display_sink": 0.3333333333333333
+   },
+   "contrib_order": [
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_a_tc_collect_path",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_a_tc_collect_path": "software",
+    "Lp_a_td_display_sink": "software"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed_b/a.actuating_sink/mag",
+   "element": "Lpath_a_actuating_sink",
+   "kind": "mag",
+   "R_e": [
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "path": [
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 1.5,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_a_tc_collect_path": 0.499999999999,
+     "Lp_a_td_display_sink": 1.0
+    },
+    "rhat_cert": 0.999999999999,
+    "sum_k": 1.499999999999,
+    "sum_k_upper_bound": 1.5,
+    "gap": 9.999778782798785e-13,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_a_tc_collect_path": 0.49999999999899997,
+     "Lp_a_td_display_sink": 1.0
+    },
+    "sum_k": 1.499999999999,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 1.5,
+    "gap": 1.0000333894311098e-12,
+    "rounding_loss": 3.33894311097739e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Lp_a_tc_collect_path"
+   ],
+   "affine": [
+    "Lp_a_tc_collect_path"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_a_tc_collect_path"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_a_tc_collect_path",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "rel_band": {
+    "Lp_a_tc_collect_path": 0.5,
+    "Lp_a_td_display_sink": 0.3333333333333333
+   },
+   "contrib_order": [
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_a_tc_collect_path",
+     "status": "ok",
+     "k": 0.499999999999,
+     "lps": 4,
+     "candidate": "C2_interior",
+     "rhat_cert": 0.999999999999,
+     "prop1_ii": "pass"
+    }
+   ],
+   "models": {
+    "Lp_a_tc_collect_path": "software",
+    "Lp_a_td_display_sink": "software"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed_b/p.processing_path0/valhi",
+   "element": "Lpath_p_processing_path0",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_p_tf_filter_path0"
+   ],
+   "path": [
+    "Lp_p_tf_filter_path0"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 0.5,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Lp_p_tf_filter_path0"
+   ],
+   "affine": [
+    "Lp_p_tf_filter_path0"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_p_tf_filter_path0"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_p_tf_filter_path0",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_p_tf_filter_path0"
+   ],
+   "rel_band": {
+    "Lp_p_tf_filter_path0": 0.2
+   },
+   "contrib_order": [
+    "Lp_p_tf_filter_path0"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_p_tf_filter_path0",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_p_tf_filter_path0": "software"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed_b/etef0/valhi",
+   "element": "L_etef0",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lb_generic_protocol",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Lp_p_tf_filter_path0",
+    "Lp_s1_ts_sensing_source",
+    "TTb_p_a_bus",
+    "TTb_s_p_bus",
+    "TTf_p_a_bus",
+    "TTf_s_p_bus"
+   ],
+   "path": [
+    "Lb_generic_protocol",
+    "TTf_s_p_bus",
+    "TTb_s_p_bus",
+    "TTf_p_a_bus",
+    "TTb_p_a_bus",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Lp_p_tf_filter_path0",
+    "Lp_s1_ts_sensing_source"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 4.643999999999998,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Lb_generic_protocol",
+    "Lp_a_tc_collect_path"
+   ],
+   "affine": [
+    "Lb_generic_protocol",
+    "Lp_a_tc_collect_path"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "TTb_p_a_bus"
+   },
+   "largest_band_evaldefs": {
+    "choice": "TTb_p_a_bus",
+    "flagged": []
+   },
+   "greedy_order": [
+    "TTb_p_a_bus",
+    "TTb_s_p_bus",
+    "Lp_a_tc_collect_path",
+    "Lb_generic_protocol",
+    "Lp_a_td_display_sink",
+    "Lp_s1_ts_sensing_source",
+    "TTf_p_a_bus",
+    "TTf_s_p_bus",
+    "Lp_p_tf_filter_path0"
+   ],
+   "rel_band": {
+    "Lb_generic_protocol": 0.3333333333333333,
+    "Lp_a_tc_collect_path": 0.5,
+    "Lp_a_td_display_sink": 0.3333333333333333,
+    "Lp_p_tf_filter_path0": 0.2,
+    "Lp_s1_ts_sensing_source": 0.3333333333333333,
+    "TTb_p_a_bus": 0.818181818181818,
+    "TTb_s_p_bus": 0.818181818181818,
+    "TTf_p_a_bus": 0.3333333333333333,
+    "TTf_s_p_bus": 0.3333333333333333
+   },
+   "contrib_order": [
+    "Lb_generic_protocol",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Lp_p_tf_filter_path0",
+    "Lp_s1_ts_sensing_source",
+    "TTf_p_a_bus",
+    "TTf_s_p_bus",
+    "TTb_p_a_bus",
+    "TTb_s_p_bus"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lb_generic_protocol",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "Lp_a_tc_collect_path",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lb_generic_protocol": "platform",
+    "Lp_a_tc_collect_path": "software",
+    "Lp_a_td_display_sink": "software",
+    "Lp_p_tf_filter_path0": "software",
+    "Lp_s1_ts_sensing_source": "software",
+    "TTb_p_a_bus": "platform",
+    "TTb_s_p_bus": "platform",
+    "TTf_p_a_bus": "platform",
+    "TTf_s_p_bus": "platform"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed_b/p.processing_path1/valhi",
+   "element": "Lpath_p_processing_path1",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lp_p_tf_filter_path1"
+   ],
+   "path": [
+    "Lp_p_tf_filter_path1"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 0.5,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Lp_p_tf_filter_path1"
+   ],
+   "affine": [
+    "Lp_p_tf_filter_path1"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lp_p_tf_filter_path1"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lp_p_tf_filter_path1",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lp_p_tf_filter_path1"
+   ],
+   "rel_band": {
+    "Lp_p_tf_filter_path1": 0.2
+   },
+   "contrib_order": [
+    "Lp_p_tf_filter_path1"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lp_p_tf_filter_path1",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_p_tf_filter_path1": "software"
+   }
+  },
+  {
+   "id": "aadl/latency_cs/aadl_latency_cs_integration_software_distributed_b/etef1/valhi",
+   "element": "L_etef1",
+   "kind": "limit_hi",
+   "R_e": [
+    "Lb_generic_protocol",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Lp_p_tf_filter_path1",
+    "Lp_s2_ts_sensing_source",
+    "TTb_p_a_bus",
+    "TTb_s_p_bus",
+    "TTf_p_a_bus",
+    "TTf_s_p_bus"
+   ],
+   "path": [
+    "Lb_generic_protocol",
+    "TTf_s_p_bus",
+    "TTb_s_p_bus",
+    "TTf_p_a_bus",
+    "TTb_p_a_bus",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Lp_p_tf_filter_path1",
+    "Lp_s2_ts_sensing_source"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 4.643999999999998,
+   "causa_joint": {
+    "lps": 3,
+    "candidate": "C1",
+    "status": "unrealizable"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "unrealizable"
+   },
+   "causa": [
+    "Lb_generic_protocol",
+    "Lp_a_tc_collect_path"
+   ],
+   "affine": [
+    "Lb_generic_protocol",
+    "Lp_a_tc_collect_path"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "TTb_p_a_bus"
+   },
+   "largest_band_evaldefs": {
+    "choice": "TTb_p_a_bus",
+    "flagged": []
+   },
+   "greedy_order": [
+    "TTb_p_a_bus",
+    "TTb_s_p_bus",
+    "Lp_a_tc_collect_path",
+    "Lb_generic_protocol",
+    "Lp_a_td_display_sink",
+    "Lp_s2_ts_sensing_source",
+    "TTf_p_a_bus",
+    "TTf_s_p_bus",
+    "Lp_p_tf_filter_path1"
+   ],
+   "rel_band": {
+    "Lb_generic_protocol": 0.3333333333333333,
+    "Lp_a_tc_collect_path": 0.5,
+    "Lp_a_td_display_sink": 0.3333333333333333,
+    "Lp_p_tf_filter_path1": 0.2,
+    "Lp_s2_ts_sensing_source": 0.3333333333333333,
+    "TTb_p_a_bus": 0.818181818181818,
+    "TTb_s_p_bus": 0.818181818181818,
+    "TTf_p_a_bus": 0.3333333333333333,
+    "TTf_s_p_bus": 0.3333333333333333
+   },
+   "contrib_order": [
+    "Lb_generic_protocol",
+    "Lp_a_tc_collect_path",
+    "Lp_a_td_display_sink",
+    "Lp_p_tf_filter_path1",
+    "Lp_s2_ts_sensing_source",
+    "TTf_p_a_bus",
+    "TTf_s_p_bus",
+    "TTb_p_a_bus",
+    "TTb_s_p_bus"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lb_generic_protocol",
+     "status": "none",
+     "lps": 1
+    },
+    {
+     "source": "Lp_a_tc_collect_path",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lb_generic_protocol": "platform",
+    "Lp_a_tc_collect_path": "software",
+    "Lp_a_td_display_sink": "software",
+    "Lp_p_tf_filter_path1": "software",
+    "Lp_s2_ts_sensing_source": "software",
+    "TTb_p_a_bus": "platform",
+    "TTb_s_p_bus": "platform",
+    "TTf_p_a_bus": "platform",
+    "TTf_s_p_bus": "platform"
+   }
+  }
+ ]
+}

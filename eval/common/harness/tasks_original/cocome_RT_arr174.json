@@ -1,0 +1,10 @@
+[
+ {
+  "id": "cocome/RT-arr174",
+  "file": "data/CoCoME-data/cocome_mms.json",
+  "sid": "cocome_qos_01_trading_system_sale",
+  "element": "RT",
+  "kind": "mag",
+  "eps": 1.74
+ }
+]

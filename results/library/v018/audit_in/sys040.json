@@ -1,0 +1,139 @@
+{
+ "id": "MSL/Modelica.Magnetic.FluxTubes.Examples.Hysteresis.Components.Transformer1PhaseWithHysteresis",
+ "elements": [
+  {
+   "name": "a",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "b",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "d1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "rho1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q__L1",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__L2",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__resistor1_R",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__resistor2_R",
+   "band": false,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "kind": "physical",
+   "target": "q__L1",
+   "inputs": [
+    "a",
+    "b"
+   ],
+   "form": "affine",
+   "coeffs": [
+    2.4,
+    2.4
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R2",
+   "kind": "physical",
+   "target": "q__L2",
+   "inputs": [
+    "a",
+    "b"
+   ],
+   "form": "affine",
+   "coeffs": [
+    2.4,
+    2.4
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R3",
+   "kind": "physical",
+   "target": "q__resistor1_R",
+   "inputs": [
+    "a",
+    "b",
+    "d1",
+    "rho1"
+   ],
+   "form": "nonlinear"
+  },
+  {
+   "id": "R4",
+   "kind": "physical",
+   "target": "q__resistor2_R",
+   "inputs": [
+    "a",
+    "b",
+    "d1",
+    "rho1"
+   ],
+   "form": "nonlinear"
+  }
+ ],
+ "rules": [
+  {
+   "id": "B5__L1",
+   "element": "q__L1",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0003
+   }
+  },
+  {
+   "id": "B5__L2",
+   "element": "q__L2",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0003
+   }
+  },
+  {
+   "id": "B1__resistor1_R",
+   "element": "q__resistor1_R",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0025637951472787233
+   }
+  },
+  {
+   "id": "B1__resistor2_R",
+   "element": "q__resistor2_R",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0025637951472787233
+   }
+  }
+ ]
+}

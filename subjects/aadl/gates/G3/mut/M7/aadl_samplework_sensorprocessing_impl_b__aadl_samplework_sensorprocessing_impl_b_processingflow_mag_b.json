@@ -1,0 +1,166 @@
+{
+ "id": "mut_v2_arr_M7_aadl_samplework_sensorprocessing_impl_b__aadl_samplework_sensorprocessing_impl_b/processingflow/mag_b",
+ "source_file": "subjects/aadl/samplework/samplework_mms_B.json",
+ "elements": [
+  {
+   "name": "Lp_datasetProcessing_dsrc_fromSource",
+   "band": false,
+   "value": 0.0
+  },
+  {
+   "name": "Lq_datasetProcessing_tg_taskA_samplesIn",
+   "band": false,
+   "value": 300.0
+  },
+  {
+   "name": "Lp_datasetProcessing_tg_taskA_flowThruThreadA",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lq_datasetProcessing_tg_taskB_samplesIn",
+   "band": false,
+   "value": 180.0
+  },
+  {
+   "name": "Lp_datasetProcessing_tg_taskB_flowThruThreadB",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lq_datasetProcessing_tg_taskC_samplesIn",
+   "band": false,
+   "value": 120.0
+  },
+  {
+   "name": "Lp_datasetProcessing_tg_taskC_flowThruThreadC",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lq_datasetProcessing_tg_taskD_samplesIn",
+   "band": false,
+   "value": 180.0
+  },
+  {
+   "name": "Lp_datasetProcessing_tg_taskD_flowThruThreadD",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_datasetProcessing_dsnk_toSink",
+   "band": false,
+   "value": 0.0
+  },
+  {
+   "name": "L_datasetProcessing_processingflow",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_datasetProcessing_processingflow_max",
+   "band": false,
+   "value": 2000.0
+  }
+ ],
+ "relations": [
+  {
+   "id": "B_datasetProcessing_processingflow",
+   "kind": "rule_edge",
+   "bounded": "L_datasetProcessing_processingflow",
+   "bound": "L_datasetProcessing_processingflow_max",
+   "operator": "<="
+  },
+  {
+   "id": "R_datasetProcessing_processingflow_1+R_datasetProcessing_processingflow_2+R_datasetProcessing_processingflow_3+R_datasetProcessing_processingflow_4+R_datasetProcessing_processingflow_5+R_datasetProcessing_processingflow_6+R_datasetProcessing_processingflow_7+R_datasetProcessing_processingflow_8+R_datasetProcessing_processingflow_9+R_datasetProcessing_processingflow_10",
+   "kind": "physical",
+   "target": "L_datasetProcessing_processingflow",
+   "inputs": [
+    "Lp_datasetProcessing_dsnk_toSink",
+    "Lp_datasetProcessing_dsrc_fromSource",
+    "Lp_datasetProcessing_tg_taskA_flowThruThreadA",
+    "Lp_datasetProcessing_tg_taskB_flowThruThreadB",
+    "Lp_datasetProcessing_tg_taskC_flowThruThreadC",
+    "Lp_datasetProcessing_tg_taskD_flowThruThreadD",
+    "Lq_datasetProcessing_tg_taskA_samplesIn",
+    "Lq_datasetProcessing_tg_taskB_samplesIn",
+    "Lq_datasetProcessing_tg_taskC_samplesIn",
+    "Lq_datasetProcessing_tg_taskD_samplesIn"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  }
+ ],
+ "rules": [
+  {
+   "id": "aadl_samplework_sensorprocessing_impl_b/processingflow/mag_b",
+   "element": "L_datasetProcessing_processingflow",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 250.0
+   }
+  },
+  {
+   "id": "MUT-M7",
+   "element": "L_datasetProcessing_processingflow",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 250.0
+   }
+  }
+ ],
+ "mutation": {
+  "op": "M7",
+  "class": "equivalence",
+  "reading": "arr",
+  "domain": "aadl_samplework_sensorprocessing_impl_b",
+  "site_element": "L_datasetProcessing_processingflow",
+  "base": "L_datasetProcessing_processingflow",
+  "target_rule": "aadl_samplework_sensorprocessing_impl_b/processingflow/mag_b",
+  "injected": [
+   "MUT-M7"
+  ],
+  "control": false,
+  "steps_closure": 10,
+  "steps_full": 11,
+  "subject": "samplework",
+  "variant": "B"
+ },
+ "expected": {
+  "rules": {
+   "aadl_samplework_sensorprocessing_impl_b/processingflow/mag_b": {
+    "status": "defined",
+    "decision": "redundant"
+   },
+   "MUT-M7": {
+    "status": "defined",
+    "decision": "redundant"
+   }
+  },
+  "mutant_group": {
+   "base": "L_datasetProcessing_processingflow",
+   "mus": [],
+   "equivalence_classes_with_injected": [
+    [
+     "MUT-M7",
+     "aadl_samplework_sensorprocessing_impl_b/processingflow/mag_b"
+    ]
+   ]
+  },
+  "other_groups": "no MUS and no equivalence class (as at baseline)"
+ }
+}

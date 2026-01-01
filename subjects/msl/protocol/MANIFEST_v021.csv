@@ -1,0 +1,16 @@
+file,system,construction,strict,reason_if_not_strict,n_elements,n_reconvergent_strict
+scenarios_json_v021/BasicMachines_IMS_Start_mms.json,BasicMachines_IMS_Start,IM_SlipRingData record (turnsRatio from Rs),yes,,38,14
+scenarios_json_v021/DCPM_CurrentControlled_mms.json,DCPM_CurrentControlled,"DC machine PID tuning (k, Ta from Ra)",yes,,24,2
+scenarios_json_v021/IMS_Characteristics_mms.json,IMS_Characteristics,IM_SlipRingData record (turnsRatio from Rs),yes,,16,8
+scenarios_json_v021/IMS_Start_Polyphase_mms.json,IMS_Start_Polyphase,IM_SlipRingData record (turnsRatio from Rs),yes,,40,14
+scenarios_json_v021/IMS_Start_mms.json,IMS_Start,IM_SlipRingData record (turnsRatio from Rs),yes,,38,15
+scenarios_json_v021/Machines_IMS_Start_mms.json,Machines_IMS_Start,IM_SlipRingData record (turnsRatio from Rs),yes,,28,10
+scenarios_json_v021/PartialControlledDCPM_mms.json,PartialControlledDCPM,DC drive data (Td/Tsigma/kpI from fS),yes,,14,5
+scenarios_json_v021/Polyphase_TestSensors_mms.json,Polyphase_TestSensors,"Polyphase TestSensors (Z, P, S from R)",yes,,9,2
+scenarios_json_v021/QuasiStatic_Polyphase_TestSensors_mms.json,QuasiStatic_Polyphase_TestSensors,"Polyphase TestSensors (Z, P, S from R)",yes,,9,2
+scenarios_json_v021/SignalGenerator_mms.json,SignalGenerator,OpAmps.SignalGenerator (R2 = R1*Vps/VAmp),yes,,16,1
+scenarios_json_v021/Vehicle_mms.json,Vehicle,Vehicle (fRoll/fGrav from m),yes,,18,1
+scenarios_json_v021_secondary_inferred/AsymmetricalLoad_mms.json,AsymmetricalLoad,TransformerData record (secondary reading; in no count),no,UNMODELLED string (VectorGroup); INFERRED secondary reading only,22,0
+scenarios_json_v021_secondary_inferred/Rectifier12pulse_mms.json,Rectifier12pulse,TransformerData record (secondary reading; in no count),no,UNMODELLED string (VectorGroup); INFERRED secondary reading only,20,0
+scenarios_json_v021_secondary_inferred/Rectifier6pulse_mms.json,Rectifier6pulse,TransformerData record (secondary reading; in no count),no,UNMODELLED string (VectorGroup); INFERRED secondary reading only,29,0
+scenarios_json_v021_secondary_inferred/Transformers_TransformerTestbench_mms.json,Transformers_TransformerTestbench,TransformerData record (secondary reading; in no count),no,UNMODELLED string (VectorGroup); INFERRED secondary reading only,20,0

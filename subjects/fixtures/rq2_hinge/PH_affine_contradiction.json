@@ -1,0 +1,214 @@
+[
+ {
+  "scenario_id": "PH_affine_contradiction",
+  "name": "PH_affine_contradiction",
+  "description": "operator decides affinity: '=' + min + coeff rejected; affine + nonlinear text flagged",
+  "models": [
+   {
+    "id": "M",
+    "name": "M",
+    "elements": [
+     {
+      "id": "e_x",
+      "name": "x",
+      "symbol": "x",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1,
+        "G": [
+         1
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_z",
+      "name": "z",
+      "symbol": "z",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0,
+        "G": [
+         100
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_q",
+      "name": "q",
+      "symbol": "q",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0,
+        "G": [
+         100
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_u",
+      "name": "u",
+      "symbol": "u",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0,
+        "G": [
+         100
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e_y",
+      "name": "y",
+      "symbol": "y",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "Phase-2 hand fixture",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0,
+        "G": [
+         100
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "Z1",
+    "from_element_id": "e_x",
+    "to_element_id": "e_z",
+    "operator": "=",
+    "upr_type": "parametric",
+    "expression": "z = min(x, 1)",
+    "description": "PH_affine_contradiction",
+    "affine_coeff": [
+     0.5
+    ],
+    "affine_offset": 0.5
+   },
+   {
+    "id": "Q1",
+    "from_element_id": "e_x",
+    "to_element_id": "e_q",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "q = x^2",
+    "description": "PH_affine_contradiction",
+    "affine_coeff": [
+     2
+    ],
+    "affine_offset": -1
+   },
+   {
+    "id": "U1",
+    "from_element_id": "e_x",
+    "to_element_id": "e_u",
+    "operator": "=",
+    "upr_type": "parametric",
+    "expression": "u = 3*x + 2",
+    "description": "PH_affine_contradiction",
+    "affine_coeff": [
+     3
+    ],
+    "affine_offset": 2
+   },
+   {
+    "id": "Y1",
+    "from_element_id": "e_x",
+    "to_element_id": "e_y",
+    "operator": "affine",
+    "upr_type": "parametric",
+    "expression": "y = 2*x + 1",
+    "affine_coeff": [
+     2.0000000001
+    ],
+    "affine_offset": 1,
+    "description": "Phase-2 fixture"
+   }
+  ]
+ }
+]

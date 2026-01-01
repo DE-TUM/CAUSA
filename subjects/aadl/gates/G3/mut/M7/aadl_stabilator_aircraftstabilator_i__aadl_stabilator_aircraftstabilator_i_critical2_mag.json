@@ -1,0 +1,187 @@
+{
+ "id": "mut_v2_arr_M7_aadl_stabilator_aircraftstabilator_i__aadl_stabilator_aircraftstabilator_i/critical2/mag",
+ "source_file": "subjects/aadl/stabilator/stabilator_mms.json",
+ "elements": [
+  {
+   "name": "L_critical1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_critical1_max",
+   "band": false,
+   "value": 20.0
+  },
+  {
+   "name": "L_critical2",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_critical2_max",
+   "band": false,
+   "value": 20.0
+  },
+  {
+   "name": "Lp_StabilatorPositionSensor_f1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_StabAct1_fs",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_StabAct2_fs",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_StabilatorController_Monitor_cmdflow",
+   "band": false,
+   "value": 0.0
+  },
+  {
+   "name": "Ls_StabilatorController_CLTask_Position",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_StabilatorController_CLTask_CmdFlow",
+   "band": true,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "B_critical1",
+   "kind": "rule_edge",
+   "bounded": "L_critical1",
+   "bound": "L_critical1_max",
+   "operator": "<="
+  },
+  {
+   "id": "B_critical2",
+   "kind": "rule_edge",
+   "bounded": "L_critical2",
+   "bound": "L_critical2_max",
+   "operator": "<="
+  },
+  {
+   "id": "R_critical1_1+R_critical1_2+R_critical1_3+R_critical1_4+R_critical1_5",
+   "kind": "physical",
+   "target": "L_critical1",
+   "inputs": [
+    "Lp_StabAct1_fs",
+    "Lp_StabilatorController_CLTask_CmdFlow",
+    "Lp_StabilatorController_Monitor_cmdflow",
+    "Lp_StabilatorPositionSensor_f1",
+    "Ls_StabilatorController_CLTask_Position"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_critical2_1+R_critical2_2+R_critical2_3+R_critical2_4+R_critical2_5",
+   "kind": "physical",
+   "target": "L_critical2",
+   "inputs": [
+    "Lp_StabAct2_fs",
+    "Lp_StabilatorController_CLTask_CmdFlow",
+    "Lp_StabilatorController_Monitor_cmdflow",
+    "Lp_StabilatorPositionSensor_f1",
+    "Ls_StabilatorController_CLTask_Position"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "offset": 0
+  }
+ ],
+ "rules": [
+  {
+   "id": "aadl_stabilator_aircraftstabilator_i/critical1/mag",
+   "element": "L_critical1",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 2.5
+   }
+  },
+  {
+   "id": "aadl_stabilator_aircraftstabilator_i/critical2/mag",
+   "element": "L_critical2",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 2.5
+   }
+  },
+  {
+   "id": "MUT-M7",
+   "element": "L_critical2",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 2.5
+   }
+  }
+ ],
+ "mutation": {
+  "op": "M7",
+  "class": "equivalence",
+  "reading": "arr",
+  "domain": "aadl_stabilator_aircraftstabilator_i",
+  "site_element": "L_critical2",
+  "base": "L_critical2",
+  "target_rule": "aadl_stabilator_aircraftstabilator_i/critical2/mag",
+  "injected": [
+   "MUT-M7"
+  ],
+  "control": false,
+  "steps_closure": 5,
+  "steps_full": 12,
+  "subject": "stabilator",
+  "variant": "A"
+ },
+ "expected": {
+  "rules": {
+   "aadl_stabilator_aircraftstabilator_i/critical1/mag": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "aadl_stabilator_aircraftstabilator_i/critical2/mag": {
+    "status": "defined",
+    "decision": "redundant"
+   },
+   "MUT-M7": {
+    "status": "defined",
+    "decision": "redundant"
+   }
+  },
+  "mutant_group": {
+   "base": "L_critical2",
+   "mus": [],
+   "equivalence_classes_with_injected": [
+    [
+     "MUT-M7",
+     "aadl_stabilator_aircraftstabilator_i/critical2/mag"
+    ]
+   ]
+  },
+  "other_groups": "no MUS and no equivalence class (as at baseline)"
+ }
+}

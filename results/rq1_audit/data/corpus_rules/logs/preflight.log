@@ -1,0 +1,15 @@
+# provenance analysis=1519bd5290c0 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-03T14:42:40
+
+Error using tbxmanager>tbx_addPath (line 649)
+Toolbox "sedlcp:1.0.3:pcwin64" is not installed.
+
+{Error using tbxmanager (line 150)
+Cannot continue, see message above.
+
+Error in startup (line 1)
+tbxmanager restorepath
+^^^^^^^^^^
+} 
+MMSCORE 0.1.0-phase1 ready. iFS core pin 84262bf68497 @ <HOME>/AppData/Local/Temp/claude/ANON-WORK-MATLAB-source-workspace-MMSCORE/acd8169f-197d-42d7-99b9-1bd898f74985/scratchpad/core_84262bf
+# provenance analysis=1519bd5290c0 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-03T14:42:41
+preflight ok

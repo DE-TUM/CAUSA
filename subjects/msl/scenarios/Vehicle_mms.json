@@ -1,0 +1,899 @@
+[
+ {
+  "scenario_id": "msl_Modelica.Mechanics.Translational.Examples.Vehicle",
+  "name": "Modelica.Mechanics.Translational.Examples.Vehicle",
+  "description": "MSL parameter-binding layer of Modelica.Mechanics.Translational.Examples.Vehicle (ICSA package v0.1); intervals from the overlay.",
+  "nl_description": "",
+  "models": [
+   {
+    "id": "SYSTEM",
+    "name": "SYSTEM",
+    "type": "SystemParameters",
+    "elements": [
+     {
+      "id": "A",
+      "name": "A",
+      "symbol": "A",
+      "unit": "m2",
+      "uncertainty": {
+       "min": 0.8999999999999999,
+       "max": 1.1,
+       "type": "interval",
+       "source": "default tier, rule D1: default rule",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1.0,
+        "G": [
+         0.10000000000000003
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "modelica_msl"
+      },
+      "value_source": "package:compiler",
+      "inferred": false
+     },
+     {
+      "id": "R",
+      "name": "R",
+      "symbol": "R",
+      "unit": "m",
+      "uncertainty": {
+       "min": 0.22499999999999998,
+       "max": 0.275,
+       "type": "interval",
+       "source": "default tier, rule D1: default rule",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.25,
+        "G": [
+         0.02500000000000001
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "modelica_msl"
+      },
+      "value_source": "package:compiler",
+      "inferred": false
+     },
+     {
+      "id": "fDrag",
+      "name": "fDrag",
+      "symbol": "fDrag",
+      "unit": "N",
+      "uncertainty": {
+       "min": 15.051020408163266,
+       "max": 15.051020408163266,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 15.051020408163266,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 6.020408163262298,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "fGrav",
+      "name": "fGrav",
+      "symbol": "fGrav",
+      "unit": "N",
+      "uncertainty": {
+       "min": 0.0,
+       "max": 0.0,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.0,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.0,
+      "value_source": "consumer-evaluated",
+      "inferred": false
+     },
+     {
+      "id": "fRoll",
+      "name": "fRoll",
+      "symbol": "fRoll",
+      "unit": "N",
+      "uncertainty": {
+       "min": 9.80665,
+       "max": 9.80665,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 9.80665,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.980665,
+      "value_source": "consumer-evaluated",
+      "inferred": false
+     },
+     {
+      "id": "m",
+      "name": "m",
+      "symbol": "m",
+      "unit": "kg",
+      "uncertainty": {
+       "min": 90.0,
+       "max": 110.0,
+       "type": "interval",
+       "source": "default tier, rule D1: default rule",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 100.0,
+        "G": [
+         10.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "modelica_msl"
+      },
+      "value_source": "package:compiler",
+      "inferred": false
+     },
+     {
+      "id": "rho",
+      "name": "rho",
+      "symbol": "rho",
+      "unit": "kg/m3",
+      "uncertainty": {
+       "min": 1.0619999999999998,
+       "max": 1.298,
+       "type": "interval",
+       "source": "default tier, rule D1: default rule",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1.18,
+        "G": [
+         0.118
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "modelica_msl"
+      },
+      "value_source": "package:compiler",
+      "inferred": false
+     },
+     {
+      "id": "vNom",
+      "name": "vNom",
+      "symbol": "vNom",
+      "unit": "m/s",
+      "uncertainty": {
+       "min": 6.428571428572143,
+       "max": 7.8571428571421436,
+       "type": "interval",
+       "source": "default tier, rule D1: default rule",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 7.142857142857143,
+        "G": [
+         0.7142857142850003
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "modelica_msl"
+      },
+      "value_source": "package:compiler",
+      "inferred": false
+     }
+    ]
+   },
+   {
+    "id": "gain",
+    "name": "gain",
+    "type": "Modelica.Blocks.Math.Gain",
+    "elements": [
+     {
+      "id": "gain__k",
+      "name": "gain.k",
+      "symbol": "gain__k",
+      "unit": "",
+      "uncertainty": {
+       "min": 6.214417602040816,
+       "max": 6.214417602040816,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 6.214417602040816,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 2.3717100510196563,
+      "value_source": "consumer-evaluated",
+      "inferred": false
+     }
+    ]
+   },
+   {
+    "id": "trailer",
+    "name": "trailer",
+    "type": "Modelica.Mechanics.Translational.Components.Vehicle",
+    "elements": [
+     {
+      "id": "trailer__A",
+      "name": "trailer.A",
+      "symbol": "trailer__A",
+      "unit": "m2",
+      "uncertainty": {
+       "min": 1.0,
+       "max": 1.0,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1.0,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.10000000000000003,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "trailer__R",
+      "name": "trailer.R",
+      "symbol": "trailer__R",
+      "unit": "m",
+      "uncertainty": {
+       "min": 0.25,
+       "max": 0.25,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.25,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.02500000000000001,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "trailer__m",
+      "name": "trailer.m",
+      "symbol": "trailer__m",
+      "unit": "kg",
+      "uncertainty": {
+       "min": 100.0,
+       "max": 100.0,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 100.0,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 10.0,
+      "value_source": "package:inlined",
+      "inferred": false
+     }
+    ]
+   },
+   {
+    "id": "vehicle",
+    "name": "vehicle",
+    "type": "Modelica.Mechanics.Translational.Components.Vehicle",
+    "elements": [
+     {
+      "id": "vehicle__A",
+      "name": "vehicle.A",
+      "symbol": "vehicle__A",
+      "unit": "m2",
+      "uncertainty": {
+       "min": 1.0,
+       "max": 1.0,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1.0,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.10000000000000003,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "vehicle__R",
+      "name": "vehicle.R",
+      "symbol": "vehicle__R",
+      "unit": "m",
+      "uncertainty": {
+       "min": 0.25,
+       "max": 0.25,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.25,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.02500000000000001,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "vehicle__m",
+      "name": "vehicle.m",
+      "symbol": "vehicle__m",
+      "unit": "kg",
+      "uncertainty": {
+       "min": 100.0,
+       "max": 100.0,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 100.0,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 10.0,
+      "value_source": "package:inlined",
+      "inferred": false
+     }
+    ]
+   },
+   {
+    "id": "vehicle1",
+    "name": "vehicle1",
+    "type": "Modelica.Mechanics.Translational.Components.Vehicle",
+    "elements": [
+     {
+      "id": "vehicle1__A",
+      "name": "vehicle1.A",
+      "symbol": "vehicle1__A",
+      "unit": "m2",
+      "uncertainty": {
+       "min": 1.0,
+       "max": 1.0,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1.0,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.10000000000000003,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "vehicle1__R",
+      "name": "vehicle1.R",
+      "symbol": "vehicle1__R",
+      "unit": "m",
+      "uncertainty": {
+       "min": 0.25,
+       "max": 0.25,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.25,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 0.02500000000000001,
+      "value_source": "package:inlined",
+      "inferred": false
+     },
+     {
+      "id": "vehicle1__m",
+      "name": "vehicle1.m",
+      "symbol": "vehicle1__m",
+      "unit": "kg",
+      "uncertainty": {
+       "min": 100.0,
+       "max": 100.0,
+       "type": "derived",
+       "source": "derived by binding; native width not set (arrives via relations)",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 100.0,
+        "G": [],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "modelica_msl"
+      },
+      "expected_linear_arriving_half_width": 10.0,
+      "value_source": "package:inlined",
+      "inferred": false
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "CR1",
+    "from_element_id": "A",
+    "to_element_id": "fDrag",
+    "operator": "nonlinear",
+    "expression": "fDrag = A*rho*vNom^2/4",
+    "description": "binding fDrag = Cd*A*rho*(vNom - vWind)^2/2",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "Cd*A*rho*(vNom - vWind)^2/2"
+    },
+    "operator_note": "nonlinear:taylor_enclosure; operators=power,product",
+    "upr_sigma": "nonlinear binding; Taylor enclosure required",
+    "inferred": false
+   },
+   {
+    "id": "CR2",
+    "from_element_id": "rho",
+    "to_element_id": "fDrag",
+    "operator": "nonlinear",
+    "expression": "fDrag = A*rho*vNom^2/4",
+    "description": "binding fDrag = Cd*A*rho*(vNom - vWind)^2/2",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "Cd*A*rho*(vNom - vWind)^2/2"
+    },
+    "operator_note": "nonlinear:taylor_enclosure; operators=power,product",
+    "upr_sigma": "nonlinear binding; Taylor enclosure required",
+    "inferred": false
+   },
+   {
+    "id": "CR3",
+    "from_element_id": "vNom",
+    "to_element_id": "fDrag",
+    "operator": "nonlinear",
+    "expression": "fDrag = A*rho*vNom^2/4",
+    "description": "binding fDrag = Cd*A*rho*(vNom - vWind)^2/2",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "Cd*A*rho*(vNom - vWind)^2/2"
+    },
+    "operator_note": "nonlinear:taylor_enclosure; operators=power,product",
+    "upr_sigma": "nonlinear binding; Taylor enclosure required",
+    "inferred": false
+   },
+   {
+    "id": "CR4",
+    "from_element_id": "m",
+    "to_element_id": "fGrav",
+    "operator": "affine",
+    "expression": "fGrav = 0.0*m + 0.0",
+    "description": "binding fGrav = m*9.80665*sin(alpha)",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "m*9.80665*sin(alpha)"
+    },
+    "affine_coeff": 0.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(m) = 0.0*m affine",
+    "inferred": false
+   },
+   {
+    "id": "CR5",
+    "from_element_id": "m",
+    "to_element_id": "fRoll",
+    "operator": "affine",
+    "expression": "fRoll = 0.0980665*m + 0.0",
+    "description": "binding fRoll = Cr*m*9.80665*cos(alpha)",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "Cr*m*9.80665*cos(alpha)"
+    },
+    "affine_coeff": 0.0980665,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(m) = 0.0980665*m affine",
+    "inferred": false
+   },
+   {
+    "id": "CR6",
+    "from_element_id": "R",
+    "to_element_id": "gain__k",
+    "operator": "nonlinear",
+    "expression": "gain__k = R*(fDrag + fGrav + fRoll)",
+    "description": "binding gain.k = (fDrag + fRoll + fGrav)*R",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "(fDrag + fRoll + fGrav)*R"
+    },
+    "operator_note": "nonlinear:taylor_enclosure; operators=product",
+    "upr_sigma": "nonlinear binding; Taylor enclosure required",
+    "inferred": false
+   },
+   {
+    "id": "CR7",
+    "from_element_id": "fDrag",
+    "to_element_id": "gain__k",
+    "operator": "nonlinear",
+    "expression": "gain__k = R*(fDrag + fGrav + fRoll)",
+    "description": "binding gain.k = (fDrag + fRoll + fGrav)*R",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "(fDrag + fRoll + fGrav)*R"
+    },
+    "operator_note": "nonlinear:taylor_enclosure; operators=product",
+    "upr_sigma": "nonlinear binding; Taylor enclosure required",
+    "inferred": false
+   },
+   {
+    "id": "CR8",
+    "from_element_id": "fGrav",
+    "to_element_id": "gain__k",
+    "operator": "nonlinear",
+    "expression": "gain__k = R*(fDrag + fGrav + fRoll)",
+    "description": "binding gain.k = (fDrag + fRoll + fGrav)*R",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "(fDrag + fRoll + fGrav)*R"
+    },
+    "operator_note": "nonlinear:taylor_enclosure; operators=product",
+    "upr_sigma": "nonlinear binding; Taylor enclosure required",
+    "inferred": false
+   },
+   {
+    "id": "CR9",
+    "from_element_id": "fRoll",
+    "to_element_id": "gain__k",
+    "operator": "nonlinear",
+    "expression": "gain__k = R*(fDrag + fGrav + fRoll)",
+    "description": "binding gain.k = (fDrag + fRoll + fGrav)*R",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "(fDrag + fRoll + fGrav)*R"
+    },
+    "operator_note": "nonlinear:taylor_enclosure; operators=product",
+    "upr_sigma": "nonlinear binding; Taylor enclosure required",
+    "inferred": false
+   },
+   {
+    "id": "CR10",
+    "from_element_id": "A",
+    "to_element_id": "trailer__A",
+    "operator": "affine",
+    "expression": "trailer__A = 1.0*A + 0.0",
+    "description": "binding trailer.A = A",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "A"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(A) = 1.0*A affine",
+    "inferred": false
+   },
+   {
+    "id": "CR11",
+    "from_element_id": "R",
+    "to_element_id": "trailer__R",
+    "operator": "affine",
+    "expression": "trailer__R = 1.0*R + 0.0",
+    "description": "binding trailer.R = R",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "R"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(R) = 1.0*R affine",
+    "inferred": false
+   },
+   {
+    "id": "CR12",
+    "from_element_id": "m",
+    "to_element_id": "trailer__m",
+    "operator": "affine",
+    "expression": "trailer__m = 1.0*m + 0.0",
+    "description": "binding trailer.m = m",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "m"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(m) = 1.0*m affine",
+    "inferred": false
+   },
+   {
+    "id": "CR13",
+    "from_element_id": "A",
+    "to_element_id": "vehicle__A",
+    "operator": "affine",
+    "expression": "vehicle__A = 1.0*A + 0.0",
+    "description": "binding vehicle.A = A",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "A"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(A) = 1.0*A affine",
+    "inferred": false
+   },
+   {
+    "id": "CR14",
+    "from_element_id": "R",
+    "to_element_id": "vehicle__R",
+    "operator": "affine",
+    "expression": "vehicle__R = 1.0*R + 0.0",
+    "description": "binding vehicle.R = R",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "R"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(R) = 1.0*R affine",
+    "inferred": false
+   },
+   {
+    "id": "CR15",
+    "from_element_id": "m",
+    "to_element_id": "vehicle__m",
+    "operator": "affine",
+    "expression": "vehicle__m = 1.0*m + 0.0",
+    "description": "binding vehicle.m = m",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "m"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(m) = 1.0*m affine",
+    "inferred": false
+   },
+   {
+    "id": "CR16",
+    "from_element_id": "A",
+    "to_element_id": "vehicle1__A",
+    "operator": "affine",
+    "expression": "vehicle1__A = 1.0*A + 0.0",
+    "description": "binding vehicle1.A = A",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "A"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(A) = 1.0*A affine",
+    "inferred": false
+   },
+   {
+    "id": "CR17",
+    "from_element_id": "R",
+    "to_element_id": "vehicle1__R",
+    "operator": "affine",
+    "expression": "vehicle1__R = 1.0*R + 0.0",
+    "description": "binding vehicle1.R = R",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "R"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(R) = 1.0*R affine",
+    "inferred": false
+   },
+   {
+    "id": "CR18",
+    "from_element_id": "m",
+    "to_element_id": "vehicle1__m",
+    "operator": "affine",
+    "expression": "vehicle1__m = 1.0*m + 0.0",
+    "description": "binding vehicle1.m = m",
+    "upr_type": "parametric",
+    "consistency_check_result": {
+     "is_consistent": true,
+     "method": "parameter_binding",
+     "witness": "",
+     "margin": 0.0,
+     "note": "m"
+    },
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "upr_sigma": "sigma(m) = 1.0*m affine",
+    "inferred": false
+   }
+  ],
+  "provenance": {
+   "created_by": "msl_to_mmscore.py",
+   "library": "MSL 4.2.0 dev",
+   "library_commit": "4c40388dde27ccb6702cea876adbf54c76d75b97",
+   "core_only": true,
+   "hypothetical_eps": null,
+   "unfilled_fields": [
+    "derived elements: native half-width not set (G empty); propagation must supply the arrival. Predicted linear arrival is stored in expected_linear_arriving_half_width for validation only.",
+    "record-valued bindings (component.material=material, medium=...) omitted: record internals are not exposed by the package.",
+    "connect() relations omitted (acausal; out of scope).",
+    "nonlinear relations carry no affine_coeff/affine_offset; the propagator must Taylor-enclose from the expression.",
+    "fixed (interval-free) parameters are folded to nominal constants inside expressions and are not elements."
+   ],
+   "n_elements": 18,
+   "n_relations": 18,
+   "n_fixed_edges_folded": 15,
+   "source_package": "icsa_reconvergence_scenarios_v0.2.2 (sha256 0b945b0eaf7aae80a137470063c1d23f6378ddf1091f50384953ba892498dcec, commit ec7641b)",
+   "unresolved_nodes": 1,
+   "inferred_vectorgroup": [],
+   "pairs_status": {
+    "modelled": 1
+   },
+   "notes": [
+    "INFERRED: element depends on a VectorGroup string read off the component type name; not a producer-supplied value"
+   ]
+  }
+ }
+]

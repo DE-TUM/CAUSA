@@ -1,0 +1,5 @@
+fixtures  rules compared   72  rules with any difference 0
+v2_arr    rules compared   33  rules with any difference 0
+v2_ret    rules compared   33  rules with any difference 0
+mutants   rules compared  947  rules with any difference 0
+differing fields: 0

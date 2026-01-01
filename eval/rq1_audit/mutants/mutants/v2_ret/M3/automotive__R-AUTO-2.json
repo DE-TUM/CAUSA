@@ -1,0 +1,468 @@
+{
+ "provenance": "# provenance analysis=bfa3f8078e35 core=n/a declared=n/a python=3.14.3 at=2026-10-03T15:02:15 generator=audit/tools/mutate_v2.py from=audit/out_v21run/v2_arr.csv;audit/out_v21run/v2_ret.csv;audit/inputs/v2_arr/*.json;audit/inputs/v2_ret/*.json",
+ "id": "mut_v2_ret_M3_automotive__R-AUTO-2",
+ "source_file": "data/CPS-MMS-dataset/ev_powertrain_mms.json",
+ "elements": [
+  {
+   "name": "T_amb",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "R_th_motor",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "R_rad",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Q_reject",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "T_cool",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "T_motor",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "T_batt",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "alpha_wing",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "C_D",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "C_L",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_motor",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "eta_nom",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "V_batt",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_loss",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_dc",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "I_batt",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "eta_motor",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_useful",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "k_tyre",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "m_vehicle",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "K_chassis",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "T_motor_max",
+   "band": false,
+   "value": 120.0
+  },
+  {
+   "name": "T_batt_max",
+   "band": false,
+   "value": 60.0
+  },
+  {
+   "name": "C_D_max",
+   "band": false,
+   "value": 1.4
+  },
+  {
+   "name": "C_L_min",
+   "band": false,
+   "value": 2.5
+  },
+  {
+   "name": "eta_min",
+   "band": false,
+   "value": 0.85
+  },
+  {
+   "name": "K_min",
+   "band": false,
+   "value": 20.0
+  },
+  {
+   "name": "P_min",
+   "band": false,
+   "value": 65.0
+  }
+ ],
+ "relations": [
+  {
+   "id": "CR1",
+   "kind": "rule_edge",
+   "bounded": "T_motor",
+   "bound": "T_motor_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR2",
+   "kind": "rule_edge",
+   "bounded": "T_batt",
+   "bound": "T_batt_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR3",
+   "kind": "rule_edge",
+   "bounded": "C_D",
+   "bound": "C_D_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR4",
+   "kind": "rule_edge",
+   "bounded": "C_L",
+   "bound": "C_L_min",
+   "operator": ">="
+  },
+  {
+   "id": "CR5",
+   "kind": "rule_edge",
+   "bounded": "eta_motor",
+   "bound": "eta_min",
+   "operator": ">="
+  },
+  {
+   "id": "CR6",
+   "kind": "rule_edge",
+   "bounded": "K_chassis",
+   "bound": "K_min",
+   "operator": ">="
+  },
+  {
+   "id": "CR7",
+   "kind": "rule_edge",
+   "bounded": "P_useful",
+   "bound": "P_min",
+   "operator": ">="
+  },
+  {
+   "id": "CP_PLOSS1+CP_PLOSS2",
+   "kind": "physical",
+   "target": "P_loss",
+   "inputs": [
+    "eta_nom",
+    "P_motor"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -79.99999999568637,
+    0.06000000000172535
+   ],
+   "offset": 0
+  },
+  {
+   "id": "CP_QREJ1",
+   "kind": "physical",
+   "target": "Q_reject",
+   "inputs": [
+    "P_loss"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9000000000813905
+   ],
+   "offset": 0
+  },
+  {
+   "id": "CP_TCOOL1+CP_TCOOL2+CP_TCOOL3",
+   "kind": "physical",
+   "target": "T_cool",
+   "inputs": [
+    "T_amb",
+    "R_rad",
+    "Q_reject"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0000000000331966,
+    4.319999999095524,
+    3.470000000095873
+   ],
+   "offset": 0
+  },
+  {
+   "id": "CP_TMOT1+CP_TMOT2+CP_TMOT3",
+   "kind": "physical",
+   "target": "T_motor",
+   "inputs": [
+    "T_cool",
+    "R_th_motor",
+    "P_loss"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9999999999422703,
+    4.799999999565581,
+    14.582999998680167
+   ],
+   "offset": 0
+  },
+  {
+   "id": "CP_PDC1+CP_PDC2",
+   "kind": "physical",
+   "target": "P_dc",
+   "inputs": [
+    "P_motor",
+    "P_loss"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9999999999621424,
+    1.0000000013240151
+   ],
+   "offset": 0
+  },
+  {
+   "id": "CP_IBAT1+CP_IBAT2",
+   "kind": "physical",
+   "target": "I_batt",
+   "inputs": [
+    "P_dc",
+    "V_batt"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.8181818181007983,
+    -0.28033057849990495
+   ],
+   "offset": 0
+  },
+  {
+   "id": "CP_TBAT1+CP_TBAT2",
+   "kind": "physical",
+   "target": "T_batt",
+   "inputs": [
+    "T_amb",
+    "I_batt"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0000000000331966,
+    0.06485999999976425
+   ],
+   "offset": 0
+  },
+  {
+   "id": "CP_ETA1",
+   "kind": "physical",
+   "target": "eta_motor",
+   "inputs": [
+    "T_motor"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -0.0010000000001111782
+   ],
+   "offset": 0
+  },
+  {
+   "id": "CP_PUSE1+CP_PUSE2",
+   "kind": "physical",
+   "target": "P_useful",
+   "inputs": [
+    "eta_motor",
+    "P_motor"
+   ],
+   "form": "affine",
+   "coeffs": [
+    79.99999999427168,
+    0.9200111999341233
+   ],
+   "offset": 0
+  },
+  {
+   "id": "CP_CD1",
+   "kind": "physical",
+   "target": "C_D",
+   "inputs": [
+    "alpha_wing"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.040000000001150234
+   ],
+   "offset": 0
+  },
+  {
+   "id": "CP_CL1",
+   "kind": "physical",
+   "target": "C_L",
+   "inputs": [
+    "alpha_wing"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.07499999998827889
+   ],
+   "offset": 0
+  },
+  {
+   "id": "CP_KCH1",
+   "kind": "physical",
+   "target": "K_chassis",
+   "inputs": [
+    "k_tyre"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.12500000000414957
+   ],
+   "offset": 0
+  }
+ ],
+ "rules": [
+  {
+   "id": "R-AUTO-1",
+   "element": "T_motor_max",
+   "phi": {
+    "op": "mag",
+    "k": "ret",
+    "eps": 20
+   }
+  },
+  {
+   "id": "R-AUTO-2",
+   "element": "P_min",
+   "phi": {
+    "op": "and",
+    "args": [
+     {
+      "op": "mag",
+      "k": "ret",
+      "eps": 6
+     },
+     {
+      "op": "nondeg",
+      "k": "ret"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R-AUTO-3",
+   "element": "K_min",
+   "phi": {
+    "op": "src",
+    "eps": [
+     {
+      "source": "P_motor",
+      "eps": 1.5
+     },
+     {
+      "source": "T_batt",
+      "eps": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "MUT-M3",
+   "element": "P_min",
+   "phi": {
+    "op": "mag",
+    "k": "ret",
+    "eps": 12
+   }
+  }
+ ],
+ "mutation": {
+  "op": "M3",
+  "class": "redundancy",
+  "reading": "ret",
+  "domain": "automotive",
+  "site_element": "P_min",
+  "base": "P_useful",
+  "target_rule": "R-AUTO-2",
+  "injected": [
+   "MUT-M3"
+  ],
+  "control": false,
+  "steps_closure": 13,
+  "steps_full": 28
+ },
+ "expected": {
+  "rules": {
+   "R-AUTO-1": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "R-AUTO-2": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "R-AUTO-3": {
+    "status": "undefined",
+    "decision": "undefined"
+   },
+   "MUT-M3": {
+    "status": "defined",
+    "decision": "redundant"
+   }
+  },
+  "mutant_group": {
+   "base": "P_useful",
+   "mus": [],
+   "equivalence_classes_with_injected": []
+  },
+  "other_groups": "no MUS and no equivalence class (as at baseline)"
+ }
+}

@@ -1,0 +1,7 @@
+construction,systems,n_systems,strict_elements,exact_cancellation,partial_cancellation,same_sign,elements_nonzero_width,nonzero_width,elements_depending_on_consumer_evaluated,elements_without_consumer_dependence,nonzero_width_without_consumer_dependence
+IM_SlipRingData record (turnsRatio from Rs),BasicMachines_IMS_Start;IMS_Characteristics;IMS_Start;IMS_Start_Polyphase;Machines_IMS_Start,5,61,61,0,0,0,no,10,51,0
+"DC machine PID tuning (k, Ta from Ra)",DCPM_CurrentControlled,1,2,2,0,0,2,yes,0,2,2
+DC drive data (Td/Tsigma/kpI from fS),PartialControlledDCPM,1,5,0,0,5,5,yes,0,5,5
+"Polyphase TestSensors (Z, P, S from R)",Polyphase_TestSensors;QuasiStatic_Polyphase_TestSensors,2,4,2,2,0,4,yes,4,0,0
+OpAmps.SignalGenerator (R2 = R1*Vps/VAmp),SignalGenerator,1,1,1,0,0,1,yes,0,1,1
+Vehicle (fRoll/fGrav from m),Vehicle,1,1,0,0,1,1,yes,1,0,0

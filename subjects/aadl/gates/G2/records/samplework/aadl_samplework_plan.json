@@ -1,0 +1,138 @@
+{
+ "provenance": "analysis=2a6b44e021d0 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-22T11:54:40 generator=eval_fix/phase3_build/p3_plan.py from=aadl_samplework_info.jsonl",
+ "tasks": [
+  {
+   "id": "aadl/samplework/aadl_samplework_sensorprocessing_impl/processingflow/mag",
+   "element": "L_datasetProcessing_processingflow",
+   "kind": "mag",
+   "R_e": [
+    "Lp_datasetProcessing_tg_taskA_flowThruThreadA",
+    "Lp_datasetProcessing_tg_taskB_flowThruThreadB",
+    "Lp_datasetProcessing_tg_taskC_flowThruThreadC",
+    "Lp_datasetProcessing_tg_taskD_flowThruThreadD",
+    "Lq_datasetProcessing_tg_taskA_samplesIn",
+    "Lq_datasetProcessing_tg_taskB_samplesIn",
+    "Lq_datasetProcessing_tg_taskC_samplesIn",
+    "Lq_datasetProcessing_tg_taskD_samplesIn"
+   ],
+   "path": [
+    "Lq_datasetProcessing_tg_taskA_samplesIn",
+    "Lp_datasetProcessing_tg_taskA_flowThruThreadA",
+    "Lq_datasetProcessing_tg_taskB_samplesIn",
+    "Lp_datasetProcessing_tg_taskB_flowThruThreadB",
+    "Lq_datasetProcessing_tg_taskC_samplesIn",
+    "Lp_datasetProcessing_tg_taskC_flowThruThreadC",
+    "Lq_datasetProcessing_tg_taskD_samplesIn",
+    "Lp_datasetProcessing_tg_taskD_flowThruThreadD"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 800,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_datasetProcessing_tg_taskA_flowThruThreadA": 1.0,
+     "Lp_datasetProcessing_tg_taskB_flowThruThreadB": 1.0,
+     "Lp_datasetProcessing_tg_taskC_flowThruThreadC": 1.0,
+     "Lp_datasetProcessing_tg_taskD_flowThruThreadD": 1.0,
+     "Lq_datasetProcessing_tg_taskA_samplesIn": 0.0,
+     "Lq_datasetProcessing_tg_taskB_samplesIn": 0.0,
+     "Lq_datasetProcessing_tg_taskC_samplesIn": 1.0,
+     "Lq_datasetProcessing_tg_taskD_samplesIn": 0.6111111111097223
+    },
+    "rhat_cert": 249.99999999975,
+    "sum_k": 5.6111111111097225,
+    "sum_k_upper_bound": 5.611111111111111,
+    "gap": 1.3888629829539312e-12,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "Lp_datasetProcessing_tg_taskA_flowThruThreadA": 1.0,
+     "Lp_datasetProcessing_tg_taskB_flowThruThreadB": 1.0,
+     "Lp_datasetProcessing_tg_taskC_flowThruThreadC": 1.0,
+     "Lp_datasetProcessing_tg_taskD_flowThruThreadD": 1.0,
+     "Lq_datasetProcessing_tg_taskA_samplesIn": 0.0,
+     "Lq_datasetProcessing_tg_taskB_samplesIn": 0.0,
+     "Lq_datasetProcessing_tg_taskC_samplesIn": 1.0,
+     "Lq_datasetProcessing_tg_taskD_samplesIn": 0.6111111111097222
+    },
+    "sum_k": 5.6111111111097225,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 5.611111111111111,
+    "gap": 1.3889506828629944e-12,
+    "rounding_loss": 6.179397410559092e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "Lq_datasetProcessing_tg_taskA_samplesIn"
+   ],
+   "affine": [
+    "Lq_datasetProcessing_tg_taskA_samplesIn"
+   ],
+   "zero_centre": [],
+   "largest_band": {
+    "status": "ok",
+    "choice": "Lq_datasetProcessing_tg_taskA_samplesIn"
+   },
+   "largest_band_evaldefs": {
+    "choice": "Lq_datasetProcessing_tg_taskA_samplesIn",
+    "flagged": []
+   },
+   "greedy_order": [
+    "Lq_datasetProcessing_tg_taskA_samplesIn",
+    "Lq_datasetProcessing_tg_taskB_samplesIn",
+    "Lq_datasetProcessing_tg_taskC_samplesIn",
+    "Lq_datasetProcessing_tg_taskD_samplesIn",
+    "Lp_datasetProcessing_tg_taskC_flowThruThreadC",
+    "Lp_datasetProcessing_tg_taskB_flowThruThreadB",
+    "Lp_datasetProcessing_tg_taskD_flowThruThreadD",
+    "Lp_datasetProcessing_tg_taskA_flowThruThreadA"
+   ],
+   "rel_band": {
+    "Lp_datasetProcessing_tg_taskA_flowThruThreadA": 0.1111111111111111,
+    "Lp_datasetProcessing_tg_taskB_flowThruThreadB": 0.2,
+    "Lp_datasetProcessing_tg_taskC_flowThruThreadC": 0.3333333333333333,
+    "Lp_datasetProcessing_tg_taskD_flowThruThreadD": 0.2,
+    "Lq_datasetProcessing_tg_taskA_samplesIn": 1.0,
+    "Lq_datasetProcessing_tg_taskB_samplesIn": 1.0,
+    "Lq_datasetProcessing_tg_taskC_samplesIn": 1.0,
+    "Lq_datasetProcessing_tg_taskD_samplesIn": 1.0
+   },
+   "contrib_order": [
+    "Lq_datasetProcessing_tg_taskA_samplesIn",
+    "Lq_datasetProcessing_tg_taskB_samplesIn",
+    "Lq_datasetProcessing_tg_taskD_samplesIn",
+    "Lq_datasetProcessing_tg_taskC_samplesIn",
+    "Lp_datasetProcessing_tg_taskA_flowThruThreadA",
+    "Lp_datasetProcessing_tg_taskB_flowThruThreadB",
+    "Lp_datasetProcessing_tg_taskC_flowThruThreadC",
+    "Lp_datasetProcessing_tg_taskD_flowThruThreadD"
+   ],
+   "causa_secondary": [
+    {
+     "source": "Lq_datasetProcessing_tg_taskA_samplesIn",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "Lp_datasetProcessing_tg_taskA_flowThruThreadA": "software",
+    "Lp_datasetProcessing_tg_taskB_flowThruThreadB": "software",
+    "Lp_datasetProcessing_tg_taskC_flowThruThreadC": "software",
+    "Lp_datasetProcessing_tg_taskD_flowThruThreadD": "software",
+    "Lq_datasetProcessing_tg_taskA_samplesIn": "software",
+    "Lq_datasetProcessing_tg_taskB_samplesIn": "software",
+    "Lq_datasetProcessing_tg_taskC_samplesIn": "software",
+    "Lq_datasetProcessing_tg_taskD_samplesIn": "software"
+   }
+  }
+ ]
+}

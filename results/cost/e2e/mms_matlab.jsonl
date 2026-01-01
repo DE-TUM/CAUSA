@@ -1,0 +1,133 @@
+{"subject":"UncertainTree","id":"utree/cps4/UT-OV-1","propagation_s":0.4420903,"attribution_s":0,"p3_info_s":0.2439247}
+{"subject":"UncertainTree","id":"utree/cps4/UT-OV-2","propagation_s":0.2740224,"attribution_s":0,"p3_info_s":0.2715101}
+{"subject":"corpus","id":"v2/automotive/R-AUTO-1","propagation_s":1.2008742,"attribution_s":0.070278600000000191,"p3_info_s":1.2711528}
+{"subject":"corpus","id":"v2/building_hvac/R-HVAC-1","propagation_s":1.6028387,"attribution_s":0,"p3_info_s":1.5563713}
+{"subject":"corpus","id":"v2/building_hvac/R-HVAC-2","propagation_s":1.4677941,"attribution_s":0.0060603999999999658,"p3_info_s":1.4738545}
+{"subject":"corpus","id":"v2/medical/R-MED-1","propagation_s":1.3771396,"attribution_s":0,"p3_info_s":1.3103695}
+{"subject":"corpus","id":"v2/medical/R-MED-2","propagation_s":1.3154489,"attribution_s":0,"p3_info_s":1.3022512}
+{"subject":"corpus","id":"v2/railway/R-RAIL-1","propagation_s":1.3738215,"attribution_s":0.1184269,"p3_info_s":1.4922484}
+{"subject":"corpus","id":"v2/railway/R-RAIL-2","propagation_s":1.1372423,"attribution_s":0.048327499999999857,"p3_info_s":1.1855698}
+{"subject":"corpus","id":"v2/satellite/R-SAT-2","propagation_s":2.0317574,"attribution_s":0,"p3_info_s":1.9479203}
+{"subject":"corpus","id":"v2/smart_grid/R-GRID-1","propagation_s":1.0461828,"attribution_s":0.0070031999999999872,"p3_info_s":1.053186}
+{"subject":"corpus","id":"v21/brake_caliper/R-BRAKE-1","propagation_s":0.409272,"attribution_s":0.10319319999999993,"p3_info_s":0.5124652}
+{"subject":"corpus","id":"v21/deltaiot/R-IOT-1","propagation_s":1.2819431,"attribution_s":0,"p3_info_s":1.2408339}
+{"subject":"corpus","id":"v21/deltaiot/R-IOT-2","propagation_s":1.2406326,"attribution_s":0.0202294999999999,"p3_info_s":1.2608621}
+{"subject":"corpus","id":"v21/robot_welding/R-ROB-1","propagation_s":1.0734079,"attribution_s":0,"p3_info_s":1.0158077}
+{"subject":"corpus","id":"v21/robot_welding/R-ROB-2","propagation_s":1.031245,"attribution_s":0,"p3_info_s":1.0040332}
+{"subject":"corpus","id":"v21/water_process/R-WATER-1","propagation_s":0.8237046,"attribution_s":0,"p3_info_s":0.7626812}
+{"subject":"corpus","id":"v21/water_process/R-WATER-2","propagation_s":0.7407403,"attribution_s":0.04646119999999998,"p3_info_s":0.7872015}
+{"subject":"corpus","id":"v21/wind_turbine/R-WIND-1","propagation_s":1.6606785,"attribution_s":0.10313419999999995,"p3_info_s":1.7638127}
+{"subject":"corpus","id":"v21/wind_turbine/R-WIND-2","propagation_s":1.6804636,"attribution_s":0.08155559999999995,"p3_info_s":1.7620192}
+{"subject":"CoCoME","id":"cocome/RT","propagation_s":0.292569,"attribution_s":0,"p3_info_s":0.2254385}
+{"subject":"CoCoME","id":"cocome/RT-arr174","propagation_s":0.2085663,"attribution_s":0.019109599999999977,"p3_info_s":0.2276759}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef0/mag","propagation_s":0.6297916,"attribution_s":0,"p3_info_s":0.6136207}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef0/valhi","propagation_s":0.6145363,"attribution_s":0,"p3_info_s":0.5620181}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef1/mag","propagation_s":0.5537087,"attribution_s":0.063634099999999916,"p3_info_s":0.6173428}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef1/valhi","propagation_s":0.5653342,"attribution_s":0.017020200000000041,"p3_info_s":0.5823544}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef2/mag","propagation_s":0.5545498,"attribution_s":0.027595600000000053,"p3_info_s":0.5821454}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef2/valhi","propagation_s":0.583106,"attribution_s":0,"p3_info_s":0.5626859}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef3/mag","propagation_s":0.8877765,"attribution_s":0.086580800000000013,"p3_info_s":0.9743573}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed/etef3/valhi","propagation_s":0.8987565,"attribution_s":0.0063186000000000631,"p3_info_s":0.9050751}
+{"subject":"AADL B","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed_b/etef0/valhi","propagation_s":0.9045053,"attribution_s":0.018354700000000057,"p3_info_s":0.92286}
+{"subject":"AADL B","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed_b/etef1/valhi","propagation_s":0.8156272,"attribution_s":0.5271062,"p3_info_s":1.3427334}
+{"subject":"AADL B","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed_b/etef2/valhi","propagation_s":1.4752841,"attribution_s":0.094126799999999955,"p3_info_s":1.5694109}
+{"subject":"AADL B","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_distributed_b/etef3/valhi","propagation_s":1.3768796,"attribution_s":0.37975799999999982,"p3_info_s":1.7566376}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef0/mag","propagation_s":0.5026695,"attribution_s":0.0070014999999999938,"p3_info_s":0.509671}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef0/valhi","propagation_s":0.511984,"attribution_s":0,"p3_info_s":0.4817016}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef1/mag","propagation_s":0.4480839,"attribution_s":0.022499600000000008,"p3_info_s":0.4705835}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef1/valhi","propagation_s":0.4421584,"attribution_s":0.0075685999999999809,"p3_info_s":0.449727}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef2/mag","propagation_s":0.385069,"attribution_s":0.081211399999999989,"p3_info_s":0.4662804}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef2/valhi","propagation_s":0.4108513,"attribution_s":0.0061821000000000237,"p3_info_s":0.4170334}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef3/mag","propagation_s":0.4194794,"attribution_s":0.14671490000000004,"p3_info_s":0.5661943}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_functional/etef3/valhi","propagation_s":0.587422,"attribution_s":0.0059384999999999577,"p3_info_s":0.5933605}
+{"subject":"AADL B","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_functional_b/etef0/valhi","propagation_s":0.4041589,"attribution_s":0,"p3_info_s":0.3903913}
+{"subject":"AADL B","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_functional_b/etef1/valhi","propagation_s":0.3994626,"attribution_s":0.000698299999999985,"p3_info_s":0.4001609}
+{"subject":"AADL B","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_functional_b/etef2/valhi","propagation_s":0.3924132,"attribution_s":0,"p3_info_s":0.3786171}
+{"subject":"AADL B","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_functional_b/etef3/valhi","propagation_s":0.3901259,"attribution_s":0,"p3_info_s":0.3815404}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef0/mag","propagation_s":0.6295718,"attribution_s":0,"p3_info_s":0.5665787}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef0/valhi","propagation_s":1.377613,"attribution_s":0,"p3_info_s":1.3391675}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef1/mag","propagation_s":1.4241993,"attribution_s":0,"p3_info_s":1.4110097}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef1/valhi","propagation_s":1.1289724,"attribution_s":0,"p3_info_s":0.8351572}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef2/mag","propagation_s":0.5243061,"attribution_s":0,"p3_info_s":0.5029685}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef2/valhi","propagation_s":0.5759191,"attribution_s":0,"p3_info_s":0.5390271}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef3/mag","propagation_s":0.5882017,"attribution_s":0.011418700000000004,"p3_info_s":0.5996204}
+{"subject":"AADL A","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_local/etef3/valhi","propagation_s":0.5381441,"attribution_s":0.019333099999999992,"p3_info_s":0.5574772}
+{"subject":"AADL B","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_local_b/etef0/valhi","propagation_s":0.5768557,"attribution_s":0,"p3_info_s":0.5689503}
+{"subject":"AADL B","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_local_b/etef1/valhi","propagation_s":0.5455984,"attribution_s":0.015256399999999948,"p3_info_s":0.5608548}
+{"subject":"AADL B","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_local_b/etef2/valhi","propagation_s":0.5454886,"attribution_s":0,"p3_info_s":0.5201884}
+{"subject":"AADL B","id":"aadl/esweek_ex3/aadl_esweek_ex3_integration_local_b/etef3/valhi","propagation_s":0.516499,"attribution_s":0.048343999999999943,"p3_info_s":0.564843}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed/a.actuating_sink/mag","propagation_s":0.6070522,"attribution_s":0,"p3_info_s":0.5777055}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed/a.actuating_sink/valhi","propagation_s":0.5577532,"attribution_s":0,"p3_info_s":0.554171}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed/etef0/mag","propagation_s":0.5503479,"attribution_s":0,"p3_info_s":0.5282819}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed/etef0/valhi","propagation_s":0.5257906,"attribution_s":0.036037800000000009,"p3_info_s":0.5618284}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed/etef1/mag","propagation_s":0.5704103,"attribution_s":0,"p3_info_s":0.5573189}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed/etef1/valhi","propagation_s":0.5447625,"attribution_s":0.0081818000000000168,"p3_info_s":0.5529443}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed/p.processing_path0/mag","propagation_s":0.5471611,"attribution_s":0,"p3_info_s":0.5460055}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed/p.processing_path0/valhi","propagation_s":0.5512152,"attribution_s":0,"p3_info_s":0.5433969}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed/p.processing_path1/mag","propagation_s":0.5323112,"attribution_s":0,"p3_info_s":0.5312821}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed/p.processing_path1/valhi","propagation_s":0.5425061,"attribution_s":0.0040438000000000418,"p3_info_s":0.5465499}
+{"subject":"AADL B","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed_b/a.actuating_sink/mag","propagation_s":0.5506666,"attribution_s":0,"p3_info_s":0.5487608}
+{"subject":"AADL B","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed_b/a.actuating_sink/valhi","propagation_s":0.5646156,"attribution_s":0,"p3_info_s":0.5394357}
+{"subject":"AADL B","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed_b/etef0/valhi","propagation_s":0.5483538,"attribution_s":0,"p3_info_s":0.532256}
+{"subject":"AADL B","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed_b/etef1/valhi","propagation_s":0.5459335,"attribution_s":0.013404599999999989,"p3_info_s":0.5593381}
+{"subject":"AADL B","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed_b/p.processing_path0/valhi","propagation_s":0.5519337,"attribution_s":0.0092866999999999811,"p3_info_s":0.5612204}
+{"subject":"AADL B","id":"aadl/latency_cs/aadl_latency_cs_integration_software_distributed_b/p.processing_path1/valhi","propagation_s":0.5455171,"attribution_s":0.0035314000000000734,"p3_info_s":0.5490485}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_generic/a.actuating_sink/mag","propagation_s":0.44153,"attribution_s":0,"p3_info_s":0.4336298}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_generic/a.actuating_sink/valhi","propagation_s":0.4469613,"attribution_s":0,"p3_info_s":0.4252344}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_generic/etef0/mag","propagation_s":0.4283185,"attribution_s":0.01129220000000003,"p3_info_s":0.4396107}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_generic/etef0/valhi","propagation_s":0.4287676,"attribution_s":0.01795749999999996,"p3_info_s":0.4467251}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_generic/etef1/mag","propagation_s":0.4118015,"attribution_s":0.017838000000000021,"p3_info_s":0.4296395}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_generic/etef1/valhi","propagation_s":0.413001,"attribution_s":0.014745999999999981,"p3_info_s":0.427747}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_generic/p.processing_path0/mag","propagation_s":0.4223485,"attribution_s":0.010425799999999985,"p3_info_s":0.4327743}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_generic/p.processing_path0/valhi","propagation_s":0.4109131,"attribution_s":0,"p3_info_s":0.4026476}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_generic/p.processing_path1/mag","propagation_s":0.4373356,"attribution_s":0,"p3_info_s":0.4356428}
+{"subject":"AADL A","id":"aadl/latency_cs/aadl_latency_cs_integration_software_generic/p.processing_path1/valhi","propagation_s":0.425304,"attribution_s":0.0035759999999999681,"p3_info_s":0.42888}
+{"subject":"AADL B","id":"aadl/latency_cs/aadl_latency_cs_integration_software_generic_b/a.actuating_sink/mag","propagation_s":0.4512549,"attribution_s":0,"p3_info_s":0.4263256}
+{"subject":"AADL B","id":"aadl/latency_cs/aadl_latency_cs_integration_software_generic_b/a.actuating_sink/valhi","propagation_s":0.4242131,"attribution_s":0,"p3_info_s":0.4187084}
+{"subject":"AADL B","id":"aadl/latency_cs/aadl_latency_cs_integration_software_generic_b/p.processing_path0/valhi","propagation_s":0.425701,"attribution_s":0,"p3_info_s":0.4215078}
+{"subject":"AADL B","id":"aadl/latency_cs/aadl_latency_cs_integration_software_generic_b/p.processing_path1/valhi","propagation_s":0.4258889,"attribution_s":0.0016942999999999819,"p3_info_s":0.4275832}
+{"subject":"AADL A","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_distributed/etef0/mag","propagation_s":0.0686843,"attribution_s":0.0048997999999999958,"p3_info_s":0.0735841}
+{"subject":"AADL A","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_distributed/etef0/valhi","propagation_s":0.0707716,"attribution_s":0,"p3_info_s":0.065345}
+{"subject":"AADL B","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_distributed_b/etef0/valhi","propagation_s":0.068795,"attribution_s":0.0020282000000000078,"p3_info_s":0.0708232}
+{"subject":"AADL A","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_generic/etef0/mag","propagation_s":0.072007,"attribution_s":0.0035888000000000031,"p3_info_s":0.0755958}
+{"subject":"AADL A","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_generic/etef0/valhi","propagation_s":0.0650634,"attribution_s":0.0074046000000000112,"p3_info_s":0.072468}
+{"subject":"AADL B","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_generic_b/etef0/valhi","propagation_s":0.0677828,"attribution_s":0.0038220999999999949,"p3_info_s":0.0716049}
+{"subject":"AADL A","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_nobus/etef0/mag","propagation_s":0.07163,"attribution_s":0.0058770000000000072,"p3_info_s":0.077507}
+{"subject":"AADL A","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_nobus/etef0/valhi","propagation_s":0.0700579,"attribution_s":0.0034392999999999924,"p3_info_s":0.0734972}
+{"subject":"AADL B","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_nobus_b/etef0/valhi","propagation_s":0.069878,"attribution_s":0.0062504000000000032,"p3_info_s":0.0761284}
+{"subject":"AADL A","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_normal/etef0/mag","propagation_s":0.0987172,"attribution_s":0.015392900000000001,"p3_info_s":0.1141101}
+{"subject":"AADL A","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_normal/etef0/valhi","propagation_s":0.1019576,"attribution_s":0.0027461000000000013,"p3_info_s":0.1047037}
+{"subject":"AADL B","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_normal_b/etef0/mag","propagation_s":0.098641,"attribution_s":0,"p3_info_s":0.0957376}
+{"subject":"AADL B","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_normal_b/etef0/valhi","propagation_s":0.0978286,"attribution_s":0,"p3_info_s":0.0963126}
+{"subject":"AADL A","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_unbound/etef0/mag","propagation_s":0.0712144,"attribution_s":0.0012302000000000007,"p3_info_s":0.0724446}
+{"subject":"AADL A","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_unbound/etef0/valhi","propagation_s":0.0719245,"attribution_s":0.0044604999999999922,"p3_info_s":0.076385}
+{"subject":"AADL B","id":"aadl/latency_distributed/aadl_latency_distributed_latencytest_unbound_b/etef0/valhi","propagation_s":0.0782376,"attribution_s":0,"p3_info_s":0.0769694}
+{"subject":"AADL A","id":"aadl/patterns/aadl_patterns_producer_consumer_example_i/f0/mag","propagation_s":0.1069056,"attribution_s":0.00012790000000000024,"p3_info_s":0.1070335}
+{"subject":"AADL A","id":"aadl/patterns/aadl_patterns_producer_consumer_example_i/f0/valhi","propagation_s":0.0976708,"attribution_s":0.0061116999999999977,"p3_info_s":0.1037825}
+{"subject":"AADL B","id":"aadl/patterns/aadl_patterns_producer_consumer_example_i_b/f0/valhi","propagation_s":0.0967214,"attribution_s":0.001406500000000005,"p3_info_s":0.0981279}
+{"subject":"AADL A","id":"aadl/patterns/aadl_patterns_sense_actuate_example_i/f0/mag","propagation_s":0.1161511,"attribution_s":0,"p3_info_s":0.1118778}
+{"subject":"AADL A","id":"aadl/patterns/aadl_patterns_sense_actuate_example_i/f0/valhi","propagation_s":0.107608,"attribution_s":0,"p3_info_s":0.10703}
+{"subject":"AADL B","id":"aadl/patterns/aadl_patterns_sense_actuate_example_i_b/f0/mag","propagation_s":0.1147662,"attribution_s":0.0002077000000000051,"p3_info_s":0.1149739}
+{"subject":"AADL B","id":"aadl/patterns/aadl_patterns_sense_actuate_example_i_b/f0/valhi","propagation_s":0.1100143,"attribution_s":0.0025237000000000037,"p3_info_s":0.112538}
+{"subject":"AADL A","id":"aadl/patterns/aadl_patterns_voter_example_i/f0/mag","propagation_s":0.2990555,"attribution_s":0,"p3_info_s":0.2847764}
+{"subject":"AADL A","id":"aadl/patterns/aadl_patterns_voter_example_i/f0/valhi","propagation_s":0.3011088,"attribution_s":0,"p3_info_s":0.2825751}
+{"subject":"AADL A","id":"aadl/patterns/aadl_patterns_voter_example_i/f1/mag","propagation_s":0.3130724,"attribution_s":0.00635640000000004,"p3_info_s":0.3194288}
+{"subject":"AADL A","id":"aadl/patterns/aadl_patterns_voter_example_i/f1/valhi","propagation_s":0.2996009,"attribution_s":0.0051170999999999855,"p3_info_s":0.304718}
+{"subject":"AADL A","id":"aadl/patterns/aadl_patterns_voter_example_i/f2/mag","propagation_s":0.2915851,"attribution_s":0,"p3_info_s":0.2880425}
+{"subject":"AADL A","id":"aadl/patterns/aadl_patterns_voter_example_i/f2/valhi","propagation_s":0.3174616,"attribution_s":0,"p3_info_s":0.3086212}
+{"subject":"AADL B","id":"aadl/patterns/aadl_patterns_voter_example_i_b/f0/valhi","propagation_s":0.5640578,"attribution_s":0,"p3_info_s":0.5455336}
+{"subject":"AADL B","id":"aadl/patterns/aadl_patterns_voter_example_i_b/f1/valhi","propagation_s":1.0388575,"attribution_s":1.407491,"p3_info_s":2.4463485}
+{"subject":"AADL B","id":"aadl/patterns/aadl_patterns_voter_example_i_b/f2/valhi","propagation_s":1.4179479,"attribution_s":0.22235380000000005,"p3_info_s":1.6403017}
+{"subject":"AADL A","id":"aadl/samplework/aadl_samplework_sensorprocessing_impl/processingflow/mag","propagation_s":0.7288197,"attribution_s":0.042002700000000059,"p3_info_s":0.7708224}
+{"subject":"AADL A","id":"aadl/speed_regulation/aadl_speed_regulation_integration_generic/f0/mag","propagation_s":19.1836611,"attribution_s":0,"p3_info_s":18.9863945}
+{"subject":"AADL A","id":"aadl/speed_regulation/aadl_speed_regulation_integration_implementation1/f0/mag","propagation_s":7.2979632,"attribution_s":0,"p3_info_s":6.6813611}
+{"subject":"AADL A","id":"aadl/speed_regulation/aadl_speed_regulation_integration_implementation2/f0/mag","propagation_s":5.5888856,"attribution_s":0,"p3_info_s":5.5253707}
+{"subject":"AADL A","id":"aadl/speed_regulation/aadl_speed_regulation_integration_implementation2/f0/valhi","propagation_s":5.0235905,"attribution_s":0.091551799999999517,"p3_info_s":5.1151423}
+{"subject":"AADL B","id":"aadl/speed_regulation/aadl_speed_regulation_integration_implementation2_b/f0/mag","propagation_s":5.5684758,"attribution_s":0,"p3_info_s":5.3026579}
+{"subject":"AADL B","id":"aadl/speed_regulation/aadl_speed_regulation_integration_implementation2_b/f0/valhi","propagation_s":4.4428338,"attribution_s":0.18949879999999997,"p3_info_s":4.6323326}
+{"subject":"AADL A","id":"aadl/stabilator/aadl_stabilator_aircraftstabilator_i/critical1/mag","propagation_s":0.2431233,"attribution_s":0,"p3_info_s":0.2278164}
+{"subject":"AADL A","id":"aadl/stabilator/aadl_stabilator_aircraftstabilator_i/critical1/valhi","propagation_s":0.2301226,"attribution_s":0.00053629999999998956,"p3_info_s":0.2306589}
+{"subject":"AADL A","id":"aadl/stabilator/aadl_stabilator_aircraftstabilator_i/critical2/mag","propagation_s":0.2193948,"attribution_s":0.00997329999999999,"p3_info_s":0.2293681}
+{"subject":"AADL A","id":"aadl/stabilator/aadl_stabilator_aircraftstabilator_i/critical2/valhi","propagation_s":0.2280543,"attribution_s":0,"p3_info_s":0.2190516}
+{"subject":"AADL B","id":"aadl/stabilator/aadl_stabilator_aircraftstabilator_i_b/critical1/valhi","propagation_s":0.2525281,"attribution_s":0,"p3_info_s":0.2385855}
+{"subject":"AADL B","id":"aadl/stabilator/aadl_stabilator_aircraftstabilator_i_b/critical2/valhi","propagation_s":0.2376901,"attribution_s":0.0069425000000000181,"p3_info_s":0.2446326}

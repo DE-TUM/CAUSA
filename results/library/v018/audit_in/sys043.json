@@ -1,0 +1,1014 @@
+{
+ "id": "MSL/Modelica.Magnetic.FluxTubes.Examples.SolenoidActuator.Components.AdvancedSolenoid",
+ "elements": [
+  {
+   "name": "l_yoke",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "r_arm",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "r_yokeIn",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "x_max",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "C_par",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "t_yokeBot",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "t_airPar",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "x_min",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "l_pole",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "t_poleBot",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "r_yokeOut",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "R",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "R_par",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q__G_mLeakRad_l",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__G_mLeakRad_r_i",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__G_mLeakRad_r_o",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__armature_x_max",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__c_par1_C",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__c_par2_C",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__g_mAirPar_l",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__g_mAirPar_r_i",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__g_mAirPar_r_o",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__g_mAirWork_r_o",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__g_mFeArm_l",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__g_mFeArm_r_o",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__g_mFePole_l",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__g_mFePole_r_o",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__g_mFePoleBot_l",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__g_mFePoleBot_r_i",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__g_mFePoleBot_r_o",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__g_mFeYokeBot_l",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__g_mFeYokeBot_r_i",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__g_mFeYokeBot_r_o",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__g_mFeYokeSide1_l",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__g_mFeYokeSide1_r_i",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__g_mFeYokeSide1_r_o",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__g_mFeYokeSide2_l",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__g_mFeYokeSide2_r_i",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__g_mFeYokeSide2_r_o",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__g_mLeak1_l",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__g_mLeak2_l",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__g_mLeak3_l",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__g_mLeakWork_w",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__r_1_R",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__r_2_R",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__r_par1_R",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__r_par2_R",
+   "band": false,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "kind": "physical",
+   "target": "q__G_mLeakRad_l",
+   "inputs": [
+    "l_yoke"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.25
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R2",
+   "kind": "physical",
+   "target": "q__G_mLeakRad_r_i",
+   "inputs": [
+    "r_arm"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R3",
+   "kind": "physical",
+   "target": "q__G_mLeakRad_r_o",
+   "inputs": [
+    "r_yokeIn"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R4",
+   "kind": "physical",
+   "target": "q__armature_x_max",
+   "inputs": [
+    "x_max"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R5",
+   "kind": "physical",
+   "target": "q__c_par1_C",
+   "inputs": [
+    "C_par"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R6",
+   "kind": "physical",
+   "target": "q__c_par2_C",
+   "inputs": [
+    "C_par"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R7",
+   "kind": "physical",
+   "target": "q__g_mAirPar_l",
+   "inputs": [
+    "t_yokeBot"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R8",
+   "kind": "physical",
+   "target": "q__g_mAirPar_r_i",
+   "inputs": [
+    "r_arm"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R9",
+   "kind": "physical",
+   "target": "q__g_mAirPar_r_o",
+   "inputs": [
+    "r_arm",
+    "t_airPar"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R10",
+   "kind": "physical",
+   "target": "q__g_mAirWork_r_o",
+   "inputs": [
+    "r_arm"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R11",
+   "kind": "physical",
+   "target": "q__g_mFeArm_l",
+   "inputs": [
+    "t_yokeBot",
+    "x_max",
+    "x_min",
+    "l_pole",
+    "l_yoke",
+    "t_poleBot"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -0.5,
+    -0.5,
+    -0.5,
+    -1.0,
+    1.0,
+    -0.5
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R12",
+   "kind": "physical",
+   "target": "q__g_mFeArm_r_o",
+   "inputs": [
+    "r_arm"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R13",
+   "kind": "physical",
+   "target": "q__g_mFePole_l",
+   "inputs": [
+    "l_pole"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R14",
+   "kind": "physical",
+   "target": "q__g_mFePole_r_o",
+   "inputs": [
+    "r_arm"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R15",
+   "kind": "physical",
+   "target": "q__g_mFePoleBot_l",
+   "inputs": [
+    "t_poleBot"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R16",
+   "kind": "physical",
+   "target": "q__g_mFePoleBot_r_i",
+   "inputs": [
+    "r_arm"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R17",
+   "kind": "physical",
+   "target": "q__g_mFePoleBot_r_o",
+   "inputs": [
+    "r_yokeIn"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R18",
+   "kind": "physical",
+   "target": "q__g_mFeYokeBot_l",
+   "inputs": [
+    "t_yokeBot"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R19",
+   "kind": "physical",
+   "target": "q__g_mFeYokeBot_r_i",
+   "inputs": [
+    "r_arm",
+    "t_airPar"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R20",
+   "kind": "physical",
+   "target": "q__g_mFeYokeBot_r_o",
+   "inputs": [
+    "r_yokeIn"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R21",
+   "kind": "physical",
+   "target": "q__g_mFeYokeSide1_l",
+   "inputs": [
+    "l_yoke",
+    "t_poleBot"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.5,
+    -0.5
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R22",
+   "kind": "physical",
+   "target": "q__g_mFeYokeSide1_r_i",
+   "inputs": [
+    "r_yokeIn"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R23",
+   "kind": "physical",
+   "target": "q__g_mFeYokeSide1_r_o",
+   "inputs": [
+    "r_yokeOut"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R24",
+   "kind": "physical",
+   "target": "q__g_mFeYokeSide2_l",
+   "inputs": [
+    "t_yokeBot",
+    "l_yoke"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -0.5,
+    0.5
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R25",
+   "kind": "physical",
+   "target": "q__g_mFeYokeSide2_r_i",
+   "inputs": [
+    "r_yokeIn"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R26",
+   "kind": "physical",
+   "target": "q__g_mFeYokeSide2_r_o",
+   "inputs": [
+    "r_yokeOut"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R27",
+   "kind": "physical",
+   "target": "q__g_mLeak1_l",
+   "inputs": [
+    "r_arm",
+    "t_airPar"
+   ],
+   "form": "affine",
+   "coeffs": [
+    6.283185307179586,
+    3.141592653589793
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R28",
+   "kind": "physical",
+   "target": "q__g_mLeak2_l",
+   "inputs": [
+    "r_arm"
+   ],
+   "form": "affine",
+   "coeffs": [
+    6.283185307179586
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R29",
+   "kind": "physical",
+   "target": "q__g_mLeak3_l",
+   "inputs": [
+    "r_arm",
+    "t_airPar"
+   ],
+   "form": "affine",
+   "coeffs": [
+    6.283185307179586,
+    3.141592653589793
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R30",
+   "kind": "physical",
+   "target": "q__g_mLeakWork_w",
+   "inputs": [
+    "r_arm"
+   ],
+   "form": "affine",
+   "coeffs": [
+    6.283185307179586
+   ],
+   "offset": 0.00942477796076938
+  },
+  {
+   "id": "R31",
+   "kind": "physical",
+   "target": "q__r_1_R",
+   "inputs": [
+    "R"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R32",
+   "kind": "physical",
+   "target": "q__r_2_R",
+   "inputs": [
+    "R"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R33",
+   "kind": "physical",
+   "target": "q__r_par1_R",
+   "inputs": [
+    "R_par"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R34",
+   "kind": "physical",
+   "target": "q__r_par2_R",
+   "inputs": [
+    "R_par"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  }
+ ],
+ "rules": [
+  {
+   "id": "B5__G_mLeakRad_l",
+   "element": "q__G_mLeakRad_l",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__G_mLeakRad_r_i",
+   "element": "q__G_mLeakRad_r_i",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0001
+   }
+  },
+  {
+   "id": "B5__G_mLeakRad_r_o",
+   "element": "q__G_mLeakRad_r_o",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__armature_x_max",
+   "element": "q__armature_x_max",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0001
+   }
+  },
+  {
+   "id": "B2__c_par1_C",
+   "element": "q__c_par1_C",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 1.0000000000000002e-10
+   }
+  },
+  {
+   "id": "B2__c_par2_C",
+   "element": "q__c_par2_C",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 1.0000000000000002e-10
+   }
+  },
+  {
+   "id": "B5__g_mAirPar_l",
+   "element": "q__g_mAirPar_l",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0001
+   }
+  },
+  {
+   "id": "B5__g_mAirPar_r_i",
+   "element": "q__g_mAirPar_r_i",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0001
+   }
+  },
+  {
+   "id": "B5__g_mAirPar_r_o",
+   "element": "q__g_mAirPar_r_o",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0001
+   }
+  },
+  {
+   "id": "B5__g_mAirWork_r_o",
+   "element": "q__g_mAirWork_r_o",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0001
+   }
+  },
+  {
+   "id": "B5__g_mFeArm_l",
+   "element": "q__g_mFeArm_l",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__g_mFeArm_r_o",
+   "element": "q__g_mFeArm_r_o",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0001
+   }
+  },
+  {
+   "id": "B5__g_mFePole_l",
+   "element": "q__g_mFePole_l",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__g_mFePole_r_o",
+   "element": "q__g_mFePole_r_o",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0001
+   }
+  },
+  {
+   "id": "B5__g_mFePoleBot_l",
+   "element": "q__g_mFePoleBot_l",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0001
+   }
+  },
+  {
+   "id": "B5__g_mFePoleBot_r_i",
+   "element": "q__g_mFePoleBot_r_i",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0001
+   }
+  },
+  {
+   "id": "B5__g_mFePoleBot_r_o",
+   "element": "q__g_mFePoleBot_r_o",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__g_mFeYokeBot_l",
+   "element": "q__g_mFeYokeBot_l",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0001
+   }
+  },
+  {
+   "id": "B5__g_mFeYokeBot_r_i",
+   "element": "q__g_mFeYokeBot_r_i",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0001
+   }
+  },
+  {
+   "id": "B5__g_mFeYokeBot_r_o",
+   "element": "q__g_mFeYokeBot_r_o",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__g_mFeYokeSide1_l",
+   "element": "q__g_mFeYokeSide1_l",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__g_mFeYokeSide1_r_i",
+   "element": "q__g_mFeYokeSide1_r_i",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__g_mFeYokeSide1_r_o",
+   "element": "q__g_mFeYokeSide1_r_o",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__g_mFeYokeSide2_l",
+   "element": "q__g_mFeYokeSide2_l",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__g_mFeYokeSide2_r_i",
+   "element": "q__g_mFeYokeSide2_r_i",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__g_mFeYokeSide2_r_o",
+   "element": "q__g_mFeYokeSide2_r_o",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__g_mLeak1_l",
+   "element": "q__g_mLeak1_l",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0003
+   }
+  },
+  {
+   "id": "B5__g_mLeak2_l",
+   "element": "q__g_mLeak2_l",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0003
+   }
+  },
+  {
+   "id": "B5__g_mLeak3_l",
+   "element": "q__g_mLeak3_l",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0003
+   }
+  },
+  {
+   "id": "B5__g_mLeakWork_w",
+   "element": "q__g_mLeakWork_w",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0003
+   }
+  },
+  {
+   "id": "B1__r_1_R",
+   "element": "q__r_1_R",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.25
+   }
+  },
+  {
+   "id": "B1__r_2_R",
+   "element": "q__r_2_R",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.25
+   }
+  },
+  {
+   "id": "B1__r_par1_R",
+   "element": "q__r_par1_R",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 5000.0
+   }
+  },
+  {
+   "id": "B1__r_par2_R",
+   "element": "q__r_par2_R",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 5000.0
+   }
+  }
+ ]
+}

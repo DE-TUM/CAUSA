@@ -1,0 +1,975 @@
+{
+ "provenance": "# provenance analysis=bfa3f8078e35 core=n/a declared=n/a python=3.14.3 at=2026-10-03T15:02:15 generator=audit/tools/mutate_v2.py from=audit/out_v21run/v2_arr.csv;audit/out_v21run/v2_ret.csv;audit/inputs/v2_arr/*.json;audit/inputs/v2_ret/*.json",
+ "id": "mut_v2_ret_M5_satellite__mem_max",
+ "source_file": "data/CPS-MMS-dataset/cubesat_power_budget_mms.json",
+ "elements": [
+  {
+   "name": "omega_rw",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "tau_rw",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "dI",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "a_orb",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "rho_atm",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "v_orb",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Cd",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "A_ram",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "d_cp_cg",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_srp",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q_refl",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "K_att",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "tau_gg",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "tau_aero",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "tau_srp",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "tau_dist",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "theta_err",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_loads",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "S_flux",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "sun_angle",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "A_ill",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "eta_cell",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "eta_pack",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "t_eclipse",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "C_batt_nom",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "beta_T",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "T_ref",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "I_norm",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_solar",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_net",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "C_batt_eff",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "E_ecl",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "DoD",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "SOC_post",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "T_battery",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "alpha_s",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "eps_ir",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "cos_inc",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "f_illum",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "k_view",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q_abs",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "T_panel",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_tx",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "G_tx",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "f_dl",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "d_slant",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "G_rx",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "T_sys",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_misc",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "EbN0_req",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "R_payload",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "T_orbit",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "T_contact",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "N_orbit",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "EIRP",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_fs",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "GT",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "CN0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "R_dl",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "D_gen",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "D_dl",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "D_net",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "mem_used",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "m_prop",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "E_mod",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "I_area",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_struct",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "m_dry",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "c_bc",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "k_eff",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "m_eff",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "f_struct",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "theta_max",
+   "band": false,
+   "value": 1.0
+  },
+  {
+   "name": "SOC_min",
+   "band": false,
+   "value": 60.0
+  },
+  {
+   "name": "T_max",
+   "band": false,
+   "value": 50.0
+  },
+  {
+   "name": "P_min",
+   "band": false,
+   "value": 6.0
+  },
+  {
+   "name": "R_min",
+   "band": false,
+   "value": 4800.0
+  },
+  {
+   "name": "mem_max",
+   "band": false,
+   "value": 900.0
+  },
+  {
+   "name": "f_min",
+   "band": false,
+   "value": 30.0
+  }
+ ],
+ "relations": [
+  {
+   "id": "CR1",
+   "kind": "rule_edge",
+   "bounded": "theta_err",
+   "bound": "theta_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR2",
+   "kind": "rule_edge",
+   "bounded": "SOC_post",
+   "bound": "SOC_min",
+   "operator": ">="
+  },
+  {
+   "id": "CR3",
+   "kind": "rule_edge",
+   "bounded": "T_panel",
+   "bound": "T_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR4",
+   "kind": "rule_edge",
+   "bounded": "P_solar",
+   "bound": "P_min",
+   "operator": ">="
+  },
+  {
+   "id": "CR5",
+   "kind": "rule_edge",
+   "bounded": "R_dl",
+   "bound": "R_min",
+   "operator": ">="
+  },
+  {
+   "id": "CR6",
+   "kind": "rule_edge",
+   "bounded": "mem_used",
+   "bound": "mem_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR7",
+   "kind": "rule_edge",
+   "bounded": "f_struct",
+   "bound": "f_min",
+   "operator": ">="
+  },
+  {
+   "id": "GG1+GG2",
+   "kind": "physical",
+   "target": "tau_gg",
+   "inputs": [
+    "a_orb",
+    "dI"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -2.986803126712528e-14,
+    1.9260613306631567e-06
+   ],
+   "offset": 0
+  },
+  {
+   "id": "AERO1+AERO2+AERO3+AERO4+AERO5",
+   "kind": "physical",
+   "target": "tau_aero",
+   "inputs": [
+    "rho_atm",
+    "v_orb",
+    "Cd",
+    "A_ram",
+    "d_cp_cg"
+   ],
+   "form": "affine",
+   "coeffs": [
+    38827.074,
+    5.062200000055233e-11,
+    8.82433500009628e-08,
+    6.47117899989414e-06,
+    9.70676849997356e-06
+   ],
+   "offset": 0
+  },
+  {
+   "id": "SRP1+SRP2+SRP3+SRP4",
+   "kind": "physical",
+   "target": "tau_srp",
+   "inputs": [
+    "P_srp",
+    "A_ram",
+    "q_refl",
+    "d_cp_cg"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.0009600000000000009,
+    1.4399999999213632e-07,
+    2.700000000309229e-09,
+    2.1599999999854424e-07
+   ],
+   "offset": 0
+  },
+  {
+   "id": "TDIST1+TDIST2+TDIST3",
+   "kind": "physical",
+   "target": "tau_dist",
+   "inputs": [
+    "tau_gg",
+    "tau_aero",
+    "tau_srp"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9999999999999999,
+    0.9999999999999996,
+    0.9999999999999999
+   ],
+   "offset": 0
+  },
+  {
+   "id": "PERR1+PERR2",
+   "kind": "physical",
+   "target": "theta_err",
+   "inputs": [
+    "tau_dist",
+    "K_att"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1878550.1479699123,
+    -16375.437101321111
+   ],
+   "offset": 0
+  },
+  {
+   "id": "INORM1+INORM2",
+   "kind": "physical",
+   "target": "I_norm",
+   "inputs": [
+    "S_flux",
+    "sun_angle"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.8660254038382006,
+    -11.876965561441468
+   ],
+   "offset": 0
+  },
+  {
+   "id": "PSOL1+PSOL2+PSOL3+PSOL4",
+   "kind": "physical",
+   "target": "P_solar",
+   "inputs": [
+    "I_norm",
+    "A_ill",
+    "eta_cell",
+    "eta_pack"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.005940000000264819,
+    350.0621906438184,
+    23.33747937566244,
+    7.071963447170436
+   ],
+   "offset": 0
+  },
+  {
+   "id": "PNET1+PNET2",
+   "kind": "physical",
+   "target": "P_net",
+   "inputs": [
+    "P_solar",
+    "P_loads"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0000000000445823,
+    -1.0000000000590346
+   ],
+   "offset": 0
+  },
+  {
+   "id": "CEFF1+CEFF2+CEFF3+CEFF4",
+   "kind": "physical",
+   "target": "C_batt_eff",
+   "inputs": [
+    "C_batt_nom",
+    "beta_T",
+    "T_ref",
+    "T_battery"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.000000000005943,
+    0.0,
+    -0.09635999992004449,
+    0.09635999992004449
+   ],
+   "offset": 0
+  },
+  {
+   "id": "EECL1+EECL2",
+   "kind": "physical",
+   "target": "E_ecl",
+   "inputs": [
+    "P_loads",
+    "t_eclipse"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.5833333333946846,
+    0.0015277777779384599
+   ],
+   "offset": 0
+  },
+  {
+   "id": "DOD1+DOD2",
+   "kind": "physical",
+   "target": "DoD",
+   "inputs": [
+    "E_ecl",
+    "C_batt_eff"
+   ],
+   "form": "affine",
+   "coeffs": [
+    6.2266500618436895,
+    -1.2439084028761849
+   ],
+   "offset": 0
+  },
+  {
+   "id": "SOC1",
+   "kind": "physical",
+   "target": "SOC_post",
+   "inputs": [
+    "DoD"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -0.999999999843177
+   ],
+   "offset": 0
+  },
+  {
+   "id": "QABS1+QABS2+QABS3+QABS4",
+   "kind": "physical",
+   "target": "q_abs",
+   "inputs": [
+    "alpha_s",
+    "S_flux",
+    "cos_inc",
+    "f_illum"
+   ],
+   "form": "affine",
+   "coeffs": [
+    421.9100000252891,
+    0.27900000003760606,
+    759.4380000455203,
+    612.4499999908685
+   ],
+   "offset": 0
+  },
+  {
+   "id": "TPAN1+TPAN2+TPAN3",
+   "kind": "physical",
+   "target": "T_panel",
+   "inputs": [
+    "q_abs",
+    "k_view",
+    "eps_ir"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.17333321972943905,
+    -40.132876135635904,
+    -77.43284336757986
+   ],
+   "offset": 0
+  },
+  {
+   "id": "EIRP1+EIRP2",
+   "kind": "physical",
+   "target": "EIRP",
+   "inputs": [
+    "P_tx",
+    "G_tx"
+   ],
+   "form": "affine",
+   "coeffs": [
+    4.342944818991334,
+    0.9999999999732445
+   ],
+   "offset": 0
+  },
+  {
+   "id": "LFS1+LFS2",
+   "kind": "physical",
+   "target": "L_fs",
+   "inputs": [
+    "d_slant",
+    "f_dl"
+   ],
+   "form": "affine",
+   "coeffs": [
+    4.3429448197684906e-06,
+    1.987617766484435e-08
+   ],
+   "offset": 0
+  },
+  {
+   "id": "GT1+GT2",
+   "kind": "physical",
+   "target": "GT",
+   "inputs": [
+    "G_rx",
+    "T_sys"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9999999999621424,
+    -0.014476482732561637
+   ],
+   "offset": 0
+  },
+  {
+   "id": "CN01+CN02+CN03+CN04",
+   "kind": "physical",
+   "target": "CN0",
+   "inputs": [
+    "EIRP",
+    "L_fs",
+    "L_misc",
+    "GT"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9999999974752427,
+    -0.999999999975158,
+    -1.0000000000204703,
+    0.999999999942902
+   ],
+   "offset": 0
+  },
+  {
+   "id": "RDL1+RDL2",
+   "kind": "physical",
+   "target": "R_dl",
+   "inputs": [
+    "CN0",
+    "EbN0_req"
+   ],
+   "form": "affine",
+   "coeffs": [
+    2227.893108508781,
+    -2227.893108871134
+   ],
+   "offset": 0
+  },
+  {
+   "id": "DGEN1+DGEN2",
+   "kind": "physical",
+   "target": "D_gen",
+   "inputs": [
+    "R_payload",
+    "T_orbit"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.0007125000000485217,
+    0.025000000001702515
+   ],
+   "offset": 0
+  },
+  {
+   "id": "DDL1+DDL2",
+   "kind": "physical",
+   "target": "D_dl",
+   "inputs": [
+    "R_dl",
+    "T_contact"
+   ],
+   "form": "affine",
+   "coeffs": [
+    7.499999999903764e-05,
+    0.0012094521040229012
+   ],
+   "offset": 0
+  },
+  {
+   "id": "DNET1+DNET2",
+   "kind": "physical",
+   "target": "D_net",
+   "inputs": [
+    "D_gen",
+    "D_dl"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0000000000681004,
+    -0.9999999916490742
+   ],
+   "offset": 0
+  },
+  {
+   "id": "MEM1+MEM2",
+   "kind": "physical",
+   "target": "mem_used",
+   "inputs": [
+    "N_orbit",
+    "D_net"
+   ],
+   "form": "affine",
+   "coeffs": [
+    141.7743287284463,
+    3.6100000001698627
+   ],
+   "offset": 0
+  },
+  {
+   "id": "KEFF1+KEFF2+KEFF3+KEFF4",
+   "kind": "physical",
+   "target": "k_eff",
+   "inputs": [
+    "c_bc",
+    "E_mod",
+    "I_area",
+    "L_struct"
+   ],
+   "form": "affine",
+   "coeffs": [
+    53193.05923088298,
+    2.3127417056905647e-06,
+    5266639527783.432,
+    -1408051.5677907148
+   ],
+   "offset": 0
+  },
+  {
+   "id": "MEFF1+MEFF2",
+   "kind": "physical",
+   "target": "m_eff",
+   "inputs": [
+    "m_dry",
+    "m_prop"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9999999999995394,
+    0.9999999994736442
+   ],
+   "offset": 0
+  },
+  {
+   "id": "FSTR1+FSTR2",
+   "kind": "physical",
+   "target": "f_struct",
+   "inputs": [
+    "k_eff",
+    "m_eff"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.00014085978680083598,
+    -11.239144473762508
+   ],
+   "offset": 0
+  }
+ ],
+ "rules": [
+  {
+   "id": "R-SAT-1",
+   "element": "SOC_min",
+   "phi": {
+    "op": "mag",
+    "k": "ret",
+    "eps": 8
+   }
+  },
+  {
+   "id": "R-SAT-2",
+   "element": "mem_max",
+   "phi": {
+    "op": "and",
+    "args": [
+     {
+      "op": "mag",
+      "k": "ret",
+      "eps": 64
+     },
+     {
+      "op": "nondeg",
+      "k": "ret"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R-SAT-3",
+   "element": "f_min",
+   "phi": {
+    "op": "src",
+    "eps": [
+     {
+      "source": "P_solar",
+      "eps": 5
+     },
+     {
+      "source": "theta_err",
+      "eps": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "MUT-M5",
+   "element": "mem_max",
+   "phi": {
+    "op": "src",
+    "eps": [
+     {
+      "source": "A_ill",
+      "eps": 0
+     }
+    ]
+   }
+  }
+ ],
+ "mutation": {
+  "op": "M5",
+  "class": "vacuous",
+  "reading": "ret",
+  "domain": "satellite",
+  "site_element": "mem_max",
+  "base": "mem_used",
+  "target_rule": null,
+  "injected": [
+   "MUT-M5"
+  ],
+  "control": false,
+  "steps_closure": 21,
+  "steps_full": 75
+ },
+ "expected": {
+  "rules": {
+   "R-SAT-1": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "R-SAT-2": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "R-SAT-3": {
+    "status": "undefined",
+    "decision": "undefined"
+   },
+   "MUT-M5": {
+    "status": "defined",
+    "decision": "vacuous"
+   }
+  },
+  "mutant_group": {
+   "base": "mem_used",
+   "mus": [],
+   "equivalence_classes_with_injected": []
+  },
+  "other_groups": "no MUS and no equivalence class (as at baseline)"
+ }
+}

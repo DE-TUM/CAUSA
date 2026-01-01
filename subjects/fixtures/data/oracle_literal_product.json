@@ -1,0 +1,169 @@
+[
+ {
+  "scenario_id": "fixture_oracle_literal_product",
+  "name": "literal products",
+  "description": "Oracle v3 fixture F10: literal products and parenthesised constants are folded; left-to-right precedence kept.",
+  "models": [
+   {
+    "id": "M",
+    "name": "M",
+    "elements": [
+     {
+      "id": "e1",
+      "name": "x",
+      "symbol": "x",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "hand-written fixture",
+       "min": 0.0,
+       "max": 2.0,
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 1.0,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e2",
+      "name": "e",
+      "symbol": "e",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "hand-written fixture",
+       "min": -6.0,
+       "max": 4.0,
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": -1.0,
+        "G": [
+         5.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e3",
+      "name": "m",
+      "symbol": "m",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "hand-written fixture",
+       "min": -0.5,
+       "max": 1.5,
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.5,
+        "G": [
+         1.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     },
+     {
+      "id": "e4",
+      "name": "q",
+      "symbol": "q",
+      "unit": "-",
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "fixture"
+      },
+      "uncertainty": {
+       "type": "interval",
+       "source": "hand-written fixture",
+       "min": -1.5,
+       "max": 2.5,
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 0.5,
+        "G": [
+         2.0
+        ],
+        "A": [
+         [
+          0
+         ]
+        ],
+        "b": [
+         0
+        ]
+       }
+      }
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "E1",
+    "from_element_id": "e1",
+    "to_element_id": "e2",
+    "operator": "=",
+    "upr_type": "parametric",
+    "expression": "e = 0.5 * 4 * x + (-3)",
+    "description": "fixture: no coefficient fields, the expression is the spec"
+   },
+   {
+    "id": "M1",
+    "from_element_id": "e1",
+    "to_element_id": "e3",
+    "operator": "=",
+    "upr_type": "parametric",
+    "expression": "m = 0.25 * 8 + (-1.5)",
+    "description": "fixture: no coefficient fields, the expression is the spec"
+   },
+   {
+    "id": "Q1",
+    "from_element_id": "e1",
+    "to_element_id": "e4",
+    "operator": "=",
+    "upr_type": "parametric",
+    "expression": "q = x / 4 * 2",
+    "description": "fixture: no coefficient fields, the expression is the spec"
+   }
+  ],
+  "correlations": []
+ }
+]

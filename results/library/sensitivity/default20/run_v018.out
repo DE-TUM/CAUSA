@@ -1,0 +1,20 @@
+17:45:50 analyze.py <LIBRARY_EXPORT>/export/librarycorpus_icsa_3e5ed1fa done:   top-ranked source per quantity across the three levels: identical in 927 of 927 (the bound does not enter a(s))
+17:45:53 rules_apply.py <LIBRARY_EXPORT>/export/librarycorpus_icsa_3e5ed1fa done:   per library: {'MSL': '571/653', 'Buildings': '60/100', 'AixLib': '117/117', 'IDEAS': '31/57'}
+17:45:58 run_full.py done: revisions of nonlinear quantities to re-propagate: 25
+17:46:40 mq_attr_revised done 38 s: mq_attr: 25 tasks done
+17:46:40 run_full_confirm.py done: nonlinear revisions: 25, confirmed 25, not confirmed 0
+17:46:44 stage_cdf.py jobs done: 77 jobs: Counter({'eval': 44, 'ordered': 33})
+17:48:31 mq_jobs done 103 s: mq_jobs: 77 jobs done
+17:48:36 stage_cdf.py report done: F: Counter({('realizable', True, 'ordered'): 33})
+17:48:36 stage_e.py jobs done: 78 groups; 181 renewed propagations
+17:49:17 mq_jobs_e done 37 s: mq_jobs: 181 jobs done
+17:49:18 stage_e.py report done: exhaustive total 81 (x1.6508 of Eq. 8)  more than Eq. 8 in 78 of 78 groups, max ratio 16.51, fails in 0
+17:49:20 stage_e2.py jobs done: band applicable: 78 of 78 groups; MATLAB band jobs 9; eval jobs 21
+17:49:52 mq_jobs_e2 done 29 s: mq_jobs: 21 jobs done
+17:50:40 mq_band_e2 done 44 s: mq_band: 9 jobs done
+17:50:43 stage_e2.py report done: exhaustive search        applicable 78/78  total  81.0000  ratio 1.6511  more than CAUSA 78  max ratio    16.81  failing 0
+17:50:49 stage_h.py <LIBRARY_EXPORT>/export/librarycorpus_icsa_3e5ed1fa done: groups: Counter({'realizable': 78, 'unrealizable': 18}) with >1 rule: 93 of 96
+17:50:57 audit_inputs.py done: 74 systems, 779 rules written to <HOME>\AppData\Local\Temp\claude\ANON-WORK-MATLAB-source-workspace-MMSCORE\acd8169f-197d-42d7-99b9-1bd898f74985\scratchpad\mqa\v018\audit_in
+17:51:01 audit_elements.py done: 779 single-element audit inputs from 74 systems
+17:53:41 mq_audit_el done 152 s: mq_audit: 779 systems
+17:53:41 ALL DONE

@@ -1,0 +1,664 @@
+[
+ {
+  "scenario_id": "aadl_samplework_sensorprocessing_impl_b",
+  "name": "core-examples/flowlatencyexamples/sampleWork.aadl: SensorProcessing.impl (variant B: semantics-derived intervals fixed at their centre)",
+  "variant": "B",
+  "description": "Extracted by tools/aadl/extract.py from osate/examples@8db5647 under the OSATE flow latency semantics of osate2@d1aa7f7 (AS-MF-DL-EQ). Mapping: subjects/aadl/MAPPING.md.",
+  "nl_description": "End-to-end latency of each flow = sum of OSATE latency contributors; requirements from the flows' Latency properties (valhi(hi), mag_arr((hi-lo)/2)); functional flow budgets as rules on the realised flow-spec latency.",
+  "models": [
+   {
+    "id": "software",
+    "name": "Software view (processes, threads, timing)",
+    "type": "AADL software view",
+    "elements": [
+     {
+      "id": "e_Lp_datasetProcessing_dsrc_fromSource",
+      "name": "processing latency of datasetProcessing.dsrc (fromSource): min UNKNOWN, max UNKNOWN",
+      "symbol": "Lp_datasetProcessing_dsrc_fromSource",
+      "unit": "ms",
+      "fixed_value": 0.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/UNKNOWN",
+       "instance": "datasetProcessing.dsrc",
+       "key": "proc:datasetProcessing.dsrc:fromSource",
+       "flags": {},
+       "revision_meaning": ""
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/sampleWork.aadl",
+        "line": 127,
+        "property": "Latency (flow spec)",
+        "note": "authored 0 .. 0",
+        "value": [
+         0.0,
+         0.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lq_datasetProcessing_tg_taskA_samplesIn",
+      "name": "queuing delay at datasetProcessing.tg.taskA.samplesIn (Queue_Size 12 x 50 ms)",
+      "symbol": "Lq_datasetProcessing_tg_taskA_samplesIn",
+      "unit": "ms",
+      "fixed_value": 300.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "QUEUED",
+       "instance": "datasetProcessing.tg.taskA",
+       "key": "queue:datasetProcessing.tg.taskA.samplesIn",
+       "flags": {
+        "semantics_derived": true,
+        "endpoint_coupled": true,
+        "coupled_to": [
+         "proc:datasetProcessing.tg.taskA:flowThruThreadA"
+        ],
+        "variant_B": "semantics-derived interval [0.0, 600.0] fixed at its centre (the nominal value CAUSA uses as the zonotope centre)"
+       },
+       "revision_meaning": "queuing delay at the receiving port (Queue_Size x element delay); k<1: smaller queue or faster receiver; k=0: the receiver consumes each element on arrival"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/sampleWork.aadl",
+        "line": 24,
+        "property": "Queue_Size",
+        "note": "",
+        "value": [
+         12.0,
+         12.0
+        ],
+        "unit": ""
+       },
+       {
+        "file": "core-examples/flowlatencyexamples/sampleWork.aadl",
+        "line": 20,
+        "property": "Compute_Execution_Time",
+        "note": "queue element delay",
+        "value": [
+         40.0,
+         50.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_datasetProcessing_tg_taskA_flowThruThreadA",
+      "name": "processing latency of datasetProcessing.tg.taskA (flowThruThreadA): min PROCESSING_TIME, max PROCESSING_TIME",
+      "symbol": "Lp_datasetProcessing_tg_taskA_flowThruThreadA",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 40.0,
+       "max": 50.0,
+       "source": "authored range: Compute_Execution_Time @ core-examples/flowlatencyexamples/sampleWork.aadl:20",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 45.0,
+        "G": [
+         5.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "PROCESSING_TIME/PROCESSING_TIME",
+       "instance": "datasetProcessing.tg.taskA",
+       "key": "proc:datasetProcessing.tg.taskA:flowThruThreadA",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Compute_Execution_Time"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/sampleWork.aadl",
+        "line": 20,
+        "property": "Compute_Execution_Time",
+        "note": "min and max",
+        "value": [
+         40.0,
+         50.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lq_datasetProcessing_tg_taskB_samplesIn",
+      "name": "queuing delay at datasetProcessing.tg.taskB.samplesIn (Queue_Size 12 x 30 ms)",
+      "symbol": "Lq_datasetProcessing_tg_taskB_samplesIn",
+      "unit": "ms",
+      "fixed_value": 180.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "QUEUED",
+       "instance": "datasetProcessing.tg.taskB",
+       "key": "queue:datasetProcessing.tg.taskB.samplesIn",
+       "flags": {
+        "semantics_derived": true,
+        "endpoint_coupled": true,
+        "coupled_to": [
+         "proc:datasetProcessing.tg.taskB:flowThruThreadB"
+        ],
+        "variant_B": "semantics-derived interval [0.0, 360.0] fixed at its centre (the nominal value CAUSA uses as the zonotope centre)"
+       },
+       "revision_meaning": "queuing delay at the receiving port (Queue_Size x element delay); k<1: smaller queue or faster receiver; k=0: the receiver consumes each element on arrival"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/sampleWork.aadl",
+        "line": 36,
+        "property": "Queue_Size",
+        "note": "",
+        "value": [
+         12.0,
+         12.0
+        ],
+        "unit": ""
+       },
+       {
+        "file": "core-examples/flowlatencyexamples/sampleWork.aadl",
+        "line": 35,
+        "property": "Compute_Execution_Time",
+        "note": "queue element delay",
+        "value": [
+         20.0,
+         30.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_datasetProcessing_tg_taskB_flowThruThreadB",
+      "name": "processing latency of datasetProcessing.tg.taskB (flowThruThreadB): min PROCESSING_TIME, max PROCESSING_TIME",
+      "symbol": "Lp_datasetProcessing_tg_taskB_flowThruThreadB",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 20.0,
+       "max": 30.0,
+       "source": "authored range: Compute_Execution_Time @ core-examples/flowlatencyexamples/sampleWork.aadl:35",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 25.0,
+        "G": [
+         5.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "PROCESSING_TIME/PROCESSING_TIME",
+       "instance": "datasetProcessing.tg.taskB",
+       "key": "proc:datasetProcessing.tg.taskB:flowThruThreadB",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Compute_Execution_Time"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/sampleWork.aadl",
+        "line": 35,
+        "property": "Compute_Execution_Time",
+        "note": "min and max",
+        "value": [
+         20.0,
+         30.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lq_datasetProcessing_tg_taskC_samplesIn",
+      "name": "queuing delay at datasetProcessing.tg.taskC.samplesIn (Queue_Size 12 x 20 ms)",
+      "symbol": "Lq_datasetProcessing_tg_taskC_samplesIn",
+      "unit": "ms",
+      "fixed_value": 120.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "QUEUED",
+       "instance": "datasetProcessing.tg.taskC",
+       "key": "queue:datasetProcessing.tg.taskC.samplesIn",
+       "flags": {
+        "semantics_derived": true,
+        "endpoint_coupled": true,
+        "coupled_to": [
+         "proc:datasetProcessing.tg.taskC:flowThruThreadC"
+        ],
+        "variant_B": "semantics-derived interval [0.0, 240.0] fixed at its centre (the nominal value CAUSA uses as the zonotope centre)"
+       },
+       "revision_meaning": "queuing delay at the receiving port (Queue_Size x element delay); k<1: smaller queue or faster receiver; k=0: the receiver consumes each element on arrival"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/sampleWork.aadl",
+        "line": 48,
+        "property": "Queue_Size",
+        "note": "",
+        "value": [
+         12.0,
+         12.0
+        ],
+        "unit": ""
+       },
+       {
+        "file": "core-examples/flowlatencyexamples/sampleWork.aadl",
+        "line": 47,
+        "property": "Compute_Execution_Time",
+        "note": "queue element delay",
+        "value": [
+         10.0,
+         20.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_datasetProcessing_tg_taskC_flowThruThreadC",
+      "name": "processing latency of datasetProcessing.tg.taskC (flowThruThreadC): min PROCESSING_TIME, max PROCESSING_TIME",
+      "symbol": "Lp_datasetProcessing_tg_taskC_flowThruThreadC",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 10.0,
+       "max": 20.0,
+       "source": "authored range: Compute_Execution_Time @ core-examples/flowlatencyexamples/sampleWork.aadl:47",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 15.0,
+        "G": [
+         5.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "PROCESSING_TIME/PROCESSING_TIME",
+       "instance": "datasetProcessing.tg.taskC",
+       "key": "proc:datasetProcessing.tg.taskC:flowThruThreadC",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Compute_Execution_Time"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/sampleWork.aadl",
+        "line": 47,
+        "property": "Compute_Execution_Time",
+        "note": "min and max",
+        "value": [
+         10.0,
+         20.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lq_datasetProcessing_tg_taskD_samplesIn",
+      "name": "queuing delay at datasetProcessing.tg.taskD.samplesIn (Queue_Size 12 x 30 ms)",
+      "symbol": "Lq_datasetProcessing_tg_taskD_samplesIn",
+      "unit": "ms",
+      "fixed_value": 180.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "QUEUED",
+       "instance": "datasetProcessing.tg.taskD",
+       "key": "queue:datasetProcessing.tg.taskD.samplesIn",
+       "flags": {
+        "semantics_derived": true,
+        "endpoint_coupled": true,
+        "coupled_to": [
+         "proc:datasetProcessing.tg.taskD:flowThruThreadD"
+        ],
+        "variant_B": "semantics-derived interval [0.0, 360.0] fixed at its centre (the nominal value CAUSA uses as the zonotope centre)"
+       },
+       "revision_meaning": "queuing delay at the receiving port (Queue_Size x element delay); k<1: smaller queue or faster receiver; k=0: the receiver consumes each element on arrival"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/sampleWork.aadl",
+        "line": 60,
+        "property": "Queue_Size",
+        "note": "",
+        "value": [
+         12.0,
+         12.0
+        ],
+        "unit": ""
+       },
+       {
+        "file": "core-examples/flowlatencyexamples/sampleWork.aadl",
+        "line": 59,
+        "property": "Compute_Execution_Time",
+        "note": "queue element delay",
+        "value": [
+         20.0,
+         30.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_datasetProcessing_tg_taskD_flowThruThreadD",
+      "name": "processing latency of datasetProcessing.tg.taskD (flowThruThreadD): min PROCESSING_TIME, max PROCESSING_TIME",
+      "symbol": "Lp_datasetProcessing_tg_taskD_flowThruThreadD",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 20.0,
+       "max": 30.0,
+       "source": "authored range: Compute_Execution_Time @ core-examples/flowlatencyexamples/sampleWork.aadl:59",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 25.0,
+        "G": [
+         5.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "parametric",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "PROCESSING_TIME/PROCESSING_TIME",
+       "instance": "datasetProcessing.tg.taskD",
+       "key": "proc:datasetProcessing.tg.taskD:flowThruThreadD",
+       "flags": {},
+       "revision_meaning": "tighten the authored range of Compute_Execution_Time"
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/sampleWork.aadl",
+        "line": 59,
+        "property": "Compute_Execution_Time",
+        "note": "min and max",
+        "value": [
+         20.0,
+         30.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_Lp_datasetProcessing_dsnk_toSink",
+      "name": "processing latency of datasetProcessing.dsnk (toSink): min UNKNOWN, max UNKNOWN",
+      "symbol": "Lp_datasetProcessing_dsnk_toSink",
+      "unit": "ms",
+      "fixed_value": 0.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "UNKNOWN/UNKNOWN",
+       "instance": "datasetProcessing.dsnk",
+       "key": "proc:datasetProcessing.dsnk:toSink",
+       "flags": {},
+       "revision_meaning": ""
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/sampleWork.aadl",
+        "line": 136,
+        "property": "Latency (flow spec)",
+        "note": "authored 0 .. 0",
+        "value": [
+         0.0,
+         0.0
+        ],
+        "unit": "ms"
+       }
+      ]
+     },
+     {
+      "id": "e_L_datasetProcessing_processingflow",
+      "name": "end-to-end latency of datasetProcessing.processingflow",
+      "symbol": "L_datasetProcessing_processingflow",
+      "unit": "ms",
+      "uncertainty": {
+       "min": 870.0,
+       "max": 910.0,
+       "source": "derived: interval image of the sources through the affine sum (not authored)",
+       "type": "interval",
+       "zonotope": {
+        "type": "constrained_zonotope",
+        "center": 890.0,
+        "G": [
+         20.0
+        ],
+        "A": [],
+        "b": []
+       }
+      },
+      "classification": {
+       "uncertainty_category": "derived",
+       "source_domain": "software_timing"
+      },
+      "osate": {
+       "method": "END_TO_END",
+       "instance": "datasetProcessing",
+       "key": "etef:datasetProcessing_processingflow",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/sampleWork.aadl",
+        "line": 108,
+        "property": "end to end flow",
+        "note": "dsrc.fromSource -> incoming -> tg.flowThruThreadGroupA -> outgoing -> dsnk.toSink"
+       }
+      ]
+     },
+     {
+      "id": "e_L_datasetProcessing_processingflow_max",
+      "name": "required maximum latency of processingflow",
+      "symbol": "L_datasetProcessing_processingflow_max",
+      "unit": "ms",
+      "fixed_value": 2000.0,
+      "classification": {
+       "uncertainty_category": "fixed",
+       "source_domain": "requirement"
+      },
+      "osate": {
+       "method": "REQUIREMENT",
+       "instance": "datasetProcessing",
+       "key": "req:datasetProcessing_processingflow",
+       "flags": {}
+      },
+      "provenance": [
+       {
+        "file": "core-examples/flowlatencyexamples/sampleWork.aadl",
+        "line": 110,
+        "property": "Latency (end to end flow)",
+        "note": "1500.0 .. 2000.0 ms"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "consistency_relations": [
+   {
+    "id": "R_datasetProcessing_processingflow_1",
+    "from_element_id": "e_Lp_datasetProcessing_dsnk_toSink",
+    "to_element_id": "e_L_datasetProcessing_processingflow",
+    "operator": "affine",
+    "expression": "L_datasetProcessing_processingflow = 1.0*Lp_datasetProcessing_dsnk_toSink + 1.0*Lp_datasetProcessing_dsrc_fromSource + 1.0*Lp_datasetProcessing_tg_taskA_flowThruThreadA + 1.0*Lp_datasetProcessing_tg_taskB_flowThruThreadB + 1.0*Lp_datasetProcessing_tg_taskC_flowThruThreadC + 1.0*Lp_datasetProcessing_tg_taskD_flowThruThreadD + 1.0*Lq_datasetProcessing_tg_taskA_samplesIn + 1.0*Lq_datasetProcessing_tg_taskB_samplesIn + 1.0*Lq_datasetProcessing_tg_taskC_samplesIn + 1.0*Lq_datasetProcessing_tg_taskD_samplesIn",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of processingflow: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_datasetProcessing_processingflow_2",
+    "from_element_id": "e_Lp_datasetProcessing_dsrc_fromSource",
+    "to_element_id": "e_L_datasetProcessing_processingflow",
+    "operator": "affine",
+    "expression": "L_datasetProcessing_processingflow = 1.0*Lp_datasetProcessing_dsnk_toSink + 1.0*Lp_datasetProcessing_dsrc_fromSource + 1.0*Lp_datasetProcessing_tg_taskA_flowThruThreadA + 1.0*Lp_datasetProcessing_tg_taskB_flowThruThreadB + 1.0*Lp_datasetProcessing_tg_taskC_flowThruThreadC + 1.0*Lp_datasetProcessing_tg_taskD_flowThruThreadD + 1.0*Lq_datasetProcessing_tg_taskA_samplesIn + 1.0*Lq_datasetProcessing_tg_taskB_samplesIn + 1.0*Lq_datasetProcessing_tg_taskC_samplesIn + 1.0*Lq_datasetProcessing_tg_taskD_samplesIn",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of processingflow: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_datasetProcessing_processingflow_3",
+    "from_element_id": "e_Lp_datasetProcessing_tg_taskA_flowThruThreadA",
+    "to_element_id": "e_L_datasetProcessing_processingflow",
+    "operator": "affine",
+    "expression": "L_datasetProcessing_processingflow = 1.0*Lp_datasetProcessing_dsnk_toSink + 1.0*Lp_datasetProcessing_dsrc_fromSource + 1.0*Lp_datasetProcessing_tg_taskA_flowThruThreadA + 1.0*Lp_datasetProcessing_tg_taskB_flowThruThreadB + 1.0*Lp_datasetProcessing_tg_taskC_flowThruThreadC + 1.0*Lp_datasetProcessing_tg_taskD_flowThruThreadD + 1.0*Lq_datasetProcessing_tg_taskA_samplesIn + 1.0*Lq_datasetProcessing_tg_taskB_samplesIn + 1.0*Lq_datasetProcessing_tg_taskC_samplesIn + 1.0*Lq_datasetProcessing_tg_taskD_samplesIn",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of processingflow: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_datasetProcessing_processingflow_4",
+    "from_element_id": "e_Lp_datasetProcessing_tg_taskB_flowThruThreadB",
+    "to_element_id": "e_L_datasetProcessing_processingflow",
+    "operator": "affine",
+    "expression": "L_datasetProcessing_processingflow = 1.0*Lp_datasetProcessing_dsnk_toSink + 1.0*Lp_datasetProcessing_dsrc_fromSource + 1.0*Lp_datasetProcessing_tg_taskA_flowThruThreadA + 1.0*Lp_datasetProcessing_tg_taskB_flowThruThreadB + 1.0*Lp_datasetProcessing_tg_taskC_flowThruThreadC + 1.0*Lp_datasetProcessing_tg_taskD_flowThruThreadD + 1.0*Lq_datasetProcessing_tg_taskA_samplesIn + 1.0*Lq_datasetProcessing_tg_taskB_samplesIn + 1.0*Lq_datasetProcessing_tg_taskC_samplesIn + 1.0*Lq_datasetProcessing_tg_taskD_samplesIn",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of processingflow: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_datasetProcessing_processingflow_5",
+    "from_element_id": "e_Lp_datasetProcessing_tg_taskC_flowThruThreadC",
+    "to_element_id": "e_L_datasetProcessing_processingflow",
+    "operator": "affine",
+    "expression": "L_datasetProcessing_processingflow = 1.0*Lp_datasetProcessing_dsnk_toSink + 1.0*Lp_datasetProcessing_dsrc_fromSource + 1.0*Lp_datasetProcessing_tg_taskA_flowThruThreadA + 1.0*Lp_datasetProcessing_tg_taskB_flowThruThreadB + 1.0*Lp_datasetProcessing_tg_taskC_flowThruThreadC + 1.0*Lp_datasetProcessing_tg_taskD_flowThruThreadD + 1.0*Lq_datasetProcessing_tg_taskA_samplesIn + 1.0*Lq_datasetProcessing_tg_taskB_samplesIn + 1.0*Lq_datasetProcessing_tg_taskC_samplesIn + 1.0*Lq_datasetProcessing_tg_taskD_samplesIn",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of processingflow: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_datasetProcessing_processingflow_6",
+    "from_element_id": "e_Lp_datasetProcessing_tg_taskD_flowThruThreadD",
+    "to_element_id": "e_L_datasetProcessing_processingflow",
+    "operator": "affine",
+    "expression": "L_datasetProcessing_processingflow = 1.0*Lp_datasetProcessing_dsnk_toSink + 1.0*Lp_datasetProcessing_dsrc_fromSource + 1.0*Lp_datasetProcessing_tg_taskA_flowThruThreadA + 1.0*Lp_datasetProcessing_tg_taskB_flowThruThreadB + 1.0*Lp_datasetProcessing_tg_taskC_flowThruThreadC + 1.0*Lp_datasetProcessing_tg_taskD_flowThruThreadD + 1.0*Lq_datasetProcessing_tg_taskA_samplesIn + 1.0*Lq_datasetProcessing_tg_taskB_samplesIn + 1.0*Lq_datasetProcessing_tg_taskC_samplesIn + 1.0*Lq_datasetProcessing_tg_taskD_samplesIn",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of processingflow: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_datasetProcessing_processingflow_7",
+    "from_element_id": "e_Lq_datasetProcessing_tg_taskA_samplesIn",
+    "to_element_id": "e_L_datasetProcessing_processingflow",
+    "operator": "affine",
+    "expression": "L_datasetProcessing_processingflow = 1.0*Lp_datasetProcessing_dsnk_toSink + 1.0*Lp_datasetProcessing_dsrc_fromSource + 1.0*Lp_datasetProcessing_tg_taskA_flowThruThreadA + 1.0*Lp_datasetProcessing_tg_taskB_flowThruThreadB + 1.0*Lp_datasetProcessing_tg_taskC_flowThruThreadC + 1.0*Lp_datasetProcessing_tg_taskD_flowThruThreadD + 1.0*Lq_datasetProcessing_tg_taskA_samplesIn + 1.0*Lq_datasetProcessing_tg_taskB_samplesIn + 1.0*Lq_datasetProcessing_tg_taskC_samplesIn + 1.0*Lq_datasetProcessing_tg_taskD_samplesIn",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of processingflow: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_datasetProcessing_processingflow_8",
+    "from_element_id": "e_Lq_datasetProcessing_tg_taskB_samplesIn",
+    "to_element_id": "e_L_datasetProcessing_processingflow",
+    "operator": "affine",
+    "expression": "L_datasetProcessing_processingflow = 1.0*Lp_datasetProcessing_dsnk_toSink + 1.0*Lp_datasetProcessing_dsrc_fromSource + 1.0*Lp_datasetProcessing_tg_taskA_flowThruThreadA + 1.0*Lp_datasetProcessing_tg_taskB_flowThruThreadB + 1.0*Lp_datasetProcessing_tg_taskC_flowThruThreadC + 1.0*Lp_datasetProcessing_tg_taskD_flowThruThreadD + 1.0*Lq_datasetProcessing_tg_taskA_samplesIn + 1.0*Lq_datasetProcessing_tg_taskB_samplesIn + 1.0*Lq_datasetProcessing_tg_taskC_samplesIn + 1.0*Lq_datasetProcessing_tg_taskD_samplesIn",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of processingflow: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_datasetProcessing_processingflow_9",
+    "from_element_id": "e_Lq_datasetProcessing_tg_taskC_samplesIn",
+    "to_element_id": "e_L_datasetProcessing_processingflow",
+    "operator": "affine",
+    "expression": "L_datasetProcessing_processingflow = 1.0*Lp_datasetProcessing_dsnk_toSink + 1.0*Lp_datasetProcessing_dsrc_fromSource + 1.0*Lp_datasetProcessing_tg_taskA_flowThruThreadA + 1.0*Lp_datasetProcessing_tg_taskB_flowThruThreadB + 1.0*Lp_datasetProcessing_tg_taskC_flowThruThreadC + 1.0*Lp_datasetProcessing_tg_taskD_flowThruThreadD + 1.0*Lq_datasetProcessing_tg_taskA_samplesIn + 1.0*Lq_datasetProcessing_tg_taskB_samplesIn + 1.0*Lq_datasetProcessing_tg_taskC_samplesIn + 1.0*Lq_datasetProcessing_tg_taskD_samplesIn",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of processingflow: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "R_datasetProcessing_processingflow_10",
+    "from_element_id": "e_Lq_datasetProcessing_tg_taskD_samplesIn",
+    "to_element_id": "e_L_datasetProcessing_processingflow",
+    "operator": "affine",
+    "expression": "L_datasetProcessing_processingflow = 1.0*Lp_datasetProcessing_dsnk_toSink + 1.0*Lp_datasetProcessing_dsrc_fromSource + 1.0*Lp_datasetProcessing_tg_taskA_flowThruThreadA + 1.0*Lp_datasetProcessing_tg_taskB_flowThruThreadB + 1.0*Lp_datasetProcessing_tg_taskC_flowThruThreadC + 1.0*Lp_datasetProcessing_tg_taskD_flowThruThreadD + 1.0*Lq_datasetProcessing_tg_taskA_samplesIn + 1.0*Lq_datasetProcessing_tg_taskB_samplesIn + 1.0*Lq_datasetProcessing_tg_taskC_samplesIn + 1.0*Lq_datasetProcessing_tg_taskD_samplesIn",
+    "upr_type": "parametric",
+    "affine_coeff": 1.0,
+    "affine_offset": 0.0,
+    "description": "OSATE actual latency of processingflow: sum of contributors",
+    "provenance": "FlowLatencyAnalysisSwitch / LatencyReportEntry.getActualLatency (osate2 d1aa7f7)"
+   },
+   {
+    "id": "B_datasetProcessing_processingflow",
+    "from_element_id": "e_L_datasetProcessing_processingflow",
+    "to_element_id": "e_L_datasetProcessing_processingflow_max",
+    "operator": "<=",
+    "expression": "L_datasetProcessing_processingflow <= L_datasetProcessing_processingflow_max",
+    "upr_type": "constraint_based",
+    "upr_sigma": "guard: L_datasetProcessing_processingflow <= L_datasetProcessing_processingflow_max",
+    "description": "valhi(2000.0 ms) from Latency => 1500.0 .. 2000.0 ms",
+    "provenance": "core-examples/flowlatencyexamples/sampleWork.aadl:110"
+   }
+  ],
+  "provenance": {
+   "author": "osate/examples (SEI), extracted by tools/aadl",
+   "source": "osate/examples@8db5647c7d9d",
+   "semantics": "osate/osate2@d1aa7f7fbca3",
+   "root": "SensorProcessing.impl",
+   "scoped_parts": [
+    "L_datasetProcessing_processingflow",
+    "L_datasetProcessing_processingflow_max"
+   ],
+   "variant": "B"
+  }
+ }
+]

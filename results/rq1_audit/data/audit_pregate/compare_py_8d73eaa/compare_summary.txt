@@ -1,0 +1,8 @@
+fixtures  rules compared   79  rules with any difference 0
+v2_arr    rules compared   33  rules with any difference 0
+v2_ret    rules compared   33  rules with any difference 0
+mutants   rules compared  947  rules with any difference 3
+differing fields: 3
+  mutants |  | mutants/v2_ret/M5/building_hvac__U_max.json | MUT-M5 | decision | undecided | vacuous
+  mutants |  | mutants/v2_ret/M5/building_hvac__U_max.json | R-HVAC-2 | decision | undecided | irredundant
+  mutants |  | mutants/v2_ret/M5/smart_grid__f_min.json | R-GRID-1 | decision | undecided | irredundant

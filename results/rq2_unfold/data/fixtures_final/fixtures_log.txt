@@ -1,0 +1,29 @@
+# provenance analysis=f80429e65758 core=84262bf68497 declared=84262bf68497 pin_ok=1 matlab=25.1.0.2973910 (R2025a) Update 1 at=2026-10-03T14:14:55
+OK P01_free_intermediate 4 elements 12.86s
+OK P02_source_Ab_rows 3 elements 5.53s
+OK P03_joint_equations 4 elements 0.78s
+OK P04_correlated_sources 7 elements 0.60s
+OK P05_own_band_only_in_B 5 elements 0.49s
+OK P06_ancestor_closure 6 elements 0.54s
+OK P07_bilinear_remainder 4 elements 3.19s
+OK P08_asymmetric_remainder 2 elements 0.54s
+OK P09_nonlinear_chain 5 elements 0.57s
+OK P10_symbolic_affine_no_zeroing 8 elements 2.34s
+OK P11_undefined_and_refusal 10 elements 1.19s
+LOAD_REFUSED P11b_missing_value : load_mms_scenario:MissingUncertainty : Element "n" has neither uncertainty nor fixed_value.
+OK P12_limit_cuts_D 4 elements 0.13s
+OK P13_limit_not_cutting 4 elements 0.10s
+OK P14_limit_beyond_D 4 elements 0.14s
+OK P15_two_limits 5 elements 0.14s
+OK P16_no_limit 3 elements 0.09s
+OK P17_designation_missing 3 elements 0.19s
+OK P18_designation_declared 3 elements 0.15s
+LOAD_REFUSED P19_two_designations : mmscore:state:twoDesignations : element "v": 2 equations are marked "defining": true (SEMANTICS 12.9)
+OK lp_joint_tiny 4 elements 0.25s
+OK lp_tiny_contribution 3 elements 0.10s
+OK od1_intermediate_narrow_band 4 elements 0.17s
+OK od1_joint_determinations 3 elements 0.19s
+OK od1_source_Ab_through_relation 2 elements 0.12s
+OK two_model_shared_factor 3 elements 0.14s
+LOAD_REFUSED corr_transitive_chain : load_mms_scenario:CorrelationOverSubscribed : Source "s2" carries correlations summing to rho = 2 > 1. The marginal-preserving construct has no private share left; declare smaller rho values rather than letting the loader renormalise a declared correlation.
+OK cocome_mms 8 elements 0.79s

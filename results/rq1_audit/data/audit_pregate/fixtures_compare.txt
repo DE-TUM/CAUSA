@@ -1,0 +1,393 @@
+F01_simple_contradiction | q1.status | ok | defined
+F01_simple_contradiction | q1.group | ok | x
+F01_simple_contradiction | q1.redundancy | ok | not_assessed
+F01_simple_contradiction | q2.status | ok | defined
+F01_simple_contradiction | q2.group | ok | x
+F01_simple_contradiction | q2.redundancy | ok | not_assessed
+F01_simple_contradiction | group x rules | ok | q1 q2
+F01_simple_contradiction | group x contradiction | ok | 1
+F01_simple_contradiction | group x mus | ok | {q1 q2}
+F01_simple_contradiction | group x equivalence | ok | 
+F02_contradiction_via_sum_fact | q1.status | ok | defined
+F02_contradiction_via_sum_fact | q1.group | ok | x
+F02_contradiction_via_sum_fact | q1.redundancy | ok | not_assessed
+F02_contradiction_via_sum_fact | q2.status | ok | defined
+F02_contradiction_via_sum_fact | q2.group | ok | x
+F02_contradiction_via_sum_fact | q2.redundancy | ok | not_assessed
+F02_contradiction_via_sum_fact | q3.status | ok | defined
+F02_contradiction_via_sum_fact | q3.group | ok | x
+F02_contradiction_via_sum_fact | q3.redundancy | ok | not_assessed
+F02_contradiction_via_sum_fact | group x rules | ok | q1 q2 q3
+F02_contradiction_via_sum_fact | group x contradiction | ok | 1
+F02_contradiction_via_sum_fact | group x mus | ok | {q1 q2}
+F02_contradiction_via_sum_fact | group x equivalence | ok | 
+F03_contradiction_via_chain_fact | q1.status | ok | defined
+F03_contradiction_via_chain_fact | q1.group | ok | x
+F03_contradiction_via_chain_fact | q1.redundancy | ok | not_assessed
+F03_contradiction_via_chain_fact | q2.status | ok | defined
+F03_contradiction_via_chain_fact | q2.group | ok | x
+F03_contradiction_via_chain_fact | q2.redundancy | ok | not_assessed
+F03_contradiction_via_chain_fact | group x rules | ok | q1 q2
+F03_contradiction_via_chain_fact | group x contradiction | ok | 1
+F03_contradiction_via_chain_fact | group x mus | ok | {q1 q2}
+F03_contradiction_via_chain_fact | group x equivalence | ok | 
+F04_contradiction_via_unreachable_source | q1.status | ok | defined
+F04_contradiction_via_unreachable_source | q1.group | ok | z
+F04_contradiction_via_unreachable_source | q1.redundancy | ok | not_assessed
+F04_contradiction_via_unreachable_source | q2.status | ok | defined
+F04_contradiction_via_unreachable_source | q2.group | ok | z
+F04_contradiction_via_unreachable_source | q2.redundancy | ok | not_assessed
+F04_contradiction_via_unreachable_source | group z rules | ok | q1 q2
+F04_contradiction_via_unreachable_source | group z contradiction | ok | 1
+F04_contradiction_via_unreachable_source | group z mus | ok | {q1 q2}
+F04_contradiction_via_unreachable_source | group z equivalence | ok | 
+F05_redundancy_ret_by_arr | q1.status | ok | defined
+F05_redundancy_ret_by_arr | q1.conditional | ok | 0
+F05_redundancy_ret_by_arr | q1.group | ok | x
+F05_redundancy_ret_by_arr | q1.redundancy | ok | irredundant
+F05_redundancy_ret_by_arr | q2.status | ok | defined
+F05_redundancy_ret_by_arr | q2.conditional | ok | 1
+F05_redundancy_ret_by_arr | q2.group | ok | x
+F05_redundancy_ret_by_arr | q2.redundancy | ok | redundant
+F05_redundancy_ret_by_arr | group x rules | ok | q1 q2
+F05_redundancy_ret_by_arr | group x contradiction | ok | 0
+F05_redundancy_ret_by_arr | group x mus | ok | 
+F05_redundancy_ret_by_arr | group x equivalence | ok | 
+F06_redundancy_through_or | q1.status | ok | defined
+F06_redundancy_through_or | q1.conditional | ok | 0
+F06_redundancy_through_or | q1.group | ok | x
+F06_redundancy_through_or | q1.redundancy | ok | irredundant
+F06_redundancy_through_or | q2.status | ok | defined
+F06_redundancy_through_or | q2.conditional | ok | 1
+F06_redundancy_through_or | q2.group | ok | x
+F06_redundancy_through_or | q2.redundancy | ok | redundant
+F06_redundancy_through_or | q3.status | ok | defined
+F06_redundancy_through_or | q3.conditional | ok | 0
+F06_redundancy_through_or | q3.group | ok | x
+F06_redundancy_through_or | q3.redundancy | ok | redundant
+F06_redundancy_through_or | q4.status | ok | defined
+F06_redundancy_through_or | q4.conditional | ok | 1
+F06_redundancy_through_or | q4.group | ok | y
+F06_redundancy_through_or | q4.redundancy | ok | redundant
+F06_redundancy_through_or | q5.status | ok | defined
+F06_redundancy_through_or | q5.conditional | ok | 1
+F06_redundancy_through_or | q5.group | ok | y
+F06_redundancy_through_or | q5.redundancy | ok | redundant
+F06_redundancy_through_or | group x rules | ok | q1 q2 q3
+F06_redundancy_through_or | group x contradiction | ok | 0
+F06_redundancy_through_or | group x mus | ok | 
+F06_redundancy_through_or | group x equivalence | ok | 
+F06_redundancy_through_or | group y rules | ok | q4 q5
+F06_redundancy_through_or | group y contradiction | ok | 0
+F06_redundancy_through_or | group y mus | ok | 
+F06_redundancy_through_or | group y equivalence | ok | {q4 q5}
+F07_equivalence_group | q1.status | ok | defined
+F07_equivalence_group | q1.conditional | ok | 1
+F07_equivalence_group | q1.group | ok | x
+F07_equivalence_group | q1.redundancy | ok | redundant
+F07_equivalence_group | q2.status | ok | defined
+F07_equivalence_group | q2.conditional | ok | 1
+F07_equivalence_group | q2.group | ok | x
+F07_equivalence_group | q2.redundancy | ok | redundant
+F07_equivalence_group | q3.status | ok | defined
+F07_equivalence_group | q3.conditional | ok | 1
+F07_equivalence_group | q3.group | ok | x
+F07_equivalence_group | q3.redundancy | ok | redundant
+F07_equivalence_group | q4.status | ok | defined
+F07_equivalence_group | q4.conditional | ok | 0
+F07_equivalence_group | q4.group | ok | x
+F07_equivalence_group | q4.redundancy | ok | irredundant
+F07_equivalence_group | group x rules | ok | q1 q2 q3 q4
+F07_equivalence_group | group x contradiction | ok | 0
+F07_equivalence_group | group x mus | ok | 
+F07_equivalence_group | group x equivalence | ok | {q1 q2 q3}
+F08_eps_zero_edges | q1.status | ok | defined
+F08_eps_zero_edges | q1.conditional | ok | 0
+F08_eps_zero_edges | q1.group | ok | x
+F08_eps_zero_edges | q1.redundancy | ok | redundant
+F08_eps_zero_edges | q2.status | ok | defined
+F08_eps_zero_edges | q2.group | ok | x
+F08_eps_zero_edges | q2.redundancy | ok | irredundant
+F08_eps_zero_edges | q3.status | ok | defined
+F08_eps_zero_edges | q3.conditional | ok | 0
+F08_eps_zero_edges | q3.group | ok | x
+F08_eps_zero_edges | q3.redundancy | ok | vacuous
+F08_eps_zero_edges | q4.status | ok | defined
+F08_eps_zero_edges | q4.group | ok | y
+F08_eps_zero_edges | q4.redundancy | ok | irredundant
+F08_eps_zero_edges | q5.status | ok | defined
+F08_eps_zero_edges | q5.group | ok | y
+F08_eps_zero_edges | q5.redundancy | ok | irredundant
+F08_eps_zero_edges | group x rules | ok | q1 q2 q3
+F08_eps_zero_edges | group x contradiction | ok | 0
+F08_eps_zero_edges | group x mus | ok | 
+F08_eps_zero_edges | group x equivalence | ok | 
+F08_eps_zero_edges | group y rules | ok | q4 q5
+F08_eps_zero_edges | group y contradiction | ok | 0
+F08_eps_zero_edges | group y mus | ok | 
+F08_eps_zero_edges | group y equivalence | ok | 
+F09_undefined_retained | q1.status | ok | defined
+F09_undefined_retained | q1.conditional | ok | 1
+F09_undefined_retained | q1.group | ok | s1
+F09_undefined_retained | q1.redundancy | ok | redundant
+F09_undefined_retained | q2.status | ok | undefined
+F09_undefined_retained | q2.reasons | ok | ret_no_specification
+F09_undefined_retained | q3.status | ok | defined
+F09_undefined_retained | q3.group | ok | d
+F09_undefined_retained | q3.redundancy | ok | irredundant
+F09_undefined_retained | q4.status | ok | defined
+F09_undefined_retained | q4.conditional | ok | 0
+F09_undefined_retained | q4.group | ok | s1
+F09_undefined_retained | q4.redundancy | ok | redundant
+F09_undefined_retained | q5.status | ok | defined
+F09_undefined_retained | q5.group | ok | s1
+F09_undefined_retained | q5.redundancy | ok | irredundant
+F09_undefined_retained | group d rules | ok | q3
+F09_undefined_retained | group d contradiction | ok | 0
+F09_undefined_retained | group d mus | ok | 
+F09_undefined_retained | group d equivalence | ok | 
+F09_undefined_retained | group s1 rules | ok | q1 q4 q5
+F09_undefined_retained | group s1 contradiction | ok | 0
+F09_undefined_retained | group s1 mus | ok | 
+F09_undefined_retained | group s1 equivalence | ok | 
+F10_fixed_value_and_missing_value | q1.status | ok | defined
+F10_fixed_value_and_missing_value | q1.group | ok | k
+F10_fixed_value_and_missing_value | q1.redundancy | ok | not_assessed
+F10_fixed_value_and_missing_value | q2.status | ok | undefined
+F10_fixed_value_and_missing_value | q2.reasons | ok | arr_undefined_no_value
+F10_fixed_value_and_missing_value | q3.status | ok | defined
+F10_fixed_value_and_missing_value | q3.group | ok | k2
+F10_fixed_value_and_missing_value | q3.redundancy | ok | vacuous
+F10_fixed_value_and_missing_value | q4.status | ok | undefined
+F10_fixed_value_and_missing_value | q4.reasons | ok | ret_no_specification
+F10_fixed_value_and_missing_value | group k rules | ok | q1
+F10_fixed_value_and_missing_value | group k contradiction | ok | 1
+F10_fixed_value_and_missing_value | group k mus | ok | {q1}
+F10_fixed_value_and_missing_value | group k equivalence | ok | 
+F10_fixed_value_and_missing_value | group k2 rules | ok | q3
+F10_fixed_value_and_missing_value | group k2 contradiction | ok | 0
+F10_fixed_value_and_missing_value | group k2 mus | ok | 
+F10_fixed_value_and_missing_value | group k2 equivalence | ok | 
+F11_malformed_src | q1.status | ok | undefined
+F11_malformed_src | q1.reasons | ok | malformed_src
+F11_malformed_src | q2.status | ok | undefined
+F11_malformed_src | q2.reasons | ok | malformed_src
+F11_malformed_src | q3.status | ok | undefined
+F11_malformed_src | q3.reasons | ok | malformed_src
+F11_malformed_src | q4.status | ok | defined
+F11_malformed_src | q4.group | ok | x
+F11_malformed_src | q4.redundancy | ok | irredundant
+F11_malformed_src | group x rules | ok | q4
+F11_malformed_src | group x contradiction | ok | 0
+F11_malformed_src | group x mus | ok | 
+F11_malformed_src | group x equivalence | ok | 
+F12_consistent_irredundant | q1.status | ok | defined
+F12_consistent_irredundant | q1.group | ok | x
+F12_consistent_irredundant | q1.redundancy | ok | irredundant
+F12_consistent_irredundant | q2.status | ok | defined
+F12_consistent_irredundant | q2.group | ok | x
+F12_consistent_irredundant | q2.redundancy | ok | irredundant
+F12_consistent_irredundant | q3.status | ok | defined
+F12_consistent_irredundant | q3.group | ok | x
+F12_consistent_irredundant | q3.redundancy | ok | irredundant
+F12_consistent_irredundant | q4.status | ok | defined
+F12_consistent_irredundant | q4.group | ok | x
+F12_consistent_irredundant | q4.redundancy | ok | irredundant
+F12_consistent_irredundant | group x rules | ok | q1 q2 q3 q4
+F12_consistent_irredundant | group x contradiction | ok | 0
+F12_consistent_irredundant | group x mus | ok | 
+F12_consistent_irredundant | group x equivalence | ok | 
+F13_nonlinear_lambda | q1.status | ok | defined
+F13_nonlinear_lambda | q1.group | ok | x
+F13_nonlinear_lambda | q1.redundancy | ok | irredundant
+F13_nonlinear_lambda | q2.status | ok | defined
+F13_nonlinear_lambda | q2.group | ok | x
+F13_nonlinear_lambda | q2.redundancy | ok | irredundant
+F13_nonlinear_lambda | q3.status | ok | defined
+F13_nonlinear_lambda | q3.group | ok | y
+F13_nonlinear_lambda | q3.redundancy | ok | irredundant
+F13_nonlinear_lambda | q4.status | ok | defined
+F13_nonlinear_lambda | q4.group | ok | y
+F13_nonlinear_lambda | q4.redundancy | ok | irredundant
+F13_nonlinear_lambda | q5.status | ok | defined
+F13_nonlinear_lambda | q5.group | ok | z
+F13_nonlinear_lambda | q5.redundancy | ok | not_assessed
+F13_nonlinear_lambda | q6.status | ok | defined
+F13_nonlinear_lambda | q6.group | ok | z
+F13_nonlinear_lambda | q6.redundancy | ok | not_assessed
+F13_nonlinear_lambda | group x rules | ok | q1 q2
+F13_nonlinear_lambda | group x contradiction | ok | 0
+F13_nonlinear_lambda | group x mus | ok | 
+F13_nonlinear_lambda | group x equivalence | ok | 
+F13_nonlinear_lambda | group y rules | ok | q3 q4
+F13_nonlinear_lambda | group y contradiction | ok | 0
+F13_nonlinear_lambda | group y mus | ok | 
+F13_nonlinear_lambda | group y equivalence | ok | 
+F13_nonlinear_lambda | group z rules | ok | q5 q6
+F13_nonlinear_lambda | group z contradiction | ok | 1
+F13_nonlinear_lambda | group z mus | ok | {q5 q6}
+F13_nonlinear_lambda | group z equivalence | ok | 
+F14_unknown_gain | q1.status | ok | defined
+F14_unknown_gain | q1.corpus_issue | ok | 0
+F14_unknown_gain | q1.group | ok | u
+F14_unknown_gain | q1.redundancy | ok | irredundant
+F14_unknown_gain | q2.status | ok | defined
+F14_unknown_gain | q2.corpus_issue | ok | 1
+F14_unknown_gain | q2.group | ok | v
+F14_unknown_gain | q2.redundancy | ok | irredundant
+F14_unknown_gain | q3.status | ok | defined
+F14_unknown_gain | q3.corpus_issue | ok | 1
+F14_unknown_gain | q3.group | ok | v
+F14_unknown_gain | q3.redundancy | ok | irredundant
+F14_unknown_gain | q4.status | ok | defined
+F14_unknown_gain | q4.corpus_issue | ok | 1
+F14_unknown_gain | q4.group | ok | v
+F14_unknown_gain | q4.redundancy | ok | vacuous
+F14_unknown_gain | group u rules | ok | q1
+F14_unknown_gain | group u contradiction | ok | 0
+F14_unknown_gain | group u mus | ok | 
+F14_unknown_gain | group u equivalence | ok | 
+F14_unknown_gain | group v rules | ok | q2 q3 q4
+F14_unknown_gain | group v contradiction | ok | 0
+F14_unknown_gain | group v mus | ok | 
+F14_unknown_gain | group v equivalence | ok | 
+F15_unknown_gain_lambda | q1.status | ok | defined
+F15_unknown_gain_lambda | q1.corpus_issue | ok | 1
+F15_unknown_gain_lambda | q1.group | ok | v
+F15_unknown_gain_lambda | q1.redundancy | ok | irredundant
+F15_unknown_gain_lambda | q2.status | ok | defined
+F15_unknown_gain_lambda | q2.corpus_issue | ok | 1
+F15_unknown_gain_lambda | q2.group | ok | w
+F15_unknown_gain_lambda | q2.redundancy | ok | irredundant
+F15_unknown_gain_lambda | group v rules | ok | q1
+F15_unknown_gain_lambda | group v contradiction | ok | 0
+F15_unknown_gain_lambda | group v mus | ok | 
+F15_unknown_gain_lambda | group v equivalence | ok | 
+F15_unknown_gain_lambda | group w rules | ok | q2
+F15_unknown_gain_lambda | group w contradiction | ok | 0
+F15_unknown_gain_lambda | group w mus | ok | 
+F15_unknown_gain_lambda | group w equivalence | ok | 
+F16_value_limit_defines_retained | q1.status | ok | undefined
+F16_value_limit_defines_retained | q1.reasons | ok | ret_no_specification
+F16_value_limit_defines_retained | q2.status | ok | defined
+F16_value_limit_defines_retained | q2.group | ok | a
+F16_value_limit_defines_retained | q2.redundancy | ok | irredundant
+F16_value_limit_defines_retained | q3.status | ok | defined
+F16_value_limit_defines_retained | q3.group | ok | b
+F16_value_limit_defines_retained | q3.redundancy | ok | irredundant
+F16_value_limit_defines_retained | q4.status | ok | defined
+F16_value_limit_defines_retained | q4.group | ok | c
+F16_value_limit_defines_retained | q4.redundancy | ok | not_assessed
+F16_value_limit_defines_retained | q5.status | ok | undefined
+F16_value_limit_defines_retained | q5.reasons | ok | ret_limit_not_fixed
+F16_value_limit_defines_retained | group a rules | ok | q2
+F16_value_limit_defines_retained | group a contradiction | ok | 0
+F16_value_limit_defines_retained | group a mus | ok | 
+F16_value_limit_defines_retained | group a equivalence | ok | 
+F16_value_limit_defines_retained | group b rules | ok | q3
+F16_value_limit_defines_retained | group b contradiction | ok | 0
+F16_value_limit_defines_retained | group b mus | ok | 
+F16_value_limit_defines_retained | group b equivalence | ok | 
+F16_value_limit_defines_retained | group c rules | ok | q4
+F16_value_limit_defines_retained | group c contradiction | ok | 1
+F16_value_limit_defines_retained | group c mus | ok | {q4}
+F16_value_limit_defines_retained | group c equivalence | ok | 
+F17_slack_below_tolerance | q1.status | ok | defined
+F17_slack_below_tolerance | q1.conditional | ok | 0
+F17_slack_below_tolerance | q1.group | ok | u
+F17_slack_below_tolerance | q1.redundancy | ok | irredundant
+F17_slack_below_tolerance | q2.status | ok | defined
+F17_slack_below_tolerance | q2.conditional | ok | 0
+F17_slack_below_tolerance | q2.group | ok | u
+F17_slack_below_tolerance | q2.redundancy | ok | irredundant
+F17_slack_below_tolerance | group u rules | ok | q1 q2
+F17_slack_below_tolerance | group u contradiction | ok | 0
+F17_slack_below_tolerance | group u mus | ok | 
+F17_slack_below_tolerance | group u equivalence | ok | 
+F17_slack_below_tolerance | group u | NOTE near-boundary decision present
+M01_spec_bound | q1.status | ok | defined
+M01_spec_bound | q1.group | ok | g
+M01_spec_bound | q1.redundancy | ok | not_assessed
+M01_spec_bound | q2.status | ok | defined
+M01_spec_bound | q2.group | ok | g
+M01_spec_bound | q2.redundancy | ok | not_assessed
+M01_spec_bound | group g rules | ok | q1 q2
+M01_spec_bound | group g contradiction | ok | 1
+M01_spec_bound | group g mus | ok | {q1 q2}
+M01_spec_bound | group g equivalence | ok | 
+M02_affine_translation | q1.status | ok | defined
+M02_affine_translation | q1.conditional | ok | 0
+M02_affine_translation | q1.group | ok | u
+M02_affine_translation | q1.redundancy | ok | redundant
+M02_affine_translation | q2.status | ok | defined
+M02_affine_translation | q2.conditional | ok | 0
+M02_affine_translation | q2.group | ok | u
+M02_affine_translation | q2.redundancy | ok | redundant
+M02_affine_translation | q3.status | ok | defined
+M02_affine_translation | q3.conditional | ok | 0
+M02_affine_translation | q3.group | ok | u
+M02_affine_translation | q3.redundancy | ok | redundant
+M02_affine_translation | q4.status | ok | defined
+M02_affine_translation | q4.conditional | ok | 0
+M02_affine_translation | q4.group | ok | u
+M02_affine_translation | q4.redundancy | ok | redundant
+M02_affine_translation | group u rules | ok | q1 q2 q3 q4
+M02_affine_translation | group u contradiction | ok | 0
+M02_affine_translation | group u mus | ok | 
+M02_affine_translation | group u equivalence | ok | {q1 q2};{q3 q4}
+M03_chain_contradiction_after_mapping | q1.status | ok | defined
+M03_chain_contradiction_after_mapping | q1.group | ok | u
+M03_chain_contradiction_after_mapping | q1.redundancy | ok | not_assessed
+M03_chain_contradiction_after_mapping | q2.status | ok | defined
+M03_chain_contradiction_after_mapping | q2.group | ok | u
+M03_chain_contradiction_after_mapping | q2.redundancy | ok | not_assessed
+M03_chain_contradiction_after_mapping | group u rules | ok | q1 q2
+M03_chain_contradiction_after_mapping | group u contradiction | ok | 1
+M03_chain_contradiction_after_mapping | group u mus | ok | {q1 q2}
+M03_chain_contradiction_after_mapping | group u equivalence | ok | 
+M04_zero_gain | q1.status | ok | defined
+M04_zero_gain | q1.group | ok | v
+M04_zero_gain | q1.redundancy | ok | not_assessed
+M04_zero_gain | q2.status | ok | defined
+M04_zero_gain | q2.group | ok | v
+M04_zero_gain | q2.redundancy | ok | not_assessed
+M04_zero_gain | group v rules | ok | q1 q2
+M04_zero_gain | group v contradiction | ok | 1
+M04_zero_gain | group v mus | ok | {q1};{q2}
+M04_zero_gain | group v equivalence | ok | 
+M05_multi_edge_bound_max | q1.status | ok | defined
+M05_multi_edge_bound_max | q1.group | ok | x,y
+M05_multi_edge_bound_max | q1.redundancy | ok | not_assessed
+M05_multi_edge_bound_max | q2.status | ok | defined
+M05_multi_edge_bound_max | q2.group | ok | x,y
+M05_multi_edge_bound_max | q2.redundancy | ok | not_assessed
+M05_multi_edge_bound_max | q3.status | ok | defined
+M05_multi_edge_bound_max | q3.group | ok | x,y
+M05_multi_edge_bound_max | q3.redundancy | ok | not_assessed
+M05_multi_edge_bound_max | q4.status | ok | not_modelled
+M05_multi_edge_bound_max | group x,y rules | ok | q1 q2 q3
+M05_multi_edge_bound_max | group x,y contradiction | ok | 1
+M05_multi_edge_bound_max | group x,y mus | ok | {q1 q2 q3}
+M05_multi_edge_bound_max | group x,y equivalence | ok | 
+M06_spec_bound_retained | q1.status | ok | defined
+M06_spec_bound_retained | q1.conditional | ok | 1
+M06_spec_bound_retained | q1.group | ok | g
+M06_spec_bound_retained | q1.redundancy | ok | redundant
+M06_spec_bound_retained | q2.status | ok | defined
+M06_spec_bound_retained | q2.group | ok | g
+M06_spec_bound_retained | q2.redundancy | ok | irredundant
+M06_spec_bound_retained | q3.status | ok | defined
+M06_spec_bound_retained | q3.group | ok | h
+M06_spec_bound_retained | q3.redundancy | ok | irredundant
+M06_spec_bound_retained | q4.status | ok | defined
+M06_spec_bound_retained | q4.group | ok | g
+M06_spec_bound_retained | q4.redundancy | ok | irredundant
+M06_spec_bound_retained | group g rules | ok | q1 q2 q4
+M06_spec_bound_retained | group g contradiction | ok | 0
+M06_spec_bound_retained | group g mus | ok | 
+M06_spec_bound_retained | group g equivalence | ok | 
+M06_spec_bound_retained | group h rules | ok | q3
+M06_spec_bound_retained | group h contradiction | ok | 0
+M06_spec_bound_retained | group h mus | ok | 
+M06_spec_bound_retained | group h equivalence | ok | 
+fixtures: 23, mismatching items: 0

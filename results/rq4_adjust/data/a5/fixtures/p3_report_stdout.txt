@@ -1,0 +1,12 @@
+C2 fallback per subject: CAUSA-joint fired/solved, secondary fired/solved
+  Q01_basic        1 / 1    1 / 1
+  Q02_coupling_reversal 1 / 1    0 / 0
+  Q03_coupling_only_source 1 / 1    2 / 2
+  Q04_zero_centre  1 / 1    1 / 1
+  Q05_nonlinear_readback 1 / 1    1 / 1
+  Q06_cocome       0 / 1    0 / 0
+  Q08_exhaustive_cap 1 / 1    0 / 0
+  Q09_unrepresentable_k 1 / 1    1 / 1
+  Q10_codeviating_rounding 1 / 1    1 / 1
+  Q11_running_example 1 / 1    1 / 1
+elements: 10

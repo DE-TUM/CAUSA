@@ -1,0 +1,667 @@
+{
+ "id": "AixLib/AixLib.Airflow.WindowVentilation.Examples.VentilationFlowRateSimpleOpening",
+ "elements": [
+  {
+   "name": "winClrHeight",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "winClrWidth",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q__ashrae_winClrHeight",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__ashrae_winClrWidth",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__caciolo_winClrHeight",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__caciolo_winClrWidth",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__din16798_1_winClrHeight",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__din16798_1_winClrWidth",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__din16798_2_winClrHeight",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__din16798_2_winClrWidth",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__din4108_1_winClrHeight",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__din4108_1_winClrWidth",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__gidsPhaff_winClrHeight",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__gidsPhaff_winClrWidth",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__larsenHeiselberg_winClrHeight",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__larsenHeiselberg_winClrWidth",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__tang_winClrHeight",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__tang_winClrWidth",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__vdi2078_1_winClrHeight",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__vdi2078_1_winClrWidth",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__vdi2078_2_winClrHeight",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__vdi2078_2_winClrWidth",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__vdi2078_3_winClrHeight",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__vdi2078_3_winClrWidth",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__warrenParkins_winClrHeight",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__warrenParkins_winClrWidth",
+   "band": false,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "kind": "physical",
+   "target": "q__ashrae_winClrHeight",
+   "inputs": [
+    "winClrHeight"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R2",
+   "kind": "physical",
+   "target": "q__ashrae_winClrWidth",
+   "inputs": [
+    "winClrWidth"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R3",
+   "kind": "physical",
+   "target": "q__caciolo_winClrHeight",
+   "inputs": [
+    "winClrHeight"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R4",
+   "kind": "physical",
+   "target": "q__caciolo_winClrWidth",
+   "inputs": [
+    "winClrWidth"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R5",
+   "kind": "physical",
+   "target": "q__din16798_1_winClrHeight",
+   "inputs": [
+    "winClrHeight"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R6",
+   "kind": "physical",
+   "target": "q__din16798_1_winClrWidth",
+   "inputs": [
+    "winClrWidth"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R7",
+   "kind": "physical",
+   "target": "q__din16798_2_winClrHeight",
+   "inputs": [
+    "winClrHeight"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R8",
+   "kind": "physical",
+   "target": "q__din16798_2_winClrWidth",
+   "inputs": [
+    "winClrWidth"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R9",
+   "kind": "physical",
+   "target": "q__din4108_1_winClrHeight",
+   "inputs": [
+    "winClrHeight"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R10",
+   "kind": "physical",
+   "target": "q__din4108_1_winClrWidth",
+   "inputs": [
+    "winClrWidth"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R11",
+   "kind": "physical",
+   "target": "q__gidsPhaff_winClrHeight",
+   "inputs": [
+    "winClrHeight"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R12",
+   "kind": "physical",
+   "target": "q__gidsPhaff_winClrWidth",
+   "inputs": [
+    "winClrWidth"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R13",
+   "kind": "physical",
+   "target": "q__larsenHeiselberg_winClrHeight",
+   "inputs": [
+    "winClrHeight"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R14",
+   "kind": "physical",
+   "target": "q__larsenHeiselberg_winClrWidth",
+   "inputs": [
+    "winClrWidth"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R15",
+   "kind": "physical",
+   "target": "q__tang_winClrHeight",
+   "inputs": [
+    "winClrHeight"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R16",
+   "kind": "physical",
+   "target": "q__tang_winClrWidth",
+   "inputs": [
+    "winClrWidth"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R17",
+   "kind": "physical",
+   "target": "q__vdi2078_1_winClrHeight",
+   "inputs": [
+    "winClrHeight"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R18",
+   "kind": "physical",
+   "target": "q__vdi2078_1_winClrWidth",
+   "inputs": [
+    "winClrWidth"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R19",
+   "kind": "physical",
+   "target": "q__vdi2078_2_winClrHeight",
+   "inputs": [
+    "winClrHeight"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R20",
+   "kind": "physical",
+   "target": "q__vdi2078_2_winClrWidth",
+   "inputs": [
+    "winClrWidth"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R21",
+   "kind": "physical",
+   "target": "q__vdi2078_3_winClrHeight",
+   "inputs": [
+    "winClrHeight"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R22",
+   "kind": "physical",
+   "target": "q__vdi2078_3_winClrWidth",
+   "inputs": [
+    "winClrWidth"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R23",
+   "kind": "physical",
+   "target": "q__warrenParkins_winClrHeight",
+   "inputs": [
+    "winClrHeight"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R24",
+   "kind": "physical",
+   "target": "q__warrenParkins_winClrWidth",
+   "inputs": [
+    "winClrWidth"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  }
+ ],
+ "rules": [
+  {
+   "id": "B5__ashrae_winClrHeight",
+   "element": "q__ashrae_winClrHeight",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0012
+   }
+  },
+  {
+   "id": "B5__ashrae_winClrWidth",
+   "element": "q__ashrae_winClrWidth",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0008
+   }
+  },
+  {
+   "id": "B5__caciolo_winClrHeight",
+   "element": "q__caciolo_winClrHeight",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0012
+   }
+  },
+  {
+   "id": "B5__caciolo_winClrWidth",
+   "element": "q__caciolo_winClrWidth",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0008
+   }
+  },
+  {
+   "id": "B5__din16798_1_winClrHeight",
+   "element": "q__din16798_1_winClrHeight",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0012
+   }
+  },
+  {
+   "id": "B5__din16798_1_winClrWidth",
+   "element": "q__din16798_1_winClrWidth",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0008
+   }
+  },
+  {
+   "id": "B5__din16798_2_winClrHeight",
+   "element": "q__din16798_2_winClrHeight",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0012
+   }
+  },
+  {
+   "id": "B5__din16798_2_winClrWidth",
+   "element": "q__din16798_2_winClrWidth",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0008
+   }
+  },
+  {
+   "id": "B5__din4108_1_winClrHeight",
+   "element": "q__din4108_1_winClrHeight",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0012
+   }
+  },
+  {
+   "id": "B5__din4108_1_winClrWidth",
+   "element": "q__din4108_1_winClrWidth",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0008
+   }
+  },
+  {
+   "id": "B5__gidsPhaff_winClrHeight",
+   "element": "q__gidsPhaff_winClrHeight",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0012
+   }
+  },
+  {
+   "id": "B5__gidsPhaff_winClrWidth",
+   "element": "q__gidsPhaff_winClrWidth",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0008
+   }
+  },
+  {
+   "id": "B5__larsenHeiselberg_winClrHeight",
+   "element": "q__larsenHeiselberg_winClrHeight",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0012
+   }
+  },
+  {
+   "id": "B5__larsenHeiselberg_winClrWidth",
+   "element": "q__larsenHeiselberg_winClrWidth",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0008
+   }
+  },
+  {
+   "id": "B5__tang_winClrHeight",
+   "element": "q__tang_winClrHeight",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0012
+   }
+  },
+  {
+   "id": "B5__tang_winClrWidth",
+   "element": "q__tang_winClrWidth",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0008
+   }
+  },
+  {
+   "id": "B5__vdi2078_1_winClrHeight",
+   "element": "q__vdi2078_1_winClrHeight",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0012
+   }
+  },
+  {
+   "id": "B5__vdi2078_1_winClrWidth",
+   "element": "q__vdi2078_1_winClrWidth",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0008
+   }
+  },
+  {
+   "id": "B5__vdi2078_2_winClrHeight",
+   "element": "q__vdi2078_2_winClrHeight",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0012
+   }
+  },
+  {
+   "id": "B5__vdi2078_2_winClrWidth",
+   "element": "q__vdi2078_2_winClrWidth",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0008
+   }
+  },
+  {
+   "id": "B5__vdi2078_3_winClrHeight",
+   "element": "q__vdi2078_3_winClrHeight",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0012
+   }
+  },
+  {
+   "id": "B5__vdi2078_3_winClrWidth",
+   "element": "q__vdi2078_3_winClrWidth",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0008
+   }
+  },
+  {
+   "id": "B5__warrenParkins_winClrHeight",
+   "element": "q__warrenParkins_winClrHeight",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0012
+   }
+  },
+  {
+   "id": "B5__warrenParkins_winClrWidth",
+   "element": "q__warrenParkins_winClrWidth",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0008
+   }
+  }
+ ]
+}

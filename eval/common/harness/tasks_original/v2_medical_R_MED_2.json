@@ -1,0 +1,11 @@
+[
+ {
+  "id": "v2/medical/R-MED-2",
+  "file": "data/CPS-MMS-dataset/icu_hemodynamics_mms.json",
+  "sid": "med_mms_01_icu_patient_monitoring",
+  "element": "CO",
+  "kind": "mag",
+  "eps": 1.0,
+  "rule_element": "CO_min"
+ }
+]

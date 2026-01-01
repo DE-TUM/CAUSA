@@ -1,0 +1,29 @@
+{
+  "id": "F04_contradiction_via_unreachable_source",
+  "covers": ["contradiction through an unreachable source"],
+  "elements": [
+    {"name": "s1", "band": true,  "value": null},
+    {"name": "s2", "band": true,  "value": null},
+    {"name": "k",  "band": false, "value": 3.0},
+    {"name": "z",  "band": true,  "value": null},
+    {"name": "w",  "band": true,  "value": null}
+  ],
+  "relations": [
+    {"id": "R1", "kind": "physical", "target": "z", "inputs": ["s1", "k"], "form": "affine", "coeffs": [1, 1], "offset": 0},
+    {"id": "R2", "kind": "physical", "target": "w", "inputs": ["s2", "z"], "form": "affine", "coeffs": [1, 1], "offset": 0}
+  ],
+  "rules": [
+    {"id": "q1", "element": "z", "phi": {"op": "src", "eps": {"s1": 0}}},
+    {"id": "q2", "element": "z", "phi": {"op": "nondeg", "k": "arr"}}
+  ],
+  "expected": {
+    "rules": {
+      "q1": {"status": "defined", "group": ["z"], "redundancy": "not_assessed"},
+      "q2": {"status": "defined", "group": ["z"], "redundancy": "not_assessed"}
+    },
+    "groups": [
+      {"base_elements": ["z"], "rules": ["q1", "q2"], "contradiction": true, "mus": [["q1", "q2"]], "equivalence_classes": []}
+    ]
+  },
+  "derivation": "The sources are s1 and s2. k is a fixed-value root, not a source. z has two input elements (s1, k), so it is not mapped [C]. s2 does not reach z (it reaches only w), so fact F2 gives a_z(s2)=0. No nonlinear relation, so a(lambda)=0. q1: a(s1)<=0. Then r <= a(s1)+a(s2)+a(lambda) = 0, which contradicts q2: r>0. An implementation that left a_z(s2) free would call this sat, so the unreachable source is what makes the contradiction. Each rule alone is sat. The only MUS is {q1,q2}."
+}

@@ -1,0 +1,7 @@
+{
+ "tasks": "subjects/fixtures/rq34/tasks_fixtures.json",
+ "tag": "fixtures",
+ "out": "results/rq4_adjust/rerun/coupled_fixtures",
+ "remainderMode": "fixed",
+ "note": "Fixtures F1-F3 (Q02, Q10, Q11) and the 349 revision checks: A5 fixture run, fixed remainder."
+}

@@ -1,0 +1,114 @@
+[
+ {
+  "scenario": "aadl_stabilator_aircraftstabilator_i",
+  "root": "AircraftStabilator.i",
+  "etef": "critical1",
+  "element": "L_critical1",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 15.0,
+  "req_hi": 20.0,
+  "req_file": "PSSAFlightControlEGI/AircraftStabilator.aadl",
+  "req_line": 260,
+  "rules": [
+   {
+    "id": "aadl_stabilator_aircraftstabilator_i/critical1/valhi",
+    "kind": "limit_hi",
+    "limit": 20.0
+   },
+   {
+    "id": "aadl_stabilator_aircraftstabilator_i/critical1/mag",
+    "kind": "mag",
+    "eps": 2.5
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_stabilator_aircraftstabilator_i",
+  "root": "AircraftStabilator.i",
+  "etef": "critical2",
+  "element": "L_critical2",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "A",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 15.0,
+  "req_hi": 20.0,
+  "req_file": "PSSAFlightControlEGI/AircraftStabilator.aadl",
+  "req_line": 265,
+  "rules": [
+   {
+    "id": "aadl_stabilator_aircraftstabilator_i/critical2/valhi",
+    "kind": "limit_hi",
+    "limit": 20.0
+   },
+   {
+    "id": "aadl_stabilator_aircraftstabilator_i/critical2/mag",
+    "kind": "mag",
+    "eps": 2.5
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_stabilator_aircraftstabilator_i_b",
+  "root": "AircraftStabilator.i",
+  "etef": "critical1",
+  "element": "L_critical1",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 15.0,
+  "req_hi": 20.0,
+  "req_file": "PSSAFlightControlEGI/AircraftStabilator.aadl",
+  "req_line": 260,
+  "rules": [
+   {
+    "id": "aadl_stabilator_aircraftstabilator_i_b/critical1/valhi",
+    "kind": "limit_hi",
+    "limit": 20.0
+   },
+   {
+    "id": "aadl_stabilator_aircraftstabilator_i_b/critical1/mag",
+    "kind": "mag",
+    "eps": 2.5
+   }
+  ]
+ },
+ {
+  "scenario": "aadl_stabilator_aircraftstabilator_i_b",
+  "root": "AircraftStabilator.i",
+  "etef": "critical2",
+  "element": "L_critical2",
+  "owner": "",
+  "rule_type": "end_to_end",
+  "req_property": "Latency (end to end flow)",
+  "variant": "B",
+  "enclosure": false,
+  "order_dependent": false,
+  "req_lo": 15.0,
+  "req_hi": 20.0,
+  "req_file": "PSSAFlightControlEGI/AircraftStabilator.aadl",
+  "req_line": 265,
+  "rules": [
+   {
+    "id": "aadl_stabilator_aircraftstabilator_i_b/critical2/valhi",
+    "kind": "limit_hi",
+    "limit": 20.0
+   },
+   {
+    "id": "aadl_stabilator_aircraftstabilator_i_b/critical2/mag",
+    "kind": "mag",
+    "eps": 2.5
+   }
+  ]
+ }
+]

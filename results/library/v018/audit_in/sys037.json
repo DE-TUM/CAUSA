@@ -1,0 +1,439 @@
+{
+ "id": "MSL/Modelica.Magnetic.FluxTubes.Examples.BasicExamples.QuadraticCoreAirgap",
+ "elements": [
+  {
+   "name": "a",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "delta",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "l",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q__airGap_a",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__airGap_b",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__airGap_l",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__leftLeg_a",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__leftLeg_b",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__leftLeg_l",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__lowerYoke_a",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__lowerYoke_b",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__lowerYoke_l",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__rightLeg_a",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__rightLeg_b",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__rightLeg_l",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__upperYoke_a",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__upperYoke_b",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__upperYoke_l",
+   "band": false,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "kind": "physical",
+   "target": "q__airGap_a",
+   "inputs": [
+    "a"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R2",
+   "kind": "physical",
+   "target": "q__airGap_b",
+   "inputs": [
+    "a"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R3",
+   "kind": "physical",
+   "target": "q__airGap_l",
+   "inputs": [
+    "delta"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R4",
+   "kind": "physical",
+   "target": "q__leftLeg_a",
+   "inputs": [
+    "a"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R5",
+   "kind": "physical",
+   "target": "q__leftLeg_b",
+   "inputs": [
+    "a"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R6",
+   "kind": "physical",
+   "target": "q__leftLeg_l",
+   "inputs": [
+    "a",
+    "l"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0,
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R7",
+   "kind": "physical",
+   "target": "q__lowerYoke_a",
+   "inputs": [
+    "a"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R8",
+   "kind": "physical",
+   "target": "q__lowerYoke_b",
+   "inputs": [
+    "a"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R9",
+   "kind": "physical",
+   "target": "q__lowerYoke_l",
+   "inputs": [
+    "a",
+    "l"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0,
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R10",
+   "kind": "physical",
+   "target": "q__rightLeg_a",
+   "inputs": [
+    "a"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R11",
+   "kind": "physical",
+   "target": "q__rightLeg_b",
+   "inputs": [
+    "a"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R12",
+   "kind": "physical",
+   "target": "q__rightLeg_l",
+   "inputs": [
+    "a",
+    "delta",
+    "l"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0,
+    -1.0,
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R13",
+   "kind": "physical",
+   "target": "q__upperYoke_a",
+   "inputs": [
+    "a"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R14",
+   "kind": "physical",
+   "target": "q__upperYoke_b",
+   "inputs": [
+    "a"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R15",
+   "kind": "physical",
+   "target": "q__upperYoke_l",
+   "inputs": [
+    "a",
+    "l"
+   ],
+   "form": "affine",
+   "coeffs": [
+    -1.0,
+    1.0
+   ],
+   "offset": 0.0
+  }
+ ],
+ "rules": [
+  {
+   "id": "B5__airGap_a",
+   "element": "q__airGap_a",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__airGap_b",
+   "element": "q__airGap_b",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__airGap_l",
+   "element": "q__airGap_l",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0001
+   }
+  },
+  {
+   "id": "B5__leftLeg_a",
+   "element": "q__leftLeg_a",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__leftLeg_b",
+   "element": "q__leftLeg_b",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__leftLeg_l",
+   "element": "q__leftLeg_l",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0003
+   }
+  },
+  {
+   "id": "B5__lowerYoke_a",
+   "element": "q__lowerYoke_a",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__lowerYoke_b",
+   "element": "q__lowerYoke_b",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__lowerYoke_l",
+   "element": "q__lowerYoke_l",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0003
+   }
+  },
+  {
+   "id": "B5__rightLeg_a",
+   "element": "q__rightLeg_a",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__rightLeg_b",
+   "element": "q__rightLeg_b",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__rightLeg_l",
+   "element": "q__rightLeg_l",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0003
+   }
+  },
+  {
+   "id": "B5__upperYoke_a",
+   "element": "q__upperYoke_a",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__upperYoke_b",
+   "element": "q__upperYoke_b",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0002
+   }
+  },
+  {
+   "id": "B5__upperYoke_l",
+   "element": "q__upperYoke_l",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0003
+   }
+  }
+ ]
+}

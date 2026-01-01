@@ -1,0 +1,477 @@
+{
+ "provenance": "# provenance analysis=bfa3f8078e35 core=n/a declared=n/a python=3.14.3 at=2026-10-03T15:02:15 generator=audit/tools/mutate_v2.py from=audit/out_v21run/v2_arr.csv;audit/out_v21run/v2_ret.csv;audit/inputs/v2_arr/*.json;audit/inputs/v2_ret/*.json",
+ "id": "mut_v2_ret_M3_water_process__R-WATER-2",
+ "source_file": "data/CPS-MMS-dataset/water_dosing_thermal_mms.json",
+ "elements": [
+  {
+   "name": "FIT101",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_prev",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Q_p1_rated",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Q_p1out",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Q_net",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "LIT101",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "PMP101",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_static",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "valve_open",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "P_pump",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Q_total",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "R_dose",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Cl_demand",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "pH_raw",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Cl_applied",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Cl_res",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "AIT202",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "XMEAS21",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "T_feed",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "F_A",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "F_C",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "k_rxn",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "F_AC",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Q_rxn",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Q_cool",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "XMEAS11",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "LIT_max",
+   "band": false,
+   "value": 800.0
+  },
+  {
+   "name": "pH_max",
+   "band": false,
+   "value": 8.5
+  },
+  {
+   "name": "T_max",
+   "band": false,
+   "value": 150.0
+  },
+  {
+   "name": "Cl_max",
+   "band": false,
+   "value": 4.0
+  },
+  {
+   "name": "Q_max",
+   "band": false,
+   "value": 5.0
+  }
+ ],
+ "relations": [
+  {
+   "id": "CR1",
+   "kind": "rule_edge",
+   "bounded": "LIT101",
+   "bound": "LIT_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR2",
+   "kind": "rule_edge",
+   "bounded": "AIT202",
+   "bound": "pH_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR3",
+   "kind": "rule_edge",
+   "bounded": "XMEAS11",
+   "bound": "T_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR4",
+   "kind": "rule_edge",
+   "bounded": "Cl_res",
+   "bound": "Cl_max",
+   "operator": "<="
+  },
+  {
+   "id": "CR5",
+   "kind": "rule_edge",
+   "bounded": "Q_total",
+   "bound": "Q_max",
+   "operator": "<="
+  },
+  {
+   "id": "QP11+QP12",
+   "kind": "physical",
+   "target": "Q_p1out",
+   "inputs": [
+    "Q_p1_rated",
+    "PMP101"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9999999999697012,
+    2.349999999928798
+   ],
+   "offset": 0
+  },
+  {
+   "id": "QNET1+QNET2",
+   "kind": "physical",
+   "target": "Q_net",
+   "inputs": [
+    "FIT101",
+    "Q_p1out"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9999999999621424,
+    -0.9999999999697012
+   ],
+   "offset": 0
+  },
+  {
+   "id": "LIT1+LIT2",
+   "kind": "physical",
+   "target": "LIT101",
+   "inputs": [
+    "L_prev",
+    "Q_net"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0000000000273963,
+    66.69999985812565
+   ],
+   "offset": 0
+  },
+  {
+   "id": "PPMP1+PPMP2",
+   "kind": "physical",
+   "target": "P_pump",
+   "inputs": [
+    "P_static",
+    "PMP101"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.000000000139778,
+    2.0000000000575113
+   ],
+   "offset": 0
+  },
+  {
+   "id": "QTOT1+QTOT2",
+   "kind": "physical",
+   "target": "Q_total",
+   "inputs": [
+    "P_pump",
+    "valve_open"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.3999999999292358,
+    3.499999999823089
+   ],
+   "offset": 0
+  },
+  {
+   "id": "CLAP1+CLAP2",
+   "kind": "physical",
+   "target": "Cl_applied",
+   "inputs": [
+    "R_dose",
+    "FIT101"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.3999999999670934,
+    -0.7999999999785957
+   ],
+   "offset": 0
+  },
+  {
+   "id": "CLRES1+CLRES2",
+   "kind": "physical",
+   "target": "Cl_res",
+   "inputs": [
+    "Cl_applied",
+    "Cl_demand"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9999999999732445,
+    -1.000000000139778
+   ],
+   "offset": 0
+  },
+  {
+   "id": "AIT1+AIT2",
+   "kind": "physical",
+   "target": "AIT202",
+   "inputs": [
+    "pH_raw",
+    "Cl_applied"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0000000000614093,
+    0.10000000005838672
+   ],
+   "offset": 0
+  },
+  {
+   "id": "FAC1+FAC2",
+   "kind": "physical",
+   "target": "F_AC",
+   "inputs": [
+    "F_A",
+    "F_C"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.9999999998437186,
+    0.9999999998437186
+   ],
+   "offset": 0
+  },
+  {
+   "id": "QRXN1+QRXN2",
+   "kind": "physical",
+   "target": "Q_rxn",
+   "inputs": [
+    "F_AC",
+    "k_rxn"
+   ],
+   "form": "affine",
+   "coeffs": [
+    0.5000000000067084,
+    4.799109999620299
+   ],
+   "offset": 0
+  },
+  {
+   "id": "QCOOL1+QCOOL2",
+   "kind": "physical",
+   "target": "Q_cool",
+   "inputs": [
+    "XMEAS21",
+    "Q_total"
+   ],
+   "form": "affine",
+   "coeffs": [
+    33.29999999776567,
+    3.910942285705638
+   ],
+   "offset": 0
+  },
+  {
+   "id": "XMEAS1+XMEAS2+XMEAS3",
+   "kind": "physical",
+   "target": "XMEAS11",
+   "inputs": [
+    "T_feed",
+    "Q_rxn",
+    "Q_cool"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.000000000001617,
+    0.9999999998437186,
+    -1.0000000002349085
+   ],
+   "offset": 0
+  }
+ ],
+ "rules": [
+  {
+   "id": "R-WATER-1",
+   "element": "pH_max",
+   "phi": {
+    "op": "mag",
+    "k": "ret",
+    "eps": 0.3
+   }
+  },
+  {
+   "id": "R-WATER-2",
+   "element": "Cl_max",
+   "phi": {
+    "op": "and",
+    "args": [
+     {
+      "op": "mag",
+      "k": "ret",
+      "eps": 0.5
+     },
+     {
+      "op": "nondeg",
+      "k": "ret"
+     }
+    ]
+   }
+  },
+  {
+   "id": "R-WATER-3",
+   "element": "T_max",
+   "phi": {
+    "op": "src",
+    "eps": [
+     {
+      "source": "FIT101",
+      "eps": 5
+     },
+     {
+      "source": "XMEAS21",
+      "eps": 10
+     }
+    ]
+   }
+  },
+  {
+   "id": "MUT-M3",
+   "element": "Cl_max",
+   "phi": {
+    "op": "mag",
+    "k": "ret",
+    "eps": 1.0
+   }
+  }
+ ],
+ "mutation": {
+  "op": "M3",
+  "class": "redundancy",
+  "reading": "ret",
+  "domain": "water_process",
+  "site_element": "Cl_max",
+  "base": "Cl_res",
+  "target_rule": "R-WATER-2",
+  "injected": [
+   "MUT-M3"
+  ],
+  "control": false,
+  "steps_closure": 5,
+  "steps_full": 30
+ },
+ "expected": {
+  "rules": {
+   "R-WATER-1": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "R-WATER-2": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "R-WATER-3": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "MUT-M3": {
+    "status": "defined",
+    "decision": "redundant"
+   }
+  },
+  "mutant_group": {
+   "base": "Cl_res",
+   "mus": [],
+   "equivalence_classes_with_injected": []
+  },
+  "other_groups": "no MUS and no equivalence class (as at baseline)"
+ }
+}

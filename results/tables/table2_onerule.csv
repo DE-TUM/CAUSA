@@ -1,0 +1,7 @@
+row,old_models,old_elements,old_relations,old_sources,old_scoped,old_rules,old_source,new_models,new_elements,new_relations,new_sources,new_scoped,new_rules,note
+UncertainTree,52,146,60,25,1,2,paper Table II (user 2026-10-22),4,35,18,8,1,2,15 scenario files of one brake model collapse to their distinct elements (name + value)
+CoCoME,6,8,8,4,1,,results/tables/t1_subjects.tex (sources = source-instances),6,8,3,4,1,2,cocome_mms.json; the affine re-expression file is not evaluated; rules: the value limit RT <= 13.2 and the arriving bound
+Modelica libraries,1430,5856,1688,259,779,779,paper Table II (user 2026-10-22),1430,6186,1688,259,779,779,82 systems (LibraryCorpus 3e5ed1fa); old elements are from the ee7ed650 export (3e5ed1fa lists record fields and non-physical parameters)
+CPS-MMS corpus (v2),59,432,425,167,28,,results/tables/t1_subjects.tex (relations incl. rule edges per slot; sources = source-instances; 28 = RQ2 parts),60,434,172,208,26,33,33 declared rules on 26 elements
+AADL variant A,,,,,,,,21,279,102,144,36,72,21 authored requirements; 7 subject folders (6 OSATE example systems)
+AADL variant B,,,,,,,,21,279,102,48,36,72,authored uncertainty only; semantics-derived sources fixed

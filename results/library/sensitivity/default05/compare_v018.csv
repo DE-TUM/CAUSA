@@ -1,0 +1,86 @@
+group,number,v36c03686,v018dd88f,changed,source
+lib_numbers.tex,\libSys,82,82,,stage_h.py
+lib_numbers.tex,\libSrc,259,259,,stage_h.py
+lib_numbers.tex,\libQ,901,927,CHANGED,stage_h.py
+lib_numbers.tex,\libRules,766,779,CHANGED,stage_h.py
+lib_numbers.tex,\libRuleSys,74,74,,stage_h.py
+lib_numbers.tex,\libViol,394,401,CHANGED,stage_h.py
+lib_numbers.tex,\libViolMulti,45,47,CHANGED,stage_h.py
+lib_numbers.tex,\libNL,26,33,CHANGED,stage_h.py
+lib_numbers.tex,\libConf,18,25,CHANGED,stage_h.py
+lib_numbers.tex,\libBest,45,45,,stage_h.py
+lib_numbers.tex,\libMV,45,47,CHANGED,stage_h.py
+lib_numbers.tex,\libUnreal,80,80,,stage_h.py
+lib_numbers.tex,\libExcess,0.79,0.77,CHANGED,stage_h.py
+lib_numbers.tex,\libUniform,0.53,0.55,CHANGED,stage_h.py
+lib_numbers.tex,\libSampled,75,99,CHANGED,stage_h.py
+lib_numbers.tex,\libTight,0,0,,stage_h.py
+lib_numbers.tex,\libWider,75,99,CHANGED,stage_h.py
+lib_numbers.tex,\libCross,784,803,CHANGED,stage_h.py
+lib_numbers.tex,\libCrossTotal,849,868,CHANGED,stage_h.py
+lib_numbers.tex,\libRealStd,14,14,,stage_h.py
+lib_numbers.tex,\libUnrealStd,14,14,,stage_h.py
+lib_numbers.tex,\libUndecStd,0,0,,stage_h.py
+lib_numbers.tex,\libRealMixed,2,2,,stage_h.py
+lib_numbers.tex,\libUnrealMixed,17,17,,stage_h.py
+lib_numbers.tex,\libUndecMixed,0,0,,stage_h.py
+lib_numbers.tex,\libRealDef,298,305,CHANGED,stage_h.py
+lib_numbers.tex,\libUnrealDef,49,49,,stage_h.py
+lib_numbers.tex,\libUndecDef,0,0,,stage_h.py
+Characterize,traced quantities,901,927,CHANGED,quantities.json
+Characterize,nonlinear quantities,75,99,CHANGED,quantities.json
+Characterize,unevaluable quantities (resolution problems),607,1,CHANGED,quantities.json
+Selection,systems,82,82,,selected.csv
+Selection,sources,259,259,,sources_intervals.csv
+Score,rules violated,394,401,CHANGED,run_full_score.csv
+Score,rules at_bound,327,329,CHANGED,run_full_score.csv
+Score,rules holds,45,49,CHANGED,run_full_score.csv
+Score,rules (total),766,779,CHANGED,run_full_score.csv
+Adjust strategies (E6),CAUSA (reference) applicable,77,78,CHANGED,run_full_E6_summary.json
+Adjust strategies (E6),CAUSA (reference) total,48.37129659863265,49.05711917815703,CHANGED,run_full_E6_summary.json
+Adjust strategies (E6),CAUSA (reference) ratio_to_causa,1.0,1.0,,run_full_E6_summary.json
+Adjust strategies (E6),CAUSA (reference) more_than_causa,0,0,,run_full_E6_summary.json
+Adjust strategies (E6),CAUSA (reference) max_ratio,1.0,1.0,,run_full_E6_summary.json
+Adjust strategies (E6),CAUSA (reference) failing,0,0,,run_full_E6_summary.json
+Adjust strategies (E6),CAUSA w/o constraints applicable,76,77,CHANGED,run_full_E6_summary.json
+Adjust strategies (E6),CAUSA w/o constraints total,46.211087577108934,46.34826178835722,CHANGED,run_full_E6_summary.json
+Adjust strategies (E6),CAUSA w/o constraints ratio_to_causa,1.001183463687388,1.0025651407767073,CHANGED,run_full_E6_summary.json
+Adjust strategies (E6),CAUSA w/o constraints more_than_causa,6,8,CHANGED,run_full_E6_summary.json
+Adjust strategies (E6),CAUSA w/o constraints max_ratio,1.153053467264248,1.153053467264248,,run_full_E6_summary.json
+Adjust strategies (E6),CAUSA w/o constraints failing,0,0,,run_full_E6_summary.json
+Adjust strategies (E6),greedy by contribution applicable,77,78,CHANGED,run_full_E6_summary.json
+Adjust strategies (E6),greedy by contribution total,48.371296595921976,49.34450967774825,CHANGED,run_full_E6_summary.json
+Adjust strategies (E6),greedy by contribution ratio_to_causa,0.9999999999439613,1.0058582832503378,CHANGED,run_full_E6_summary.json
+Adjust strategies (E6),greedy by contribution more_than_causa,0,1,CHANGED,run_full_E6_summary.json
+Adjust strategies (E6),greedy by contribution max_ratio,1.0,1.1016432517126524,CHANGED,run_full_E6_summary.json
+Adjust strategies (E6),greedy by contribution failing,0,0,,run_full_E6_summary.json
+Adjust strategies (E6),tighten all uniformly applicable,77,78,CHANGED,run_full_E6_summary.json
+Adjust strategies (E6),tighten all uniformly total,48.633563938874275,49.515912986113825,CHANGED,run_full_E6_summary.json
+Adjust strategies (E6),tighten all uniformly ratio_to_causa,1.0054219621693796,1.00935223705841,CHANGED,run_full_E6_summary.json
+Adjust strategies (E6),tighten all uniformly more_than_causa,9,11,CHANGED,run_full_E6_summary.json
+Adjust strategies (E6),tighten all uniformly max_ratio,1.0887420749473746,1.137803182226856,CHANGED,run_full_E6_summary.json
+Adjust strategies (E6),tighten all uniformly failing,0,0,,run_full_E6_summary.json
+Adjust strategies (E6),greedy largest band applicable,77,78,CHANGED,run_full_E6_summary.json
+Adjust strategies (E6),greedy largest band total,48.50206913701193,49.57528221883793,CHANGED,run_full_E6_summary.json
+Adjust strategies (E6),greedy largest band ratio_to_causa,1.0027035152574963,1.0105624433183515,CHANGED,run_full_E6_summary.json
+Adjust strategies (E6),greedy largest band more_than_causa,2,3,CHANGED,run_full_E6_summary.json
+Adjust strategies (E6),greedy largest band max_ratio,1.3999999971999981,1.3999999971999981,,run_full_E6_summary.json
+Adjust strategies (E6),greedy largest band failing,0,0,,run_full_E6_summary.json
+Adjust strategies (E6),exhaustive search applicable,77,78,CHANGED,run_full_E6_summary.json
+Adjust strategies (E6),exhaustive search total,79.0,81.0,CHANGED,run_full_E6_summary.json
+Adjust strategies (E6),exhaustive search ratio_to_causa,1.6331999668215047,1.651136498778871,CHANGED,run_full_E6_summary.json
+Adjust strategies (E6),exhaustive search more_than_causa,76,78,CHANGED,run_full_E6_summary.json
+Adjust strategies (E6),exhaustive search max_ratio,16.811519324412465,16.811519324412465,,run_full_E6_summary.json
+Adjust strategies (E6),exhaustive search failing,0,0,,run_full_E6_summary.json
+Adjust groups,groups realizable,77,78,CHANGED,run_full_groups.json
+Adjust groups,groups unrealizable,18,18,,run_full_groups.json
+Adjust groups,groups (total),95,96,CHANGED,run_full_groups.json
+Audit per scoped element,decision irredundant,766,779,CHANGED,run_full_B_audit.csv
+Audit per scoped element,decision redundant,0,0,,run_full_B_audit.csv
+Audit per scoped element,decision vacuous,0,0,,run_full_B_audit.csv
+Audit per scoped element,decision undecided,0,0,,run_full_B_audit.csv
+Audit per scoped element,status defined,766,779,CHANGED,run_full_B_audit.csv
+Audit per scoped element,status malformed,0,0,,run_full_B_audit.csv
+Audit per scoped element,contradictory groups,0,0,,run_full_B_audit.csv
+LP counts,audit LPs (per scoped element),1532,1558,CHANGED,run_full_B_audit.csv (n_lp per group)
+LP counts,group Eq. 8 LPs (realizable groups),77,78,CHANGED,one exact-checked LP per realizable group

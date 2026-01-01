@@ -1,0 +1,155 @@
+# provenance analysis=f80429e65758 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-03T14:15:59 generator=eval_fix/phase2/check_fixtures.py from=fixtures_state.csv
+fixture,element,check,pass,detail
+P01_free_intermediate,m,D,True,"want [0, 3] got ok (0.0, 3.0)"
+P01_free_intermediate,m,B,True,want undefined:no_specification; got undefined None (no_specification)
+P01_free_intermediate,e,D,True,"want [-2, 7] got ok (-2.0, 7.0)"
+P01_free_intermediate,e,B,True,want undefined:no_specification; got undefined None (no_specification)
+P01_free_intermediate,e,rho_e,True,B status undefined
+P01_free_intermediate,e,must_not e.D,True,"got (-2.0, 7.0)"
+P02_source_Ab_rows,s,D,True,"want [8.8, 11.2] got ok (8.8, 11.2)"
+P02_source_Ab_rows,s,B,True,want undefined:no_specification; got undefined None (no_specification)
+P02_source_Ab_rows,e,D,True,"want [-4.6, 4.6] got ok (-4.599999999999999, 4.599999999999999)"
+P02_source_Ab_rows,e,B,True,want undefined:no_specification; got undefined None (no_specification)
+P02_source_Ab_rows,s,must_not s.D,True,"got (8.8, 11.2)"
+P02_source_Ab_rows,e,must_not e.D,True,"got (-4.599999999999999, 4.599999999999999)"
+P02_source_Ab_rows,e,must_not e.B,True,got None
+P03_joint_equations,e,D,True,"want [0, 2] got ok (0.0, 2.0)"
+P03_joint_equations,e,B,True,want undefined:no_specification; got undefined None (no_specification)
+P03_joint_equations,f,D,True,"want [0, 2] got ok (0.0, 2.0)"
+P03_joint_equations,f,B,True,want undefined:no_specification; got undefined None (no_specification)
+P03_joint_equations,y,D,True,"want [-1, 1] got ok (-1.0, 1.0)"
+P03_joint_equations,y,B,True,want undefined:no_specification; got undefined None (no_specification)
+P03_joint_equations,e,must_not e.D,True,"got (0.0, 2.0)"
+P03_joint_equations,f,must_not f.D,True,"got (0.0, 2.0)"
+P04_correlated_sources,s1,D,True,"want [-1, 1] got ok (-1.0, 1.0)"
+P04_correlated_sources,s2,D,True,"want [-1, 1] got ok (-1.0, 1.0)"
+P04_correlated_sources,s3,D,True,"want [-1, 1] got ok (-1.0, 1.0)"
+P04_correlated_sources,e,D,True,"want [-1, 1] got ok (-1.0, 1.0)"
+P04_correlated_sources,e,B,True,want undefined:no_specification; got undefined None (no_specification)
+P04_correlated_sources,g,D,True,"want [-2, 2] got ok (-2.0, 2.0)"
+P04_correlated_sources,g,B,True,want undefined:no_specification; got undefined None (no_specification)
+P04_correlated_sources,h,D,True,"want [-2, 2] got ok (-2.0, 2.0)"
+P04_correlated_sources,h,B,True,want undefined:no_specification; got undefined None (no_specification)
+P04_correlated_sources,k,D,True,"want [-2, 2] got ok (-2.0, 2.0)"
+P04_correlated_sources,k,B,True,want undefined:no_specification; got undefined None (no_specification)
+P04_correlated_sources,e,must_not e.D,True,"got (-1.0, 1.0)"
+P05_own_band_only_in_B,e,D,True,"want [0, 6] got ok (0.0, 6.0)"
+P05_own_band_only_in_B,e,B,True,want undefined:no_specification; got undefined None (no_specification)
+P05_own_band_only_in_B,e,r_e,True,"(0.0, 6.0)"
+P05_own_band_only_in_B,e,rho_e,True,B status undefined
+P05_own_band_only_in_B,f,D,True,"want [0, 4] got ok (0.0, 4.0)"
+P05_own_band_only_in_B,f,B,True,want undefined:no_specification; got undefined None (no_specification)
+P05_own_band_only_in_B,d,D,True,"want [10, 14] got ok (10.0, 14.0)"
+P05_own_band_only_in_B,d,B,True,want undefined:no_specification; got undefined None (no_specification)
+P05_own_band_only_in_B,d,rho_e,True,B status undefined
+P05_own_band_only_in_B,f,must_not f.D,True,"got (0.0, 4.0)"
+P05_own_band_only_in_B,e,must_not e.D,True,"got (0.0, 6.0)"
+P06_ancestor_closure,x,D,True,"want [-2, 2] got ok (-2.0, 2.0)"
+P06_ancestor_closure,x,B,True,"want [-2, 1] got ok (-2.0, 1.0)"
+P06_ancestor_closure,x,rho_e,True,"(-2.0, 1.0)"
+P06_ancestor_closure,y,D,True,"want [-4, 4] got ok (-4.0, 4.0)"
+P06_ancestor_closure,y,B,True,"want [-1, 4] got ok (-1.0, 4.0)"
+P06_ancestor_closure,y,rho_e,True,"(-1.0, 4.0)"
+P06_ancestor_closure,x_max,D,True,"want [-2, 2] got ok (-2.0, 2.0)"
+P06_ancestor_closure,x_max,B,True,"want [-2, 1] got ok (-2.0, 1.0)"
+P06_ancestor_closure,y_min,B,True,"want [-1, 4] got ok (-1.0, 4.0)"
+P06_ancestor_closure,x,must_not x.D,True,"got (-2.0, 2.0)"
+P07_bilinear_remainder,v,D,True,"want [2, 10] got ok (1.99999999999, 10.000000000010001)"
+P07_bilinear_remainder,v,B,True,want undefined:no_specification; got undefined None (no_specification)
+P07_bilinear_remainder,v,linear_part,True,"g_c 6 grad [3, 2]"
+P07_bilinear_remainder,v,remainder_exact,True,"raw [-0.5, 0.5]"
+P07_bilinear_remainder,w,D,True,"want [-2.5, 2.5] got ok (-2.50000000001, 2.50000000001)"
+P07_bilinear_remainder,w,a,True,a=0 b=2 lambda=0.50000000001
+P08_asymmetric_remainder,v,linear_part,True,g_c 1 grad [2]
+P08_asymmetric_remainder,v,remainder contains true range,True,"raw [0.0, 0.25] true [0.0, 0.25]"
+P08_asymmetric_remainder,v,remainder within admissible outer,True,"raw [0.0, 0.25] outer [-0.25, 0.25]"
+P08_asymmetric_remainder,v,D = formula(implemented remainder),True,"D (-2.2499779817053422e-12, 2.2500000000022498) formula (-2.2499779817053422e-12, 2.2500000000022498)"
+P08_asymmetric_remainder,v,asymmetric representation,True,"shift 0.12499999999999999 factor 0.12500000000225 rem [-2.25e-12, 0.25000000000225]"
+P08_asymmetric_remainder,v,D tight (informative),False,"D (-2.2499779817053422e-12, 2.2500000000022498) tight [0.0, 2.25]"
+P08_asymmetric_remainder,v,"must_not v.D (symmetric rule, if [lo,hi]=[0,0.25])",True,"got (-2.2499779817053422e-12, 2.2500000000022498)"
+P09_nonlinear_chain,u,D,True,"want [2, 10] got ok (1.99999999999, 10.000000000010001)"
+P09_nonlinear_chain,u,remainder_exact,True,"raw [-0.5, 0.5]"
+P09_nonlinear_chain,v,remainder contains true range,True,"raw [0.0, 16.000000000080007] true [0.0, 16.0]"
+P09_nonlinear_chain,v,remainder within admissible outer,True,"raw [0.0, 16.000000000080007] outer [-16.0, 16.0]"
+P09_nonlinear_chain,v,D = formula(implemented remainder),True,"D (-12.000000000219998, 100.0000000003) formula (-12.000000000100002, 100.00000000018001)"
+P09_nonlinear_chain,v,asymmetric representation,True,"shift 8.000000000040004 factor 8.000000000140004 rem [-1.0000000000020001e-10, 16.000000000180005]"
+P09_nonlinear_chain,v,D tight (informative),True,"D (-12.000000000219998, 100.0000000003) tight [-12.0, 100.0]"
+P09_nonlinear_chain,v,input hull u,True,"hull [1.99999999999, 10.000000000010001] want [2, 10]"
+P09_nonlinear_chain,w,D tight (informative),True,"D (-36.0000000001, -19.99999999981999) tight [-36.0, -20.0]"
+P09_nonlinear_chain,w,a_tight,True,x=0 y=0
+P09_nonlinear_chain,v,must_not v.input_hull.u (lambda_u omitted),True,"got (-12.000000000219998, 100.0000000003)"
+P10_symbolic_affine_no_zeroing,v1,remainder contains true range,True,"raw [-2.0, 1.0] true [-0.25, 0.0]"
+P10_symbolic_affine_no_zeroing,v1,remainder within admissible outer,False,"raw [-2.0, 1.0] outer [-1.0, 1.0]"
+P10_symbolic_affine_no_zeroing,v1,D = formula(implemented remainder),True,"D (-3.0000000000030003, 2.0000000000030003) formula (-3.000000000003, 2.000000000003)"
+P10_symbolic_affine_no_zeroing,v1,asymmetric representation,True,"shift -0.4999999999999999 factor 1.500000000003 rem [-2.000000000003, 1.000000000003]"
+P10_symbolic_affine_no_zeroing,v1,D tight (informative),False,"D (-3.0000000000030003, 2.0000000000030003) tight [-1.25, 1.0]"
+P10_symbolic_affine_no_zeroing,v2,D,True,"want [1, 1] got ok (1.0, 1.0)"
+P10_symbolic_affine_no_zeroing,v2,remainder_exact,True,no lambda factor (affine)
+P10_symbolic_affine_no_zeroing,v3,D,True,"want [0.999997999999, 1.000002000001] got ok (0.999997999998, 1.000002000002)"
+P10_symbolic_affine_no_zeroing,v3,remainder_exact,True,"raw [-9.999999999464891e-13, 9.999999999464891e-13]"
+P10_symbolic_affine_no_zeroing,v4,D,True,"want [-3, 3] got ok (-3.000000000003, 3.000000000003)"
+P10_symbolic_affine_no_zeroing,v4,remainder_exact,True,"raw [0.0, 0.0]"
+P10_symbolic_affine_no_zeroing,v1,"must_not v1.D (corner screen, r=0)",True,"got (-3.0000000000030003, 2.0000000000030003)"
+P11_undefined_and_refusal,a,D,True,want undefined:cycle; got undefined None (cycle)
+P11_undefined_and_refusal,a,B,True,want undefined:cycle; got undefined None (cycle)
+P11_undefined_and_refusal,b,D,True,want undefined:cycle; got undefined None (cycle)
+P11_undefined_and_refusal,b,B,True,want undefined:cycle; got undefined None (cycle)
+P11_undefined_and_refusal,c,D,True,want undefined:cycle; got undefined None (cycle)
+P11_undefined_and_refusal,c,B,True,want undefined:cycle; got undefined None (cycle)
+P11_undefined_and_refusal,g1,D,True,want undefined:unknown_gain (OQ-5); got undefined None (unknown_gain)
+P11_undefined_and_refusal,g1,B,True,want undefined:unknown_gain; got undefined None (unknown_gain)
+P11_undefined_and_refusal,g2,D,True,want undefined:unresolved_name; got undefined None (unresolved_name)
+P11_undefined_and_refusal,g2,B,True,want undefined:unresolved_name; got undefined None (unresolved_name)
+P11_undefined_and_refusal,g3,D,True,want undefined:remainder_failed|remainder_unbounded; got undefined None (remainder_failed) detail: interval is not inside the valid domain (function <strong>priv_inverse</strong>).    Valid domain is: Function 'taylm/priv_inverse' is not defined for value 0!     Type '<a href= matlab:help taylm\private\priv_inverse >help taylm\private\priv_inverse</a>' for more information.
+P11_undefined_and_refusal,g3,B,True,want undefined:remainder_failed|remainder_unbounded; got undefined None (remainder_failed) detail: interval is not inside the valid domain (function <strong>priv_inverse</strong>).    Valid domain is: Function 'taylm/priv_inverse' is not defined for value 0!     Type '<a href= matlab:help taylm\private\priv_inverse >help taylm\private\priv_inverse</a>' for more information.
+P11_undefined_and_refusal,h,D,True,want undefined:upstream_undefined:g3; got undefined None (upstream_undefined:g3)
+P11_undefined_and_refusal,h,B,True,want undefined; got undefined None (upstream_undefined:g3)
+P11_undefined_and_refusal,k,D,True,"want [2, 2] got ok (2.0, 2.0)"
+P11_undefined_and_refusal,k,B,True,want undefined:no_specification; got undefined None (no_specification)
+P11_undefined_and_refusal,s,D,True,"want [-1, 1] got ok (-1.0, 1.0)"
+P11_undefined_and_refusal,s,B,True,want undefined:no_specification; got undefined None (no_specification)
+P11b_missing_value,-,load,True,want refused (MissingUncertainty); got load_mms_scenario:MissingUncertainty
+P12_limit_cuts_D,e,D,True,"want [0, 6] got ok (0.0, 6.0)"
+P12_limit_cuts_D,e,B,True,"want [0, 5] got ok (0.0, 5.0)"
+P12_limit_cuts_D,e,r_e,True,"(0.0, 6.0)"
+P12_limit_cuts_D,e,rho_e,True,"(0.0, 5.0)"
+P12_limit_cuts_D,e_max,D,True,"want [0, 6] got ok (0.0, 6.0)"
+P12_limit_cuts_D,e_max,B,True,"want [0, 5] got ok (0.0, 5.0)"
+P12_limit_cuts_D,e,must_not e.B (derived band used),True,"got (0.0, 5.0)"
+P13_limit_not_cutting,e,D,True,"want [0, 6] got ok (0.0, 6.0)"
+P13_limit_not_cutting,e,B,True,"want [0, 6] got ok (0.0, 6.0)"
+P13_limit_not_cutting,e,r_e,True,"(0.0, 6.0)"
+P13_limit_not_cutting,e,rho_e,True,"(0.0, 6.0)"
+P13_limit_not_cutting,e,must_not e.B (derived band used),True,"got (0.0, 6.0)"
+P14_limit_beyond_D,e,D,True,"want [0, 6] got ok (0.0, 6.0)"
+P14_limit_beyond_D,e,B,True,want empty:empty_retained; got empty None (empty_retained)
+P14_limit_beyond_D,e,rho_e,True,B status empty
+P15_two_limits,e,D,True,"want [0, 6] got ok (0.0, 6.0)"
+P15_two_limits,e,B,True,"want [1, 4] got ok (1.0, 4.0)"
+P15_two_limits,e,rho_e,True,"(1.0, 4.0)"
+P16_no_limit,e,D,True,"want [0, 6] got ok (0.0, 6.0)"
+P16_no_limit,e,B,True,want undefined:no_specification; got undefined None (no_specification)
+P16_no_limit,e,r_e,True,"(0.0, 6.0)"
+P16_no_limit,e,rho_e,True,B status undefined
+P17_designation_missing,v,D,True,"want [-1, 1] got ok (-1.0, 1.0)"
+P17_designation_missing,v,B,True,want undefined:no_specification; got undefined None (no_specification)
+P17_designation_missing,v,r_e,True,"(-1.0, 1.0)"
+P17_designation_missing,v,attribution undefined:designation_missing,True,"got {'label': 'P17_designation_missing', 'element': 'v', 'error': 'contributions of ""v"" are undefined: designation_missing (several determining equations, none marked ""defining"")'}"
+P18_designation_declared,v,D,True,"want [-1, 1] got ok (-1.0, 1.0)"
+P18_designation_declared,v,r_e,True,"(-1.0, 1.0)"
+P18_designation_declared,v,a,True,s1=0 s2=1 lambda=0
+P19_two_designations,-,load,True,want refused (twoDesignations); got mmscore:state:twoDesignations
+lp_joint_tiny,e,D_hw [lp_scaling/PREREG.md H4],True,"got ok (-1e-10, 1e-10)"
+lp_tiny_contribution,e,D_hw [PREREG.md H5],True,"got ok (-1.000000003, 1.000000003)"
+od1_intermediate_narrow_band,e,D [fixture description],True,"got ok (0.0, 8.0)"
+od1_joint_determinations,e,D [fixture description],True,"got ok (-1.0, 1.0)"
+od1_source_Ab_through_relation,e,D [fixture description],True,"got ok (17.6, 22.4)"
+two_model_shared_factor,c,D [SEMANTICS.md 12.7],True,"got ok (0.0, 0.0)"
+cocome_mms,D_tot,D [NONLINEAR_FIXTURE_RT.md step 1],True,"got ok (5.50801019125795, 8.246695245361769)"
+cocome_mms,U,D [NONLINEAR_FIXTURE_RT.md step 2 (r_U exact)],True,"got ok (0.2484098797534887, 0.5515901202465113)"
+corr_transitive_chain,-,load refused (CorrelationOverSubscribed) [OQ-2],True,got load_mms_scenario:CorrelationOverSubscribed
+lp_tiny_contribution,e,"a_e(y)=3e-9, a_e(x)=1 [H5]",True,"{'x': 1, 'y': 3e-09, 'e': 0}"
+cocome_mms,RT,"R1 remainder contains [-0.126550916227, 1.75054281638]",True,"[-0.5766077731512794, 2.6784311701186034]"
+cocome_mms,RT,"R1 remainder within [-1.032363515731, 3.1341869126752733]",True,"[-0.5766077731512794, 2.6784311701186034]"
+cocome_mms,RT,"R1 D_RT contains exact image [7.5691, 18.3910]",True,"(5.707468307964144, 19.318864150036045)"
+cocome_mms,RT,R1 D_RT = centre+shift +- (first order + lambda_U + (hi-lo)/2),True,"D (5.707468307964144, 19.318864150036045) formula (5.707468307974681, 19.31886415002551)"

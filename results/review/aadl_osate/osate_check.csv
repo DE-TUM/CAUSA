@@ -1,0 +1,60 @@
+model,etef,mode,status,osate_min,osate_max,ours_min,ours_max,reason
+FlowLatencyCodeCoverage/bound_to_processor,etef1,,agree,3.0,6.0,3.0,6.0,
+FlowLatencyCodeCoverage/bound_to_vb,,,skipped,,,,,NotImplementedError: binding to a bound virtual bus instance (nested) not in subset
+FlowLatencyCodeCoverage/categories,etef1,,agree,2.0,5.0,2.0,5.0,
+FlowLatencyCodeCoverage/categories,etef2,,agree,2.0,5.0,2.0,5.0,
+FlowLatencyCodeCoverage/categories,etef3,,agree,2.0,5.0,2.0,5.0,
+FlowLatencyCodeCoverage/categories2,etef1,,agree,2.0,5.0,2.0,5.0,
+FlowLatencyCodeCoverage/categories2,etef2,,agree,2.0,5.0,2.0,5.0,
+FlowLatencyCodeCoverage/categories2,etef3,,agree,2.0,5.0,2.0,5.0,
+FlowLatencyCodeCoverage/component_instance_as_segment,,,skipped,,,,,NotImplementedError: etef element 'sub2' in CI(<root>) not supported
+FlowLatencyCodeCoverage/connect_to_subcomponent,,,skipped,,,,,NotImplementedError: etef element 'f1' in CI(sub2) not supported
+FlowLatencyCodeCoverage/data_port_connection,etef1,,agree,2.0,4.0,2.0,4.0,
+FlowLatencyCodeCoverage/dispatch,etef1,,agree,2.0,4.0,2.0,4.0,
+FlowLatencyCodeCoverage/dispatch,etef2,,agree,2.0,4.0,2.0,4.0,
+FlowLatencyCodeCoverage/dispatch,etef3,,agree,2.0,4.0,2.0,4.0,
+FlowLatencyCodeCoverage/dispatch2,etef1,,agree,2.0,5.0,2.0,5.0,
+FlowLatencyCodeCoverage/dispatch2,etef2,,agree,2.0,6.0,2.0,6.0,
+FlowLatencyCodeCoverage/dispatch2,etef3,,agree,2.0,6.0,2.0,6.0,
+FlowLatencyCodeCoverage/empty,,,skipped,,,,,IndexError: list index out of range
+FlowLatencyCodeCoverage/execution_time,etef1,,agree,2.0,3.0,2.0,3.0,
+FlowLatencyCodeCoverage/execution_time,etef2,,agree,2.0,3.0,2.0,3.0,
+FlowLatencyCodeCoverage/execution_time,etef3,,agree,2.0,3.0,2.0,3.0,
+FlowLatencyCodeCoverage/hardware,,,skipped,,,,,NotImplementedError: Reference_Time not in subset
+FlowLatencyCodeCoverage/immediate,etef1,,agree,3.0,6.0,3.0,6.0,
+FlowLatencyCodeCoverage/immediate,etef2,,agree,2.0,4.0,2.0,4.0,
+FlowLatencyCodeCoverage/latency,,,skipped,,,,,NotImplementedError: binding to a bound virtual bus instance (nested) not in subset
+FlowLatencyCodeCoverage/negative_time,,,skipped,,,,,NotImplementedError: mixed transmission/latency ends on b
+FlowLatencyCodeCoverage/no_parition_latency,,,skipped,,,,,Excluded: dst is bound to virtual processor dstPartition (partition)
+FlowLatencyCodeCoverage/not_in_schedule,,,skipped,,,,,Excluded: src is bound to virtual processor srcPartition (partition)
+FlowLatencyCodeCoverage/other_parition_in_schedule,,,skipped,,,,,Excluded: src is bound to virtual processor srcPartition (partition)
+FlowLatencyCodeCoverage/partition1,,,skipped,,,,,Excluded: sub1 is bound to virtual processor sub3 (partition)
+FlowLatencyCodeCoverage/partition10,,,skipped,,,,,Excluded: sub1 is bound to virtual processor sub3 (partition)
+FlowLatencyCodeCoverage/partition11,,,skipped,,,,,Excluded: sub1 is bound to virtual processor sub3 (partition)
+FlowLatencyCodeCoverage/partition12,,,skipped,,,,,NotImplementedError: etef element 'sub1' in CI(<root>) not supported
+FlowLatencyCodeCoverage/partition13,,,skipped,,,,,NotImplementedError: etef element 'sub1' in CI(<root>) not supported
+FlowLatencyCodeCoverage/partition2,,,skipped,,,,,Excluded: sub4 is bound to virtual processor sub5 (partition)
+FlowLatencyCodeCoverage/partition3,,,skipped,,,,,Excluded: sub7 is bound to virtual processor sub3 (partition)
+FlowLatencyCodeCoverage/partition4,,,skipped,,,,,Excluded: sub8 is bound to virtual processor sub5 (partition)
+FlowLatencyCodeCoverage/partition5,,,skipped,,,,,Excluded: sub1 is bound to virtual processor sub3 (partition)
+FlowLatencyCodeCoverage/partition6,,,skipped,,,,,Excluded: sub9 is bound to virtual processor sub3 (partition)
+FlowLatencyCodeCoverage/partition7,,,skipped,,,,,Excluded: sub4 is bound to virtual processor sub5 (partition)
+FlowLatencyCodeCoverage/partition8,,,skipped,,,,,Excluded: sub1 is bound to virtual processor sub3 (partition)
+FlowLatencyCodeCoverage/partition9,,,skipped,,,,,Excluded: sub1 is bound to virtual processor sub3 (partition)
+FlowLatencyCodeCoverage/partition_duration,,,skipped,,,,,Excluded: sub2 is bound to virtual processor sub3 (partition)
+FlowLatencyCodeCoverage/queuing,etef1,,agree,2.0,6.0,2.0,6.0,
+FlowLatencyCodeCoverage/queuing,etef2,,agree,2.0,4.0,2.0,4.0,
+FlowLatencyCodeCoverage/queuing,etef3,,agree,2.0,14.0,2.0,14.0,
+FlowLatencyCodeCoverage/queuing,etef4,,agree,2.0,14.0,2.0,14.0,
+FlowLatencyCodeCoverage/required_vb1,etef1,,agree,2.0,4.0,2.0,4.0,
+FlowLatencyCodeCoverage/required_vb1,etef2,,agree,5.0,8.0,5.0,8.0,
+FlowLatencyCodeCoverage/required_vb1,etef3,,agree,10.0,14.0,10.0,14.0,
+FlowLatencyCodeCoverage/required_vb2,etef1,,agree,2.0,4.0,2.0,4.0,
+FlowLatencyCodeCoverage/required_vb2,etef2,,agree,12.0,24.0,12.0,24.0,
+FlowLatencyCodeCoverage/required_vb2,etef3,,agree,17.0,30.0,17.0,30.0,
+FlowLatencyCodeCoverage/transmission_time1,etef1,,agree,3.0,6.0,3.0,6.0,
+FlowLatencyCodeCoverage/transmission_time1,etef2,,agree,3.0,6.0,3.0,6.0,
+FlowLatencyCodeCoverage/transmission_time1,etef3,,agree,8.0,12.0,8.0,12.0,
+FlowLatencyCodeCoverage/transmission_time2,etef1,,agree,3.0,6.0,3.0,6.0,
+FlowLatencyCodeCoverage/transmission_time2,etef2,,agree,3.0,6.0,3.0,6.0,
+FlowLatencyCodeCoverage/transmission_time2,etef3,,agree,13.0,18.0,13.0,18.0,

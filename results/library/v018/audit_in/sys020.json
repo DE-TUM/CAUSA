@@ -1,0 +1,326 @@
+{
+ "id": "MSL/Modelica.Electrical.Machines.Examples.DCMachines.DCPM_QuasiStatic",
+ "elements": [
+  {
+   "name": "dcpmData_Jr",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "dcpmData_La",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "dcpmData_Ra",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "JLoad",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "q__dcpm1_Jr",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__dcpm1_Js",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__dcpm1_La",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__dcpm1_Ra",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__dcpm2_Jr",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__dcpm2_Js",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__dcpm2_La",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__dcpm2_Ra",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__dcpmData_Js",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__loadInertia1_J",
+   "band": false,
+   "value": null
+  },
+  {
+   "name": "q__loadInertia2_J",
+   "band": false,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "R1",
+   "kind": "physical",
+   "target": "q__dcpm1_Jr",
+   "inputs": [
+    "dcpmData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R2",
+   "kind": "physical",
+   "target": "q__dcpm1_Js",
+   "inputs": [
+    "dcpmData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R3",
+   "kind": "physical",
+   "target": "q__dcpm1_La",
+   "inputs": [
+    "dcpmData_La"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R4",
+   "kind": "physical",
+   "target": "q__dcpm1_Ra",
+   "inputs": [
+    "dcpmData_Ra"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R5",
+   "kind": "physical",
+   "target": "q__dcpm2_Jr",
+   "inputs": [
+    "dcpmData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R6",
+   "kind": "physical",
+   "target": "q__dcpm2_Js",
+   "inputs": [
+    "dcpmData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R7",
+   "kind": "physical",
+   "target": "q__dcpm2_La",
+   "inputs": [
+    "dcpmData_La"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R8",
+   "kind": "physical",
+   "target": "q__dcpm2_Ra",
+   "inputs": [
+    "dcpmData_Ra"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R9",
+   "kind": "physical",
+   "target": "q__dcpmData_Js",
+   "inputs": [
+    "dcpmData_Jr"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R10",
+   "kind": "physical",
+   "target": "q__loadInertia1_J",
+   "inputs": [
+    "JLoad"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  },
+  {
+   "id": "R11",
+   "kind": "physical",
+   "target": "q__loadInertia2_J",
+   "inputs": [
+    "JLoad"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0
+   ],
+   "offset": 0.0
+  }
+ ],
+ "rules": [
+  {
+   "id": "B4__dcpm1_Jr",
+   "element": "q__dcpm1_Jr",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.015
+   }
+  },
+  {
+   "id": "B4__dcpm1_Js",
+   "element": "q__dcpm1_Js",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.015
+   }
+  },
+  {
+   "id": "B3__dcpm1_La",
+   "element": "q__dcpm1_La",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.00030000000000000003
+   }
+  },
+  {
+   "id": "B1__dcpm1_Ra",
+   "element": "q__dcpm1_Ra",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0025000000000000005
+   }
+  },
+  {
+   "id": "B4__dcpm2_Jr",
+   "element": "q__dcpm2_Jr",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.015
+   }
+  },
+  {
+   "id": "B4__dcpm2_Js",
+   "element": "q__dcpm2_Js",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.015
+   }
+  },
+  {
+   "id": "B3__dcpm2_La",
+   "element": "q__dcpm2_La",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.00030000000000000003
+   }
+  },
+  {
+   "id": "B1__dcpm2_Ra",
+   "element": "q__dcpm2_Ra",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.0025000000000000005
+   }
+  },
+  {
+   "id": "B4__dcpmData_Js",
+   "element": "q__dcpmData_Js",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.015
+   }
+  },
+  {
+   "id": "B4__loadInertia1_J",
+   "element": "q__loadInertia1_J",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.015
+   }
+  },
+  {
+   "id": "B4__loadInertia2_J",
+   "element": "q__loadInertia2_J",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 0.015
+   }
+  }
+ ]
+}

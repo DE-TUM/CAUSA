@@ -1,0 +1,283 @@
+{
+ "id": "mut_v2_arr_M5_aadl_patterns_voter_example_i__L_f0",
+ "source_file": "subjects/aadl/patterns/patterns_mms.json",
+ "elements": [
+  {
+   "name": "Lbq_eth_producer0_prs_producer_thr_dataout_voter_aab958",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f0_max",
+   "band": false,
+   "value": 50.0
+  },
+  {
+   "name": "Lbq_eth_producer1_prs_producer_thr_dataout_voter_136cad",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f1_max",
+   "band": false,
+   "value": 50.0
+  },
+  {
+   "name": "Lbq_eth_producer2_prs_producer_thr_dataout_voter_26f581",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f2",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "L_f2_max",
+   "band": false,
+   "value": 50.0
+  },
+  {
+   "name": "TTf_eth",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "TTb_eth",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_producer0_prs_producer_thr_f0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Ls_voter_prs_voter_thr_datain0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_voter_prs_voter_thr_f0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_producer1_prs_producer_thr_f0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Ls_voter_prs_voter_thr_datain1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_voter_prs_voter_thr_f1",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_producer2_prs_producer_thr_f0",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Ls_voter_prs_voter_thr_datain2",
+   "band": true,
+   "value": null
+  },
+  {
+   "name": "Lp_voter_prs_voter_thr_f2",
+   "band": true,
+   "value": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "B_f0",
+   "kind": "rule_edge",
+   "bounded": "L_f0",
+   "bound": "L_f0_max",
+   "operator": "<="
+  },
+  {
+   "id": "B_f1",
+   "kind": "rule_edge",
+   "bounded": "L_f1",
+   "bound": "L_f1_max",
+   "operator": "<="
+  },
+  {
+   "id": "B_f2",
+   "kind": "rule_edge",
+   "bounded": "L_f2",
+   "bound": "L_f2_max",
+   "operator": "<="
+  },
+  {
+   "id": "R_f0_1+R_f0_2+R_f0_3+R_f0_4+R_f0_5+R_f0_6",
+   "kind": "physical",
+   "target": "L_f0",
+   "inputs": [
+    "Lbq_eth_producer0_prs_producer_thr_dataout_voter_aab958",
+    "Lp_producer0_prs_producer_thr_f0",
+    "Lp_voter_prs_voter_thr_f0",
+    "Ls_voter_prs_voter_thr_datain0",
+    "TTf_eth",
+    "TTb_eth"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    2.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_f1_1+R_f1_2+R_f1_3+R_f1_4+R_f1_5+R_f1_6",
+   "kind": "physical",
+   "target": "L_f1",
+   "inputs": [
+    "Lbq_eth_producer1_prs_producer_thr_dataout_voter_136cad",
+    "Lp_producer1_prs_producer_thr_f0",
+    "Lp_voter_prs_voter_thr_f1",
+    "Ls_voter_prs_voter_thr_datain1",
+    "TTf_eth",
+    "TTb_eth"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    2.0
+   ],
+   "offset": 0
+  },
+  {
+   "id": "R_f2_1+R_f2_2+R_f2_3+R_f2_4+R_f2_5+R_f2_6",
+   "kind": "physical",
+   "target": "L_f2",
+   "inputs": [
+    "Lbq_eth_producer2_prs_producer_thr_dataout_voter_26f581",
+    "Lp_producer2_prs_producer_thr_f0",
+    "Lp_voter_prs_voter_thr_f2",
+    "Ls_voter_prs_voter_thr_datain2",
+    "TTf_eth",
+    "TTb_eth"
+   ],
+   "form": "affine",
+   "coeffs": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    2.0
+   ],
+   "offset": 0
+  }
+ ],
+ "rules": [
+  {
+   "id": "aadl_patterns_voter_example_i/f0/mag",
+   "element": "L_f0",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 15.0
+   }
+  },
+  {
+   "id": "aadl_patterns_voter_example_i/f1/mag",
+   "element": "L_f1",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 15.0
+   }
+  },
+  {
+   "id": "aadl_patterns_voter_example_i/f2/mag",
+   "element": "L_f2",
+   "phi": {
+    "op": "mag",
+    "k": "arr",
+    "eps": 15.0
+   }
+  },
+  {
+   "id": "MUT-M5",
+   "element": "L_f0",
+   "phi": {
+    "op": "src",
+    "eps": [
+     {
+      "source": "Lbq_eth_producer1_prs_producer_thr_dataout_voter_136cad",
+      "eps": 0
+     }
+    ]
+   }
+  }
+ ],
+ "mutation": {
+  "op": "M5",
+  "class": "vacuous",
+  "reading": "arr",
+  "domain": "aadl_patterns_voter_example_i",
+  "site_element": "L_f0",
+  "base": "L_f0",
+  "target_rule": null,
+  "injected": [
+   "MUT-M5"
+  ],
+  "control": false,
+  "steps_closure": 6,
+  "steps_full": 21,
+  "subject": "patterns",
+  "variant": "A"
+ },
+ "expected": {
+  "rules": {
+   "aadl_patterns_voter_example_i/f0/mag": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "aadl_patterns_voter_example_i/f1/mag": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "aadl_patterns_voter_example_i/f2/mag": {
+    "status": "defined",
+    "decision": "irredundant"
+   },
+   "MUT-M5": {
+    "status": "defined",
+    "decision": "vacuous"
+   }
+  },
+  "mutant_group": {
+   "base": "L_f0",
+   "mus": [],
+   "equivalence_classes_with_injected": []
+  },
+  "other_groups": "no MUS and no equivalence class (as at baseline)"
+ }
+}

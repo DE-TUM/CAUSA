@@ -1,0 +1,180 @@
+{
+ "provenance": "analysis=3b24467e6fa1 core=84262bf68497 declared=84262bf68497 pin_ok=1 python=3.14.3 at=2026-10-06T19:36:38 generator=eval_fix/phase3_build/p3_plan.py from=v2_railway_R_RAIL_1_info.jsonl",
+ "tasks": [
+  {
+   "id": "v2/railway/R-RAIL-1",
+   "element": "d_safe",
+   "kind": "mag",
+   "R_e": [
+    "C_aero",
+    "P_panto",
+    "a_roll",
+    "err_fixed",
+    "eta_drive",
+    "f_contam",
+    "i_grad",
+    "k_adh",
+    "m_car",
+    "m_loco",
+    "mu_dry",
+    "n_cars",
+    "odo_pct",
+    "t_bw",
+    "t_react"
+   ],
+   "path": [
+    "f_contam",
+    "mu_dry",
+    "k_adh",
+    "i_grad",
+    "n_cars",
+    "m_car",
+    "m_loco",
+    "t_bw",
+    "err_fixed",
+    "odo_pct",
+    "P_panto",
+    "eta_drive",
+    "a_roll",
+    "C_aero",
+    "t_react"
+   ],
+   "coupling_only": [],
+   "lambda_held": 0,
+   "r_e": 1476.419767338387,
+   "causa_joint": {
+    "lps": 5,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "C_aero": 0.0,
+     "P_panto": 0.0,
+     "a_roll": 0.0,
+     "err_fixed": 1.0,
+     "eta_drive": 0.0,
+     "f_contam": 0.0,
+     "i_grad": 1.0,
+     "k_adh": 0.0,
+     "m_car": 0.6265379000210927,
+     "m_loco": 1.0,
+     "mu_dry": 0.0,
+     "n_cars": 0.0,
+     "odo_pct": 1.0,
+     "t_bw": 1.0,
+     "t_react": 1.0
+    },
+    "rhat_cert": 199.99999999979997,
+    "sum_k": 6.626537900021093,
+    "sum_k_upper_bound": 6.6265379000234335,
+    "gap": 2.341009190189764e-12,
+    "gap_nonneg": true,
+    "prop1_ii": "pass"
+   },
+   "coef_joint": {
+    "lps": 1,
+    "candidate": "C2_interior",
+    "status": "ok",
+    "k": {
+     "C_aero": 0.0,
+     "P_panto": 0.0,
+     "a_roll": 0.0,
+     "err_fixed": 1.0,
+     "eta_drive": 0.0,
+     "f_contam": 0.0,
+     "i_grad": 1.0,
+     "k_adh": 0.0,
+     "m_car": 0.6265379000210929,
+     "m_loco": 1.0,
+     "mu_dry": 0.0,
+     "n_cars": 0.0,
+     "odo_pct": 1.0,
+     "t_bw": 1.0,
+     "t_react": 1.0
+    },
+    "sum_k": 6.626537900021093,
+    "verified_l1": true,
+    "verified_rhat": true,
+    "sum_k_optimum_exact": 6.6265379000234335,
+    "gap": 2.340781071973006e-12,
+    "rounding_loss": 2.0903285906760763e-17,
+    "prop1_ii": "pass"
+   },
+   "causa": [
+    "P_panto"
+   ],
+   "affine": [
+    "f_contam"
+   ],
+   "zero_centre": [
+    "i_grad"
+   ],
+   "largest_band": {
+    "status": "inapplicable_zero_centre"
+   },
+   "largest_band_evaldefs": {
+    "choice": "err_fixed",
+    "flagged": [
+     "i_grad"
+    ]
+   },
+   "greedy_order": null,
+   "rel_band": {
+    "C_aero": 0.11999999999999993,
+    "P_panto": 0.08869179600886919,
+    "a_roll": 0.11248593925759279,
+    "err_fixed": 0.40404040404040403,
+    "eta_drive": 0.03529411764705886,
+    "f_contam": 0.14999999999999997,
+    "k_adh": 0.17647058823529405,
+    "m_car": 0.06666666666666667,
+    "m_loco": 0.05555555555555555,
+    "mu_dry": 0.09090909090909081,
+    "n_cars": 0.125,
+    "odo_pct": 0.3333333333333334,
+    "t_bw": 0.2469135802469136,
+    "t_react": 0.2
+   },
+   "contrib_order": [
+    "P_panto",
+    "f_contam",
+    "k_adh",
+    "a_roll",
+    "n_cars",
+    "C_aero",
+    "mu_dry",
+    "eta_drive",
+    "m_car",
+    "i_grad",
+    "t_bw",
+    "t_react",
+    "m_loco",
+    "odo_pct",
+    "err_fixed"
+   ],
+   "causa_secondary": [
+    {
+     "source": "P_panto",
+     "status": "none",
+     "lps": 1
+    }
+   ],
+   "models": {
+    "C_aero": "M3",
+    "P_panto": "M3",
+    "a_roll": "M3",
+    "err_fixed": "M2",
+    "eta_drive": "M3",
+    "f_contam": "M1",
+    "i_grad": "M1",
+    "k_adh": "M1",
+    "m_car": "M1",
+    "m_loco": "M1",
+    "mu_dry": "M1",
+    "n_cars": "M1",
+    "odo_pct": "M2",
+    "t_bw": "M2",
+    "t_react": "M4"
+   }
+  }
+ ]
+}
